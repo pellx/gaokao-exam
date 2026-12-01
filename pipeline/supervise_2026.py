@@ -4,7 +4,9 @@ Each controller run rebuilds state from status.json, so a restart only loses the
 in-flight invocations. Leftover per-invocation opencode trees are killed before
 each relaunch so nothing keeps writing a paper after the controller gave up on it.
 """
+import argparse
 import json
+import os
 import subprocess
 import sys
 import time
@@ -14,18 +16,9 @@ ROOT = Path(__file__).resolve().parents[1]
 WORK = ROOT / 'pipeline'
 STATUS = WORK / 'state/status.json'
 CONTROLLER = WORK / 'run_2026_all.py'
-NATIVE_CONTROLLER = WORK / 'native/run_2026_all.exe'
 LOG = WORK / 'supervisor.log'
-PARALLEL = 3
 MAX_RESTARTS = 60
 SETTLED = {'verified', 'blocked'}
-
-
-def controller_command():
-    """Prefer the compiled scheduler; keep Python usable before the first build."""
-    if NATIVE_CONTROLLER.is_file():
-        return [str(NATIVE_CONTROLLER)]
-    return [sys.executable, '-I', '-X', 'utf8', '-u', str(CONTROLLER)]
 
 
 def emit(text):
@@ -51,15 +44,25 @@ def kill_stale_agents():
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--parallel', type=int, default=3, help='Concurrent agent sessions (papers in flight).')
+    parser.add_argument('--timeout', type=int, default=5400, help='Seconds allowed per agent stage.')
+    parser.add_argument('--ocr-slots', type=int, default=0,
+                        help='Papers allowed in local OCR at once; 0 = logical CPUs // 4.')
+    args = parser.parse_args()
+    environment = dict(os.environ)
+    if args.ocr_slots:
+        # Read by local_extraction.py under either controller.
+        environment['GAOKAO_OCR_SLOTS'] = str(args.ocr_slots)
     restarts = 0
     while True:
         before = counts()
-        command = controller_command()
-        engine = 'C' if command[0] == str(NATIVE_CONTROLLER) else 'Python'
-        emit(f'SUPERVISOR_START parallel={PARALLEL} restart={restarts} engine={engine} counts={json.dumps(before, ensure_ascii=False)}')
+        command = [sys.executable, '-I', '-X', 'utf8', '-u', str(CONTROLLER)]
+        emit(f'SUPERVISOR_START parallel={args.parallel} restart={restarts} counts={json.dumps(before, ensure_ascii=False)}')
         with (WORK / 'supervisor_run.log').open('a', encoding='utf-8') as log:
-            code = subprocess.call([*command, '--parallel', str(PARALLEL), '--allow-unverified-pilot'],
-                                   cwd=ROOT, stdout=log, stderr=subprocess.STDOUT)
+            code = subprocess.call([*command, '--parallel', str(args.parallel), '--timeout', str(args.timeout),
+                                    '--allow-unverified-pilot'],
+                                   cwd=ROOT, stdout=log, stderr=subprocess.STDOUT, env=environment)
         kill_stale_agents()
         after = counts()
         emit(f'SUPERVISOR_EXIT code={code} counts={json.dumps(after, ensure_ascii=False)}')

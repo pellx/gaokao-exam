@@ -124,8 +124,7 @@ def build():
         'directories': {'raw': 'raw/', 'processed': 'parsed/', 'pipeline': 'pipeline/', 'archive': 'backup/'},
         'pipeline': {
             'version': 'local-hybrid-v1', 'readme': 'pipeline/README.md',
-            'entrypoint': 'pipeline/native/run_2026_all.exe',
-            'python_entrypoint': 'pipeline/run_2026_all.py',
+            'entrypoint': 'pipeline/run_2026_all.py',
             'schema': 'pipeline/docs/question-json-v1.schema.json',
             'catalog': 'pipeline/manifests/papers_catalog.json',
             'source_pages': 'pipeline/manifests/source_pages.json',

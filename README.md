@@ -60,25 +60,26 @@ python -I pipeline/fetch_ocr_models.py --copy-from <已验证模型目录>
 启动默认控制器：
 
 ```powershell
-pipeline/native/run_2026_all.exe --parallel 3
+python -I -X utf8 -u pipeline/run_2026_all.py --parallel 3
 ```
 
-默认并发为 **3**，每卷本地 OCR 为 **4 线程**，避免在 12 逻辑 CPU 上过度超订。当前清单共 284 卷：**282 个 PDF 主文件走 `pdf_local`，2 个 DOCX 主文件走 `agent_only`**。不要仅为了测试新管线直接覆盖已验收结果或启动整批处理。
+默认并发为 **3**。`--parallel` 只表示同时在跑的 Agent 会话数（网络等待为主），可以按配额调高；本地 OCR 的 CPU 占用由独立的 **OCR 槽位**限制：每卷 4 线程，同时最多 `逻辑 CPU 数 // 4` 卷（12 逻辑 CPU 即 3 卷），其余排队，可用环境变量 `GAOKAO_OCR_SLOTS` 或 `--ocr-slots` 覆盖。多路并行的其他约定见 [CONTROLLER.md](pipeline/CONTROLLER.md#多-agent-并行)。当前清单共 284 卷：**282 个 PDF 主文件走 `pdf_local`，2 个 DOCX 主文件走 `agent_only`**。不要仅为了测试新管线直接覆盖已验收结果或启动整批处理。
 
 ### 运行产物、缓存与安全边界
 
-每卷的 `pipeline/runs/<运行时间>/<序号>/local/` 包含：
+每卷的本地准备结果放在与运行无关的 `pipeline/local_cache/<序号>/`，控制器重启或返修时直接复用，不再重跑 OCR：
 
 - `agent_bundle.json`：给 Agent 的精简文本、页图路径、候选资源和复核提示；不包含逐行框及内部主副本路径。
 - `source_bundle.json`：完整审计数据，包括路由、逐行结果、原卷/页图/候选哈希和统计。
-- `pages/`：210 dpi 原页 PNG；`candidates/`：候选裁剪主副本；`prepare.log`：本地阶段日志。
-- `prune_report.json`：提取后资源清理结果。
+- `pages/`：210 dpi 原页 PNG；`candidates/`：候选裁剪主副本。
+
+本次运行的 `prepare.log`（本地阶段日志）和 `prune_report.json`（提取后资源清理结果）仍在 `pipeline/runs/<运行时间>/<序号>/`。每个 Agent 的中间文件只能写入 `pipeline/scratch/<序号>/extract|review/`，全部验收后可整体删除该目录。
 
 最终 `paper.json` 只引用输出目录 `assets/` 中确有需要的资源。来源哈希和管线版本匹配时可复用 OCR 缓存，并重新校验页图与候选主副本。已有同名但内容不同的最终资源不会被覆盖或误用；候选会改用带内容哈希的路径。
 
 自动清理只删除**本阶段创建、未被 `paper.json` 引用且内容未改变**的候选资源；已有资源和 Agent 修改过的资源保留。已有 verified 结果不会因代码更新自动重写，已有草稿仍优先进入复核。提取 Agent 不能自标 verified，独立复核也不能修改结果。原始附件始终只读。
 
-控制器参数、断点续跑和故障策略见 [CONTROLLER.md](CONTROLLER.md)，原生调度器见 [native/README.md](native/README.md)。
+控制器参数、断点续跑和故障策略见 [CONTROLLER.md](CONTROLLER.md)。
 
 ## 试卷目录规则
 
@@ -154,4 +155,4 @@ math-2026-mock3-xicheng-school-beishidaerfuzhong.pdf
 
 `pipeline/manifests/files.csv` 记录当前工作副本的原卷实际路径；其中 81 条来源网页记录的 `local_path` 定位到根目录 `Index.json`，详情见其 `source_pages` 字段。题目 JSON、任务清单中的原卷引用应随文件移动同步更新。旧下载、目录重组和网页索引脚本仅作为历史档案保存在 `backup/scripts/`，不属于当前处理入口。后续 2026 年任务生成器会将结果写入 `parsed/` 目录结构。
 
-控制器参数、断点续跑和故障策略见 [pipeline/README.md](pipeline/README.md)；原生调度器见 [pipeline/native/README.md](pipeline/native/README.md)。
+控制器参数、断点续跑和故障策略见 [pipeline/README.md](pipeline/README.md)。

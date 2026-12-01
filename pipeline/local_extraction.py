@@ -7,9 +7,11 @@ import argparse
 import hashlib
 import importlib.util
 import json
+import os
 import re
 import shutil
 import time
+from contextlib import contextmanager
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -261,6 +263,62 @@ class Processor:
         return base
 
 
+def slot_count(threads):
+    """How many papers may run OCR/layout inference at once on this machine."""
+    try:
+        configured = int(os.environ.get('GAOKAO_OCR_SLOTS', '0'))
+    except ValueError:
+        configured = 0
+    return configured if configured >= 1 else max(1, (os.cpu_count() or threads) // threads)
+
+
+def try_lock(handle):
+    """Non-blocking exclusive OS lock; released automatically if the process dies."""
+    if handle.seek(0, os.SEEK_END) == 0:
+        handle.write(b'0')
+        handle.flush()
+    handle.seek(0)
+    try:
+        if os.name == 'nt':
+            import msvcrt
+            msvcrt.locking(handle.fileno(), msvcrt.LK_NBLCK, 1)
+        else:
+            import fcntl
+            fcntl.flock(handle.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except OSError:
+        return False
+    return True
+
+
+@contextmanager
+def ocr_slot(directory, slots):
+    """Cap concurrent CPU inference across all controller workers and processes.
+
+    Agent sessions are network-bound and may run far wider than the CPU allows;
+    without this gate every newly assigned paper would start its own 4-thread OCR.
+    The wait is bounded by the caller's subprocess timeout.
+    """
+    directory.mkdir(parents=True, exist_ok=True)
+    started = time.monotonic()
+    announced = False
+    while True:
+        for index in range(slots):
+            handle = (directory / f'slot_{index:02d}.lock').open('a+b')
+            if try_lock(handle):
+                try:
+                    if announced:
+                        print(f'OCR slot {index} acquired after {time.monotonic() - started:.0f}s', flush=True)
+                    yield index
+                finally:
+                    handle.close()
+                return
+            handle.close()
+        if not announced:
+            print(f'Waiting for one of {slots} OCR slots', flush=True)
+            announced = True
+        time.sleep(1)
+
+
 def cache_valid(path, task):
     if not path.is_file():
         return None
@@ -289,7 +347,11 @@ def prepare(args):
     bundle = cache_valid(source_path, task)
     if bundle is None:
         processor = Processor(ROOT, task, args.output, args.assets_root, args.weights, args.threads)
-        bundle = processor.run()
+        if Path(task['source_files'][0]).suffix.lower() == '.pdf':
+            with ocr_slot(args.slot_dir, slot_count(args.threads)):
+                bundle = processor.run()
+        else:
+            bundle = processor.run()
         bundle['created_at'] = datetime.now(timezone.utc).isoformat()
     else:
         processor = Processor(ROOT, task, args.output, args.assets_root, args.weights, args.threads)
@@ -310,11 +372,13 @@ def main():
     parser.add_argument('--assets-root', type=Path, required=True)
     parser.add_argument('--weights', type=Path, default=ROOT / 'pipeline/models/question_ocr')
     parser.add_argument('--threads', type=int, default=4)
+    parser.add_argument('--slot-dir', type=Path, default=ROOT / 'pipeline/ocr_slots')
     args = parser.parse_args()
     args.task = args.task.resolve()
     args.output = args.output.resolve()
     args.assets_root = args.assets_root.resolve()
     args.weights = args.weights.resolve()
+    args.slot_dir = args.slot_dir.resolve()
     if not 1 <= args.threads <= 16:
         parser.error('--threads must be 1..16')
     prepare(args)

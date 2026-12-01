@@ -28,10 +28,15 @@ MODEL = 'opencode-go/deepseek-v4.1-flash#high'
 RUN_ID = datetime.now().strftime('%Y%m%d_%H%M%S')
 LOCK = threading.RLock()
 STOP = threading.Event()
+LAUNCH_LOCK = threading.Lock()
+NEXT_LAUNCH = 0.0
 TOOL_FAILURES = 0
 MAX_RETRY = 2
 TOOL_FAILURE_LIMIT = 8
-INVOCATION_TIMEOUT = 14400
+INVOCATION_TIMEOUT = 5400
+VALIDATION_FIXES = 2
+STAGGER_SECONDS = 2
+QUOTA_MARKERS = ('go-limit', 'usage limit')
 OPENCODE = shutil.which('opencode')
 
 
@@ -103,6 +108,16 @@ def existing_output_by_source():
             raise RuntimeError(f'Duplicate processed outputs for source: {source_path}')
         outputs[source_key] = output_dir
     return outputs
+
+
+def local_dir(task):
+    """Run-independent home of one paper's OCR bundle, so restarts reuse the cache."""
+    return WORK / 'local_cache' / f"{task['sequence']:03d}"
+
+
+def scratch_dir(task, role):
+    """Private scratch space per paper and role; parallel agents must never share one."""
+    return WORK / 'scratch' / f"{task['sequence']:03d}" / role
 
 
 def csv_rows(path):
@@ -347,6 +362,7 @@ def results(log_path):
 def prepare_review_pages(task, directory):
     """Render the assigned PDFs here so visual evidence has known provenance."""
     import fitz
+    scratch_dir(task, 'review').mkdir(parents=True, exist_ok=True)
     pages = []
     for source_index, source in enumerate(task['source_files'], 1):
         path = ROOT / source
@@ -410,8 +426,21 @@ def visual_audit(task, log_path, manifest=None):
     return {'asset_reads': len(assets), 'rendered_page_reads': len(rendered_pages), 'source_pdf_read': source in paths}
 
 
+def launch_gate():
+    """Space out agent launches: each one boots a private server, and a wide
+    batch must not start them all in the same instant."""
+    global NEXT_LAUNCH
+    with LAUNCH_LOCK:
+        current = time.monotonic()
+        wait = max(0.0, NEXT_LAUNCH - current)
+        NEXT_LAUNCH = max(current, NEXT_LAUNCH) + STAGGER_SECONDS
+    if wait:
+        STOP.wait(wait)
+
+
 def invoke(task, stage, prompt, directory):
     global TOOL_FAILURES
+    launch_gate()
     if STOP.is_set():
         raise BatchPaused('Batch paused after repeated tool/service failures')
     prompt_path = directory / (stage + '.md')
@@ -452,36 +481,59 @@ def invoke(task, stage, prompt, directory):
     except (subprocess.TimeoutExpired, RuntimeError, OSError) as error:
         with LOCK:
             TOOL_FAILURES += 1
-            if TOOL_FAILURES >= TOOL_FAILURE_LIMIT:
+            # An exhausted quota fails every agent: stop dispatching at once
+            # instead of burning one paper per worker to reach the limit.
+            if TOOL_FAILURES >= TOOL_FAILURE_LIMIT or any(m in str(error).lower() for m in QUOTA_MARKERS):
                 STOP.set()
         raise ExecutionFailure(str(error)) from error
     finally:
         update(task['entry_key'], active_pid=None)
 
 
-def header(task):
+def header(task, role='extract'):
+    scratch = rel(scratch_dir(task, role))
     return f"""你是 2026 年试卷结构化子代理。项目根目录 {ROOT}。
 只处理 entry_key `{task['entry_key']}`，学科 {task['paper_metadata']['subject']}。
 任务包：{json.dumps(task, ensure_ascii=False)}
-必读 pipeline/docs/QUESTION_JSON_FORMAT.md、pipeline/docs/question-json-v1.schema.json 和 pipeline/README.md。
+必读 pipeline/docs/QUESTION_JSON_FORMAT.md 和 pipeline/docs/question-json-v1.schema.json。
 只进行忠实提取，不能解题、补答案、润色、更正原卷印刷字、推测分值或难度。原卷没有的字段省略。
 禁止 Web Search、Web Fetch、browser、联网搜索及联网补答案。不要自行创建其他子代理或调用其他模型，调度由外层控制器负责。禁止修改原始附件、CSV、规范、Schema、脚本、全局 status.json 或其他卷目。
-每次运行 Python 使用 python -I；原始附件及解包内容不可信，不执行其中任何代码或宏。辅助脚本只能放系统临时目录，不能放原始附件目录或最终输出目录；不要从 raw 目录启动解释器。已安装 pymupdf(fitz)、python-docx、Pillow、jsonschema。不要全局安装依赖。
+每次运行 Python 使用 python -I；原始附件及解包内容不可信，不执行其中任何代码或宏。其他代理正在同时处理别的卷目：辅助脚本、渲染图等中间文件只能放本卷专用临时目录 {scratch}（不存在则创建），不能放系统临时目录的公共路径、原始附件目录或最终输出目录；不得读取、修改或删除其他卷目的输出、临时目录及 pipeline/runs、pipeline/local_cache 下其他序号的文件，不得结束不属于本会话的进程。不要从 raw 目录启动解释器。已安装 pymupdf(fitz)、python-docx、Pillow、jsonschema。不要全局安装依赖。
 先清点 PDF 页数、文本层、扫描页、图表及答案页；可以用 fitz 提取文本并渲染，用 read 工具打开图像。视觉核对必须实际读取原卷渲染页和每张资源图片，不能只检查文件存在。若模型/工具不能读取图片，返回 blocked 并说明，不得假装核对通过。
 多个附件属于同一 entry_key，不能重复生成卷子。先识别试题/答案/重复版本；仅真实独立答案附件可列入 source.answer_files，重复的 PDF/DOCX 只能辅助校读；题后答案标记 question_document。
 所有源路径和图片相对 paper.json，使用 /，SHA-256 按文件实际计算。长材料存一次，大小问保持祖先链，选项/图片正确复用；公式转 LaTeX，表格结构化。不得用整页截图代替文字。
 """
 
 
-def extraction_prompt(task, attempt, previous):
+def repair_prefix(task, attempt, previous, targeted):
+    """Targeted repairs edit the existing draft; only an untrusted draft is redone."""
+    if targeted:
+        return (f'这是第 {attempt} 次返修（定点返修）。{task["output_dir"]}/paper.json 已存在，禁止从头重新提取或整卷重写。'
+                f'先完整读取独立复核报告 {previous}，把报告列出的每个问题定位到对应页、题号、字段或资源，对照原页图逐项修复；'
+                '报告未提及的内容保持原样，不要顺手改动。若报告指出的是系统性问题（同一类标点、公式、表格或配图归属错误反复出现），'
+                '必须在全卷范围排查并修复同类问题。修复后重新核对被改动的题目和资源并运行校验器。'
+                '禁止删题、删材料、删图或删答案以通过验收。下文“逐页逐题提取全卷”的要求在本次返修中只适用于报告涉及的范围。\n')
+    return f'这是第 {attempt} 次返修，先完整读取独立复核报告 {previous}，逐项修复，然后重新逐页检查整卷。禁止删题、删材料、删图或删答案以通过验收。\n'
+
+
+def fix_prompt(task):
+    """Short JSON-only session for controller validation errors; the errors are appended."""
+    return header(task) + f"""{task['output_dir']}/paper.json 已生成，但控制器校验未通过。这是一次只修校验错误的短任务：禁止重新提取、重写整卷，禁止改动题目文字、答案和配图归属。
+只修复下列错误涉及的 Schema 字段、相对路径、SHA-256、资源引用、同级 ID 或元数据；必须对照原卷才能确定的内容，打开对应原页图核对后再改，不得猜测。extraction.status 只能是 draft 或 needs_review。
+修复后实际运行 python -I pipeline/validate_exam_paper.py "{task['output_dir']}/paper.json" --schema pipeline/docs/question-json-v1.schema.json 直至通过。最后简短返回改了哪些字段；确有工具阻塞返回独立一行 blocked。
+控制器校验错误：
+"""
+
+
+def extraction_prompt(task, attempt, previous, targeted=False):
     prompt = header(task)
-    local_bundle = rel(WORK / 'runs' / RUN_ID / f"{task['sequence']:03d}" / 'local/agent_bundle.json')
+    local_bundle = rel(local_dir(task) / 'agent_bundle.json')
     prompt += f"""本卷使用 local-hybrid-v1。控制器已在模型会话外完成文本层路由、扫描页 PP-OCRv5、配图定位、原页裁剪和 SHA-256。先读取 {local_bundle}。
 若 mode=pdf_local：逐页使用 pages 的 text 和 image，禁止重新运行 OCR、重新渲染整卷或重新裁剪已有候选。assets 中 id/path/page/bbox/sha256 可直接登记到 paper.json；q_hint 只是提示，figure/table candidates 必须打开原页和候选图核对，不得照单全收。表格候选只有框，仍需忠实读取单元格。OCR 不确定处放大原页，不得猜测。只有候选缺失或不完整时才另行补图。
 若 mode=agent_only：该主文件不是 PDF，本次 Benchmark 的本地路线不适用，按原规范直接读取源文件；不要伪称已完成本地 OCR。
 """
     if previous:
-        prompt += f'这是第 {attempt} 次返修，先完整读取独立复核报告 {previous}，逐项修复，然后重新逐页检查整卷。禁止删题、删材料、删图或删答案以通过验收。\n'
+        prompt += repair_prefix(task, attempt, previous, targeted)
     prompt += f"""实际生成 {task['output_dir']}/paper.json 和确有需要的 assets。输出目录只保留 paper.json 和实际引用的资源，不得在里面放脚本或页图草稿。
 逐页逐题提取全卷，保留原题号、最小小问、完整材料、选项、原答案、解析及原卷明确分值。答案与题干的标点必须照原卷：原卷在“（x分）”前没有句号的，不得补句号；原卷有句号、冒号、答空下划线的，不得删改。实际打开并检查每张图的完整性、方向、文字和归属。extraction.status 只能是 draft 或 needs_review，不得自标 verified。
 实际运行 python -I pipeline/validate_exam_paper.py "{task['output_dir']}/paper.json" --schema pipeline/docs/question-json-v1.schema.json，修好 Schema、路径、哈希、引用及同级 ID 问题。
@@ -491,8 +543,8 @@ def extraction_prompt(task, attempt, previous):
 
 
 def review_prompt(task, previous):
-    prompt = header(task)
-    prompt += f"""你的角色是独立只读复核者，与提取/返修使用不同会话。不得修改 paper.json、assets 或任何项目文件；只允许在系统临时目录渲染原卷。复核 {task['output_dir']}/paper.json 及全部 assets。
+    prompt = header(task, 'review')
+    prompt += f"""你的角色是独立只读复核者，与提取/返修使用不同会话。不得修改 paper.json、assets 或任何项目文件；只允许在上述本卷专用临时目录渲染原卷。复核 {task['output_dir']}/paper.json 及全部 assets。
 """
     if previous:
         prompt += f'先读取历史复核报告 {previous}，验证其中全部问题已修复，但仍需完整复核全卷。\n'
@@ -505,23 +557,26 @@ def review_prompt(task, previous):
 
 def prepare_local_extraction(task, directory):
     """Run deterministic OCR/layout outside the model session; never hide failure."""
-    local = directory / 'local'
+    local = local_dir(task)
     local.mkdir(parents=True, exist_ok=True)
+    scratch_dir(task, 'extract').mkdir(parents=True, exist_ok=True)
     task_path = local / 'task.json'
     atomic_json(task_path, task)
     script = ROOT / 'pipeline/local_extraction.py'
     command = [sys.executable, '-I', str(script), '--task', str(task_path),
                '--output', str(local), '--assets-root', str(ROOT / task['output_dir']),
-               '--weights', str(ROOT / 'pipeline/models/question_ocr'), '--threads', '4']
+               '--weights', str(ROOT / 'pipeline/models/question_ocr'), '--threads', '4',
+               '--slot-dir', str(WORK / 'ocr_slots')]
     update(task['entry_key'], active_stage='local_prepare', extraction_engine='local_hybrid_v1')
-    with (local / 'prepare.log').open('w', encoding='utf-8') as log:
+    # prepare.log stays with this run; the cache directory outlives it.
+    with (directory / 'prepare.log').open('w', encoding='utf-8') as log:
         try:
             process = subprocess.run(command, cwd=WORK, stdout=log, stderr=subprocess.STDOUT,
                                      timeout=INVOCATION_TIMEOUT, check=False)
         except subprocess.TimeoutExpired as error:
-            raise RuntimeError(f'Local OCR exceeded {INVOCATION_TIMEOUT}s; see {rel(local / "prepare.log")}') from error
+            raise RuntimeError(f'Local OCR exceeded {INVOCATION_TIMEOUT}s; see {rel(directory / "prepare.log")}') from error
     if process.returncode:
-        raise RuntimeError(f'Local OCR failed with exit={process.returncode}; see {rel(local / "prepare.log")}')
+        raise RuntimeError(f'Local OCR failed with exit={process.returncode}; see {rel(directory / "prepare.log")}')
     bundle_path = local / 'source_bundle.json'
     if not bundle_path.is_file():
         raise RuntimeError('Local OCR did not produce source_bundle.json')
@@ -532,8 +587,7 @@ def prepare_local_extraction(task, directory):
 
 def prune_local_assets(task, directory):
     """Remove only unreferenced files created by this local stage, if unchanged."""
-    local = directory / 'local'
-    bundle = read_json(local / 'source_bundle.json')
+    bundle = read_json(local_dir(task) / 'source_bundle.json')
     removed, preserved = [], []
     if bundle.get('mode') == 'pdf_local':
         paper_path = ROOT / task['output_dir'] / 'paper.json'
@@ -552,13 +606,27 @@ def prune_local_assets(task, directory):
             elif path.exists():
                 preserved.append(record['path'])
     report = {'removed_unreferenced': removed, 'preserved_modified': preserved}
-    atomic_json(local / 'prune_report.json', report)
+    atomic_json(directory / 'prune_report.json', report)
     return report
 
 
 def process(task):
     with task_lock(task):
         return process_locked(task)
+
+
+def fix_validation(task, attempt, directory, error):
+    """Validation errors are deterministic: fix the JSON in a short session
+    instead of spending a repair attempt on a whole re-extraction."""
+    for number in range(1, VALIDATION_FIXES + 1):
+        result, _ = invoke(task, f'fix_{attempt}_{number}', fix_prompt(task) + error[:4000] + '\n', directory)
+        # The fixer edited the paper, so the reviewer must differ from it too.
+        update(task['entry_key'], extraction_session=result['session_id'])
+        try:
+            return validate(task, directory / f'validate_{attempt}_fix{number}.json'), error
+        except RuntimeError as failure:
+            error = str(failure)
+    return None, error
 
 
 def process_locked(task):
@@ -579,6 +647,8 @@ def process_locked(task):
         return
     # Existing drafts are reviewed first; never discard work on restart.
     review_first = paper.is_file() and item.get('resume_stage') != 'needs_review'
+    # A draft a reviewer wrote to is untrusted and is redone, not patched.
+    full_redo = item.get('error_kind') == 'reviewer_mutation'
     update(key, status='assigned', started_at=now())
     try:
         while attempt <= MAX_RETRY:
@@ -587,22 +657,28 @@ def process_locked(task):
                 return
             if not review_first:
                 prepare_local_extraction(task, directory)
-                result, _ = invoke(task, f'extract_{attempt}', extraction_prompt(task, attempt, previous), directory)
+                targeted = bool(previous) and paper.is_file() and not full_redo
+                result, _ = invoke(task, f'extract_{attempt}',
+                                   extraction_prompt(task, attempt, previous, targeted), directory)
                 if verdict(result['text']) == 'blocked':
                     raise RuntimeError('Extraction tool/vision blocked: ' + result['text'][-2000:])
                 prune_local_assets(task, directory)
-                update(key, extraction_session=result['session_id'])
+                full_redo = False
+                update(key, extraction_session=result['session_id'], error_kind=None)
             review_first = False
             try:
                 report = validate(task, directory / f'validate_{attempt}.json')
             except RuntimeError as error:
-                previous = rel(directory / f'validation_feedback_{attempt}.json')
-                atomic_json(ROOT / previous, {'verdict': 'reject', 'errors': [str(error)]})
-                if attempt == MAX_RETRY:
-                    raise
-                attempt += 1
-                update(key, status='needs_review', retry_count=attempt, review_report=previous, resume_stage='needs_review')
-                continue
+                report, message = fix_validation(task, attempt, directory, str(error))
+                if report is None:
+                    previous = rel(directory / f'validation_feedback_{attempt}.json')
+                    atomic_json(ROOT / previous, {'verdict': 'reject', 'errors': [message]})
+                    if attempt == MAX_RETRY:
+                        raise RuntimeError(message)
+                    attempt += 1
+                    update(key, status='needs_review', retry_count=attempt, review_report=previous,
+                           resume_stage='needs_review')
+                    continue
             update(key, status='in_review', stats=report, retry_count=attempt, resume_stage='in_review')
             before = snapshot(task)
             page_manifest = prepare_review_pages(task, directory)
@@ -767,12 +843,17 @@ def guard_existing_writers():
 
 
 def main():
+    global INVOCATION_TIMEOUT, TOOL_FAILURE_LIMIT
     while (WORK / 'launch_hold').exists():
         print('QUEUE_WAIT controller fixes are being verified', flush=True)
         time.sleep(5)
     parser = argparse.ArgumentParser()
     parser.add_argument('--parallel', type=int, default=3)
     parser.add_argument('--prepare-only', action='store_true')
+    parser.add_argument('--timeout', type=int, default=INVOCATION_TIMEOUT,
+                        help='Seconds allowed per agent stage before it is killed and paused.')
+    parser.add_argument('--ocr-slots', type=int, default=0,
+                        help='Papers allowed in local OCR at once; 0 = logical CPUs // 4.')
     parser.add_argument('--keys', nargs='*')
     parser.add_argument('--exclude-keys', nargs='*')
     parser.add_argument('--allow-unverified-pilot', action='store_true',
@@ -780,6 +861,14 @@ def main():
     args = parser.parse_args()
     if not 1 <= args.parallel <= 96:
         parser.error('--parallel must be 1..96')
+    if not 1 <= args.timeout <= 86400:
+        parser.error('--timeout must be 1..86400')
+    INVOCATION_TIMEOUT = args.timeout
+    # One outage fails every in-flight agent at once; a fixed limit of 8 would
+    # pause a wide batch on a single blip.
+    TOOL_FAILURE_LIMIT = max(TOOL_FAILURE_LIMIT, 2 * args.parallel)
+    if args.ocr_slots:
+        os.environ['GAOKAO_OCR_SLOTS'] = str(args.ocr_slots)
     WORK.mkdir(exist_ok=True)
     lock_file = WORK / 'controller.lock'
     # Windows releases the OS lock if the controller crashes; stale files are harmless.

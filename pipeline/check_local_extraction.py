@@ -67,7 +67,7 @@ class LocalExtractionTests(unittest.TestCase):
     def test_prune_only_removes_unchanged_unreferenced_pipeline_files(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
-            task = {'output_dir': 'parsed/test'}
+            task = {'output_dir': 'parsed/test', 'sequence': 7}
             assets = root / task['output_dir'] / 'assets'
             assets.mkdir(parents=True)
             records = []
@@ -81,10 +81,12 @@ class LocalExtractionTests(unittest.TestCase):
             paper = {'assets': {'a_keep': {'path': 'assets/referenced.png'}}}
             (assets.parent / 'paper.json').write_text(json.dumps(paper), encoding='utf-8')
             (assets / 'modified.png').write_bytes(b'agent edit')
-            run = root / 'run/local'
-            controller.atomic_json(run / 'source_bundle.json', {'mode': 'pdf_local', 'assets': records})
-            with patch.object(controller, 'ROOT', root):
-                report = controller.prune_local_assets(task, run.parent)
+            run = root / 'run'
+            run.mkdir()
+            with patch.object(controller, 'ROOT', root), patch.object(controller, 'WORK', root / 'pipeline'):
+                controller.atomic_json(controller.local_dir(task) / 'source_bundle.json',
+                                       {'mode': 'pdf_local', 'assets': records})
+                report = controller.prune_local_assets(task, run)
             self.assertEqual(report['removed_unreferenced'], ['assets/removed.png'])
             self.assertEqual(report['preserved_modified'], ['assets/modified.png'])
             self.assertFalse((assets / 'removed.png').exists())
@@ -94,11 +96,38 @@ class LocalExtractionTests(unittest.TestCase):
 
     def test_prompt_uses_local_bundle(self):
         task = {'entry_key': 'k', 'sequence': 7, 'paper_metadata': {'subject': '数学'}, 'output_dir': 'parsed/test'}
-        with patch.object(controller, 'RUN_ID', 'test-run'):
-            prompt = controller.extraction_prompt(task, 0, None)
-        self.assertIn('runs/test-run/007/local/agent_bundle.json', prompt)
+        prompt = controller.extraction_prompt(task, 0, None)
+        self.assertIn('pipeline/local_cache/007/agent_bundle.json', prompt)
+        self.assertIn('pipeline/scratch/007/extract', prompt)
+        self.assertIn('pipeline/scratch/007/review', controller.review_prompt(task, None))
         self.assertIn('禁止重新运行 OCR', prompt)
         self.assertIn('mode=agent_only', prompt)
+
+    def test_repair_is_targeted_unless_draft_is_untrusted(self):
+        task = {'entry_key': 'k', 'sequence': 7, 'paper_metadata': {'subject': '数学'}, 'output_dir': 'parsed/test'}
+        targeted = controller.extraction_prompt(task, 1, 'report.json', True)
+        self.assertIn('定点返修', targeted)
+        self.assertIn('禁止从头重新提取', targeted)
+        full = controller.extraction_prompt(task, 1, 'report.json', False)
+        self.assertIn('重新逐页检查整卷', full)
+        self.assertNotIn('定点返修', full)
+        self.assertNotIn('返修', controller.extraction_prompt(task, 0, None))
+
+    def test_ocr_slots_cap_concurrent_inference(self):
+        with tempfile.TemporaryDirectory() as directory:
+            slots = Path(directory) / 'slots'
+            with local.ocr_slot(slots, 2) as first, local.ocr_slot(slots, 2) as second:
+                self.assertEqual({first, second}, {0, 1})
+                # Both slots are held: a third paper must wait rather than run.
+                for index in range(2):
+                    with (slots / f'slot_{index:02d}.lock').open('a+b') as handle:
+                        self.assertFalse(local.try_lock(handle))
+            with local.ocr_slot(slots, 2) as again:
+                self.assertEqual(again, 0)
+        with patch.dict(local.os.environ, {'GAOKAO_OCR_SLOTS': '5'}):
+            self.assertEqual(local.slot_count(4), 5)
+        with patch.dict(local.os.environ, {'GAOKAO_OCR_SLOTS': ''}), patch.object(local.os, 'cpu_count', return_value=12):
+            self.assertEqual(local.slot_count(4), 3)
 
 
 if __name__ == '__main__':
