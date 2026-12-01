@@ -1,0 +1,98 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2025|一模|西城|生物|",
+  "id": "q016",
+  "label": "16",
+  "type": "composite",
+  "score": 12,
+  "stem": [
+    "琥珀酸是一种天然有机酸，广泛应用于制药、食品等行业。产琥珀酸放线杆菌（SW）生长的最适pH为7.0，能利用糖类发酵生产琥珀酸，但耐酸能力较弱。"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": [
+        "培养SW的培养基包含水、NaCl、$\\mathrm{K_2HPO_4}$、葡萄糖、蛋白胨等成分，其中葡萄糖为SW提供______。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "碳源"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": [
+        "有些微生物进化出由GadC和GadB组成的Gad系统以抵抗酸胁迫。研究人员将编码Gad系统的基因导入SW中，拟获得耐酸性强的重组菌株GSW（如图1）。当外界环境pH降低时，启动Gad系统，运到细胞内的谷氨酸（Glu）转化为γ-氨基丁酸（GABA）运出细胞，此过程______，同时运出细胞的$\\mathrm{H^+}$也减少，从而缓解酸胁迫。",
+        {
+          "asset": "a008",
+          "caption": "图1"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "消耗$\\mathrm{H^+}$"
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "composite",
+      "stem": [
+        "研究人员对SW、GSW进行耐酸性实验测定。"
+      ],
+      "parts": [
+        {
+          "id": "p1",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": [
+            "首先将等量菌液分为两组，分别接种到含或不含______且pH为4.6的液体培养基中培养1.5h。"
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "谷氨酸"
+          }
+        },
+        {
+          "id": "p2",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": [
+            "将上述菌液进行______后，依次分别涂布于pH为7的固体培养基上，37℃培养24h，图2所示结果说明GSW菌株耐酸能力明显提高。此步骤配制的固体培养基pH为7而非4.6，目的是______。",
+            {
+              "asset": "a009",
+              "caption": "图2"
+            },
+            "注：“+”“-”分别表示添加和不添加某种物质"
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "梯度稀释",
+              "通过最适pH培养获得的菌落检测pH=4.6培养基中菌株的存活率"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "fill_blank",
+      "stem": [
+        "若要确定GSW菌株是否适用于工业生产，还需检测______。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "琥珀酸产量"
+      }
+    }
+  ],
+  "pages": [
+    5
+  ]
+}

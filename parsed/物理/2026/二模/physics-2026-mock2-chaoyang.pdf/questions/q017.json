@@ -1,0 +1,52 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|朝阳|物理|",
+  "id": "q017",
+  "label": "17.",
+  "type": "composite",
+  "stem": [
+    "某电磁探测器内部结构如图所示，面积为 $S=0.2\\mathrm{m}^2$、匝数为 $n=100$ 匝的线圈处在匀强磁场中，磁场方向垂直于线圈平面向里，已知磁感应强度随时间变化的规律为 $B=(2+0.2t)(\\mathrm{T})$，定值电阻 $R_1=6.0\\Omega$，线圈电阻 $R_2=4.0\\Omega$。求：",
+    {
+      "asset": "a019"
+    }
+  ],
+  "score": 9,
+  "pages": [
+    8
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "回路感应电动势的大小 $E$；",
+      "answer": {
+        "source": "question_document",
+        "content": "根据法拉第电磁感应定律，有 $E=n\\frac{\\Delta\\Phi}{\\Delta t}$ 由于 $\\Phi=BS$ 则 $E=nS\\frac{\\Delta B}{\\Delta t}$ 其中 $\\frac{\\Delta B}{\\Delta t}=0.2\\mathrm{T/s}$ 得 $E=4.0\\mathrm{V}$"
+      },
+      "score": 3
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "流过 $R_1$ 的电流大小 $I$；",
+      "answer": {
+        "source": "question_document",
+        "content": "根据闭合电路欧姆定律，有 $I=\\frac{E}{R_1+R_2}$ 得 $I=0.4\\mathrm{A}$"
+      },
+      "score": 3
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "stem": "$a$、$b$ 两点间的电压 $U_{ab}$。",
+      "answer": {
+        "source": "question_document",
+        "content": "回路中线圈为电源，根据楞次定律可知 $a$ 点电势高于 $b$ 点，有 $U_{ab}=IR_1$ 得 $U_{ab}=2.4\\mathrm{V}$"
+      },
+      "score": 3
+    }
+  ]
+}

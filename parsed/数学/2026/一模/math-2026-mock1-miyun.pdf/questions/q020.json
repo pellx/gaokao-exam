@@ -1,0 +1,55 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|密云|数学|",
+  "id": "q020",
+  "label": "20",
+  "type": "composite",
+  "stem": "已知函数 $f(x)=x+\\ln x-a\\sqrt{x}$。",
+  "analysis": [
+    "（1）根据导数的几何意义及直线的点斜式方程求解即可。（2）根据4是极小值点求出 $a$，结合导数与单调性、极值的关系求出极大值，进一步证明即可。（3）$f(x)$ 在定义域内单调递增即 $f'(x)\\ge0$ 在定义域内恒成立，结合分离常数法及基本不等式求解即可。"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "当 $a=1$ 时，求曲线 $y=f(x)$ 在 $(1,f(1))$ 处的切线方程；",
+      "answer": {
+        "source": "question_document",
+        "content": "$3x-2y-3=0$"
+      },
+      "analysis": [
+        "当 $a=1$ 时，$f(x)=x+\\ln x-\\sqrt{x}$，则 $f(1)=1+0-1=0$，$f'(x)=1+\\frac{1}{x}-\\frac{1}{2\\sqrt{x}}$，所以 $f'(1)=1+1-\\frac{1}{2\\sqrt{1}}=\\frac{3}{2}$，所以曲线 $y=f(x)$ 在 $(1,f(1))$ 处的切线方程为：$y-0=\\frac{3}{2}(x-1)$，即 $3x-2y-3=0$。"
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "proof",
+      "stem": "若4是 $f(x)$ 的极小值点，证明此时 $f(x)$ 的极大值小于零；",
+      "answer": {
+        "source": "question_document",
+        "content": "证明过程见解析"
+      },
+      "analysis": [
+        "函数 $f(x)$ 的定义域为 $(0,+\\infty)$，$f'(x)=1+\\frac{1}{x}-\\frac{a}{2\\sqrt{x}}=\\frac{2x+2-a\\sqrt{x}}{2x}$。因为4是 $f(x)$ 的极小值点，所以 $f'(4)=0$，即 $\\frac{2\\times4+2-a\\sqrt{4}}{2\\times4}=0$，解得 $a=5$。当 $a=5$ 时，$f(x)=x+\\ln x-5\\sqrt{x}$，$f'(x)=\\frac{2x+2-5\\sqrt{x}}{2x}=\\frac{\\left(\\sqrt{x}-2\\right)\\left(2\\sqrt{x}-1\\right)}{2x}$，令 $f'(x)=0$，则 $\\left(\\sqrt{x}-2\\right)\\left(2\\sqrt{x}-1\\right)=0$，解得 $x=4$ 或 $x=\\frac{1}{4}$。当 $0<x<\\frac{1}{4}$ 时，$f'(x)>0$，$f(x)$ 单调递增，当 $\\frac{1}{4}<x<4$ 时，$f'(x)<0$，$f(x)$ 单调递减，当 $x>4$ 时，$f'(x)>0$，$f(x)$ 单调递增，所以 $f(x)$ 在 $x=\\frac{1}{4}$ 处取得极大值，$f\\left(\\frac{1}{4}\\right)=\\frac{1}{4}+\\ln\\frac{1}{4}-5\\sqrt{\\frac{1}{4}}=-\\frac{9}{4}-\\ln4<0$，故此时 $f(x)$ 的极大值小于零。"
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "stem": "若 $f(x)$ 在定义域内单调递增，求实数 $a$ 的取值范围。",
+      "answer": {
+        "source": "question_document",
+        "content": "$(-\\infty,4]$"
+      },
+      "analysis": [
+        "因为 $f(x)$ 在定义域 $(0,+\\infty)$ 内单调递增，所以 $f'(x)\\ge0$ 在 $(0,+\\infty)$ 上恒成立，即 $\\frac{2x+2-a\\sqrt{x}}{2x}\\ge0$ 在 $(0,+\\infty)$ 上恒成立。$2x+2-a\\sqrt{x}\\ge0$ 在 $(0,+\\infty)$ 上恒成立，也即 $a\\le2\\sqrt{x}+\\frac{2}{\\sqrt{x}}$ 在 $(0,+\\infty)$ 上恒成立。又 $2\\sqrt{x}+\\frac{2}{\\sqrt{x}}\\ge2\\sqrt{2\\sqrt{x}\\times\\frac{2}{\\sqrt{x}}}=4$，当且仅当 $2\\sqrt{x}=\\frac{2}{\\sqrt{x}}$，即 $x=1$ 时等号成立。所以 $a\\le\\left(2\\sqrt{x}+\\frac{2}{\\sqrt{x}}\\right)_{\\min}=4$，即实数 $a$ 的取值范围为 $(-\\infty,4]$。"
+      ]
+    }
+  ],
+  "pages": [
+    4
+  ]
+}

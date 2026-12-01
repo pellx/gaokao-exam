@@ -1,0 +1,127 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|石景山|物理|",
+  "id": "q015",
+  "label": "15",
+  "type": "composite",
+  "materials": [
+    "m001",
+    "m003"
+  ],
+  "score": 8,
+  "pages": [
+    5
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "multiple_choice",
+      "stem": [
+        "图示装置可用于探究气体等温变化的规律。关于该实验，下列说法正确的是________",
+        {
+          "asset": "a018"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "柱塞上应该涂油以更好地密封气体"
+        },
+        {
+          "key": "B",
+          "content": "应快速推拉柱塞以避免气体与外界进行热交换"
+        },
+        {
+          "key": "C",
+          "content": "用手握住注射器推拉柱塞以使装置更加稳定"
+        },
+        {
+          "key": "D",
+          "content": "作出$p-\\frac{1}{V}$的图像可直观反映$p$与$V$的关系"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A",
+          "D"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "multiple_choice",
+      "stem": "某同学借助实验室的单摆装置测量当地的重力加速度$g$。实验过程中，该同学多次改变摆长$L$，分别记为$L_1$、$L_2$、$L_3$…$L_n$，测得相应的周期分别为$T_1$、$T_2$、$T_3$…$T_n$。为减小误差，下列做法可行的是________",
+      "options": [
+        {
+          "key": "A",
+          "content": "根据$T=2\\pi\\sqrt{\\frac{L}{g}}$，分别求得$g_1$、$g_2$…$g_n$，然后求平均$\\bar{g}=\\frac{g_1+g_2+\\cdots+g_n}{n}$"
+        },
+        {
+          "key": "B",
+          "content": "根据$T=2\\pi\\sqrt{\\frac{L}{g}}$，先分别求得$\\bar{L}=\\frac{L_1+L_2+\\cdots+L_n}{n}$以及$\\bar{T}=\\frac{T_1+T_2+\\cdots+T_n}{n}$，然后求得$\\bar{g}=\\frac{4\\pi^2\\bar{L}}{\\bar{T}^2}$"
+        },
+        {
+          "key": "C",
+          "content": "以测量的$L$为横坐标、以相应的$T$为纵坐标作图像，根据$T$-$L$图像斜率求$g$"
+        },
+        {
+          "key": "D",
+          "content": "以测量的$L$求得$\\sqrt{L}$为横坐标、以相应的$T$为纵坐标作图像，根据$T$-$\\sqrt{L}$图像斜率求$g$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A",
+          "D"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "single_choice",
+      "stem": [
+        "电路中有$AB$、$CD$、$EF$三根连接电路的导线，其中一根导线内部的铜丝是断的，另外两根导线和电源、电阻$R_1$、$R_2$都是完好的。为了查出断导线，某同学使用多用电表的“直流 10V 挡”，始终把红表笔接在$A$点的电源正极接线柱上，将黑表笔接在$B$点时，电表指针不偏转，将黑表笔改接在$C$点时，电表指针也不偏转，黑表笔改接$D$点时电表指针偏转。则发生断路的是________",
+        {
+          "asset": "a019"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "导线$AB$"
+        },
+        {
+          "key": "B",
+          "content": "导线$CD$"
+        },
+        {
+          "key": "C",
+          "content": "导线$EF$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 2,
+      "pages": [
+        5
+      ]
+    }
+  ]
+}

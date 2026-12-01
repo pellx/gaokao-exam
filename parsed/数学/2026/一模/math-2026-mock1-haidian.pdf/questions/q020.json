@@ -1,0 +1,60 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|海淀|数学|",
+  "id": "q020",
+  "label": "（20）",
+  "type": "composite",
+  "stem": "设函数 $f(x)=x^2-\\ln(ax+1)+ax(a\\ne0)$.",
+  "score": 15,
+  "pages": [
+    4
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（Ⅰ）",
+      "type": "proof",
+      "stem": "当 $a=1$ 时，求证：直线 $y=0$ 是曲线 $y=f(x)$ 的切线；",
+      "analysis": [
+        "当 $a=1$ 时，$f(x)=x^2-\\ln(x+1)+x$，定义域为 $(-1,+\\infty)$. 所以 $f'(x)=2x-\\frac{1}{x+1}+1$.",
+        "因为 $f(0)=0$，$f'(0)=0$，所以曲线 $y=f(x)$ 在点 $(0,f(0))$ 处的切线为 $y=0$. 问题得证."
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（Ⅱ）",
+      "type": "calculation",
+      "stem": "求 $f(x)$ 的单调区间；",
+      "answer": {
+        "source": "question_document",
+        "content": "当 $a>0$ 时，单调递增区间为 $(0,+\\infty)$，单调递减区间为 $(-\\frac1a,0)$；当 $a<0$ 时，单调递增区间为 $(0,-\\frac1a)$，单调递减区间为 $(-\\infty,0)$."
+      },
+      "analysis": [
+        "因为 $f'(x)=2x-\\frac{a}{ax+1}+a=\\frac{2ax^2+(2+a^2)x}{ax+1}$.",
+        "令 $f'(x)=0$，得 $x_1=0$，$x_2=-\\frac1a-\\frac a2$.",
+        "当 $a>0$ 时，$f(x)$ 的定义域为 $(-\\frac1a,+\\infty)$. $x_2=-\\frac1a-\\frac a2<-\\frac1a$，$f'(x)$ 与 $f(x)$ 的变化情况如下表：",
+        "所以 $f(x)$ 的单调递增区间为 $(0,+\\infty)$，单调递减区间为 $(-\\frac1a,0)$.",
+        "当 $a<0$ 时，$f(x)$ 的定义域为 $(-\\infty,-\\frac1a)$. $x_2=-\\frac1a-\\frac a2>-\\frac1a$，$f'(x)$ 与 $f(x)$ 的变化情况如下表：",
+        "所以 $f(x)$ 的单调递增区间为 $(0,-\\frac1a)$，单调递减区间为 $(-\\infty,0)$."
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（Ⅲ）",
+      "type": "short_answer",
+      "stem": "判断函数 $g(x)=x f(x)$ 是否存在极值. 如果存在，求出所有的极值；如果不存在，说明理由.",
+      "answer": {
+        "source": "question_document",
+        "content": "不存在极值"
+      },
+      "analysis": [
+        "因为 $g(x)=x\\cdot f(x)$，所以 $g'(x)=xf'(x)+f(x)$.",
+        "由（Ⅱ）知，当 $x>0$ 时，$f'(x)>0$，所以 $xf'(x)>0$；当 $x<0$ 时，$f'(x)<0$，所以 $xf'(x)>0$；且 $f(x)\\ge f(0)=0$.",
+        "所以 $g'(x)\\ge0$，$g(x)$ 不存在极值."
+      ]
+    }
+  ],
+  "materials": [
+    "m003"
+  ]
+}

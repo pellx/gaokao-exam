@@ -7,6 +7,7 @@ import hashlib
 import importlib.util
 import json
 import shutil
+import subprocess
 import sys
 import tempfile
 import threading
@@ -560,14 +561,22 @@ class UnitTests(unittest.TestCase):
 
 
 def real_papers(count_per_subject=1):
-    """A few real v1 papers of different subjects, preferring ones with node notes."""
+    """A few real papers of different subjects, preferring ones with node notes.
+
+    parsed/ is stored as v2; paper_io.load() gives back the exact v1 dict each
+    directory was converted from, so the converter is still tested on real data.
+    Returns [(relative paper.json path, v1 dict)].
+    """
     chosen = {}
     for path in sorted((REPO / 'parsed').rglob('paper.json')):
-        subject = path.relative_to(REPO / 'parsed').parts[0]
-        text = path.read_text(encoding='utf-8')
-        if '"exam-questions/v1"' in text and ('"notes"' in text) and len(chosen.get(subject, [])) < count_per_subject:
-            chosen.setdefault(subject, []).append(path)
-    return [path for paths in chosen.values() for path in paths]
+        relative = path.relative_to(REPO)
+        subject = relative.parts[1]
+        if len(chosen.get(subject, [])) >= count_per_subject:
+            continue
+        data = paper_io.load(path.parent)
+        if '"notes"' in json.dumps(data, ensure_ascii=False):
+            chosen.setdefault(subject, []).append((relative, data))
+    return [item for items in chosen.values() for item in items]
 
 
 class ConverterTests(unittest.TestCase):
@@ -581,10 +590,10 @@ class ConverterTests(unittest.TestCase):
         self.directory = tempfile.TemporaryDirectory()
         self.root = Path(self.directory.name)
         self.papers = []
-        for source in real_papers():
-            target = self.root / source.relative_to(REPO)
+        for relative, data in real_papers():
+            target = self.root / relative
             target.parent.mkdir(parents=True)
-            shutil.copyfile(source, target)
+            target.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
             self.papers.append(target)
 
     def tearDown(self):
@@ -668,6 +677,124 @@ class ConverterTests(unittest.TestCase):
             index, questions, log = paper_io.read_dir(paper.parent)
             v2_errors = [e for e in validator.check_v2(index, questions, log) if e.startswith('schema')]
             self.assertEqual(bool(v1_errors), bool(v2_errors), (paper, v1_errors[:3], v2_errors[:3]))
+
+
+@unittest.skipUnless(shutil.which('git'), 'git not installed')
+class PublishTests(unittest.TestCase):
+    """Result branches carry only parsed/ and a delta Index.json; merge folds the delta back."""
+
+    @classmethod
+    def setUpClass(cls):
+        spec = importlib.util.spec_from_file_location('gaokao_publish', PIPELINE / 'publish.py')
+        cls.publish = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(cls.publish)
+        cls.samples = [data for _, data in real_papers()][:3]
+
+    def setUp(self):
+        self.directory = tempfile.TemporaryDirectory()
+        self.root = Path(self.directory.name)
+        self.git('init', '-q', '-b', 'main')
+        self.git('config', 'user.name', 'test')
+        self.git('config', 'user.email', 'test@example.invalid')
+        (self.root / 'pipeline').mkdir()
+        (self.root / 'pipeline/code.py').write_text('v1\n', encoding='utf-8')
+        self.write_paper('a', self.samples[0])
+        row, _, _ = self.publish.index_builder.paper_row(self.paper('a'), root=self.root)
+        files = [{'path': 'raw/x.pdf', 'category': 'raw', 'bytes': 1, 'sha256': '0'}]
+        files += [{'path': p.relative_to(self.root).as_posix(), 'category': 'processed_asset', 'bytes': 0, 'sha256': '0'}
+                  for p in sorted((self.root / 'parsed').rglob('*')) if p.is_file()]
+        full = {'format': 'exam-library-index/v1', 'summary': {'catalog_papers': 827}, 'papers': [row], 'files': files,
+                'unprocessed_raw_files': ['raw/x.pdf', 'raw/b.pdf'], 'errors': []}
+        (self.root / 'Index.json').write_text(json.dumps(full, ensure_ascii=False), encoding='utf-8')
+        self.git('add', '-A')
+        self.git('commit', '-q', '-m', 'base')
+        self.git('checkout', '-q', '-b', 'work')
+
+    def tearDown(self):
+        self.directory.cleanup()
+
+    def git(self, *args):
+        return subprocess.run(['git', *args], cwd=self.root, check=True, capture_output=True).stdout.decode()
+
+    def paper(self, name):
+        return self.root / f'parsed/生物/2025/一模/{name}.pdf/paper.json'
+
+    def write_paper(self, name, data, status=None):
+        data = copy.deepcopy(data)
+        data['source'] = {**data['source'], 'file': '../../../../../raw/b.pdf' if name == 'b' else '../../../../../raw/x.pdf'}
+        if status:
+            data['extraction']['status'] = status
+        index, questions, log = paper_io.split(data)
+        paper_io.write_dir(self.paper(name).parent, index, questions, log)
+        (self.paper(name).parent / 'assets').mkdir(exist_ok=True)
+        (self.paper(name).parent / 'assets/fig.png').write_bytes(name.encode() * 10)
+
+    def changed(self, old, new):
+        return sorted(filter(None, self.git('diff', '--name-only', '-z', old, new).split('\0')))
+
+    def test_publish_then_merge(self):
+        self.write_paper('a', self.samples[0], status='verified')          # updated
+        self.write_paper('b', self.samples[1])                             # added
+        (self.root / 'pipeline/code.py').write_text('v2\n', encoding='utf-8')
+        status_before, main_before = self.git('status', '--porcelain'), self.git('rev-parse', 'main')
+
+        made = self.publish.publish(self.root, branch='results/t', push=False, log=lambda *_: None)
+        self.assertEqual(self.git('status', '--porcelain'), status_before)     # working tree untouched
+        self.assertEqual(self.git('rev-parse', 'main'), main_before)            # base never moves
+        names = self.changed('main', 'results/t')
+        self.assertIn('Index.json', names)
+        self.assertTrue(all(n == 'Index.json' or n.startswith('parsed/') for n in names), names)
+        self.assertNotIn('pipeline/code.py', names)
+        delta = json.loads(self.git('show', 'results/t:Index.json'))
+        self.assertEqual(delta['format'], 'exam-library-index-delta/v1')
+        self.assertEqual((delta['summary']['papers_added'], delta['summary']['papers_updated']), (1, 1))
+        self.assertNotIn('files', delta)
+        self.assertEqual(made['delta']['summary'], delta['summary'])
+
+        # main moves on elsewhere meanwhile; merge still applies
+        self.git('checkout', '-q', 'main')
+        (self.root / 'pipeline/code.py').write_text('main\n', encoding='utf-8')
+        self.git('commit', '-q', '-m', 'other work', '--', 'pipeline/code.py')   # leave the dirty parsed/ alone
+        self.git('checkout', '-q', 'work')
+        commit = self.publish.merge('results/t', self.root, into='main', log=lambda *_: None)
+        self.assertEqual(self.git('rev-parse', 'main').strip(), commit)
+        self.assertEqual(len(self.git('rev-list', '--parents', '-n1', 'main').split()), 3)
+        self.assertEqual(self.git('show', 'main:pipeline/code.py'), 'main\n')
+        merged = json.loads(self.git('show', 'main:Index.json'))
+        self.assertEqual(merged['format'], 'exam-library-index/v1')
+        rows = {Path(r['paper_json']).parent.name: r for r in merged['papers']}
+        self.assertEqual((rows['a.pdf']['extraction_status'], set(rows)), ('verified', {'a.pdf', 'b.pdf'}))
+        records = {f['path']: f for f in merged['files']}
+        figure = 'parsed/生物/2025/一模/b.pdf/assets/fig.png'
+        self.assertEqual(records[figure]['sha256'], hashlib.sha256(b'b' * 10).hexdigest())
+        self.assertEqual(records[figure]['bytes'], 10)
+        self.assertEqual(records['parsed/生物/2025/一模/b.pdf/log.json']['category'], 'log_json')
+        self.assertNotIn('raw/b.pdf', merged['unprocessed_raw_files'])
+        self.assertEqual(merged['summary']['processed_papers'], 2)
+        self.assertEqual(merged['summary']['catalog_papers'], 827)
+        with self.assertRaises(self.publish.PublishError):
+            self.publish.merge('results/t', self.root, into='main', log=lambda *_: None)
+
+    def test_nothing_to_publish_and_conflicts(self):
+        self.assertIsNone(self.publish.publish(self.root, push=False, log=lambda *_: None))
+        self.write_paper('a', self.samples[0], status='verified')
+        self.publish.publish(self.root, branch='results/one', push=False, log=lambda *_: None)
+        with self.assertRaises(self.publish.PublishError):                     # same name twice
+            self.publish.publish(self.root, branch='results/one', push=False, log=lambda *_: None)
+        self.git('checkout', '-q', 'main')
+        self.write_paper('a', self.samples[0], status='needs_review')
+        self.git('commit', '-q', '-am', 'edited a on main')
+        self.git('checkout', '-q', 'work')
+        with self.assertRaisesRegex(self.publish.PublishError, 'also changed'):
+            self.publish.merge('results/one', self.root, into='main', log=lambda *_: None)
+
+    def test_merge_refuses_branches_touching_other_files(self):
+        self.git('checkout', '-q', '-b', 'results/bad', 'main')
+        (self.root / 'pipeline/code.py').write_text('bad\n', encoding='utf-8')
+        self.git('commit', '-q', '-am', 'bad')
+        self.git('checkout', '-q', 'work')
+        with self.assertRaisesRegex(self.publish.PublishError, 'outside parsed/'):
+            self.publish.merge('results/bad', self.root, into='main', log=lambda *_: None)
 
 
 if __name__ == '__main__':

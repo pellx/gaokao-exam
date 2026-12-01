@@ -1,0 +1,162 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|二模|昌平|生物|",
+  "id": "q020",
+  "label": "20",
+  "type": "composite",
+  "score": 12,
+  "pages": [
+    9
+  ],
+  "stem": "三叉神经痛是一种临床上常见的神经系统疾病，研究者对其发病机制开展系列研究。",
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "score": 2,
+      "stem": "受到外界刺激，感觉传入神经元TG将兴奋传递到______引发痛觉。",
+      "answer": {
+        "source": "question_document",
+        "content": "大脑皮层"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": [
+        "研究者手术结扎相关神经，构建对机械性疼痛敏感的三叉神经痛模型小鼠。利用不同质量纤维丝刺激小鼠面部特定区域，检测引发小鼠逃避反应的机械痛阈值（最小纤维丝质量），结果如图1。推测神经调节肽B的受体（NMBR）参与三叉神经痛的发生，检测TG的NMBR表达量，结果如图2。",
+        {
+          "asset": "a015",
+          "caption": "图1"
+        },
+        {
+          "asset": "a016",
+          "caption": "图2"
+        },
+        "注：GAPDH在细胞中表达量恒定"
+      ],
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "①",
+          "type": "fill_blank",
+          "score": 2,
+          "stem": "据图1可知，与假手术组相比，模型组小鼠______，说明三叉神经痛模型小鼠构建成功。",
+          "answer": {
+            "source": "question_document",
+            "content": "机械痛阈值降低"
+          }
+        },
+        {
+          "id": "p2b",
+          "label": "②",
+          "type": "fill_blank",
+          "score": 2,
+          "stem": "综合图1、图2结果说明______。",
+          "answer": {
+            "source": "question_document",
+            "content": "在一定范围内，NMBR的含量升高，会降低小鼠机械痛阈值，使得小鼠三叉神经痛更敏感"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "composite",
+      "stem": [
+        "小鼠TG存在一种A-型钾离子通道。研究者推测神经调节肽B（NMB）激活NMBR后通过A-型钾离子通道影响小鼠机械疼痛敏感性。为验证这一推测，研究者设计如下实验。",
+        {
+          "table": {
+            "header": [
+              "组别",
+              "处理方式",
+              "A-型钾离子通道的电流密度（pA/pF）",
+              "小鼠机械痛阈值（g）"
+            ],
+            "rows": [
+              [
+                "1",
+                "生理盐水",
+                "X",
+                "Y"
+              ],
+              [
+                "2",
+                "?",
+                "低于X",
+                "低于Y"
+              ],
+              [
+                "3",
+                "加NMBR阻断剂，再加生理盐水",
+                "?",
+                "?"
+              ],
+              [
+                "4",
+                "加A-型钾离子通道阻断剂，再加生理盐水",
+                "?",
+                "?"
+              ],
+              [
+                "5",
+                "?",
+                "与X无显著差异",
+                "与Y无显著差异"
+              ],
+              [
+                "6",
+                "?",
+                "低于X",
+                "低于Y"
+              ]
+            ]
+          }
+        },
+        "注：电流密度大小等于单位时间内通过单位面积的电量"
+      ],
+      "parts": [
+        {
+          "id": "p3a",
+          "label": "①",
+          "type": "fill_blank",
+          "score": 1,
+          "stem": "A-型钾离子通道受到______（促进/抑制）会降低细胞膜内外电势差，提高神经系统兴奋性。",
+          "answer": {
+            "source": "question_document",
+            "content": "抑制"
+          }
+        },
+        {
+          "id": "p3b",
+          "label": "②",
+          "type": "fill_blank",
+          "score": 3,
+          "stem": "实验中2、5、6组的实验处理分别是______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "2组：加NMB",
+              "5组：加NMBR阻断剂，再加NMB",
+              "6组：加A-型钾离子通道阻断剂，再加NMB"
+            ]
+          }
+        },
+        {
+          "id": "p3c",
+          "label": "③",
+          "type": "fill_blank",
+          "score": 2,
+          "stem": "3、4组实验结果分别为______。综合全部实验结果，证实推测合理。",
+          "answer": {
+            "source": "question_document",
+            "content": "3组与1组无显著差异，4组电流密度和机械痛阈值均低于1组"
+          }
+        }
+      ]
+    }
+  ]
+}

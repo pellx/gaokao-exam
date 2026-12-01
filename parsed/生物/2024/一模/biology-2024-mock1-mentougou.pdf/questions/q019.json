@@ -1,0 +1,99 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|一模|门头沟|生物|",
+  "id": "q019",
+  "label": "19",
+  "type": "composite",
+  "stem": "长期饮酒会引起酒精成瘾，当停止饮酒时，患者可表现出酒精戒断综合征（AWS），若不加以干预，严重时患者会出现惊厥等症状。为了给AWS的治疗提供科学依据，科研人员开展了相关研究。",
+  "score": 10,
+  "pages": [
+    6,
+    7
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "人体摄入的酒精通过______的方式进入细胞，酒精降解产生的乙醛能促进大脑中相关神经元分泌去甲肾上腺素（NE），NE与心肌细胞上的______结合，使心跳加快。",
+      "answer": {
+        "source": "question_document",
+        "rubric": [
+          {
+            "content": "自由扩散",
+            "score": 1
+          },
+          {
+            "content": "NE受体",
+            "score": 1
+          }
+        ]
+      },
+      "score": 2,
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "short_answer",
+      "stem": [
+        "研究者选取成年雄性大鼠随机分为对照组和饮酒组，饮酒组连续28天饮用酒精水溶液，对照组饮用清水。饮酒组大鼠分三组，分别于不同时间进行AWS戒断症状评分（症状越严重评分越高），结果如图1。评分结束后，分别给每组大鼠再次饮酒并记录饮酒量，结果如图2。结果表明，停止饮酒后6h戒断症状达到高峰，判断依据为______。",
+        {
+          "asset": "a012",
+          "caption": "图1"
+        },
+        {
+          "asset": "a013",
+          "caption": "图2"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "与对照组相比，停止饮酒后6h组AWS评分最高，再次饮酒量最多"
+      },
+      "score": 2,
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": [
+        "为探究药物右美托咪定（DEX）对酒精依赖大鼠AWS的影响，研究者给予______组大鼠不同浓度DEX腹腔注射，结果如图3，结果表明______。",
+        {
+          "asset": "a014",
+          "caption": "图3"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "停止饮酒6h",
+          "DEX能改善大鼠酒精戒断症状，且浓度为$10\\ \\mathrm{\\mu g\\cdot kg^{-1}}$时效果最好"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "若将DEX用于辅助治疗人AWS，请你提出一个需进一步研究的问题。",
+      "answer": {
+        "source": "question_document",
+        "content": "DEX在人体中的安全性/DEX对人体AWS的有效性/DEX对人体AWS有效的剂量"
+      },
+      "score": 2,
+      "pages": [
+        7
+      ]
+    }
+  ]
+}

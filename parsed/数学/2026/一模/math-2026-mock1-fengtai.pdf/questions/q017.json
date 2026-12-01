@@ -1,0 +1,62 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|丰台|数学|",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "materials": [
+    "m003"
+  ],
+  "stem": "在 $\\triangle ABC$ 中，$a,b,c$ 分别为内角 $A,B,C$ 所对的边，$\\sin 2A=\\sin A$.",
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（Ⅰ）",
+      "type": "calculation",
+      "stem": "求 $\\angle A$；",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "解：因为 $\\sin 2A=\\sin A$，所以 $2\\sin A\\cos A=\\sin A$.",
+          "因为 $\\angle A\\in(0,\\pi)$，所以 $\\sin A\\neq0$，",
+          "所以 $\\cos A=\\frac{1}{2}$，所以 $\\angle A=\\frac{\\pi}{3}$."
+        ]
+      },
+      "score": 5
+    },
+    {
+      "id": "p2",
+      "label": "（Ⅱ）",
+      "type": "calculation",
+      "stem": [
+        "若 $a=\\sqrt{6}$，再从条件①、条件②、条件③这三个条件中选择一个作为已知，使得 $\\triangle ABC$ 存在，求 $\\triangle ABC$ 的周长.",
+        "条件①：$b=2$；",
+        "条件②：$\\angle B=\\frac{\\pi}{4}$；",
+        "条件③：$c=2\\sqrt{3}$.",
+        "注：如果选择的条件不符合要求，第（Ⅱ）问得 $0$ 分；如果选择多个符合要求的条件分别解答，按第一个解答计分."
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "选择条件①：因为 $b=2$，由正弦定理 $\\frac{a}{\\sin A}=\\frac{b}{\\sin B}$",
+          "得 $\\sin B=\\frac{\\sqrt{2}}{2}$.",
+          "因为 $a>b$，所以 $\\angle A>\\angle B$，所以 $\\angle B=\\frac{\\pi}{4}$.",
+          "$\\sin C=\\sin(A+B)=\\sin A\\cos B+\\cos A\\sin B=\\frac{\\sqrt{6}+\\sqrt{2}}{4}$.",
+          "由正弦定理 $\\frac{a}{\\sin A}=\\frac{c}{\\sin C}$",
+          "得 $c=\\sqrt{3}+1$.",
+          "所以三角形的周长 $a+b+c=\\sqrt{6}+2+\\sqrt{3}+1=\\sqrt{6}+\\sqrt{3}+3$.",
+          "选择条件②：$\\angle B=\\frac{\\pi}{4}$.",
+          "因为 $\\angle A=\\frac{\\pi}{3}$，$\\angle B=\\frac{\\pi}{4}$，",
+          "所以 $\\sin C=\\sin(A+B)=\\sin A\\cos B+\\cos A\\sin B=\\frac{\\sqrt{6}+\\sqrt{2}}{4}$.",
+          "由正弦定理 $\\frac{a}{\\sin A}=\\frac{b}{\\sin B}=\\frac{c}{\\sin C}$",
+          "得 $b=2$，$c=\\sqrt{3}+1$，",
+          "所以三角形的周长 $a+b+c=\\sqrt{6}+2+\\sqrt{3}+1=\\sqrt{6}+\\sqrt{3}+3$."
+        ]
+      }
+    }
+  ],
+  "score": 13,
+  "pages": [
+    3
+  ]
+}

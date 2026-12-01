@@ -1,0 +1,108 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|一模|延庆|生物|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "stem": "学习下列材料，回答（1）～（5）题。",
+  "materials": [
+    "m001"
+  ],
+  "score": 12,
+  "pages": [
+    5,
+    6
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "机体对癌症的预防体现了免疫________功能，细胞癌变的实质是________基因的突变。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "监视",
+          "原癌基因和抑癌基因"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": "CD8$^{+}$T细胞活化后，细胞内胆固醇代谢发生重调，细胞膜的游离胆固醇水平出现显著________。",
+      "answer": {
+        "source": "question_document",
+        "content": "上升"
+      },
+      "score": 1,
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": [
+        "Acat1基因敲除后，研究人员利用荧光成像检测该鼠CD8$^{+}$T细胞中TCR聚集形成的微团直径，结果如图。实验结果说明：Acat1基因________。",
+        {
+          "asset": "a012"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "抑制TCR聚集"
+      },
+      "score": 2,
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "在患黑色素瘤的模型小鼠中，发现敲除Acat1基因的小鼠肿瘤体积更小，生存时间更长。为验证这种肿瘤抑制效果的确是通过CD8$^{+}$T细胞发挥作用的，请简要写出实验思路并预期实验结果。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "将患黑色素瘤的模型小鼠均分为2组，实验组移植敲除Acat1基因的小鼠CD8$^{+}$T细胞，对照组移植野生型小鼠CD8$^{+}$T细胞。",
+          "结果：实验组肿瘤体积更小，生存时间更长。"
+        ],
+        "rubric": [
+          {
+            "content": "将患黑色素瘤的模型小鼠均分为2组，实验组移植敲除Acat1基因的小鼠CD8$^{+}$T细胞，对照组移植野生型小鼠CD8$^{+}$T细胞。"
+          },
+          {
+            "content": "结果：实验组肿瘤体积更小，生存时间更长。",
+            "score": 1
+          }
+        ]
+      },
+      "score": 3,
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "p5",
+      "label": "（5）",
+      "type": "short_answer",
+      "stem": "结合文中内容，阐明Acat1基因缺失的CD8$^{+}$T细胞抗肿瘤免疫反应增强的分子机制________。",
+      "answer": {
+        "source": "question_document",
+        "content": "敲除Acat1基因的小鼠细胞膜胆固醇水平更高，使得①TCR成簇化水平更高，提高TCR与肿瘤抗原的结合能力；②免疫突触形成更高效，有利于CD8$^{+}$T细胞分泌溶菌颗粒和细胞因子，杀死肿瘤细胞而不伤害周围细胞。"
+      },
+      "score": 2,
+      "pages": [
+        6
+      ]
+    }
+  ]
+}

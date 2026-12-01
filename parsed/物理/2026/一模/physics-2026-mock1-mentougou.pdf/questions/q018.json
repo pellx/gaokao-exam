@@ -1,0 +1,101 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|门头沟|物理|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "score": 9,
+  "pages": [
+    8
+  ],
+  "stem": [
+    "质谱仪可分析带电粒子性质，装置如图所示。某带电粒子从 $S_1$ 由静止飘入加速电场，经电压 $U$ 加速后从 $S_2$ 射出，再经 $S_3$ 进入垂直纸面向外的匀强磁场，磁感应强度为 $B$，最终打在底片 $D$ 上。已知该粒子的质量为 $m$，电荷量为 $q$，单位时间打在底片上的粒子数为 $n$，忽略带电粒子所受重力。求：",
+    {
+      "asset": "a_s01_p008_f01"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "short_answer",
+      "pages": [
+        8
+      ],
+      "stem": "带电粒子进入磁场时的速度大小 $v$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$v=\\sqrt{\\frac{2qU}{m}}$",
+        "rubric": [
+          {
+            "content": "$qU=\\frac{1}{2}mv^2-0$",
+            "score": 2
+          },
+          {
+            "content": "$v=\\sqrt{\\frac{2qU}{m}}$",
+            "score": 1
+          }
+        ]
+      },
+      "analysis": [
+        "在加速电场中，根据动能定理，有 $qU=\\frac{1}{2}mv^2-0$（2分）",
+        "得 $v=\\sqrt{\\frac{2qU}{m}}$（1分）"
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "short_answer",
+      "pages": [
+        8,
+        13
+      ],
+      "stem": "点D到 $S_3$ 的距离 $L$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$L=\\frac{2}{B}\\sqrt{\\frac{2Um}{q}}$"
+      },
+      "analysis": [
+        "带电粒子在匀强磁场中做匀速圆周运动，洛伦兹力提供向心力，即 $qvB=m\\frac{v^2}{R}$",
+        "得 $R=\\frac{mv}{qB}$",
+        "由几何关系知 $L=2R$",
+        "代入数值，并解得 $L=\\frac{2}{B}\\sqrt{\\frac{2Um}{q}}$"
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "pages": [
+        8,
+        13
+      ],
+      "stem": "打在底片上时底片对粒子的平均作用力大小 $F$。",
+      "answer": {
+        "source": "question_document",
+        "content": "$F=n\\sqrt{2qUm}$",
+        "rubric": [
+          {
+            "content": "$N=n\\Delta t$，$M=Nm=nm\\Delta t$",
+            "score": 1
+          },
+          {
+            "content": "$-F'\\Delta t=0-Mv$",
+            "score": 1
+          },
+          {
+            "content": "$F=F'=n\\sqrt{2qUm}$",
+            "score": 1
+          }
+        ]
+      },
+      "analysis": [
+        "设粒子打在底片时底片对粒子的作用力为 $F'$，$\\Delta t$ 时间打在底片上的粒子数为 $N$，总质量为 $M$。",
+        "由题意可知 $N=n\\Delta t$，$M=Nm=nm\\Delta t$（1分）",
+        "由（1）中可知带电粒子打在底片前瞬间速度大小为 $v=\\sqrt{\\frac{2qU}{m}}$",
+        "设带电粒子打在D点向上方向为正方向，对粒子打在底片过程应用动量定理，则有 $-F'\\Delta t=0-Mv$（1分）",
+        "根据牛顿第三定律解得带电粒子打在底片上时对底片的作用力大小 $F=F'=n\\sqrt{2qUm}$（1分）"
+      ]
+    }
+  ]
+}

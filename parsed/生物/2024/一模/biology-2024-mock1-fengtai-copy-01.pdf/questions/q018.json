@@ -1,0 +1,116 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|一模|丰台|生物|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "stem": "癌细胞可通过肿瘤-免疫相互作用逃避 T 细胞的杀伤。",
+  "score": 12,
+  "pages": [
+    8
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "免疫系统具有______的功能以防止肿瘤的发生，该功能的完成往往离不开树突状细胞，该细胞具有______功能。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "免疫监视",
+          "摄取、处理、呈递抗原"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": "研究发现谷氨酰胺（Gln）与肿瘤免疫逃逸有关，科研人员进行了以下实验。",
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "实验一：已有研究表明，用药物阻断小鼠肿瘤对 Gln 的利用可抑制肿瘤生长。给野生型小鼠移植结肠癌细胞，测定发现与血浆相比，癌细胞间组织液中 Gln 含量______。",
+          "answer": {
+            "source": "question_document",
+            "content": "更低"
+          }
+        },
+        {
+          "id": "p2b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": [
+            "实验二：给野生型小鼠和 R 鼠（T 细胞和 B 细胞都缺陷的小鼠）移植结肠癌细胞，瘤内补充缓冲液或 Gln，检测移植后肿瘤的大小。实验结果如下图，结果显示______，但在 R 鼠中没有该现象；结果说明______。",
+            {
+              "asset": "a014",
+              "caption": "图"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "瘤内补充谷氨酰胺（Gln）会减缓野生型小鼠体内肿瘤的生长",
+              "谷氨酰胺（Gln）抗肿瘤作用离不开特异性免疫"
+            ]
+          }
+        },
+        {
+          "id": "p2c",
+          "label": "③",
+          "type": "fill_blank",
+          "stem": [
+            "实验三：为验证 Gln 对小鼠结肠癌的有益效果需要树突状细胞（cDC1）参与，设计了以下实验，请完善该实验。",
+            {
+              "table": {
+                "header": [
+                  "组别",
+                  "对象",
+                  "实验处理",
+                  "实验处理",
+                  "结果检测"
+                ],
+                "rows": [
+                  [
+                    "1",
+                    "Bat 鼠",
+                    "移植结肠癌细胞",
+                    "不补充 Gln",
+                    "肿瘤大小"
+                  ],
+                  [
+                    "2",
+                    "Bat 鼠",
+                    "移植结肠癌细胞",
+                    "补充 Gln",
+                    "肿瘤大小"
+                  ]
+                ]
+              }
+            },
+            "注：Bat 鼠缺乏 cDC1。"
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "将野生型小鼠分为两组，一组不补充谷氨酰胺（Gln），另一组补充谷氨酰胺（Gln），并检测肿瘤大小"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": "癌细胞和 cDC1 细胞膜上都有 Gln 转运蛋白，但数量有差异。推测癌细胞通过 Gln 实现免疫逃逸的机制。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "癌细胞膜上 Gln 转运蛋白数量多于树突状细胞 cDC1；谷氨酰胺（Gln）进入癌细胞的多，进入树突状细胞 cDC1 的少，无法促进树突状细胞 cDC1 对（细胞毒性）T 细胞的活化，实现免疫逃逸"
+        ]
+      }
+    }
+  ]
+}

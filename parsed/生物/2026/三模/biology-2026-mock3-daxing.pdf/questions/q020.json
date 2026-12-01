@@ -1,0 +1,117 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|三模|北京精华学校|生物|三模",
+  "id": "q020",
+  "label": "20",
+  "type": "composite",
+  "stem": "花青素是植物中普遍存在的一类水溶性黄酮类化合物，具有显著的抗氧化活性。研究发现糖在花青素合成过程中发挥重要作用。",
+  "score": 12,
+  "pages": [
+    9
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "糖作为______，调节高等植物的生命活动。",
+      "answer": {
+        "source": "question_document",
+        "content": "信号分子"
+      },
+      "score": 1
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": [
+        "为了研究拟南芥转录因子GLK1是否参与对糖信号的反应，研究人员检测了外源蔗糖（S）和甘露醇（Man）对GLK1基因转录的影响，结果如图1所示。",
+        {
+          "asset": "a012",
+          "caption": "图1"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p1",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "结果显示，与甘露醇处理组相比，______。",
+          "answer": {
+            "source": "question_document",
+            "content": "蔗糖处理组的GLK1 mRNA水平显著升高"
+          },
+          "score": 1
+        },
+        {
+          "id": "p2",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "研究人员利用______酶将GLK1基因的启动子与GUS基因（编码β-葡萄糖苷酸酶，该酶可将无色的X-Gluc水解，生成蓝色产物）拼接在一起。MS培养基中添加______后，在转基因拟南芥幼苗的子叶和下胚轴中观察到较深的蓝色。该结果表明：______。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "限制酶和DNA连接",
+                "score": 2
+              },
+              {
+                "content": "蔗糖",
+                "score": 1
+              },
+              {
+                "content": "GLK1（可能）参与植物对糖信号的反应",
+                "score": 2
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": [
+        "研究发现蔗糖是拟南芥花青素产生的强诱导剂。研究人员推测GLK1可能参与调控花青素的生物合成。为了证实该推测是否正确，构建了GLK1基因缺失突变体（glk1和glk2单突变体以及glk1-glk2的双突变体），检测结果如图2所示。",
+        {
+          "asset": "a013",
+          "caption": "图2"
+        },
+        "结果显示，在有蔗糖存在下，______。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "野生型和glk突变体中都有显著的花青素积累。glk突变体的花青素含量显著低于野生型（glk1-glk2双突变体花青素含量最低）"
+      },
+      "score": 2
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": [
+        "以前研究表明MYBL2作为一种转录抑制因子，对拟南芥花青素的生物合成进行负调控。在MYBL2基因敲除植株中，花青素含量______。为了确定GLK1和MYBL2之间的作用关系，将MYBL2过表达植株（OEMYBL2）与GLK1过表达植株（OEGLK1）杂交，获得双过表达系，检测结果如图3所示。",
+        {
+          "asset": "a014",
+          "caption": "图3"
+        },
+        "结果表明______。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "rubric": [
+          {
+            "content": "升高（积累）",
+            "score": 1
+          },
+          {
+            "content": "GLK1在MYBL2的上游起作用",
+            "score": 2
+          }
+        ]
+      }
+    }
+  ]
+}

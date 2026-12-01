@@ -1,0 +1,27 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|密云|数学|",
+  "id": "q013",
+  "label": "13",
+  "type": "fill_blank",
+  "stem": [
+    "玉琮是一种内圆外方的筒型玉器，是古人用于祭祀的礼器。假定某玉琮中间内空，形状对称；如图所示，圆筒内径长 $2\\mathrm{cm}$，外径长 $3\\mathrm{cm}$，筒高 $4\\mathrm{cm}$，中部是棱长为 $3\\mathrm{cm}$ 的正方体的一部分，圆筒的外侧面内切于正方体的侧面，则该玉琮的体积为______$\\mathrm{cm}^3$。",
+    {
+      "asset": "a001"
+    }
+  ],
+  "answer": {
+    "source": "question_document",
+    "content": "$27-\\frac{7\\pi}{4}$"
+  },
+  "analysis": [
+    "玉琮体积可以分为两部分计算：上下圆筒部分和中部正方体挖去圆柱部分，最后减去空心部分的体积。",
+    "因为圆筒内径长为 $2\\mathrm{cm}$，所以内圆半径 $r=1\\mathrm{cm}$。外径长为 $3\\mathrm{cm}$，所以外圆半径 $R=\\frac{3}{2}\\mathrm{cm}$。上下两段圆筒总高为 $4-3=1\\mathrm{cm}$，加上中部正方体挖去外圆柱后剩余部分：",
+    "$V_{\\text{实心外}}=\\text{上下外圆柱体积}+\\text{中部正方体体积}=\\pi R^2\\cdot1+3^3=\\pi\\left(\\frac{3}{2}\\right)^2+27=27+\\frac{9\\pi}{4}$。",
+    "空心是贯通整个玉琮的内圆柱，总高为 $4\\mathrm{cm}$，$V_{\\text{空心}}=\\pi r^2\\cdot4=\\pi\\cdot1^2\\cdot4=4\\pi$。所以玉琮的体积为 $V=V_{\\text{实心外}}-V_{\\text{空心}}=27+\\frac{9\\pi}{4}-4\\pi=27-\\frac{7\\pi}{4}$。"
+  ],
+  "score": 5,
+  "pages": [
+    2
+  ]
+}

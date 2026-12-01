@@ -1,0 +1,152 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|一模|石景山|生物|",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "stem": "水稻是重要的粮食作物，我国稻作区大多会遭遇不同程度的冷害。研究者利用水稻相关突变体开展研究。",
+  "score": 12,
+  "pages": [
+    6
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "将突变体水稻 ospus1 置于低温下种植，出现叶绿体发育缺陷、叶片白化现象。白化苗中位于______上的光合色素缺少，直接影响了光合作用的______反应。",
+      "answer": {
+        "source": "question_document",
+        "rubric": [
+          {
+            "content": "叶绿体类囊体薄膜",
+            "score": 1
+          },
+          {
+            "content": "光",
+            "score": 1
+          }
+        ]
+      },
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": "研究者发现，活性氧（ROS）的积累是引起突变体 ospus1 低温白化表型的原因，在突变体中导入 ROS 清除酶的基因。实验结果为______时，支持上述结论。",
+      "answer": {
+        "source": "question_document",
+        "content": "导入 ROS 清除酶基因的突变体在低温下表现为绿叶"
+      },
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "multiple_choice",
+      "stem": "研究者欲寻找突变体 ospus1 的抑制因子，进一步研究水稻耐冷的机理。请选取合适选项，以呈现科学家获得抑制因子的研究思路。",
+      "options": [
+        {
+          "key": "a",
+          "content": "建立针对突变体 ospus1 的诱变库"
+        },
+        {
+          "key": "b",
+          "content": "建立针对野生型的诱变库"
+        },
+        {
+          "key": "c",
+          "content": "筛选低温下表型为绿色的幼苗"
+        },
+        {
+          "key": "d",
+          "content": "筛选低温下表型为白色的幼苗"
+        },
+        {
+          "key": "e",
+          "content": "筛选正常温度下表型为绿色的幼苗"
+        },
+        {
+          "key": "f",
+          "content": "获取抑制因子对应的基因并进行克隆"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "a",
+          "c",
+          "f"
+        ]
+      },
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "composite",
+      "stem": "后续实验发现该抑制因子编码一种定位在线粒体的 SOP10 蛋白，此蛋白可以影响线粒体内膜的电子传递链复合物Ⅰ的合成。",
+      "pages": [
+        6
+      ],
+      "parts": [
+        {
+          "id": "p4a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "有氧呼吸第三阶段中，NADH 经电子传递链复合物释放电子和 H$^{+}$，最终与______结合生成水并合成 ATP。与此同时，该过程也是细胞内 ROS 的主要来源。",
+          "answer": {
+            "source": "question_document",
+            "content": "氧"
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "p4b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": [
+            "nad 基因编码的蛋白质是复合物Ⅰ的重要组分。为进一步研究 SOP10 的作用机理，研究者在低温条件下开展进一步实验，结果见图 1、2。结果表明______。",
+            {
+              "asset": "a010",
+              "caption": "图1"
+            },
+            {
+              "asset": "a011",
+              "caption": "图2"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "SOP10 通过促进 nad 基因的转录，进而促进 nad 蛋白的合成"
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "p4c",
+          "label": "③",
+          "type": "short_answer",
+          "stem": "请综合以上研究，解释 ospus1 sop10 突变体耐冷的机制。",
+          "answer": {
+            "source": "question_document",
+            "content": "突变体 ospus1 的 ROS 含量增加，而在 ospus1 sop10 突变体中，SOP10 基因突变后，电子传递链复合物Ⅰ的合成减少，使细胞中的 ROS 水平降低，低温下表型正常"
+          },
+          "pages": [
+            6
+          ]
+        }
+      ]
+    }
+  ]
+}

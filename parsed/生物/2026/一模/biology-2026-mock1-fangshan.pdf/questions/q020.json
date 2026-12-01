@@ -1,0 +1,99 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|房山|生物|",
+  "id": "q020",
+  "label": "20",
+  "type": "composite",
+  "stem": "紫花苜蓿是广泛栽培的多年生豆科牧草。在寒冷与盐碱双重胁迫（冷盐胁迫）下，苜蓿体内活性氧大量积累，导致细胞损伤、生长受阻。科研人员对冷盐胁迫下关键转录因子MB1的调控作用展开研究。",
+  "score": 12,
+  "pages": [
+    9
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "温度、光照、重力等______因素可参与调节植物的生长发育。冷盐胁迫可诱导苜蓿大量合成脱落酸（ABA），ABA与______结合后启动胞内信号转导，调控MB1和MX2相关基因表达应对冷盐胁迫。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "环境",
+          "受体"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": "抗坏血酸（AsA）是植物重要的抗氧化物质，可清除活性氧以减轻氧化损伤。",
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": [
+            "图1结果显示：冷盐胁迫下，与野生型相比，MB1过表达株______，减少蒸腾作用和防止冻害，增强苜蓿对冷盐胁迫的耐受性。",
+            {
+              "asset": "a019",
+              "caption": "图1"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "叶片变窄。"
+          }
+        },
+        {
+          "id": "p2b",
+          "label": "②",
+          "type": "drawing",
+          "stem": [
+            "研究表明苜蓿对冷盐胁迫的耐受性依赖转录因子MX2的量，请完善图2。",
+            {
+              "asset": "a020",
+              "caption": "图2"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": [
+              {
+                "asset": "a021"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": [
+        "研究发现，冷盐胁迫下苜蓿体内MR3蛋白的表达量显著降低，研究人员进行了凝胶阻滞实验（EMSA），结果如图3。",
+        {
+          "asset": "a022",
+          "caption": "图3"
+        },
+        "EMSA：将标记的DNA探针与待测蛋白共孵育后进行电泳。若蛋白与探针结合，形成蛋白-探针复合物，迁移减慢，出现阻滞带；未结合时探针快速迁移，出现游离带。",
+        "据图3阐述MB1蛋白、MX2基因、MR3蛋白的关系，______。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "MR3与MB1竞争性结合MX2基因（启动子）"
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "综合上述研究，阐述冷盐胁迫下苜蓿的应对策略。",
+      "answer": {
+        "source": "question_document",
+        "content": "冷盐胁迫诱导ABA合成，ABA促进MB1表达；冷盐胁迫同时使MR3表达降低，减弱了MR3对MX2启动子的竞争性占位，MB1对MX2的转录激活增强，促进AsA合成，清除过量活性氧，减轻细胞损伤。"
+      }
+    }
+  ]
+}

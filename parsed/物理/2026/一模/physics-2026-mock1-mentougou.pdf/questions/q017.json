@@ -1,0 +1,105 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|门头沟|物理|",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "score": 9,
+  "pages": [
+    8
+  ],
+  "stem": "一个木球从离地面45m高处某点自由下落，下落1s时，被一颗以200m/s沿水平向右运动的子弹击中，子弹陷在木球中。已知木球的质量为1kg，子弹的质量为10g，不考虑空气阻力的影响，取 $g=10\\mathrm{m/s^2}$。",
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "drawing",
+      "pages": [
+        8
+      ],
+      "stem": "请画出木球在运动过程的轨迹图，并在图中标出必要的物理量（如时间、位移、速度等），不必进行运算；",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "木球在运动过程的轨迹如下图所示，其中 $v_x$ 代表木球水平方向的分速度。",
+          {
+            "asset": "a_s01_p012_f01"
+          }
+        ],
+        "rubric": [
+          {
+            "content": "能够画出轨迹",
+            "score": 2
+          },
+          {
+            "content": "能够标出3个及以上物理量",
+            "score": 3
+          }
+        ]
+      },
+      "analysis": "（能够画出轨迹可得2分；能够标出3个及以上物理量可得3分。）"
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "short_answer",
+      "pages": [
+        8
+      ],
+      "stem": "求木球下落总时间 $t$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$t=3\\mathrm{s}$",
+        "rubric": [
+          {
+            "content": "$h=\\frac{1}{2}gt^2$",
+            "score": 2
+          },
+          {
+            "content": "$t=\\sqrt{\\frac{2h}{g}}=\\sqrt{\\frac{2\\times45}{10}}\\mathrm{s}=3\\mathrm{s}$",
+            "score": 1
+          }
+        ]
+      },
+      "analysis": [
+        "木球在竖直方向做自由落体运动，根据运动学公式 $h=\\frac{1}{2}gt^2$，（2分）",
+        "得 $t=\\sqrt{\\frac{2h}{g}}=\\sqrt{\\frac{2\\times45}{10}}\\mathrm{s}=3\\mathrm{s}$（1分）"
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "pages": [
+        8
+      ],
+      "stem": "若木球直接竖直下落到地面的位置为O点，求木球被子弹击中后的实际落地点到O点的距离 $s$（结果保留两位小数）。",
+      "answer": {
+        "source": "question_document",
+        "content": "$s=3.96\\mathrm{m}$",
+        "rubric": [
+          {
+            "content": "$t_2=t-t_1=3\\mathrm{s}-1\\mathrm{s}=2\\mathrm{s}$",
+            "score": 1
+          },
+          {
+            "content": "$v=\\frac{m_1v_0}{m_1+m_2}=\\frac{0.01\\times200}{0.01+1}\\mathrm{m/s}=1.98\\mathrm{m/s}$",
+            "score": 1
+          },
+          {
+            "content": "$s=vt_2=1.98\\times2\\mathrm{m}=3.96\\mathrm{m}$",
+            "score": 1
+          }
+        ]
+      },
+      "analysis": [
+        "碰撞后子弹和木球一起向右下方做曲线运动，其中，竖直方向为匀变速运动，水平方向为匀速运动。",
+        "设木球未被子弹击中前的运动时间为 $t_1$，击中后运动时间为 $t_2$，子弹的质量为 $m_1$，木球质量为 $m_2$，在水平方向上，碰撞前子弹速度为 $v_0$，碰撞后子弹和木球水平方向速度为 $v$。",
+        "则有 $t_2=t-t_1=3\\mathrm{s}-1\\mathrm{s}=2\\mathrm{s}$（1分）",
+        "子弹与木球撞击过程水平方向满足动量守恒定律，即 $m_1v_0=(m_1+m_2)v$",
+        "解得 $v=\\frac{m_1v_0}{m_1+m_2}=\\frac{0.01\\times200}{0.01+1}\\mathrm{m/s}=1.98\\mathrm{m/s}$（1分）",
+        "根据水平方向匀速运动特点，则有 $s=vt_2=1.98\\times2\\mathrm{m}=3.96\\mathrm{m}$（1分）"
+      ]
+    }
+  ]
+}

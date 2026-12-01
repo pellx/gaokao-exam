@@ -1,0 +1,105 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|东城|数学|",
+  "id": "q020",
+  "label": "（20）",
+  "type": "composite",
+  "stem": "已知函数 $f(x)$ 的定义域为 $(\\frac{1}{2},+\\infty)$，$f(1)=1$，函数 $g(x)=x\\ln(2x-1)$．对任意 $t\\in(\\frac{1}{2},+\\infty)$，曲线 $y=f(x)$ 在点 $A(t,f(t))$ 处的切线方程为 $y-f(t)=g(t)(x-t)$．",
+  "score": 15,
+  "pages": [
+    6
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（Ⅰ）",
+      "type": "calculation",
+      "stem": "求 $f(x)$ 的最小值；",
+      "answer": {
+        "source": "question_document",
+        "content": "$1$"
+      },
+      "score": 5,
+      "analysis": [
+        "由题意得 $f'(x)=x\\ln(2x-1)$，$x\\in(\\frac{1}{2},+\\infty)$，",
+        "所以当 $x\\in(\\frac{1}{2},1)$ 时，$f'(x)<0$，$f(x)$ 单调递减；",
+        "当 $x\\in(1,+\\infty)$ 时，$f'(x)>0$，$f(x)$ 单调递增．",
+        "所以当 $x=1$ 时，函数 $f(x)$ 取最小值，故 $f(x)$ 的最小值为 $f(1)$．",
+        "因为 $f(1)=1$，所以函数 $f(x)$ 最小值为 1．"
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（Ⅱ）",
+      "type": "short_answer",
+      "stem": "讨论 $g(x)$ 的单调性；",
+      "answer": {
+        "source": "question_document",
+        "content": "$g(x)$ 在 $(\\frac{1}{2},+\\infty)$ 上单调递增"
+      },
+      "analysis": [
+        "由 $g(x)=x\\ln(2x-1)$，得 $g'(x)=\\ln(2x-1)+\\frac{2x}{2x-1}$，$x>\\frac{1}{2}$．",
+        "令 $h(x)=g'(x)$，则 $h'(x)=\\frac{4(x-1)}{(2x-1)^2}$．",
+        "所以当 $x\\in(\\frac{1}{2},1)$ 时，$h'(x)<0$，$h(x)$ 单调递减；",
+        "当 $x\\in(1,+\\infty)$ 时，$h'(x)>0$，$h(x)$ 单调递增．",
+        "所以函数 $h(x)$ 的最小值为 $h(1)=2$．",
+        "因为 $h(x)\\ge 2>0$，",
+        "所以当 $x>\\frac{1}{2}$ 时，$g'(x)>0$．",
+        "所以函数 $g(x)$ 在 $(\\frac{1}{2},+\\infty)$ 上单调递增．"
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（Ⅲ）",
+      "type": "calculation",
+      "stem": "已知 $f(3)<3\\ln 5+1$，求过点 $(2,1)$ 且与曲线 $y=f(x)$ 相切的直线的条数．",
+      "answer": {
+        "source": "question_document",
+        "content": "$2$"
+      },
+      "analysis": [
+        "因为直线 $y-f(t)=g(t)(x-t)$ 过点 $(2,1)$，",
+        "所以 $f(t)+g(t)(2-t)-1=0(t>\\frac{1}{2})$．",
+        "令 $\\varphi(t)=f(t)+(2-t)g(t)-1$，则 $\\varphi'(t)=(2-t)g'(t)$．",
+        "由（Ⅱ）可知 $g'(t)>0$．",
+        "令 $\\varphi'(t)=0$，得 $t=2$．",
+        "$\\varphi'(t)$ 与 $\\varphi(t)$ 的变化情况如下：",
+        {
+          "table": {
+            "header": [
+              "$t$",
+              "$(\\frac{1}{2},2)$",
+              "2",
+              "$(2,+\\infty)$"
+            ],
+            "rows": [
+              [
+                "$\\varphi'(t)$",
+                "$+$",
+                "0",
+                "$-$"
+              ],
+              [
+                "$\\varphi(t)$",
+                "$\\nearrow$",
+                "极大值",
+                "$\\searrow$"
+              ]
+            ]
+          }
+        },
+        "因为 $\\varphi(1)=f(1)+g(1)-1=0$，",
+        "$\\varphi(2)>\\varphi(1)=0$，",
+        "$\\varphi(3)=f(3)-g(3)-1<0$，",
+        "所以 $\\varphi(t)$ 在 $(2,+\\infty)$ 内有且仅有一个零点 $t_0$．",
+        "所以 $\\varphi(t)$ 在 $(\\frac{1}{2},+\\infty)$ 内共有两个零点 1 与 $t_0$，",
+        "因为 $g(1)\\ne g(t_0)$，",
+        "所以过点 $(2,1)$ 且与曲线 $y=f(x)$ 相切的直线的条数为 2．"
+      ]
+    }
+  ],
+  "materials": [
+    "m001",
+    "m004"
+  ]
+}

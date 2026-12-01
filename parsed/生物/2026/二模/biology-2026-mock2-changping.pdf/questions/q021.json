@@ -1,0 +1,147 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|昌平|生物|",
+  "id": "q021",
+  "label": "21",
+  "type": "composite",
+  "score": 12,
+  "pages": [
+    10
+  ],
+  "stem": "牛多能性拓展干细胞（bEPSCs）是育种、培育优质牛肉等应用的核心材料，为建立可长期自我更新的bEPSCs系，科研人员开展系列实验。",
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "bEPSCs可从牛囊胚的______中分离获取，培养过程中需定期更换培养液的目的是补充营养物质、______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "内细胞团",
+          "去除细胞代谢废物"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": "培养的bEPSCs呈致密、饱满的圆顶状克隆生长，细胞克隆边界清晰、结构规整。取部分bEPSCs均分为2组，第1组加入CHIR和XAV试剂，第2组仅添加CHIR。在相同适宜条件下培养一段时间，观察早期传代细胞，第1组细胞呈致密圆顶状克隆，边缘整齐，第2组细胞由致密变扁平、克隆松散。结果表明______。",
+      "answer": {
+        "source": "question_document",
+        "content": "CHIR促进细胞分化，XAV阻止CHIR的作用"
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "composite",
+      "stem": [
+        "bEPSCs建系过程中，研究人员比较不同培养条件对长期传代细胞的影响，结果如下表。",
+        {
+          "table": {
+            "header": [
+              "组别",
+              "培养基成分",
+              "POU5F1基因表达",
+              "SOX2基因表达"
+            ],
+            "rows": [
+              [
+                "对照组",
+                "CHIR + XAV",
+                "+ +",
+                "+ +"
+              ],
+              [
+                "A",
+                "CHIR",
+                "+ + + +",
+                "+ + + +"
+              ],
+              [
+                "B",
+                "iCRT3",
+                "+ + +",
+                "+ + +"
+              ],
+              [
+                "C",
+                "CHIR + iCRT3",
+                "+ + + + + +",
+                "+ + + + + +"
+              ]
+            ]
+          }
+        },
+        "注：“+”数量表示相对表达量",
+        "POU5F1和SOX2表达量越高，干细胞特性保持越好"
+      ],
+      "parts": [
+        {
+          "id": "p3a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "结果表明CHIR与iCRT3对bEPSCs分化的作用是______关系。",
+          "answer": {
+            "source": "question_document",
+            "content": "协同作用"
+          }
+        },
+        {
+          "id": "p3b",
+          "label": "②",
+          "type": "composite",
+          "stem": [
+            "Wnt和β-catenin是调控干细胞分化关键通路的信号分子，XAV抑制Wnt/β-catenin通路。TCF1和TCF4均为功能性蛋白，iCRT3特异性破坏β-catenin-TCF1蛋白复合物形成。下图为bEPSCs的Wnt/β-catenin调控机制。",
+            {
+              "asset": "a014"
+            },
+            "（a1和d选填“促进”、“抑制”或“无影响”，b1和b2选填“上调”、“下调”或“不变”，c1和c2选填“维持”或“脱离”）"
+          ],
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "4分，各0.5分"
+              }
+            ]
+          },
+          "parts": [
+            {
+              "id": "p3b1",
+              "label": "Ⅰ",
+              "type": "fill_blank",
+              "stem": [
+                "写出早期传代调节过程中表示调控效应的关键词：",
+                "第1组：【Ⅰ+Ⅱ】（调节平衡）→Ⅲ→Ⅴ（b1______）→Ⅶ（c1______）",
+                "第2组：【Ⅰ】（a1______）→Ⅲ→Ⅴ（b1______）→Ⅶ（c1______）"
+              ],
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "第1组：a1+a2 调节平衡→c1→b1上调（或不变）→c1维持",
+                  "第2组：a1促进→c1→b1下调→c1脱离"
+                ]
+              }
+            },
+            {
+              "id": "p3b2",
+              "label": "Ⅱ",
+              "type": "fill_blank",
+              "stem": [
+                "写出晚期传代C组实验调节过程中表示调控效应的关键词：",
+                "d______，b2______，c2______"
+              ],
+              "answer": {
+                "source": "question_document",
+                "content": "d抑制，b2（代偿）上调，c2维持"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

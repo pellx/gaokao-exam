@@ -1,0 +1,83 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|昌平|物理|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "stem": [
+    "回旋加速器的工作原理如图所示，两个半径为$R$的D形金属盒与一高频交流电源两极相接，两盒处于与盒面垂直的匀强磁场中，磁感应强度大小为$B$。$A$处的粒子源产生质量为$m$、电荷量为$q$的带电粒子，初速度不计。粒子在两盒之间的缝隙被电场加速，然后在磁场中做圆周运动，最终从D型盒的边缘射出。不计粒子重力和粒子间相互作用，不计粒子经过盒缝的时间。",
+    {
+      "asset": "a_s01_p006_f01"
+    }
+  ],
+  "score": 9,
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "若粒子每次经过盒缝时都能被加速，求交流电源的频率$f$应满足的条件；",
+      "answer": {
+        "source": "question_document",
+        "content": "$f=\\frac{Bq}{2\\pi m}$"
+      },
+      "analysis": [
+        "设粒子速度为$v$，周期为$T_1$，半径为$r$",
+        "根据",
+        "$$qvB=m\\frac{v^2}{r}$$",
+        "$$T_1=\\frac{2\\pi r}{v}$$",
+        "解得",
+        "$$T_1=\\frac{2\\pi m}{Bq}$$",
+        "粒子在磁场中运动的周期与交流电周期相等",
+        "$$T=T_1$$",
+        "$$f=\\frac{1}{T}$$"
+      ],
+      "score": 3,
+      "pages": [
+        6,
+        9,
+        10
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "求粒子获得的最大动能$E_{km}$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$E_{km}=\\frac{q^2B^2R^2}{2m}$"
+      },
+      "analysis": [
+        "粒子加速后获得的最大速度为$v_m$",
+        "$$qv_mB=m\\frac{v_m{}^2}{R}$$",
+        "$$E_{km}=\\frac{1}{2}mv_m{}^2$$"
+      ],
+      "score": 3,
+      "pages": [
+        6,
+        10
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": "有同学认为，只增大交流电源电压$U$即可使粒子获得更高能量。你是否同意该同学的说法？简要说明理由。",
+      "answer": {
+        "source": "question_document",
+        "content": "不同意。由$E_{km}=\\frac{q^2B^2R^2}{2m}$可知，粒子的最大动能与交流电的电压$U$无关。"
+      },
+      "score": 3,
+      "pages": [
+        6,
+        10
+      ]
+    }
+  ],
+  "pages": [
+    6,
+    9,
+    10
+  ]
+}

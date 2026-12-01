@@ -1,0 +1,99 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|昌平|生物|",
+  "id": "q019",
+  "label": "19",
+  "type": "composite",
+  "stem": "学习以下材料，回答（1）～（4）题。",
+  "materials": [
+    "m001"
+  ],
+  "score": 10,
+  "pages": [
+    7,
+    8
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "BA蛋白对胰岛B细胞功能调控的过程中，染色质可接近性改变属于______遗传。东亚人群中BA蛋白结构改变的根本原因是BA基因发生了______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "表观",
+          "碱基对的替换"
+        ]
+      },
+      "score": 4
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": "推测BA蛋白调控胰岛B细胞功能的作用机制为______，维持胰岛B细胞正常功能。",
+      "answer": {
+        "source": "question_document",
+        "content": "BA蛋白与Nkx6.1结合，胰岛素分泌相关基因的染色质可接近性升高，利于转录"
+      },
+      "score": 2
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": [
+        "请在图2中补充实验处理及结果，验证炎症等应激环境可使BA蛋白功能受损。",
+        {
+          "asset": "a013",
+          "caption": "图2"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          {
+            "asset": "a014",
+            "caption": "参考答案"
+          }
+        ]
+      },
+      "score": 2
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "multiple_choice",
+      "stem": "结合材料，下列2型糖尿病治疗改进思路中可行的是______。",
+      "options": [
+        {
+          "key": "A",
+          "content": "基因编辑技术对东亚人群中BA基因突变位点进行定点修复"
+        },
+        {
+          "key": "B",
+          "content": "恢复BA蛋白功能与使用GLP-1R激动剂的联合治疗方案"
+        },
+        {
+          "key": "C",
+          "content": "研发可增强内源性BA蛋白活性的小分子药物"
+        },
+        {
+          "key": "D",
+          "content": "研发可促进BA蛋白调控的胰岛素分泌相关基因转录的药物"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "score": 2
+    }
+  ]
+}

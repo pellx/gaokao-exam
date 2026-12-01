@@ -1,0 +1,88 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|二模|东城|生物|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "stem": "铝毒害会限制植物生长，对农业和生态安全造成威胁。对植物如何感知铝进而启动抗铝响应开展研究。",
+  "score": 12,
+  "pages": [
+    7
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "无机盐在细胞中大多数以______形式存在，对细胞和生物体的生命活动有重要作用。有些无机盐对细胞有毒害，具有抗性的植物有更多的机会产生后代，经过长期的______，后代抗性不断增强。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "离子",
+          "自然选择"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "short_answer",
+      "stem": [
+        "为研究 ALR1 与植物抗铝性的关系，研究者利用拟南芥进行实验，测量根长并计算相对值，根长相对值 = $\\frac{有金属离子处理的根长}{无金属离子处理的根长}\\times 100\\%$，结果如图 1、图 2。",
+        {
+          "asset": "a012",
+          "caption": "图 1"
+        },
+        {
+          "asset": "a013",
+          "caption": "图 2"
+        },
+        "综合图 1、图 2 结果，推测______。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "ALR1 可特异性提高植物的抗铝性"
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": "植物根分泌的有机酸阴离子能结合并限制铝离子进入根，这是植物抗铝性的核心作用。ALMT1 和 MATE 为有机酸盐外排转运蛋白，在______条件下分别检测野生型、ALR1 缺失突变体和 ALR1 过表达突变体植株根部细胞中相应基因的表达情况，结果表明这两种蛋白参与 ALR1 介导的抗铝性。",
+      "answer": {
+        "source": "question_document",
+        "content": "有铝、无铝"
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "drawing",
+      "stem": [
+        "ALMT1 和 MATE 的表达由转录调控因子 STOP1 控制。检测各组植株中 STOP1 的 mRNA 和蛋白含量，由此推测 ALR1 仅通过抑制 STOP1 蛋白水解调控植物的抗铝性。请在图 3 中画出有铝条件下各组的实验结果。",
+        {
+          "asset": "a014",
+          "caption": "图 3"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          {
+            "asset": "a015"
+          }
+        ]
+      }
+    },
+    {
+      "id": "p5",
+      "label": "（5）",
+      "type": "fill_blank",
+      "stem": "最终确定 ALR1 是铝离子受体。除本题中提到的 ALR1 调控植物抗铝性的信号通路外，还需证明 ALR1 能______，才能得出此结论。",
+      "answer": {
+        "source": "question_document",
+        "content": "与铝离子特异性结合"
+      }
+    }
+  ]
+}

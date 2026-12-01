@@ -1,0 +1,81 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|一模|西城|生物|",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "score": 10,
+  "pages": [
+    6
+  ],
+  "materials": [
+    "m001"
+  ],
+  "stem": "学习以下材料，回答（1）～（4）题。",
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "PR在细胞中的加工需要______（细胞器）的参与。",
+      "answer": {
+        "source": "question_document",
+        "content": "内质网、高尔基体（答对一个得1分）"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": [
+        "植物与病原物在长期的互相选择中不断演化，这称为______。根据本文信息将选项前字母排序，概述植物与病原物的互作过程：C→______→D。",
+        "A. R蛋白识别效应子触发植物ETI免疫反应",
+        "B. 病原物分泌效应子抑制植物PTI免疫反应",
+        "C. PR识别PA触发植物PTI免疫反应",
+        "D. 植物进化出新的R蛋白",
+        "E. 病原物获取新的效应子"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "协同进化",
+          "B→A→E"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": "植物免疫和人体免疫存在相似之处，请从文中找出两点进行类比。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "植物表面的物理屏障与人体免疫第一道防线（皮肤、黏膜）类似",
+          "茉莉酸和水杨酸引起的基础抗病类似于人体第二道防线",
+          "PTI、ETI的免疫过程类似人体特异性免疫",
+          "（答对一点得1分）"
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "本文从一定程度上体现了“生物界具有统一性”。请依据高中所学从细胞和分子水平，各提供一个支持该观点的新证据。",
+      "answer": {
+        "source": "question_document",
+        "rubric": [
+          {
+            "content": "细胞水平：细胞结构的统一性（膜、质、核/拟核）；都由核糖体合成蛋白质。",
+            "score": 1
+          },
+          {
+            "content": "分子水平：遗传物质都是核酸；生物共用一套遗传密码；都具有核酸和蛋白质。（合理即可）",
+            "score": 1
+          }
+        ]
+      }
+    }
+  ]
+}

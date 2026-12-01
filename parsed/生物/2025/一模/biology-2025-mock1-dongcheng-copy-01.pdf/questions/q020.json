@@ -1,0 +1,118 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2025|一模|东城|生物|",
+  "id": "q020",
+  "label": "20",
+  "type": "composite",
+  "stem": "学习以下材料，回答（1）～（5）题。",
+  "materials": [
+    "m001"
+  ],
+  "score": 12,
+  "pages": [
+    8,
+    9
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "基因工程操作过程中，以大肠杆菌作为受体细胞时，需用________处理，使细胞易于吸收周围环境中的DNA。",
+      "answer": {
+        "source": "question_document",
+        "content": "Ca$^{2+}$"
+      },
+      "pages": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "short_answer",
+      "stem": "文中提到基因编码区的突变会造成翻译不能正常进行，请根据所学知识推测原因。",
+      "answer": {
+        "source": "question_document",
+        "content": "编码区碱基序列的替换、增添或缺失导致mRNA中终止密码子位置改变，翻译提前或延后终止"
+      },
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": "图1中重组质粒1、2分别用于检测待测蛋白能否________。若大肠杆菌中存在理想的蛋白突变体，在热应激条件下的荧光情况是________。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "正常翻译、正确折叠",
+          "有红色荧光，无绿色荧光"
+        ]
+      },
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "single_choice",
+      "stem": "下列关于多顺反子的叙述正确的是________。",
+      "options": [
+        {
+          "key": "A",
+          "content": "多顺反子mRNA上一般只存在一个RBS序列"
+        },
+        {
+          "key": "B",
+          "content": "图1重组质粒1中融合基因的mRNA是多顺反子"
+        },
+        {
+          "key": "C",
+          "content": "图2所示的多顺反子中发卡结构的形成依赖于氢键"
+        },
+        {
+          "key": "D",
+          "content": "图2中两个顺反子的翻译过程互相不干扰"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "p5",
+      "label": "（5）",
+      "type": "drawing",
+      "stem": [
+        "为避免RFP对待测蛋白折叠的影响，对重组质粒1进行了如图3的改进，再与重组质粒2共同导入受体细胞。请根据本文信息对图3所示方案进行修正，画图表示修正后的DNA和转录形成的mRNA结构，并标出各部分名称。",
+        {
+          "asset": "a021",
+          "caption": "图3"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          {
+            "asset": "a022",
+            "caption": "参考答案图示"
+          }
+        ]
+      },
+      "pages": [
+        9
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|三模|通州|物理|查漏补缺",
+  "id": "q019",
+  "label": "19",
+  "type": "composite",
+  "stem": [
+    "如图，某同学研究卫星先环绕地球运动，之后再做变轨的过程。设卫星质量为 $m$，先在近地圆轨道上绕地球运行。已知地球质量为 $M$，引力常量为 $G$，地球半径为 $R$。",
+    {
+      "asset": "a_s01_p008_f01"
+    }
+  ],
+  "materials": [
+    "m002"
+  ],
+  "score": 10,
+  "pages": [
+    8
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "求卫星变轨前的运行速率 $v_0$；",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "卫星变轨前在近地轨道上环绕地球做匀速圆周运动，根据万有引力提供向心力得",
+          "$G\\frac{Mm}{R^2}=m\\frac{v_0^2}{R}$",
+          "解得 $v_0=\\sqrt{\\frac{GM}{R}}$"
+        ]
+      },
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": "研究变轨时，在地表附近的A点短暂启动发动机，使卫星进入椭圆轨道，该轨道的远地点B距地心为 $8R$。已知卫星的引力势能可表示为 $E_p=-\\frac{GMm}{r}$（$r$ 为卫星到地心的距离，设无限远处引力势能为零）",
+      "pages": [
+        8
+      ],
+      "parts": [
+        {
+          "id": "p1",
+          "label": "a.",
+          "type": "calculation",
+          "stem": "求变轨前卫星的机械能 $E_A$；",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "变轨前卫星的动能为 $E_{kA}=\\frac{1}{2}mv_0^2$",
+              "变轨前卫星的引力势能为 $E_{pA}=-\\frac{GMm}{R}$",
+              "变轨前卫星的机械能为 $E_A=E_{kA}+E_{pA}$",
+              "解得 $E_A=-\\frac{GMm}{2R}$"
+            ]
+          },
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "p2",
+          "label": "b.",
+          "type": "calculation",
+          "stem": "结合开普勒第二定律，求短暂启动过程中发动机对卫星做的功 $W$。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "变轨后卫星在椭圆轨道上运动，设其在A、B点的速度大小分别为 $v_A$、$v_B$。",
+              "变轨后卫星从A到B的过程，根据机械能守恒定律有",
+              "$\\frac{1}{2}mv_A^2+\\left(-\\frac{GMm}{R}\\right)=\\frac{1}{2}mv_B^2+\\left(-\\frac{GMm}{8R}\\right)$",
+              "根据开普勒第二定律，取极短时间 $\\Delta t$，有 $\\frac{v_A\\Delta t\\times R}{2}=\\frac{v_B\\Delta t\\times8R}{2}$",
+              "联立解得 $v_A^2=\\frac{16GM}{9R}$",
+              "变轨的瞬间卫星的引力势能不变，根据功能关系，点火过程中发动机对卫星做的功为",
+              "$W=\\frac{1}{2}mv_A^2-\\frac{1}{2}mv_0^2$",
+              "解得 $W=\\frac{7GMm}{18R}$"
+            ]
+          },
+          "pages": [
+            8
+          ]
+        }
+      ]
+    }
+  ]
+}

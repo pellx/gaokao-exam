@@ -1,0 +1,101 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2025|二模|东城|生物|",
+  "id": "q021",
+  "label": "21",
+  "type": "composite",
+  "stem": "CRISPR-Cas9基因编辑技术与AAV病毒结合使用是目的基因靶向敲入的有效途径。",
+  "score": 12,
+  "pages": [
+    10
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": [
+        "gRNA和Cas9蛋白是CRISPR-Cas9系统的关键组成，如图1。gRNA根据______原则与靶序列特异性结合后，实现Cas9的定点切割。AAV是DNA病毒，在基因工程中作为______将目的基因导入受体细胞，其两端的ITR序列相同，是病毒复制和包装必需的。Cas9切割靶序列后，AAV基因组提供DNA修复的模板，从而实现目的基因的敲入。",
+        {
+          "asset": "a021",
+          "caption": "图1"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "碱基互补配对",
+          "载体"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": [
+        "将图1中的CRISPR-Cas9相关DNA片段和AAV基因组导入人多能干细胞，一段时间后，分别提取DNA，同时加入图1所示的引物1、2、3进行扩增，结果如图2。",
+        {
+          "asset": "a022",
+          "caption": "图2"
+        },
+        "引物1和2扩增后检测到条带说明______。根据图2结果推测，同源染色体中只有一条染色体敲入了目的基因的组别是______。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "成功敲入了目的基因",
+          "S1和S3"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "composite",
+      "stem": [
+        "用图1中引物1和4对（2）提取的DNA进行扩增，结果如图3。为解释图3结果，研究人员检测了细胞中敲入目的基因的拷贝数，结果如图4。",
+        {
+          "asset": "a023",
+          "caption": "图3"
+        },
+        {
+          "asset": "a024",
+          "caption": "图4"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p1",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "图4中的B组结果对应图3中的______组。",
+          "answer": {
+            "source": "question_document",
+            "content": "S2或S5"
+          }
+        },
+        {
+          "id": "p2",
+          "label": "②",
+          "type": "short_answer",
+          "stem": "在图4中找到S1组的对应结果，并据此解释图3中S4组无条带的原因。",
+          "answer": {
+            "source": "question_document",
+            "content": "S4组对应图4中的E组，细胞中一对同源染色体的两条染色体均敲入了不止1个目的基因，导致引物之间距离过大而无法完成PCR。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "进一步研究发现，在某些组别中出现多个AAV基因组DNA通过ITR序列连续串联插入，这类细胞的比例高达39%。请对CRISPR-Cas9相关DNA片段进行改进，以降低AAV基因组DNA串联插入细胞的比例，方案是______。",
+      "answer": {
+        "source": "question_document",
+        "content": "增加一个靶向ITR的gRNA基因"
+      }
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|石景山|数学|",
+  "id": "q020",
+  "label": "（20）",
+  "type": "composite",
+  "materials": [
+    "m003"
+  ],
+  "stem": "已知椭圆 $C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的左顶点为 $A(-2,0)$，离心率为 $\\frac{\\sqrt{3}}{2}$．",
+  "score": 15,
+  "pages": [
+    4
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（Ⅰ）",
+      "type": "calculation",
+      "stem": "求椭圆 $C$ 的方程；",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\frac{x^2}{4}+y^2=1$"
+      },
+      "analysis": [
+        "由已知可得 $\\begin{cases}a=2\\\\ \\mathrm{e}=\\frac{c}{a}=\\frac{\\sqrt{3}}{2}\\\\ c^2=a^2-b^2\\end{cases}$，解得 $b=1$，$c=\\sqrt{3}$．",
+        "故椭圆 $C$ 的方程为 $\\frac{x^2}{4}+y^2=1$．【5分】"
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（Ⅱ）",
+      "type": "composite",
+      "stem": "$B$ 为椭圆 $C$ 的右顶点，$P$ 为椭圆 $C$ 上异于 $A,B$ 的任意一点，直线 $AP,BP$ 分别与直线 $x=\\frac{10}{3}$ 交于 $M,N$ 两点，直线 $BM$ 与椭圆 $C$ 的另一个交点为 $Q$．求证：",
+      "parts": [
+        {
+          "id": "p3",
+          "label": "①",
+          "type": "proof",
+          "stem": "$BM\\perp BN$；",
+          "answer": {
+            "source": "question_document",
+            "content": "$BM\\perp BN$"
+          },
+          "analysis": [
+            "由已知得 $B(2,0)$．",
+            "设 $P(x_1,y_1)$，则 $x_1^2+4y_1^2=4$，",
+            "所以 $k_{AP}=\\frac{y_1}{x_1+2},k_{BP}=\\frac{y_1}{x_1-2}$，",
+            "所以直线 $AP$ 的方程为 $y=\\frac{y_1}{x_1+2}(x+2)$，",
+            "所以直线 $BP$ 的方程为 $y=\\frac{y_1}{x_1-2}(x-2)$．",
+            "令 $x=\\frac{10}{3}$，得 $y_M=\\frac{16y_1}{3(x_1+2)}$，$y_N=\\frac{4y_1}{3(x_1-2)}$．",
+            "因为 $\\overrightarrow{BM}=\\left(\\frac{4}{3},\\frac{16y_1}{3(x_1+2)}\\right)$，$\\overrightarrow{BN}=\\left(\\frac{4}{3},\\frac{4y_1}{3(x_1-2)}\\right)$，",
+            "所以 $\\overrightarrow{BM}\\cdot\\overrightarrow{BN}=\\frac{16}{9}+\\frac{64y_1^2}{9(x_1^2-4)}=\\frac{16}{9}+\\frac{64y_1^2}{-36y_1^2}=0$，",
+            "所以 $BM\\perp BN$．【10分】"
+          ]
+        },
+        {
+          "id": "p4",
+          "label": "②",
+          "type": "proof",
+          "stem": "直线 $PQ$ 恒过定点．",
+          "answer": {
+            "source": "question_document",
+            "content": "直线 $PQ$ 恒过定点 $\\left(\\frac{6}{5},0\\right)$"
+          },
+          "analysis": [
+            "当直线 $PQ$ 的斜率存在时，设其方程为 $y=kx+m$．",
+            "由 $\\begin{cases}\\frac{x^2}{4}+y^2=1,\\\\ y=kx+m\\end{cases}$ 化简得 $(4k^2+1)x^2+8kmx+4m^2-4=0$，其判别式 $\\Delta>0$．",
+            "设 $Q(x_2,y_2)$，可得 $x_1+x_2=\\frac{-8km}{4k^2+1}$，$x_1x_2=\\frac{4m^2-4}{4k^2+1}$．",
+            "由 $BM\\perp BN$，得 $BP\\perp BQ$，即 $\\overrightarrow{BP}\\cdot\\overrightarrow{BQ}=0$",
+            "因为 $\\overrightarrow{BP}=(x_1-2,y_1),\\overrightarrow{BQ}=(x_2-2,y_2)$，",
+            "所以 $(x_1-2)(x_2-2)+y_1y_2=0$，",
+            "化简得 $x_1x_2-2(x_1+x_2)+4+y_1y_2=0$．",
+            "因为 $y_1y_2=(kx_1+m)(kx_2+m)=k^2x_1x_2+km(x_1+x_2)+m^2=\\frac{m^2-4k^2}{4k^2+1}$，",
+            "所以 $\\frac{4m^2-4}{4k^2+1}-2\\times\\frac{-8km}{4k^2+1}+4+\\frac{m^2-4k^2}{4k^2+1}=0$，",
+            "化简得 $12k^2+16km+5m^2=0$，",
+            "$(6k+5m)(2k+m)=0$，",
+            "$m=-\\frac{6}{5}k$ 或 $m=-2k$．",
+            "所以直线 $PQ$ 的方程为 $y=k\\left(x-\\frac{6}{5}\\right)$ 或 $y=k(x-2)$（舍）．",
+            "所以直线 $PQ$ 过定点 $\\left(\\frac{6}{5},0\\right)$．",
+            "当直线 $PQ$ 的斜率不存在时，其方程为 $x=\\frac{6}{5}$，满足题意．",
+            "综上所述直线 $PQ$ 恒过定点 $\\left(\\frac{6}{5},0\\right)$．【15分】"
+          ]
+        }
+      ]
+    }
+  ]
+}

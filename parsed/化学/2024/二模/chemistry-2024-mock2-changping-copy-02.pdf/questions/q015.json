@@ -1,0 +1,98 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|二模|昌平|化学|",
+  "id": "q015",
+  "label": "15",
+  "type": "composite",
+  "score": 10,
+  "stem": [
+    "含锂化合物如LiAlH₄、Li₂O等有重要的应用。",
+    "Ⅰ．LiAlH₄是有机合成中常用的还原剂。"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "LiAlH₄中Li⁺与[AlH₄]⁻之间的作用力类型是______。[AlH₄]⁻的空间构型是______，中心原子的杂化类型为______。",
+      "answer": {
+        "source": "question_document",
+        "content": "离子键，正四面体，sp³"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "short_answer",
+      "stem": "Li⁺与H⁻具有相同的电子构型，比较r（Li⁺）与r（H⁻）的大小（其中r代表半径），并从原子结构角度说明原因______。",
+      "answer": {
+        "source": "question_document",
+        "content": "r（Li⁺）＜r（H⁻），Li⁺核电荷数较大，原子核对核外电子的吸引力较大，因此半径较小"
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": "从化合价角度说明LiAlH₄具有还原性的原因______。",
+      "answer": {
+        "source": "question_document",
+        "content": "H为−1价，易升高，因此LiAlH₄具有还原性"
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "fill_blank",
+      "stem": [
+        {
+          "asset": "a016",
+          "inline": true
+        },
+        "被LiAlH₄还原后得到产物的名称是______。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "3-甲基-1-丁醇"
+      }
+    },
+    {
+      "id": "p5",
+      "label": "（5）",
+      "type": "fill_blank",
+      "materials": [
+        "m001"
+      ],
+      "stem": [
+        "ⅰ中反应分为2步，写出第一步反应的化学方程式。",
+        "第一步：______。",
+        "第二步：$\\mathrm{2LiOOH\\cdot H_2O = Li_2O_2\\cdot H_2O_2\\cdot 2H_2O}$"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "$\\mathrm{LiOH\\cdot H_2O + H_2O_2 = LiOOH\\cdot H_2O + H_2O}$"
+      }
+    },
+    {
+      "id": "p6",
+      "label": "（6）",
+      "type": "calculation",
+      "materials": [
+        "m001"
+      ],
+      "stem": [
+        "Li₂O晶胞如图所示。已知晶胞参数为0.4665 nm，阿伏加德罗常数的值为$N_A$，则Li₂O的密度为______ g·cm⁻³。（1 nm = 10⁻⁷ cm）",
+        {
+          "asset": "a017"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "$\\dfrac{8\\times 7+4\\times 16}{N_A(0.4665\\times10^{-7})^3}$"
+      }
+    }
+  ],
+  "pages": [
+    5
+  ]
+}

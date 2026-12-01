@@ -1,0 +1,55 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|西城|数学|",
+  "id": "q016",
+  "label": "（16）",
+  "type": "composite",
+  "score": 13,
+  "pages": [
+    4
+  ],
+  "materials": [
+    "m001",
+    "m004"
+  ],
+  "stem": "已知 $\\triangle ABC$ 的面积 $S=\\frac{\\sqrt{3}}{4}(a^2+b^2-c^2)$，且 $a=2\\sin A$．",
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（Ⅰ）",
+      "type": "calculation",
+      "stem": "求 $C$ 的大小；",
+      "answer": {
+        "source": "question_document",
+        "content": "$C=\\frac{\\pi}{3}$"
+      },
+      "analysis": [
+        "解：（Ⅰ）由余弦定理 $c^2=a^2+b^2-2ab\\cos C$，得 $a^2+b^2-c^2=2ab\\cos C$．…… 2分",
+        "所以 $S=\\frac{\\sqrt{3}}{4}(a^2+b^2-c^2)=\\frac{\\sqrt{3}}{2}ab\\cos C=\\frac{1}{2}ab\\sin C$．…… 4分",
+        "由 $ab\\neq 0$，得 $\\sin C=\\sqrt{3}\\cos C$，即 $\\tan C=\\sqrt{3}$．",
+        "结合 $0<C<\\pi$，得 $C=\\frac{\\pi}{3}$．…… 6分"
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（Ⅱ）",
+      "type": "calculation",
+      "stem": "记 $\\triangle ABC$ 的周长为 $f(A)$．给出 $f(A)$ 的解析式，并求其最大值．",
+      "answer": {
+        "source": "question_document",
+        "content": "$f(A)=2\\sqrt{3}\\sin\\left(A+\\frac{\\pi}{6}\\right)+\\sqrt{3}$，最大值为 $3\\sqrt{3}$"
+      },
+      "analysis": [
+        "（Ⅱ）由 $a=2\\sin A$ 和正弦定理 $\\frac{a}{\\sin A}=\\frac{b}{\\sin B}=\\frac{c}{\\sin C}$，",
+        "得 $c=2\\sin C=\\sqrt{3}$，$b=2\\sin B$．…… 8分",
+        "又因为 $A+B+C=\\pi$，",
+        "所以 $f(A)=2\\sin A+2\\sin B+\\sqrt{3}$…… 9分",
+        "$=2\\sin A+2\\sin\\left(\\frac{2\\pi}{3}-A\\right)+\\sqrt{3}$",
+        "$=3\\sin A+\\sqrt{3}\\cos A+\\sqrt{3}$",
+        "$=2\\sqrt{3}\\sin\\left(A+\\frac{\\pi}{6}\\right)+\\sqrt{3}$．…… 11分",
+        "由 $A\\in\\left(0,\\frac{2\\pi}{3}\\right)$，得 $A+\\frac{\\pi}{6}\\in\\left(\\frac{\\pi}{6},\\frac{5\\pi}{6}\\right)$，",
+        "所以当 $A=\\frac{\\pi}{3}$ 时，$f(A)$ 取得最大值 $3\\sqrt{3}$．…… 13分"
+      ]
+    }
+  ]
+}

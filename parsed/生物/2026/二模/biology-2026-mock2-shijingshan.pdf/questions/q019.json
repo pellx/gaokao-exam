@@ -1,0 +1,77 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|石景山|生物|",
+  "id": "q019",
+  "label": "19",
+  "type": "composite",
+  "stem": "学习以下材料，回答（1）～（4）题。",
+  "materials": [
+    "m001"
+  ],
+  "score": 11,
+  "pages": [
+    7,
+    8
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "小麦单倍体胚的细胞中染色体数目与普通小麦_______中的染色体数目相同。",
+      "answer": {
+        "source": "question_document",
+        "content": "配子"
+      },
+      "score": 2
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": "研究者使用H品系作为_______（填“父本”或“母本”）与普通小麦（胚为白色）杂交，所结种子中，胚为_______色的即为单倍体胚。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "父本",
+          "白"
+        ]
+      },
+      "score": 4
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": "根据文中信息，分析图2中NLS序列与Cas9序列连接，不与sgRNA序列连接的原因。",
+      "answer": {
+        "source": "question_document",
+        "content": "细胞质中翻译形成的Cas9蛋白需核定位短肽引导入核；而sgRNA序列只需在细胞核中转录形成sgRNA，与入核的Cas9蛋白形成复合体，发挥作用。"
+      },
+      "score": 2
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": [
+        "请结合基因工程等内容，完善本文培育纯合糯性小麦的流程。",
+        {
+          "asset": "a014",
+          "caption": "流程图"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          {
+            "asset": "a015",
+            "caption": "参考答案（3分）"
+          },
+          "设计针对G基因的sgRNA序列→构建含有图2所示序列的Ti质粒→农杆菌转化法导入单倍体胚→秋水仙素处理→检测、鉴定得到纯合糯性小麦"
+        ]
+      },
+      "score": 3
+    }
+  ]
+}

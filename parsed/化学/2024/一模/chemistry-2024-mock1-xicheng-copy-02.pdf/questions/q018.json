@@ -1,0 +1,164 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|一模|西城|化学|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "stem": [
+    "烟气脱硝技术是环境科学研究的热点。实验室模拟 $\\mathrm{O_3}$ 将烟气中的 NO 深度氧化为 $\\mathrm{N_2O_5}$，并进一步将 $\\mathrm{N_2O_5}$ 转化获得含氮产品，流程示意图如下。",
+    {
+      "asset": "a026"
+    },
+    "深度氧化器中发生的反应：",
+    "ⅰ. $\\mathrm{NO(g) + O_3(g) = NO_2(g) + O_2(g)}$　$\\Delta H_1=-a$ kJ/mol",
+    "ⅱ. $\\mathrm{NO_2(g) + O_3(g) = NO_3(g) + O_2(g)}$　$\\Delta H_2=-b$ kJ/mol",
+    "ⅲ. $\\mathrm{NO_2(g) + NO_3(g) \\rightleftharpoons N_2O_5(g)}$　$\\Delta H_3=-c$ kJ/mol（$a$、$b$、$c>0$）"
+  ],
+  "score": 10,
+  "pages": [
+    9
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": [
+        "NO 被 $\\mathrm{O_3}$ 深度氧化，补全热化学方程式：",
+        "$\\mathrm{2NO(g) + 3O_3(g) \\rightleftharpoons N_2O_5(g) + 3O_2(g)}$　$\\Delta H=$______ kJ/mol"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "$-(2a+b+c)$"
+      },
+      "score": 1,
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": [
+        "一定条件下，不同温度时，$\\mathrm{N_2O_5}$ 的浓度随时间的变化如图 1 所示。",
+        {
+          "asset": "a027",
+          "caption": "图1"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p2_1",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "$T_1$______$T_2$（填“>”或“<”）。",
+          "answer": {
+            "source": "question_document",
+            "content": "<"
+          },
+          "score": 2,
+          "pages": [
+            9
+          ]
+        },
+        {
+          "id": "p2_2",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "8 s 时，$\\mathrm{N_2O_5}$ 的浓度不同的原因是______。",
+          "answer": {
+            "source": "question_document",
+            "content": "8 s 时反应已达到平衡状态，$\\mathrm{O_3}$ 将 NO 深度氧化为 $\\mathrm{N_2O_5}$ 是放热反应，温度越高，越不利于反应正向进行，生成 $\\mathrm{N_2O_5}$ 的浓度越低"
+          },
+          "score": 2,
+          "pages": [
+            9
+          ]
+        }
+      ],
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "composite",
+      "stem": [
+        "一定条件下，NO 的初始浓度为 200 ppm 时，不同反应时间，深度氧化器中 $\\mathrm{NO_2}$ 的浓度随 $n(\\mathrm{O_3}){:}n(\\mathrm{NO})$ 的变化如图 2 所示。反应过程中 $\\mathrm{NO_3}$ 的浓度极低。",
+        {
+          "asset": "a028",
+          "caption": "图2"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p3_1",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "$n(\\mathrm{O_3}){:}n(\\mathrm{NO})<1.0$ 时，深度氧化器中发生的反应主要是______（填“ⅰ”“ⅱ”或“ⅲ”）。",
+          "answer": {
+            "source": "question_document",
+            "content": "ⅰ"
+          },
+          "score": 1,
+          "pages": [
+            9
+          ]
+        },
+        {
+          "id": "p3_2",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "0.9 s、$n(\\mathrm{O_3}){:}n(\\mathrm{NO})>1.0$ 时，$\\mathrm{NO_2}$ 的浓度随 $n(\\mathrm{O_3}){:}n(\\mathrm{NO})$ 变化的原因是______。",
+          "answer": {
+            "source": "question_document",
+            "content": "0.9 s、$n(\\mathrm{O_3}){:}n(\\mathrm{NO})>1.0$ 时，$n(\\mathrm{O_3}){:}n(\\mathrm{NO})$ 增大，使 $v_{ⅱ}$ 增大，$v_{ⅲ}$ 增大，从而使 $\\mathrm{NO_2}$ 的浓度减小"
+          },
+          "score": 1,
+          "pages": [
+            9
+          ]
+        }
+      ],
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "fill_blank",
+      "stem": "80 ℃、$n(\\mathrm{O_3}){:}n(\\mathrm{NO})=1.5$ 且恒压的条件下进行烟气处理，烟气达到排放标准所需深度氧化的时间仍较长。结合（3），保持上述条件不变，解决这一问题可采取的措施及目的分别是______。",
+      "answer": {
+        "source": "question_document",
+        "content": "使用适宜的催化剂，以增大 ⅱ 的反应速率"
+      },
+      "score": 2,
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "p5",
+      "label": "（5）",
+      "type": "fill_blank",
+      "stem": [
+        "深度氧化后的烟气通过吸收器完全转化为硝酸盐产品，产品浓度的测定方法如下。",
+        {
+          "asset": "a029"
+        },
+        "已知 $\\mathrm{NO_3^-}$、$\\mathrm{MnO_4^-}$ 的还原产物分别是 NO、$\\mathrm{Mn^{2+}}$。产品中 $\\mathrm{NO_3^-}$ 的物质的量浓度为______mol/L。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "$\\dfrac{c_1V_1-5c_2V_2}{3a}$"
+      },
+      "score": 1,
+      "pages": [
+        9
+      ]
+    }
+  ]
+}

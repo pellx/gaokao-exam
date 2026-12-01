@@ -1,0 +1,98 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|朝阳|生物|",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "stem": "骨骼肌损伤后，肌肉干细胞（MSC）由静息态变为激活态是再生修复的关键。衰老会使静息态MSC激活能力显著下降，导致老年个体骨骼肌损伤后修复能力降低。",
+  "score": 12,
+  "pages": [
+    6
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "衰老的MSC可表现出________（答1点）的特征。",
+      "answer": {
+        "source": "question_document",
+        "content": "细胞核体积增大"
+      },
+      "analysis": "扩展答案：或细胞膜通透性改变、物质运输功能降低",
+      "score": 2
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": [
+        "老年鼠MSC中N基因表达量显著升高，研究者推测N基因可能参与MSC的激活过程，构建图1中转基因小鼠。",
+        {
+          "asset": "a010",
+          "caption": "图1"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "Cr基因表达的Cr酶可识别序列Lx，导致两个方向相同的Lx间的DNA片段丢失；药物T可使ER蛋白进入细胞核。为获取仅MSC中N基因被敲除的老年NKO鼠，则启动子1应为________，且需对老年鼠饲喂________。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "MSC细胞特异性启动子",
+              "药物T"
+            ]
+          },
+          "score": 4
+        },
+        {
+          "id": "p2b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "转入黄色荧光蛋白基因的作用是________。",
+          "answer": {
+            "source": "question_document",
+            "content": "反映N基因是否被敲除"
+          },
+          "analysis": "扩展答案：指示N基因是否被敲除）（作为报告基因，通过检测黄色荧光表达情况来指示N基因的敲除效率",
+          "score": 2
+        }
+      ],
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": [
+        "以野生型老年鼠（WT鼠）为对照做单次肌肉损伤实验，检测激活态MSC占比和骨骼肌损伤后修复速度，发现NKO鼠均高于WT鼠。单次损伤21天后MSC恢复静息态，检测各组静息态MSC凋亡率及总MSC数量，结果如图2。随后，对小鼠实施第二次损伤，发现NKO组激活态MSC占比和骨骼肌损伤后修复速度均低于WT组。据此，研究者提出N基因的功能存在“权衡效应”。综上，从细胞存活和骨骼肌再生修复的角度对此效应加以概括说明。",
+        {
+          "asset": "a011",
+          "caption": "图2"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "N基因缺失可提高MSC早期激活能力，但导致静息态MSC凋亡增加、干细胞池耗竭，二次损伤后再生能力下降。即N基因在抑制激活与维持干细胞储备之间起权衡作用"
+      },
+      "analysis": "扩展答案：N基因的缺失虽能提高MSC的激活能力，促进损伤后早期再生，但会导致静息态MSC数量减少（或存活率下降），使干细胞池耗竭，从而在二次损伤时再生能力下降。即N基因在“抑制MSC激活与维持干细胞储备”之间起平衡作用",
+      "score": 2
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "fill_blank",
+      "stem": "M蛋白可促进细胞增殖与分化，NKO组M蛋白表达量显著高于WT组。用M蛋白抑制剂和溶剂分别处理来自WT、NKO组老年鼠的MSC，检测各组激活态MSC细胞比例。若实验结果证明N基因部分依赖M基因调控MSC激活，则M蛋白抑制剂处理NKO组的结果应为：________。",
+      "answer": {
+        "source": "question_document",
+        "content": "低于溶剂处理的NKO组，高于M蛋白抑制剂处理的WT组"
+      },
+      "score": 2
+    }
+  ]
+}

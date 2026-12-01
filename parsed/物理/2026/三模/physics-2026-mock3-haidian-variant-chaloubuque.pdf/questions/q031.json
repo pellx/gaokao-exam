@@ -1,0 +1,102 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|三模|海淀|物理|查漏补缺",
+  "id": "q031",
+  "label": "33．",
+  "type": "composite",
+  "pages": [
+    9,
+    10
+  ],
+  "stem": [
+    "回旋加速器是用来加速带电粒子的装置，如图所示。它的核心部分是两个D形金属盒，两盒相距很近（缝隙的宽度远小于盒半径），分别和高频交流电源相连接，使带电粒子每通过缝隙时恰好在最大电压下被加速。两盒放在匀强磁场中，磁场方向垂直于盒面，带电粒子在磁场中做圆周运动，粒子通过两盒的缝隙时反复被加速，直到最大圆周半径时通过特殊装置被引出。若D形盒半径为$R$，狭缝之间的距离为$d$，且$R>>d$。所加磁场的磁感应强度为$B$。设两D形盒之间所加的交流电压的最大值为$U$，被加速的粒子为$\\alpha$粒子，其质量为$m$、电量为$q$。$\\alpha$粒子从D形盒中央开始被加速（初动能可以忽略），经若干次加速后，$\\alpha$粒子从D形盒边缘被引出。忽略粒子重力，不考虑相对论效应。求：",
+    {
+      "asset": "a_s01_p010_f33"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "short_answer",
+      "stem": "交变电压的频率$f$和$\\alpha$粒子被第一次加速后获得的速度$v_1$。",
+      "answer": {
+        "source": "question_document",
+        "content": "$v_1=\\sqrt{\\frac{2qU}{m}}$"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "short_answer",
+      "stem": "$\\alpha$粒子被加速后获得的最大动能$E_k$。",
+      "answer": {
+        "source": "question_document",
+        "content": "$E_{km}=\\frac{q^2B^2R^2}{2m}$"
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": "带电粒子加速到上述最大能量需加速多少次。",
+      "answer": {
+        "source": "question_document",
+        "content": "$N=\\frac{qB^2R^2}{2mU}$"
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "$\\alpha$粒子在第$n$次加速后进入一个D形盒中的回旋半径与紧接着第$n+1$次加速后进入另一个D形盒后的回旋半径之比。",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\frac{R_n}{R_{n+1}}=\\sqrt{\\frac{n}{n+1}}$"
+      }
+    },
+    {
+      "id": "p5",
+      "label": "（5）",
+      "type": "short_answer",
+      "stem": "若粒子在狭缝中每次加速的时间很短但不可忽略。试计算上述正离子在某次加速过程当中从离开离子源到被第$n$次加速结束时所经历的时间。",
+      "answer": {
+        "source": "question_document",
+        "content": "$t=d\\sqrt{\\frac{2nm}{qU}}+\\frac{(n-1)\\pi m}{qB}$"
+      }
+    },
+    {
+      "id": "p6",
+      "label": "（6）",
+      "type": "short_answer",
+      "stem": "请通过推理分析，说明为什么可以忽略不计粒子在狭缝中加速的时间。",
+      "answer": {
+        "source": "question_document",
+        "content": "略"
+      }
+    },
+    {
+      "id": "p7",
+      "label": "（7）",
+      "type": "short_answer",
+      "stem": "若$\\alpha$粒子束从回旋加速器射出时的平均功率为$P$，求射出时$\\alpha$粒子束的等效电流$I$。",
+      "answer": {
+        "source": "question_document",
+        "content": "$I=\\frac{2mP}{qB^2R^2}$"
+      },
+      "pages": [
+        10
+      ]
+    },
+    {
+      "id": "p8",
+      "label": "（8）",
+      "type": "short_answer",
+      "stem": "若使用此回旋加速器加速氘核，要想使氘核获得与$\\alpha$粒子相同的动能，请你通过分析，提出一个简单可行的办法。",
+      "answer": {
+        "source": "question_document",
+        "content": "磁感应强度$B$需增大为原来的$\\sqrt{2}$倍"
+      }
+    }
+  ]
+}

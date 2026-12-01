@@ -1,0 +1,79 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|丰台|物理|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "materials": [
+    "m002"
+  ],
+  "score": 9,
+  "pages": [
+    6
+  ],
+  "stem": [
+    "如图所示，粒子发射源S向外释放质量为m、电荷量为q的带电粒子。粒子的初速度为零，经加速电场加速后，以速度v垂直于磁场方向，并垂直于磁场边界射入宽度为d的匀强磁场中，穿出磁场时速度方向和原来射入方向的夹角θ=60°，忽略重力对带电粒子运动的影响，求：",
+    {
+      "asset": "a_s01_p006_f01"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "加速电场的电压U；",
+      "answer": {
+        "source": "question_document",
+        "content": "$U=\\frac{mv^2}{2q}$"
+      },
+      "analysis": [
+        "对粒子，在加速电场中加速的过程中",
+        "根据动能定理 $qU=\\frac{1}{2}mv^2-0$，得 $U=\\frac{mv^2}{2q}$"
+      ],
+      "score": 3,
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "磁场的磁感应强度的大小B；",
+      "answer": {
+        "source": "question_document",
+        "content": "$B=\\frac{\\sqrt{3}mv}{2qd}$"
+      },
+      "analysis": [
+        "对粒子，在磁场中偏转的过程中，轨迹的圆心如图所示",
+        "由几何关系 $\\sin\\theta=\\frac{d}{R}$，得 $R=\\frac{2\\sqrt{3}}{3}d$",
+        "粒子在洛伦兹力的作用下做匀速圆周运动，根据牛顿第二定律 $qvB=\\frac{mv^2}{R}$，得 $B=\\frac{\\sqrt{3}mv}{2qd}$",
+        {
+          "asset": "a_s01_p009_f01"
+        }
+      ],
+      "score": 3,
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "stem": "若在磁场区域再施加一匀强电场，使粒子做匀速直线运动。求匀强电场的电场强度E的大小和方向。",
+      "answer": {
+        "source": "question_document",
+        "content": "$E=\\frac{\\sqrt{3}mv^2}{2qd}$，方向沿磁场边界方向向左。"
+      },
+      "analysis": [
+        "根据左手定则可知，该带电粒子带负电，若粒子做匀速直线运动，增加电场后粒子受力平衡，由 $Eq=qvB$，得 $E=\\frac{\\sqrt{3}mv^2}{2qd}$，方向沿磁场边界方向向左。"
+      ],
+      "score": 3,
+      "pages": [
+        6
+      ]
+    }
+  ]
+}

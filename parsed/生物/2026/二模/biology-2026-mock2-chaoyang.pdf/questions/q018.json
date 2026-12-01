@@ -1,0 +1,158 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|朝阳|生物|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "score": 12,
+  "pages": [
+    7
+  ],
+  "stem": "学习以下材料，回答（1）～（5）题。",
+  "materials": [
+    "m001"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "score": 2,
+      "pages": [
+        7
+      ],
+      "stem": "图2中Sh基因突变的类型是碱基的______。",
+      "answer": {
+        "source": "question_document",
+        "content": "缺失、替换",
+        "rubric": [
+          {
+            "content": "2分：答出两种类型，顺序不限"
+          },
+          {
+            "content": "0分：仅答了其中一种类型，或其余错误答案"
+          }
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "score": 2,
+      "pages": [
+        7
+      ],
+      "stem": "若SSR标记与抗炸裂基因______，则该SSR在抗炸裂大豆植株群体中被高频检出。",
+      "answer": {
+        "source": "question_document",
+        "content": "紧密连锁",
+        "rubric": [
+          {
+            "content": "2分：准确写出位置关系"
+          },
+          {
+            "content": "0分：未能体现高频检出，如“同一条染色体上”、“连锁”"
+          }
+        ]
+      },
+      "analysis": "扩展答案：位于同一条染色体上且距离近；连锁且距离近；连锁且重组率低"
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "score": 2,
+      "pages": [
+        7
+      ],
+      "stem": "图3平板区域1转入的载体含有Lac基因且可表达，培养平板上不同区域菌落呈现颜色为______，说明转录因子SH可结合A基因启动子。",
+      "answer": {
+        "source": "question_document",
+        "content": "平板1和3区域呈现蓝色，2、4、5区域呈现白色",
+        "rubric": [
+          {
+            "content": "2分：5个区域的颜色完全正确"
+          },
+          {
+            "content": "1分：只有1个区域颜色错，其余全对"
+          },
+          {
+            "content": "0分：2个及以上区域颜色错误"
+          }
+        ]
+      },
+      "analysis": "扩展答案：1和3区域呈现蓝色，2、4、5区域呈现无色"
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "fill_blank",
+      "score": 4,
+      "pages": [
+        7
+      ],
+      "stem": [
+        "依据材料信息选择合适的选项，完善栽培大豆群体获得抗裂性状的机制。",
+        {
+          "asset": "a012"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "Sh、Pd基因突变"
+        },
+        {
+          "key": "B",
+          "content": "sh和pd基因频率升高"
+        },
+        {
+          "key": "C",
+          "content": "Pd基因突变，使豆荚木质素不对称分布程度下降"
+        },
+        {
+          "key": "D",
+          "content": "sh无法抑制A基因启动子活性，A基因表达，豆荚腹侧缝合线处细胞壁增厚"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "①A　②C、D　③B",
+        "rubric": [
+          {
+            "content": "①③：答案写对分别1分",
+            "score": 1
+          },
+          {
+            "content": "②：2分C、D都写",
+            "score": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "p5",
+      "label": "（5）",
+      "type": "short_answer",
+      "score": 2,
+      "pages": [
+        7
+      ],
+      "stem": "结合“选择性清除”现象，从利弊两方面分析人工驯化对大豆种质资源的影响。",
+      "answer": {
+        "source": "question_document",
+        "content": "人工选择能快速获得抗裂、高产的优良品种，但会导致特定区域基因多样性下降，降低种质资源的遗传丰富度，可能丢失潜在优良变异",
+        "rubric": [
+          {
+            "content": "2分：利、弊两方面都回答正确"
+          },
+          {
+            "content": "1分：单独答对利、弊任意一方面"
+          }
+        ]
+      },
+      "analysis": "扩展答案：利：人工选择可使抗裂、高产等优良性状快速稳定遗传，获得性状一致的栽培品种，提高粮食产量　弊：人工选择导致目标基因区域发生选择性清除，降低了种质资源的遗传多样性，削弱了作物应对环境变化的能力，不利于后续育种改良与种质资源的长期保护。"
+    }
+  ]
+}

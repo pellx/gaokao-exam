@@ -1,0 +1,99 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|西城|物理|",
+  "id": "q019",
+  "label": "19",
+  "type": "composite",
+  "score": 10,
+  "pages": [
+    8
+  ],
+  "stem": "我国疆域辽阔，江河纵横、大川密布，水力学的研究对防洪与水力资源利用都具有重要意义。已知水的密度为 $\\rho$，重力加速度为 $g$。",
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "score": 2,
+      "stem": "某段河流有一小型瀑布，高度差为 $l$，河水在瀑布顶端的流速为 $v_0$，忽略下落过程受到的阻力，求河水到达瀑布底端时的流速 $v$。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "设质量为 $m$ 的河水由瀑布顶端落下，根据动能定理有 $mgl=\\frac{1}{2}mv^2-\\frac{1}{2}mv_0^2$",
+          "解得 $v=\\sqrt{v_0^2+2gl}$"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": [
+        "某段河流有一个弯道，弯道处的河底水平，宽度为 $d$，弯道半径为 $R$（$R\\gg d$），忽略弯道内外侧水位差，认为各处水深相同，如图 1 所示。不计各处阻力，建构合理的模型解决以下问题。",
+        {
+          "asset": "a_s01_p008_f01",
+          "caption": "图1"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "a.",
+          "type": "calculation",
+          "score": 3,
+          "stem": "假设河水流过弯道时各处流速均为 $v$，求弯道处河水对外侧堤坝由于冲击产生的压强 $p$。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "根据题意，建构如答图 2 所示的模型，设河水深度为 $h$，选择一小段河水作为研究对象，设其长度为 $\\Delta l$，其质量 $m=\\rho dh\\cdot\\Delta l$",
+              "根据牛顿第二定律有 $F=m\\frac{v^2}{R}$",
+              "根据牛顿第三定律可知河水对外侧堤坝冲击产生的压力大小 $F'=F$",
+              "河水对外侧堤坝由于冲击产生的压强 $p=\\frac{F'}{\\Delta l h}$",
+              "解得 $p=\\frac{\\rho dv^2}{R}$",
+              {
+                "asset": "a_s01_p011_f03",
+                "caption": "答图2"
+              }
+            ]
+          }
+        },
+        {
+          "id": "p2b",
+          "label": "b.",
+          "type": "calculation",
+          "score": 5,
+          "stem": [
+            "实际上河水流过弯道时外侧流速大于内侧流速。如图 2 所示，以弯道内侧一定深度处的一点为坐标原点 $O$，沿弯道半径向外建立 $x$ 轴，位置 $x$ 处的流速 $v=v_0\\sqrt{1+2\\beta\\frac{x}{d}}$，其中 $v_0$ 为弯道最内侧的流速，$\\beta$ 为常数。请推导该深度处由内向外压强随位置的变化率 $\\frac{\\Delta p}{\\Delta x}$ 的表达式，并根据该表达式在图 3 中定性绘制该深度处压强 $p$ 随位置 $x$ 变化的图像。",
+            {
+              "asset": "a_s01_p008_f03",
+              "caption": "图2"
+            },
+            {
+              "asset": "a_s01_p008_f02",
+              "caption": "图3"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "根据题意，建构如答图 3 所示的模型，在该深度处选取一小部分河水作为研究对象，设其质量为 $\\Delta m$，$\\Delta m=\\rho\\cdot\\Delta x\\cdot\\Delta h\\cdot\\Delta l$",
+              "这一小部分河水沿 $x$ 轴两侧压强差为 $\\Delta p$",
+              "根据牛顿第二定律有 $\\Delta p\\cdot\\Delta h\\cdot\\Delta l=\\Delta m\\frac{v^2}{R}$",
+              "联立两式得 $\\frac{\\Delta p}{\\Delta x}=\\frac{\\rho v^2}{R}$",
+              "代入 $v=v_0\\sqrt{1+2\\beta\\frac{x}{d}}$，推得 $\\frac{\\Delta p}{\\Delta x}=\\frac{\\rho v_0^2}{R}\\left(1+2\\beta\\frac{x}{d}\\right)$",
+              "由 $\\frac{\\Delta p}{\\Delta x}$ 的表达式可知，$\\frac{\\Delta p}{\\Delta x}$ 随 $x$ 线性增大，由此可推得该深度处压强 $p$ 随位置 $x$ 变化的图像如答图 4 所示",
+              {
+                "asset": "a_s01_p011_f01",
+                "caption": "答图3"
+              },
+              {
+                "asset": "a_s01_p012_f01",
+                "caption": "答图4"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

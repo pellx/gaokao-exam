@@ -1,0 +1,182 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|二模|昌平|化学|",
+  "id": "q019",
+  "label": "19",
+  "type": "composite",
+  "score": 15,
+  "stem": [
+    "探究配制不同金属离子−氨配体溶液的差异性，实验操作及现象如下：",
+    {
+      "table": {
+        "header": [
+          "实验组",
+          "实验序号",
+          "操作",
+          "现象"
+        ],
+        "rows": [
+          [
+            "实验ⅰ：[Cu(NH₃)₄]²⁺的配制",
+            "实验ⅰ-a",
+            "在试管内混合CuSO₄溶液和NaOH溶液，再加入过量的2 mol·L⁻¹ NH₃·H₂O",
+            "产生蓝色沉淀，加入NH₃·H₂O后沉淀少部分溶解，溶液变浑浊，静置后上层为深蓝色溶液。"
+          ],
+          [
+            "实验ⅰ：[Cu(NH₃)₄]²⁺的配制",
+            "实验ⅰ-b",
+            "在试管内混合CuSO₄溶液和NaOH溶液，再加入过量的6 mol·L⁻¹ NH₃·H₂O",
+            "产生蓝色沉淀，加入NH₃·H₂O后沉淀大部分溶解，溶液变浑浊，静置后上层为深蓝色溶液。"
+          ],
+          [
+            "实验ⅰ：[Cu(NH₃)₄]²⁺的配制",
+            "实验ⅰ-c",
+            "在试管内混合CuSO₄溶液和NH₃·H₂O溶液，再加入过量的2 mol·L⁻¹ NH₃·H₂O",
+            "产生蓝色沉淀，加入NH₃·H₂O后沉淀完全溶解，得到澄清的深蓝色溶液。"
+          ],
+          [
+            "实验ⅱ：[Co(NH₃)₆]²⁺的配制",
+            "实验ⅱ-a",
+            "在试管内混合CoCl₂溶液和过量6 mol·L⁻¹ NH₃·H₂O",
+            "得到浅青色沉淀，沉淀未见明显溶解。"
+          ],
+          [
+            "实验ⅱ：[Co(NH₃)₆]²⁺的配制",
+            "实验ⅱ-b",
+            "在试管内混合CoCl₂溶液和过量14 mol·L⁻¹ NH₃·H₂O",
+            "得到浅青色沉淀，沉淀未见明显溶解。"
+          ],
+          [
+            "实验ⅲ：[Ag(NH₃)₂]⁺的配制",
+            "实验ⅲ",
+            "在试管内混合AgNO₃溶液和NaOH溶液，再加入过量的2 mol·L⁻¹ NH₃·H₂O",
+            "产生白色沉淀，加入NH₃·H₂O后沉淀完全溶解，得到无色溶液。"
+          ]
+        ]
+      }
+    },
+    "资料：①饱和氨水的浓度约为14 mol·L⁻¹",
+    "②Co(OH)₂为浅青色沉淀",
+    "③[Co(NH₃)₆]²⁺溶液为红色，在活性炭催化下转化为橙黄色的[Co(NH₃)₆]³⁺溶液"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "实验ⅰ-a中生成蓝色沉淀的离子方程式为______。",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\mathrm{Cu^{2+} + 2OH^- = Cu(OH)_2\\downarrow}$"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": "有研究认为蓝色沉淀中还有Cu₂(OH)₂SO₄成分，其可以溶于稀酸。检验蓝色沉淀中不止含Cu(OH)₂的实验操作为：将蓝色沉淀过滤，充分洗涤后，______。（填后续操作和现象）",
+      "answer": {
+        "source": "question_document",
+        "content": "加入足量稀HCl，固体全部溶解后再加入BaCl₂溶液，产生白色沉淀"
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": "对比实验ⅰ-a和实验ⅰ-b，从平衡移动角度，结合化学用语解释NH₃·H₂O对[Cu(NH₃)₄]²⁺生成有一定促进作用的原因______。",
+      "answer": {
+        "source": "question_document",
+        "content": "Cu(OH)₂(s) ⇌ Cu²⁺(aq) + 2OH⁻(aq)，c(NH₃·H₂O)增大，Cu²⁺ + 4NH₃·H₂O ⇌ [Cu(NH₃)₄]²⁺ + 4H₂O，使沉淀溶解平衡正移，Cu(OH)₂更多地转化为[Cu(NH₃)₄]²⁺"
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "composite",
+      "stem": [
+        "对比实验ⅰ-a和实验ⅰ-c中再加入过量氨水前的反应，推测NH₄⁺对[Cu(NH₃)₄]²⁺生成有一定促进作用。设计下图所示实验：在1、2试管内分别完成对实验ⅰ-a的重复，再分别加入不同试剂。实验现象证实了预测。",
+        {
+          "asset": "a027"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p1",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "x的化学式是______；c＝______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "Na₂SO₄",
+              "1"
+            ]
+          }
+        },
+        {
+          "id": "p2",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "实验现象是______。",
+          "answer": {
+            "source": "question_document",
+            "content": "试管1中沉淀溶解，2中不溶解"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "label": "（5）",
+      "type": "short_answer",
+      "stem": "从平衡移动角度，结合化学用语，解释NH₄⁺对[Cu(NH₃)₄]²⁺生成有一定促进作用的原因______。",
+      "answer": {
+        "source": "question_document",
+        "content": "Cu(OH)₂(s) ⇌ Cu²⁺(aq) + 2OH⁻(aq)，c(NH₄⁺)增大时，NH₄⁺与OH⁻反应产生NH₃·H₂O，增大了c(NH₃·H₂O)，同时减少了c(OH⁻)，使沉淀溶解平衡正移，c(Cu²⁺)增加，促进Cu²⁺ + 4NH₃·H₂O ⇌ [Cu(NH₃)₄]²⁺ + 4H₂O平衡正移。"
+      }
+    },
+    {
+      "id": "p6",
+      "label": "（6）",
+      "type": "composite",
+      "stem": "针对实验ⅱ未能成功配制[Co(NH₃)₆]²⁺溶液，结合以上分析，提出改进方案：",
+      "parts": [
+        {
+          "id": "p1",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "在实验ⅱ-a的基础上继续加入______，即可成功配制。",
+          "answer": {
+            "source": "question_document",
+            "content": "10滴1 mol/L (NH₄)₂SO₄溶液"
+          }
+        },
+        {
+          "id": "p2",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "验证配制成功的操作及实验现象是：取①的上层红色清液，加入少许活性炭振荡试管，溶液转为橙黄色，反应的离子方程式为：______。",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\mathrm{4[Co(NH_3)_6]^{2+} + O_2 + 4NH_4^+ + 2H_2O \\xrightarrow{\\text{活性炭}} 4[Co(NH_3)_6]^{3+} + 4NH_3\\cdot H_2O}$"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "label": "（7）",
+      "type": "short_answer",
+      "stem": "综合以上分析，配制不同金属离子−氨配体溶液的难易程度存在差异性，推测可能与以下因素有关：配位数、______。",
+      "answer": {
+        "source": "question_document",
+        "content": "氢氧化物提供金属阳离子的难易程度、金属阳离子和NH₃配位的难易程度"
+      }
+    }
+  ],
+  "pages": [
+    9,
+    10
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|房山|物理|",
+  "id": "q019",
+  "label": "19",
+  "type": "composite",
+  "materials": [
+    "m002"
+  ],
+  "stem": [
+    "如图所示，一质量为m、电荷量为+q的小球，用长为l的绝缘细线悬挂于O点。小球静止时位于图中的Q点。若将该装置放在水平方向匀强电场中，小球静止于图中的P点，此时细线与竖直方向的夹角θ=37°。已知重力加速度为g，sin 37°=0.6，cos 37°=0.8。",
+    {
+      "asset": "a_s01_p008_f01"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "short_answer",
+      "stem": "判断电场方向，计算该匀强电场的电场强度的大小E。",
+      "answer": {
+        "source": "question_document",
+        "content": "电场方向水平向左，\\(E=\\frac{3mg}{4q}\\)"
+      },
+      "analysis": [
+        "小球带正电，静止时偏在竖直方向左侧，电场力与电场方向同向，因此电场方向水平向左。对P点小球受力平衡：竖直方向\\(T\\cos\\theta=mg\\)",
+        "水平方向\\(T\\sin\\theta=qE\\)",
+        "联立解得\\(E=\\frac{3mg}{4q}\\)"
+      ],
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "short_answer",
+      "stem": "若规定Q点位置电势为零，求P点电势φ。",
+      "answer": {
+        "source": "question_document",
+        "content": "\\(\\varphi_P=-\\frac{9mgl}{20q}\\)"
+      },
+      "analysis": [
+        "P、Q沿电场方向的距离\\(d=l\\sin\\theta\\)",
+        "沿电场方向电势降低，因此电势差满足\\(U_{QP}=\\varphi_Q-\\varphi_P=Ed\\)",
+        "已知\\(\\varphi_Q=0\\)，代入\\(E=\\frac{3mg}{4q}\\)",
+        "得\\(\\varphi_P=-Ed=-\\frac{3mg}{4q}\\cdot l\\cdot0.6=-\\frac{9mgl}{20q}\\)"
+      ],
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": "若带电小球从Q点由静止释放，求小球再次到达P点时的速度的大小v。",
+      "answer": {
+        "source": "question_document",
+        "content": "\\(v=\\frac{\\sqrt{2gl}}{2}\\)"
+      },
+      "analysis": [
+        "从Q到P由动能定理\\(qE\\cdot l\\sin\\theta-mg(l-l\\cos\\theta)=\\frac{1}{2}mv^2\\)",
+        "代入数值化简\\(q\\cdot\\frac{3mg}{4q}\\cdot l\\cdot0.6-mg(l-0.8l)=\\frac{1}{2}mv^2\\)",
+        "解得\\(v=\\frac{\\sqrt{2gl}}{2}\\)"
+      ],
+      "pages": [
+        8
+      ]
+    }
+  ],
+  "pages": [
+    8
+  ]
+}

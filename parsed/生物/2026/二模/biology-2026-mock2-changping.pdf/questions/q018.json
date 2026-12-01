@@ -1,0 +1,77 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|昌平|生物|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "score": 12,
+  "pages": [
+    7
+  ],
+  "stem": "线粒体DNA（mtDNA）突变可导致多种遗传性疾病。",
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "传统CRISPR-Cas9系统能有效编辑核DNA，其核心组件包括Cas9蛋白和单链向导RNA（sgRNA）。sgRNA的一段向导序列通过______靶向识别并结合解旋后的目标DNA序列，引导Cas9蛋白酶切该序列，CRISPR-Cas9系统的功能与基因工程的______（工具）功能类似。由于sgRNA无法高效识别线粒体膜蛋白，传统CRISPR-Cas9系统无法进入线粒体改造mtDNA。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "碱基互补配对",
+          "限制酶"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": "为高效编辑mtDNA，研究人员利用差速离心等方法获得______，并对其中的RNA进行测序，选择由______转录形成的RNA长链RP11，对传统CRISPR-Cas9系统进行改造。",
+      "answer": {
+        "source": "question_document",
+        "rubric": [
+          {
+            "content": "线粒体",
+            "score": 1
+          },
+          {
+            "content": "核DNA",
+            "score": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": [
+        "获得RP11中4个功能区（R1-R4）的______，与标记基因连接后，分别构建表达载体并导入受体细胞，一段时间后提取总RNA，统计线粒体中目标RNA的含量（M）占细胞内该RNA总含量（T）的比例，结果如下图。",
+        {
+          "asset": "a009"
+        },
+        "注：G、A、N、X和★均为受体细胞内源RNA，G存在于细胞质基质中，A存在于线粒体中，N和X存在于细胞核中，★代表RP11，E代表只有标记基因的载体",
+        "虚线以下表示线粒体中该RNA含量不显著",
+        "结果表明______。进一步研究发现，该功能区中ST2区段能高效识别线粒体膜蛋白。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "cDNA",
+          "R2是RP11向线粒体转移的核心功能区"
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "fill_blank",
+      "stem": "用ST2改造传统CRISPR-Cas9系统的sgRNA，合成了ST2-RMTS序列。用绿色荧光分别标记ST2-RMTS和sgRNA并导入受体细胞，用红色荧光标记受体细胞线粒体膜蛋白，培养一段时间后观察荧光分布情况。实验结果为______，说明用ST2改造后的CRISPR-Cas9系统可用于mtDNA突变导致的遗传性疾病。",
+      "answer": {
+        "source": "question_document",
+        "content": "仅实验组红绿荧光共定位"
+      }
+    }
+  ]
+}

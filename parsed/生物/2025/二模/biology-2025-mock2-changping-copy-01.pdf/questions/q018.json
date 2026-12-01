@@ -1,0 +1,73 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2025|二模|昌平|生物|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "stem": "为探究水稻逆境响应的分子机制，研究者进行了相关实验。",
+  "score": 10,
+  "pages": [
+    7
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "脱落酸作为______分子与特异性______结合，调节植物生长及逆境响应。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "信号",
+          "受体"
+        ]
+      },
+      "score": 2
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": [
+        "对野生型水稻分别进行干旱处理和脱落酸处理，由图1结果可知，______。",
+        {
+          "asset": "a014",
+          "caption": "图1"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "干旱处理和脱落酸处理均能诱导相关基因表达"
+      },
+      "score": 2
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": [
+        "为探究SAP17蛋白在逆境响应中的作用，研究者检测了在相应条件下培养14d的野生型和突变体（SAP17基因过表达）水稻幼苗的根长度，图2结果说明，______。",
+        {
+          "asset": "a015",
+          "caption": "图2"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "在模拟干旱胁迫条件下，SAP17基因过表达的突变体水稻幼苗根长度大于野生型，说明SAP17蛋白能促进水稻幼苗在干旱条件下根的生长"
+      },
+      "score": 3
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "研究者推测，在干旱条件下，SAP17蛋白可促进脱落酸信号通路中N基因表达。为验证此假设，在干旱和正常条件下分别检测野生型中SAP17蛋白的含量和N基因的表达量。请修正并完善该实验方案______。",
+      "answer": {
+        "source": "question_document",
+        "content": "增设SAP17基因敲除突变体（或SAP17基因表达受抑制的植株），在干旱和正常条件下，分别检测野生型、突变体（或基因表达受抑制的植株）中SAP17蛋白的含量和N基因的表达量"
+      },
+      "score": 3
+    }
+  ]
+}

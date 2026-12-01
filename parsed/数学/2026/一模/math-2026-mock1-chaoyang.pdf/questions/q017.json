@@ -1,0 +1,69 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|朝阳|数学|",
+  "id": "q017",
+  "label": "（17）",
+  "type": "composite",
+  "score": 14,
+  "pages": [
+    3
+  ],
+  "stem": [
+    "如图，在四棱锥 $P-ABCD$ 中，底面 $ABCD$ 是梯形，$AB\\parallel DC$．点 $M$ 是 $PD$ 的中点，平面 $ABM$ 与 $PC$ 交于点 $N$．",
+    {
+      "asset": "a001",
+      "caption": "图"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（Ⅰ）",
+      "type": "proof",
+      "stem": "求证：$MN\\parallel AB$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$MN\\parallel AB$"
+      },
+      "score": 5,
+      "analysis": [
+        "解：因为 $AB\\parallel DC$，$DC\\subset$ 平面 $PCD$，$AB\\not\\subset$ 平面 $PCD$，",
+        "所以 $AB\\parallel$ 平面 $PCD$．",
+        "又因为 $AB\\subset$ 平面 $ABM$，且平面 $ABM\\cap$ 平面 $PCD=MN$，",
+        "所以 $MN\\parallel AB$．"
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（Ⅱ）",
+      "type": "calculation",
+      "stem": "若 $PA\\perp$ 平面 $ABCD$，$AB=BC=AP=2$，$CD=1$，$\\angle ABC=\\frac{\\pi}{3}$，求直线 $PM$ 与平面 $ABM$ 所成角的正弦值．",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\frac{4\\sqrt{3}}{7}$"
+      },
+      "analysis": [
+        "（Ⅱ）连接 $AC$，在 $\\triangle ABC$ 中，因为 $AB=BC=2$，$\\angle ABC=\\frac{\\pi}{3}$，",
+        "所以 $\\triangle ABC$ 是等边三角形，$AC=2$．",
+        "在梯形 $ABCD$ 中，因为 $AB\\parallel DC$，所以 $\\angle ACD=\\angle BAC=\\frac{\\pi}{3}$．",
+        "故在 $\\triangle ACD$ 中，$AC=2,CD=1$，且 $\\angle ACD=\\frac{\\pi}{3}$，所以 $AD=\\sqrt{3}$．",
+        "又 $AD^2+CD^2=AC^2$，所以 $AD\\perp DC$．",
+        "所以 $AB\\perp AD$．",
+        "又因为 $PA\\perp$ 平面 $ABCD$，所以 $PA\\perp AB,PA\\perp AD$．",
+        "如图，建立空间直角坐标系 $A-xyz$．",
+        {
+          "asset": "a004",
+          "caption": "建立空间直角坐标系"
+        },
+        "则 $B(2,0,0),D(0,\\sqrt{3},0),P(0,0,2),M(0,\\frac{\\sqrt{3}}{2},1)$．",
+        "$\\overrightarrow{AB}=(2,0,0)$，$\\overrightarrow{AM}=(0,\\frac{\\sqrt{3}}{2},1)$，$\\overrightarrow{PD}=(0,\\sqrt{3},-2)$．",
+        "设平面 $ABM$ 的法向量为 $\\boldsymbol{m}=(x,y,z)$，",
+        "由 $\\begin{cases}\\boldsymbol{m}\\cdot\\overrightarrow{AB}=0,\\\\ \\boldsymbol{m}\\cdot\\overrightarrow{AM}=0,\\end{cases}$ 得 $\\begin{cases}2x=0,\\\\ \\frac{\\sqrt{3}}{2}y+z=0.\\end{cases}$",
+        "令 $y=2$，则 $z=-\\sqrt{3}$，所以 $\\boldsymbol{m}=(0,2,-\\sqrt{3})$．",
+        "设直线 $PM$ 与平面 $ABM$ 所成角为 $\\theta$，则",
+        "$\\sin\\theta=|\\cos\\langle\\overrightarrow{PD},\\boldsymbol{m}\\rangle|=\\frac{|\\overrightarrow{PD}\\cdot\\boldsymbol{m}|}{|\\overrightarrow{PD}|\\cdot|\\boldsymbol{m}|}=\\frac{4\\sqrt{3}}{\\sqrt{7}\\cdot\\sqrt{7}}=\\frac{4\\sqrt{3}}{7}$．",
+        "所以直线 $PM$ 与平面 $ABM$ 所成角的正弦值为 $\\frac{4\\sqrt{3}}{7}$．"
+      ]
+    }
+  ]
+}

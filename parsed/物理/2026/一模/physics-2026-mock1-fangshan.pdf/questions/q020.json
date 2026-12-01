@@ -1,0 +1,81 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|房山|物理|",
+  "id": "q020",
+  "label": "20",
+  "type": "composite",
+  "materials": [
+    "m002"
+  ],
+  "stem": "超导现象是20世纪人类重大发现之一，我国科研团队在超导领域的研究处于世界领先水平。全球传输电流最大的高温超导电缆已在上海建成并投入运行。",
+  "score": 12,
+  "pages": [
+    8
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "composite",
+      "stem": "有一段横截面积为$S_1$的超导体，单位体积内超导电子的个数为$n$，超导电子定向移动的平均速率为$v_1$。已知超导电子的质量为$m$，电荷量为$e$。",
+      "parts": [
+        {
+          "id": "a",
+          "label": "a.",
+          "type": "calculation",
+          "stem": "根据电流的定义，求超导电子所形成的超导电流$I_1$。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$\\Delta t$时间内通过超导体某一横截面积的超导电子数为$N=nv_1\\Delta tS_1$",
+              "根据电流定义式有$I_1=\\frac{\\Delta q}{\\Delta t}=\\frac{eN}{\\Delta t}$，联立解得$I_1=neS_1v_1$"
+            ]
+          },
+          "score": 3,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "b",
+          "label": "b",
+          "type": "calculation",
+          "stem": "假设超导体内存在电场强度为$E$的匀强电场，求超导电流随时间的变化率$\\frac{\\Delta I_1}{\\Delta t}$与电场强度$E$的关系。",
+          "answer": {
+            "source": "question_document",
+            "content": "根据牛顶第二定律$eE=ma,a=\\frac{\\Delta v}{\\Delta t}$，可得$\\frac{\\Delta I_1}{\\Delta t}=\\frac{neS_1\\Delta v}{\\Delta t}=\\frac{ne^2S_1}{m}E$"
+          },
+          "pages": [
+            8
+          ]
+        }
+      ],
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "proof",
+      "stem": "超导体在温度特别低时电阻可以降到几乎为零。将一个闭合超导金属圆环水平放置在匀强磁场中，磁感线垂直圆环平面，逐渐降低温度使超导环发生由正常态到超导态的转变后突然撤去磁场，此后若环中的电流不随时间变化，则表明其电阻为零。为探究该圆环在超导状态的电阻率上限$\\rho$，研究人员测得撤去磁场后环中电流为$I$，并经一年以上的时间$t$未检测出电流变化。实际上仪器只能检测出大于$\\Delta I$的电流变化，其$\\Delta I\\ll I$；当电流的变化小于$\\Delta I$时，仪器检测不出电流的变化，研究人员便认为电流没有变化。设该超导圆环粗细均匀，环的横截面积为$S$，环中定向移动电子的质量为$m$，电荷量为$e$，平均速率为$v$，请推导出圆环在超导状态的电阻率上限$\\rho$的表达式。（已知：$x\\rightarrow 0$时，$x^2$可忽略不计）",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "设圆周长为$l$，电阻为$R$，由电阻定律得$R=\\rho\\frac{l}{S}$",
+          "设$t$时间内环中电流释放的焦耳热为$\\Delta E$，由焦耳定律$\\Delta E=I^2Rt$",
+          "电流变化大小$\\Delta I$时，定向移动电子的平均速度率变化大小为$\\Delta v$，则$\\Delta I=neS\\Delta v$",
+          "在$t$时间内单个电子减小的动能为$\\Delta E_K=\\frac{1}{2}mv^2-\\frac{1}{2}m(v-\\Delta v)^2$",
+          "环中总电子数为$N=nlS$，设环中定向移动电子减小的动能总和为$\\Delta E_{总}$",
+          "$\\Delta E_{总}=N\\cdot\\Delta E_K=nlS\\left[\\frac{1}{2}mv^2-\\frac{1}{2}m(v-\\Delta v)^2\\right]$，由于$\\Delta I\\ll I$，则$\\frac{1}{2}m\\Delta v^2=0$",
+          "整理可得$\\Delta E_{总}=\\frac{lmv}{e}\\Delta I$",
+          "根据能量守恒定律，得$\\Delta E_{总}=\\Delta E$，联立上述各式得$\\rho=\\frac{mvS\\Delta I}{etl^2}$"
+        ]
+      },
+      "score": 6,
+      "pages": [
+        8
+      ]
+    }
+  ]
+}

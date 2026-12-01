@@ -1,0 +1,154 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2025|二模|丰台|生物|",
+  "id": "q020",
+  "label": "20",
+  "type": "composite",
+  "stem": "为探究 Z 蛋白在水稻干旱胁迫响应中的作用，科研人员进行如下研究。",
+  "score": 12,
+  "pages": [
+    9,
+    10
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "茉莉酸是植物激素之一，可作为______调节植物的干旱胁迫响应。干旱条件下，茉莉酸含量上升，促进 Z 蛋白降解。",
+      "answer": {
+        "source": "question_document",
+        "content": "信息分子"
+      },
+      "score": 2,
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": [
+        "研究者获得了 Z 基因的 T-DNA 插入纯合突变体。图 1 为突变体的 T-DNA 插入位点结构图（P1～P4 表示不同的引物）以及电泳结果。已知 PCR 无法扩增完整的 Z 基因和 T-DNA，请在图 1 的①、②处选填引物组合。",
+        {
+          "asset": "a015",
+          "caption": "图1"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "P2+P3",
+          "P1+P3 或 P2+P4"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": [
+        "研究者检测离体叶片的脯氨酸含量（含量越高，植物的抗旱性越强），结果如图 2，说明 Z 蛋白降低水稻的抗旱性，依据是：与野生型相比，______。",
+        {
+          "asset": "a016",
+          "caption": "图2"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "干旱条件下突变体的脯氨酸含量增加量更高"
+      },
+      "score": 2,
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": [
+        "茉莉酸信号通路中存在转录激活因子 M，为探究 Z 蛋白与 M 蛋白的关系，研究者将荧光素酶蛋白切成 nLUC 和 cLUC 两个功能片段，构建相关表达载体并导入烟草细胞，观察到如下结果（已知完整的荧光素酶可以催化氧化荧光素发出荧光）。请分析第 4 组出现荧光的原因。",
+        {
+          "table": {
+            "header": [
+              "组别",
+              "表达载体组合",
+              "操作",
+              "预期实验结果"
+            ],
+            "rows": [
+              [
+                "1",
+                "nLUC、cLUC",
+                "导入烟草细胞",
+                "无荧光"
+              ],
+              [
+                "2",
+                "nLUC、cLUC-M",
+                "导入烟草细胞",
+                "无荧光"
+              ],
+              [
+                "3",
+                "cLUC、Z-nLUC",
+                "导入烟草细胞",
+                "无荧光"
+              ],
+              [
+                "4",
+                "cLUC-M、Z-nLUC",
+                "导入烟草细胞",
+                "有荧光"
+              ]
+            ]
+          }
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "Z 蛋白与 M 蛋白相互作用，使 nLUC 和 cLUC 形成完整的荧光素酶，催化氧化荧光素发出荧光"
+      },
+      "score": 2,
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "p5",
+      "label": "（5）",
+      "type": "fill_blank",
+      "stem": [
+        "进一步研究发现 Z 蛋白抑制 M 蛋白的活性，M 蛋白能与干旱胁迫响应基因 R1、R2 的启动子结合。检测水稻中 R1、R2 的表达情况，结果如图 3。",
+        {
+          "asset": "a017",
+          "caption": "图3"
+        },
+        "综合上述研究，茉莉酸调节植物干旱胁迫响应的机制是：干旱条件下，茉莉酸含量升高，Z 蛋白被降解，______，植株抗旱性增强。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "rubric": [
+          {
+            "content": "解除对 M 蛋白的抑制作用，M 蛋白活性恢复（答出其中一句即给 1 分）",
+            "score": 1
+          },
+          {
+            "content": "促进 R1、R2 基因转录，表达产物增加",
+            "score": 1
+          }
+        ]
+      },
+      "score": 2,
+      "pages": [
+        10
+      ]
+    }
+  ]
+}

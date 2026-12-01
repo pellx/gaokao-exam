@@ -1,0 +1,69 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|东城|数学|",
+  "id": "q016",
+  "label": "（16）",
+  "type": "composite",
+  "stem": "已知函数 $f(x)=\\sin\\omega x\\cos\\omega x+\\sqrt{3}\\sin^2\\omega x+m(\\omega>0)$．",
+  "score": 13,
+  "pages": [
+    4
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（Ⅰ）",
+      "type": "calculation",
+      "stem": "若 $\\omega=2$，$f(\\frac{\\pi}{4})=0$，求实数 $m$ 的值；",
+      "answer": {
+        "source": "question_document",
+        "content": "$-\\sqrt{3}$"
+      },
+      "score": 5,
+      "analysis": [
+        "因为 $\\omega=2$，$f(\\frac{\\pi}{4})=0$，",
+        "所以 $\\sin\\frac{\\pi}{2}\\cos\\frac{\\pi}{2}+\\sqrt{3}\\sin^2\\frac{\\pi}{2}+m=\\sqrt{3}+m=0$．",
+        "解得 $m=-\\sqrt{3}$．"
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（Ⅱ）",
+      "type": "calculation",
+      "stem": [
+        "从条件①、条件②、条件③这三个条件中选择两个作为已知，使 $f(x)$ 存在且唯一，求 $f(x)$ 在区间 $[\\frac{2\\pi}{3},\\pi]$ 上的取值范围．",
+        "条件①：$f(\\frac{\\pi}{6})=0$；",
+        "条件②：$f(x)$ 的最小正周期为 $\\pi$；",
+        "条件③：$f(x)$ 的最大值与最小值之和为 0．",
+        "注：如果选择的条件不符合要求，第（Ⅱ）问得 0 分；如果选择多个符合要求的条件分别解答，按第一个解答计分．"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "$[-1,0]$"
+      },
+      "analysis": [
+        "选择条件①②．",
+        "$f(x)=\\frac{1}{2}\\sin 2\\omega x+\\frac{\\sqrt{3}}{2}(1-\\cos 2\\omega x)+m=\\sin(2\\omega x-\\frac{\\pi}{3})+\\frac{\\sqrt{3}}{2}+m$．",
+        "因为 $f(x)$ 的最小正周期为 $\\pi$，所以 $\\frac{2\\pi}{2\\omega}=\\pi$．解得 $\\omega=1$．",
+        "$f(\\frac{\\pi}{6})=\\sin(\\frac{\\pi}{3}-\\frac{\\pi}{3})+\\frac{\\sqrt{3}}{2}+m=m+\\frac{\\sqrt{3}}{2}=0$，即 $m=-\\frac{\\sqrt{3}}{2}$．",
+        "所以 $f(x)=\\sin(2x-\\frac{\\pi}{3})$．",
+        "因为 $\\frac{2\\pi}{3}\\le x\\le\\pi$，所以 $\\pi\\le 2x-\\frac{\\pi}{3}\\le\\frac{5\\pi}{3}$．",
+        "所以 $-1\\le f(x)\\le 0$．",
+        "所以函数 $f(x)$ 在区间 $[\\frac{2\\pi}{3},\\pi]$ 上的取值范围是 $[-1,0]$．",
+        "选择条件②③．",
+        "$f(x)=\\frac{1}{2}\\sin 2\\omega x+\\frac{\\sqrt{3}}{2}(1-\\cos 2\\omega x)+m=\\sin(2\\omega x-\\frac{\\pi}{3})+\\frac{\\sqrt{3}}{2}+m$．",
+        "因为 $f(x)$ 的最小正周期为 $\\pi$，所以 $\\frac{2\\pi}{2\\omega}=\\pi$．解得 $\\omega=1$．",
+        "$f(x)$ 的最大值为 $m+1+\\frac{\\sqrt{3}}{2}$，最小值为 $m-1+\\frac{\\sqrt{3}}{2}$，",
+        "所以最大值与最小值之和为 $2m+\\sqrt{3}=0$．即 $m=-\\frac{\\sqrt{3}}{2}$．",
+        "所以 $f(x)=\\sin(2x-\\frac{\\pi}{3})$．",
+        "因为 $\\frac{2\\pi}{3}\\le x\\le\\pi$，所以 $\\pi\\le 2x-\\frac{\\pi}{3}\\le\\frac{5\\pi}{3}$．",
+        "所以 $-1\\le f(x)\\le 0$．",
+        "所以函数 $f(x)$ 在区间 $[\\frac{2\\pi}{3},\\pi]$ 上的取值范围是 $[-1,0]$．"
+      ]
+    }
+  ],
+  "materials": [
+    "m001",
+    "m004"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|三模|海淀|物理|查漏补缺",
+  "id": "q008",
+  "label": "8．",
+  "type": "composite",
+  "pages": [
+    2,
+    3
+  ],
+  "stem": [
+    "“嫦娥”五号探测器是中国首个实施无人月面取样返回的月球探测器。现研究探测器先环绕地球再变轨，采集月壤后回到地球的过程。设探测器质量为$m$，首先在近地轨道上绕地球运行，如图甲所示。地球质量$M$，引力常量$G$，地球半径为$R$。",
+    {
+      "asset": "a_s01_p002_f05"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "short_answer",
+      "stem": "求探测器变轨前的运行速度大小$v_0$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$v_0=\\sqrt{\\frac{GM}{R}}$"
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "pages": [
+        3
+      ],
+      "stem": [
+        "将探测器推至月球附近的过程，为了安全需经历多次变轨。研究其第一次变轨，在地表附近的A点迅速启动发动机，使探测器进入椭圆轨道，该轨道的远地点B距地心为$8R$。已知探测器的引力势能可表示为$E_p=-\\frac{GMm}{r}$（无限远处势能为零）"
+      ],
+      "parts": [
+        {
+          "id": "a",
+          "label": "a．",
+          "type": "short_answer",
+          "stem": "求变轨前探测器的机械能$E_A$；",
+          "answer": {
+            "source": "question_document",
+            "content": "$E_A=-\\frac{GM}{2R}$"
+          }
+        },
+        {
+          "id": "b",
+          "label": "b．",
+          "type": "short_answer",
+          "stem": "结合开普勒第二定律，求点火过程中发动机对探测器做的功$W$；",
+          "answer": {
+            "source": "question_document",
+            "content": "$W=\\frac{7GMm}{18R}$"
+          }
+        }
+      ]
+    }
+  ]
+}

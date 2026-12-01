@@ -1,0 +1,65 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|昌平|物理|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "stem": [
+    "电能从发电厂送到用户，要用升压变压器升压后向远距离送电，在接近用户的地点再用降压变压器把电压降为用户所需电压。模拟电能输送过程，输电电路图如图所示。发电机的输出功率 $P_1=100\\ \\mathrm{kW}$，输出电压 $U_1=250\\ \\mathrm{V}$，两根输电线的总电阻 $R=10\\ \\Omega$，用户端电压 $U_4=220\\ \\mathrm{V}$，输电效率（用户得到的功率与发电机输出的功率之比）$\\eta=96\\%$。升压变压器和降压变压器均为理想变压器。",
+    {
+      "asset": "a022"
+    }
+  ],
+  "answer": {
+    "source": "question_document",
+    "content": "设流经输电线 $R$ 的电流为 $I_R$，输电线 $R$ 的损耗功率为 $P_R$，升压变压器输出电压为 $U_2$，降压变压器输出电流为 $I_4$，用户端功率为 $P_4$。"
+  },
+  "score": 9,
+  "pages": [
+    6
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "求升压变压器输入的电流 $I_1$；",
+      "answer": {
+        "source": "question_document",
+        "content": "根据\n$$P_1=U_1I_1$$\n解得\n$$I_1=400\\ \\mathrm{A}$$"
+      },
+      "score": 3,
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "求降压变压器原、副线圈匝数比 $n_3:n_4$；",
+      "answer": {
+        "source": "question_document",
+        "content": "根据\n$$\\eta=\\frac{P_4}{P_1}$$\n$$P_R=P_1-P_4$$\n$$P_R=I_R^2R$$\n解得\n$$I_R=20\\ \\mathrm{A}$$\n根据\n$$I_4=\\frac{P_4}{U_4}$$\n$$n_3:n_4=I_4:I_R$$\n解得\n$$n_3:n_4=240:11$$"
+      },
+      "score": 3,
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": "用户增加用电设备从而提高用电功率，若发电机通过调整工作状态使输出电压 $U_1$ 不变而增大其输出功率来满足用户需求，试分析此时是否提高了输电效率，并简要说明理由。",
+      "answer": {
+        "source": "question_document",
+        "content": "没有提高输电效率。\n由（2）可得\n$$\\eta=\\frac{P_1-I_R^2R}{P_1}=1-\\frac{I_R^2R}{I_RU_2}=1-\\frac{I_RR}{U_2}$$\n发电机输出电压 $U_1$ 不变，升压变压器输出电压 $U_2$ 不变，发电机输出功率 $P_1$ 增大，$I_1$ 增大，$I_R$ 增大，则 $\\eta$ 变小。"
+      },
+      "score": 3,
+      "pages": [
+        6
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|东城|物理|",
+  "id": "q016",
+  "label": "16",
+  "type": "composite",
+  "score": 8,
+  "pages": [
+    7,
+    8
+  ],
+  "stem": "当某个物理量不易直接测量时，将其转换为另一个易测量的物理量，再根据物理量之间的关系进行数值转换，这是实验中经常用到的测量方法。",
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "composite",
+      "pages": [
+        7
+      ],
+      "stem": [
+        "如图1所示为一个欧姆表的原理图，所用表头G的满偏电流为5 mA，其表盘如图2所示。为了将表盘上的电流刻度值转换为待测电阻值，现用一系列标准电阻 $R_x$ 对欧姆表进行标定，作出A、B两端接不同的标准电阻 $R_x$ 时表头G的示数 $I$ 与 $R_x$ 的关系图像，如图3所示。",
+        {
+          "asset": "a024"
+        },
+        {
+          "asset": "a025"
+        },
+        {
+          "asset": "a026"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p1a",
+          "label": "①",
+          "type": "fill_blank",
+          "pages": [
+            7
+          ],
+          "stem": "该欧姆表所用电池的电动势 $E=$________ V；",
+          "answer": {
+            "source": "question_document",
+            "content": "10"
+          }
+        },
+        {
+          "id": "p1b",
+          "label": "②",
+          "type": "fill_blank",
+          "pages": [
+            7
+          ],
+          "stem": "在图乙表盘的“4 mA”处对应欧姆表待测电阻值 $R_x=$________ $\\Omega$。",
+          "answer": {
+            "source": "question_document",
+            "content": "500"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "pages": [
+        8
+      ],
+      "stem": [
+        "图4所示为某金属丝的电阻 $R$ 随温度 $t$ 变化的情况。把这段金属丝与电池、电流表串联起来（图5所示），如果电池的电动势和内阻均不变，用这段金属丝做测温探头，把电流表的电流刻度改为相应的温度刻度，就得到了一个简单的电阻温度计。",
+        {
+          "asset": "a027"
+        },
+        {
+          "asset": "a028"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "①",
+          "type": "short_answer",
+          "pages": [
+            8
+          ],
+          "stem": "请判断：图4中，$t_1$ 与 $t_2$ 两个温度值（$t$  $t$），哪个应该标在电流比较大的刻度上？",
+          "answer": {
+            "source": "question_document",
+            "content": "$t_1$"
+          }
+        },
+        {
+          "id": "p2b",
+          "label": "②",
+          "type": "short_answer",
+          "pages": [
+            8
+          ],
+          "stem": "如果给该电阻温度计等温度差地标上更多的刻度，请分析说明这些温度刻度是否均匀？",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "由闭合电路欧姆定律可知，电流 $I$ 与温度 $t$ 的关系式为 $E=(r_A+R_0+kt)I$，得",
+              "$t=\\frac{E}{kI}-\\frac{r_A+R_0}{k}$，式中 $k$、$r_A$、$R_0$、$E$ 为定值，所以 $t$ 与 $I$ 是非线性关系，即温度刻度不均匀。"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

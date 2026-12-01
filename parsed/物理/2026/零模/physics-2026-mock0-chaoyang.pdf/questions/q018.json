@@ -1,0 +1,76 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|零模|八十中|物理|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "stem": [
+    "如图所示，两根足够长的光滑金属导轨 $MN$、$PQ$ 平行固定在倾角为 $\\theta$ 的绝缘斜面上，两导轨间距为 $L$，$M$、$P$ 两点间接有阻值为 $R$ 的定值电阻，导轨平面处于方向垂直于导轨平面向下的匀强磁场中。质量为 $m$、长为 $L$ 的金属杆从导轨底端 $NQ$ 位置以沿斜面向上、大小为 $v$ 的速度开始运动，沿导轨运动的位移大小为 $x$ 时速度恰好减为 0。金属杆在返回 $NQ$ 位置前已经开始做速度大小为 $\\frac{v}{2}$ 的匀速直线运动。金属杆与导轨始终保持垂直并接触良好，不计导轨及金属杆电阻，重力加速度大小为 $g$。求：",
+    {
+      "asset": "a023"
+    }
+  ],
+  "materials": [
+    "m001",
+    "m004"
+  ],
+  "pages": [
+    9,
+    10
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "磁场的磁感应强度大小 $B$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$B=\\frac{1}{L}\\sqrt{\\frac{2mgR\\sin\\theta}{v}}$"
+      },
+      "analysis": [
+        "金属杆做匀速直线运动时产生的感应电动势为",
+        "$$E=BL\\cdot\\frac{v}{2}$$",
+        "金属杆受到的安培力大小",
+        "$$F_{\\text{安}}=BIL=\\frac{B^2L^2v}{2R}$$",
+        "根据平衡条件可得",
+        "$$F_{\\text{安}}=mg\\sin\\theta$$",
+        "联立解得",
+        "$$B=\\frac{1}{L}\\sqrt{\\frac{2mgR\\sin\\theta}{v}}$$"
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "金属杆从 $NQ$ 位置开始运动时的加速度大小 $a$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$a=3g\\sin\\theta$"
+      },
+      "analysis": [
+        "金属杆从 NQ 位置开始运动时产生的感应电动势 $E'=BLv$",
+        "金属杆受到的安培力大小",
+        "$$F_{\\text{安}}'=BI'L=\\frac{B^2L^2v}{R}=2mg\\sin\\theta$$",
+        "对金属杆受力分析，由牛顿第二定律得 $F_{\\text{安}}'+mg\\sin\\theta=ma$",
+        "解得 $a=3g\\sin\\theta$"
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "stem": "金属杆上滑过程中通过电阻的电荷量 $q$。",
+      "answer": {
+        "source": "question_document",
+        "content": "$q=x\\sqrt{\\frac{2mg\\sin\\theta}{vR}}$"
+      },
+      "analysis": [
+        "金属杆上滑过程中通过电阻的电荷量 $q=\\bar{I}t$",
+        "其中 $\\bar{I}=\\frac{\\bar{E}}{R}=\\frac{\\Delta\\Phi}{Rt}$，$\\Delta\\Phi=BLx$",
+        "联立解得",
+        "$$q=x\\sqrt{\\frac{2mg\\sin\\theta}{vR}}$$"
+      ]
+    }
+  ]
+}

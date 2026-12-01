@@ -1,0 +1,58 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|顺义|物理|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "score": 9,
+  "pages": [
+    8
+  ],
+  "stem": [
+    "如图所示为一种质谱仪的工作原理图，此质谱仪由以下几部分构成：离子源、加速电场、静电分析器、磁分析器、收集器。静电分析器的四分之一圆弧通道中心线MN所在圆的半径为R，通道内有径向电场，中心线处的电场强度大小为E；磁分析器是以 $O_2$ 为圆心的四分之一圆形区域，其左边界与静电分析器的右边界平行，区域内有磁感应强度大小为B、方向垂直于该区域所在平面的匀强磁场。由离子源发出质量为m、电荷量为q的一个正离子经加速电场加速后进入静电分析器，沿中心线MN做匀速圆周运动；而后由P点进入磁分析器中，最终经Q点沿垂直于 $O_2Q$ 方向进入收集器（不计离子离开离子源的初速度及离子重力）。",
+    {
+      "asset": "a_s01_p008_f01"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "求离子在静电分析器中运动的速度大小v；",
+      "answer": {
+        "source": "question_document",
+        "content": "$Eq=m\\frac{v^2}{R}$ $v=\\sqrt{\\frac{EqR}{m}}$"
+      },
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "求加速电场的加速电压U；",
+      "answer": {
+        "source": "question_document",
+        "content": "$Uq=\\frac{1}{2}mv^2$ $U=\\frac{ER}{2}$"
+      },
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "stem": "判断磁分析器中磁场的方向并计算离子在磁分析器中的运动时间t。",
+      "answer": {
+        "source": "question_document",
+        "content": "磁场方向垂直于纸面向外，$Bqv=m\\frac{v^2}{r}$ $T=\\frac{2\\pi r}{v}$ $t=\\frac{1}{4}T$ $t=\\frac{\\pi m}{2Bq}$"
+      },
+      "pages": [
+        8
+      ]
+    }
+  ]
+}

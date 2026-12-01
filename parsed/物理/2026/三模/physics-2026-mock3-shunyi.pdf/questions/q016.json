@@ -1,0 +1,89 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|三模|十一学校顺义学校|物理|三模",
+  "id": "q016",
+  "label": "16",
+  "type": "composite",
+  "stem": [
+    "在测定一节干电池的电动势和内阻的实验时，为防止电流过大而损坏器材，在电路中加了一个保护电阻$R_0=1\\Omega$，根据如图1所示电路图进行实验。",
+    {
+      "asset": "a017",
+      "caption": "图1"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": [
+        "根据实验测得的5组数据画出的$U—I$图线如图2所示，则干电池的电动势$E$＝________V，内阻$r$＝________$\\Omega$。（结果保留3位数字）",
+        {
+          "asset": "a018",
+          "caption": "图2"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "1.45",
+          "1.50"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": "在本实验中，由于电压表和电流表不是理想电表，干电池内阻的测量值________。（选填“偏大”或“偏小”）",
+      "answer": {
+        "source": "question_document",
+        "content": "偏小"
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "single_choice",
+      "stem": [
+        "某同学设计了另一种实验方案。利用电阻箱、电流表等实验器材测量电池$a$的电动势$E_a$和内阻$r_a$，实验装置如图甲所示。调节电阻箱的阻值，测得多组电阻箱阻值$R$和电流$I$的数据，得到图乙所示的$\\frac{1}{I}-R$关系图线$a$。重复上述实验方法测量电池$b$的电动势$E_b$和内阻$r_b$，得到图乙中的图线$b$，由图线可知",
+        {
+          "asset": "a019",
+          "caption": "图3"
+        },
+        {
+          "asset": "a020",
+          "caption": "图4"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$E_a>E_b$，$r_a>r_b$"
+        },
+        {
+          "key": "B",
+          "content": "$E_a<E_b$，$r_a<r_b$"
+        },
+        {
+          "key": "C",
+          "content": "$E_a=E_b$，$r_a<r_b$"
+        },
+        {
+          "key": "D",
+          "content": "$E_a<E_b$，$r_a=r_b$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      }
+    }
+  ],
+  "pages": [
+    5,
+    6
+  ]
+}

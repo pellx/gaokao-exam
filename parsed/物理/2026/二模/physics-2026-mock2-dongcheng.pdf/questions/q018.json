@@ -1,0 +1,86 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|东城|物理|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "score": 9,
+  "pages": [
+    8,
+    12
+  ],
+  "stem": [
+    "如图所示，圆盘在水平面内以角速度$\\omega=4\\ \\mathrm{rad/s}$绕过圆盘中心O的轴匀速转动。圆盘上任意一点到O的距离用$r$表示，$0<r\\le0.2\\ \\mathrm{m}$区域粗糙，$r>0.2\\ \\mathrm{m}$区域光滑且范围足够大。在$r=0.2\\ \\mathrm{m}$处的P点（在粗糙区域内）有一质量$m=2\\ \\mathrm{kg}$的小物体随圆盘一起做匀速圆周运动。小物体与圆盘粗糙区域间的动摩擦因数$\\mu=0.5$，设小物体所受最大静摩擦力等于滑动摩擦力，重力加速度$g$取$10\\ \\mathrm{m/s^2}$，小物体可视为质点。",
+    {
+      "asset": "a_s01_p008_f01"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "short_answer",
+      "stem": "小物体除重力和弹力外，还受到什么力？求该力的大小；",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "小物体随圆盘做匀速圆周运动，相对于P点有向外运动的趋势，受静摩擦力$f$",
+          "静摩擦力$f$提供向心力：$f=m\\omega^2r$",
+          "解得：$f=6.4\\ \\mathrm{N}$"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": "让圆盘的角速度缓慢增大，当角速度增大到$\\omega_0$时，小物体恰好被甩出粗糙区域并在光滑区域内运动，圆盘也从此刻开始以$\\omega_0$的角速度匀速转动。",
+      "parts": [
+        {
+          "id": "p2-1",
+          "label": "a.",
+          "type": "calculation",
+          "stem": "求$\\omega_0$的大小；",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "圆盘的角速度缓慢增大，所需向心力变大，当角速度增大到$\\omega_0$时",
+              "静摩擦力：$f_m=\\mu mg$",
+              "由牛顿第二定律：$f_m=m\\omega_0^2r$",
+              "解得：$\\omega_0=5\\ \\mathrm{rad/s}$"
+            ]
+          }
+        },
+        {
+          "id": "p2-2",
+          "label": "b.",
+          "type": "short_answer",
+          "stem": "小物体被甩出粗糙区域后的一小段时间$\\Delta t$内，小物体与O的连线扫过的角度为$\\alpha$，P点与O的连线扫过的角度为$\\beta$，试比较$\\alpha$和$\\beta$的大小，并说明理由。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "小物体离开粗糙区域后，只受重力和支持力，以速度$v$做匀速直线运动，路程为$x$",
+              "$v=\\omega_0r$　$x=v\\Delta t$",
+              "如图所示：$\\tan\\alpha=\\frac{x}{r}$",
+              {
+                "asset": "a18_tri"
+              },
+              "$P$点以线速度$v$做匀速圆周运动，路程为$L$",
+              "$L=v\\Delta t$",
+              "如图所示：$\\beta=\\frac{L}{r}$",
+              {
+                "asset": "a_s01_p012_f02"
+              },
+              "解得：$\\tan\\alpha=\\beta$",
+              "由数学知识可知$\\alpha<\\beta$",
+              "小物体和$P$点运动情况如图所示",
+              {
+                "asset": "a_s01_p012_f01"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

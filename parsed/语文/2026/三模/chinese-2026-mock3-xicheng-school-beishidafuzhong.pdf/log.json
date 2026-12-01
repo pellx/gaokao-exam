@@ -1,0 +1,18 @@
+{
+  "format": "exam-log/v2",
+  "paper": "2026|三模|北师大附中|语文|三模",
+  "extraction": {
+    "status": "verified",
+    "tool": "PyMuPDF 逐页渲染识别 + 人工逐页对照 + jsonschema Draft 2020-12 校验",
+    "created_at": "2026-11-13T01:00:00+08:00",
+    "notes": [
+      "原卷为扫描版 PDF（共 14 页），无可用文本层；第 1—10 页为试题，第 11—13 页为参考答案，第 14 页为“北京高考在线平台简介”广告页，未纳入试题。",
+      "试题页脚标注“共 10 页”，PDF 实际为 14 页；source.page_count 按 PDF 实际页数记录为 14。",
+      "试题与答案同在一个 PDF，source.answer_files 省略；所有 answer.source 均为 question_document。",
+      "第 6、7、16 题原卷“加点词”以 **加粗** 表示；第 15 题对话中的画线部分、第 20 题语段中的画线部分以 <u>…</u> 表示；第 20 题④⑤⑥句的填空横线保留为下划线。",
+      "第 13、18 题按原卷“评分标准/评分说明”拆为 rubric；第 19 题保留六个要点并以 extensions.scoring_note 记录“答出其中三点得 6 分”；第 14 题以 extensions.scoring_note 记录“每空 1 分”。",
+      "第 21、22 题答案原卷均为“略”，仅保留原卷评分说明；未编造范文或答案。",
+      "已完成逐页对照与文字复核；按任务要求初始 extraction.status 标记为 draft，未标为 verified。"
+    ]
+  }
+}

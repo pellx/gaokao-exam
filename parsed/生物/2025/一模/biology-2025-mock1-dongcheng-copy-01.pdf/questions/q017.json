@@ -1,0 +1,96 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2025|一模|东城|生物|",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "stem": "近年来，间歇性禁食在健康管理领域被广泛关注，但其对毛囊干细胞（HFSC）的影响尚不明确。研究者对小鼠采用隔日进食（ADF，即24小时禁食，24小时自由取食）的喂养方案，展开相关研究。",
+  "score": 12,
+  "pages": [
+    5,
+    6
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "HFSC在毛囊周期的不同阶段状态不同：休止期保持静止，等待生长期信号；生长期被激活，经________形成HFSC和毛囊前体细胞；退化期部分HFSC会发生细胞凋亡，即由基因决定的________。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "增殖、分化",
+          "细胞自动结束生命的过程（细胞程序性死亡）"
+        ]
+      },
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "pages": [
+        5,
+        6
+      ],
+      "stem": [
+        "研究者对60天龄的小鼠背部进行剃毛操作，持续观察毛发再生情况，结果如图1。",
+        {
+          "asset": "a012",
+          "caption": "图1"
+        },
+        "图中AL对照组小鼠的喂养方案为________。根据图1可推测________。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "自由取食",
+          "ADF对毛发再生有显著的抑制作用"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": [
+        "为进一步研究不同喂养方案对HFSC的影响，在毛囊处于休止期时给小鼠注射EdU（参与DNA复制的胸苷类似物），注射当日对两组小鼠分别进行ADF、AL，两天后毛囊进入生长期。检测含EdU和凋亡信号caspase-3的HFSC细胞数量，结果如图2。",
+        {
+          "asset": "a013",
+          "caption": "图2"
+        },
+        "注射EdU的目的是________。根据图2信息，下列关于不同喂养方案对小鼠HFSC的影响分析合理的是________。"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "ADF和AL对生长期开始时HFSC激活的影响无差异"
+        },
+        {
+          "key": "B",
+          "content": "ADF能促进生长期细胞凋亡，抑制HFSC数量增加"
+        },
+        {
+          "key": "C",
+          "content": "生长期第6天AL组含EdU的HFSC数量少是由于细胞凋亡"
+        },
+        {
+          "key": "D",
+          "content": "ADF组凋亡的HFSC大多是生长期新生的"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "标记新增殖的HFSC",
+          "ABD"
+        ]
+      },
+      "pages": [
+        6
+      ]
+    }
+  ]
+}

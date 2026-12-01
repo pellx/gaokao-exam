@@ -1,0 +1,127 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|西城|数学|",
+  "id": "q020",
+  "label": "（20）",
+  "type": "composite",
+  "score": 15,
+  "pages": [
+    6
+  ],
+  "materials": [
+    "m001",
+    "m004"
+  ],
+  "stem": "已知函数 $f(x)=x^2\\ln x$，直线 $l$ 为曲线 $y=f(x)$ 在点 $(x_0,f(x_0))$ 处的切线．$O$ 为坐标原点．",
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（Ⅰ）",
+      "type": "calculation",
+      "stem": "求函数 $f(x)$ 的单调区间；",
+      "answer": {
+        "source": "question_document",
+        "content": "单调递减区间为 $\\left(0,\\mathrm{e}^{-\\frac{1}{2}}\\right)$，单调递增区间为 $\\left(\\mathrm{e}^{-\\frac{1}{2}},+\\infty\\right)$"
+      },
+      "analysis": [
+        "解：（Ⅰ）函数 $f(x)$ 的定义域为 $(0,+\\infty)$，",
+        "求导，得 $f'(x)=x(2\\ln x+1)$，…… 3分",
+        "令 $f'(x)=0$，得 $x=\\mathrm{e}^{-\\frac{1}{2}}$．",
+        "当 $x$ 变化时，$f'(x)$ 与 $f(x)$ 的变化情况如下表：",
+        {
+          "table": {
+            "header": [
+              "$x$",
+              "$\\left(0,\\mathrm{e}^{-\\frac{1}{2}}\\right)$",
+              "$\\mathrm{e}^{-\\frac{1}{2}}$",
+              "$\\left(\\mathrm{e}^{-\\frac{1}{2}},+\\infty\\right)$"
+            ],
+            "rows": [
+              [
+                "$f'(x)$",
+                "$-$",
+                "$0$",
+                "$+$"
+              ],
+              [
+                "$f(x)$",
+                "$\\searrow$",
+                "极小值",
+                "$\\nearrow$"
+              ]
+            ]
+          }
+        },
+        "所以函数 $f(x)$ 的单调递减区间为 $\\left(0,\\mathrm{e}^{-\\frac{1}{2}}\\right)$，单调递增区间为 $\\left(\\mathrm{e}^{-\\frac{1}{2}},+\\infty\\right)$．…… 5分"
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（Ⅱ）",
+      "type": "calculation",
+      "stem": "设 $g(x)=f(x)+x$，研究函数 $g(x)$ 的零点个数；",
+      "answer": {
+        "source": "question_document",
+        "content": "函数 $g(x)$ 无零点．"
+      },
+      "analysis": [
+        "（Ⅱ）由 $g(x)=x^2\\ln x+x=x(x\\ln x+1)$，且 $x>0$，知只需研究 $h(x)=x\\ln x+1$ 的零点个数．",
+        "求导，得 $h'(x)=\\ln x+1$．令 $h'(x)=0$，解得 $x=\\frac{1}{\\mathrm{e}}$．…… 8分",
+        "当 $x$ 变化时，$h'(x)$ 与 $h(x)$ 的变化情况如下表：",
+        {
+          "table": {
+            "header": [
+              "$x$",
+              "$\\left(0,\\frac{1}{\\mathrm{e}}\\right)$",
+              "$\\frac{1}{\\mathrm{e}}$",
+              "$\\left(\\frac{1}{\\mathrm{e}},+\\infty\\right)$"
+            ],
+            "rows": [
+              [
+                "$h'(x)$",
+                "$-$",
+                "$0$",
+                "$+$"
+              ],
+              [
+                "$h(x)$",
+                "$\\searrow$",
+                "极小值",
+                "$\\nearrow$"
+              ]
+            ]
+          }
+        },
+        "所以函数 $h(x)$ 在 $\\left(0,\\frac{1}{\\mathrm{e}}\\right)$ 上单调递减，在 $\\left(\\frac{1}{\\mathrm{e}},+\\infty\\right)$ 上单调递增．",
+        "所以 $h(x)_{\\min}=h\\left(\\frac{1}{\\mathrm{e}}\\right)=-\\frac{1}{\\mathrm{e}}+1>0$．",
+        "故函数 $h(x)$ 不存在零点．",
+        "所以函数 $g(x)$ 无零点．…… 10分"
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（Ⅲ）",
+      "type": "calculation",
+      "stem": "若 $l$ 与 $x$ 轴、$y$ 轴分别交于点 $A,B$，且 $\\triangle OAB$ 为等腰直角三角形，求 $\\triangle OAB$ 的面积．",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\frac{1}{2}$"
+      },
+      "analysis": [
+        "（Ⅲ）由 $\\triangle OAB$ 为等腰直角三角形，得 $l$ 的斜率 $f'(x_0)=x_0(2\\ln x_0+1)=\\pm 1$．…… 11分",
+        "设函数 $m(x)=x(2\\ln x+1)$，其中 $x>0$，",
+        "求导，得 $m'(x)=2\\ln x+3$．",
+        "由 $m'(x)>0$，解得 $x>\\mathrm{e}^{-\\frac{3}{2}}$，故 $m(x)$ 在区间 $\\left(\\mathrm{e}^{-\\frac{3}{2}},+\\infty\\right)$ 上单调递增；",
+        "由 $m'(x)<0$，解得 $0<x<\\mathrm{e}^{-\\frac{3}{2}}$，故 $m(x)$ 在区间 $\\left(0,\\mathrm{e}^{-\\frac{3}{2}}\\right)$ 上单调递减．",
+        "所以 $m(x)_{\\min}=m\\left(\\mathrm{e}^{-\\frac{3}{2}}\\right)=-2\\mathrm{e}^{-\\frac{3}{2}}\\in(-1,0)$．…… 12分",
+        "所以方程 $m(x)=-1$ 无解，即不存在 $x_0$，使得 $f'(x_0)=-1$．",
+        "又因为当 $0<x<\\mathrm{e}^{-\\frac{3}{2}}$ 时，$m(x)=x(2\\ln x+1)<x\\left(2\\ln\\mathrm{e}^{-\\frac{3}{2}}+1\\right)=-2x\\in(-1,0)$．",
+        "所以方程 $m(x)=1$ 至多存在一个解，且此解在区间 $\\left(\\mathrm{e}^{-\\frac{3}{2}},+\\infty\\right)$ 内．",
+        "由 $m(1)=1$，得当且仅当 $x_0=1$ 时，$f'(x_0)=1$；",
+        "由 $f(1)=0$，得切线 $l$ 的方程为 $y=x-1$．",
+        "所以 $l$ 与 $x$ 轴、$y$ 轴分别交于点 $A(1,0)$，$B(0,-1)$，",
+        "故 $\\triangle OAB$ 的面积为 $\\frac{1}{2}$．…… 15分"
+      ]
+    }
+  ]
+}

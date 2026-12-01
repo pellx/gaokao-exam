@@ -1,0 +1,100 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|朝阳|生物|",
+  "id": "q016",
+  "label": "16",
+  "type": "composite",
+  "stem": "研究者发现了一种新型细胞死亡方式———线粒体氧化溶解性死亡，并对此现象进行了探究。",
+  "score": 12,
+  "pages": [
+    5
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "线粒体是细胞进行________的主要场所。线粒体功能异常时产生的过量活性氧可诱发氧化应激，导致膜损伤。",
+      "answer": {
+        "source": "question_document",
+        "content": "有氧呼吸"
+      },
+      "score": 2
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": [
+        "为探究细胞死亡与氧化应激的关系，研究者利用脂多糖（LPS）、碳饥饿（CS）处理巨噬细胞，使用DR荧光探针标记细胞内活性氧，统计死亡细胞数量，结果如图1。",
+        {
+          "asset": "a008",
+          "caption": "图1"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "死亡细胞数量最多的处理和细胞组别是________，说明________。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "LPS+CS处理的DR阳性细胞",
+              "LPS与CS协同诱导氧化应激，促进细胞死亡"
+            ]
+          },
+          "score": 3
+        },
+        {
+          "id": "p2b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "GSH是细胞内产生的一种抗氧化剂，可清除活性氧防止氧化损伤。单独LPS处理也可诱导强烈的氧化应激，据此推测与LPS处理相比，LPS+CS处理组死亡细胞中DR阳性细胞比例高的原因是________。后续实验证实了该推测。",
+          "answer": {
+            "source": "question_document",
+            "content": "LPS+CS组GSH含量低，清除活性氧能力下降，氧化损伤加剧，DR阳性比例更高"
+          },
+          "score": 2
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": [
+        "巨噬细胞死亡之前，处于氧化应激的线粒体会与细胞膜接触。细胞骨架的动态变化可以将线粒体移离细胞膜。研究者利用mTOR信号抑制剂Torin-1与细胞骨架动力学抑制剂CyD进行图2所示实验。综上所述，用文字完善线粒体氧化溶解性死亡的过程示意图。",
+        {
+          "asset": "a009",
+          "caption": "图2"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "Ⅰ. GSH含量低、活性氧大量积累",
+          "Ⅱ. 激活mTOR信号通路",
+          "Ⅲ. 细胞骨架动态变化受阻",
+          "Ⅳ. 细胞膜损伤"
+        ]
+      },
+      "score": 3
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "后续研究证实线粒体氧化溶解性死亡在多种类型的细胞中都能发生。有人提出将研究结果用于肿瘤治疗，请评估可能存在的风险。",
+      "answer": {
+        "source": "question_document",
+        "content": "正常组织细胞也可能发生该死亡，造成非特异性损伤并干扰能量代谢，降低治疗耐受性"
+      },
+      "score": 2
+    }
+  ]
+}

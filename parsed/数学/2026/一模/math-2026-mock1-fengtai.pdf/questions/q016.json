@@ -1,0 +1,63 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|丰台|数学|",
+  "id": "q016",
+  "label": "16",
+  "type": "composite",
+  "materials": [
+    "m003"
+  ],
+  "stem": [
+    "如图，在多面体 $ABCDEF$ 中，面 $ABCD$ 是矩形，$AF\\parallel DE$，$AF\\perp AD$，$AF=AD=2$，$AB=DE=1$.",
+    {
+      "asset": "a002"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（Ⅰ）",
+      "type": "proof",
+      "stem": "求证：$BF\\perp AD$；",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "证明：因为四边形 $ABCD$ 是矩形，",
+          "所以 $AD\\perp AB$，",
+          "又因为 $AD\\perp AF$，$AB\\cap AF=A$，$AB,AF\\subset$ 平面 $ABF$，",
+          "所以 $AD\\perp$ 平面 $ABF$，",
+          "因为 $BF\\subset$ 平面 $ABF$，所以 $BF\\perp AD$."
+        ]
+      },
+      "score": 5
+    },
+    {
+      "id": "p2",
+      "label": "（Ⅱ）",
+      "type": "calculation",
+      "stem": "若 $AF\\perp AB$，求直线 $BF$ 与平面 $CEF$ 所成角的正弦值.",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "解：因为 $AD\\perp AB$，$AD\\perp AF$，$AF\\perp AB$，",
+          "建立如图所示的空间直角坐标系 $A-xyz$，",
+          {
+            "asset": "a003",
+            "caption": "第16题（Ⅱ）解图"
+          },
+          "所以 $C(1,2,0)$，$E(0,2,1)$，$F(0,0,2)$，$B(1,0,0)$，",
+          "因此 $\\overrightarrow{EC}=(1,0,-1)$，$\\overrightarrow{EF}=(0,-2,1)$，$\\overrightarrow{BF}=(-1,0,2)$.",
+          "设 $\\boldsymbol{n}=(x,y,z)$ 是平面 $CEF$ 的一个法向量，",
+          "则 $\\boldsymbol{n}\\cdot\\overrightarrow{EC}=0$，$\\boldsymbol{n}\\cdot\\overrightarrow{EF}=0$，即 $x-z=0$，$-2y+z=0$，得 $x=z$，$y=\\frac{1}{2}z$.",
+          "令 $z=2$，得 $x=2$，$y=1$，则 $\\boldsymbol{n}=(2,1,2)$.",
+          "设直线 $BF$ 与平面 $CEF$ 所成角为 $\\theta$，则",
+          "$\\sin\\theta=\\left|\\cos\\langle\\boldsymbol{n},\\overrightarrow{BF}\\rangle\\right|=\\frac{\\left|\\boldsymbol{n}\\cdot\\overrightarrow{BF}\\right|}{|\\boldsymbol{n}|\\cdot|\\overrightarrow{BF}|}=\\frac{2\\sqrt{5}}{15}$."
+        ]
+      }
+    }
+  ],
+  "score": 14,
+  "pages": [
+    3
+  ]
+}

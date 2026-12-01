@@ -1,0 +1,93 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|二模|西城|生物|",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "score": 10,
+  "pages": [
+    6
+  ],
+  "stem": "科研人员对生长素（IAA）参与莲藕不定根（Ar）形成的调控机制进行了一系列研究。",
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "研究发现，10 μmol·L⁻¹ 的 IAA 能显著促进莲藕 Ar 的形成，而 150 μmol·L⁻¹ 的 IAA 则起到抑制作用，这体现了 IAA 的作用具有______的特点。后续研究中 IAA 处理组均选用 10 μmol·L⁻¹ 作为处理浓度。",
+      "answer": {
+        "source": "question_document",
+        "content": "浓度较低时促进生长，在浓度过高时抑制生长（两重性）"
+      },
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": [
+        "植物下胚轴分生组织的细胞经______发育成根原基（Rp），继续发育并突破表皮形成 Ar，研究者通过显微结构观察莲藕 Ar 的发育过程，结果如图1。",
+        {
+          "asset": "a011",
+          "caption": "图1"
+        },
+        "结果表明，IAA 通过______从而促进了 Ar 的生长。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "增殖、分化",
+          "促进 Rp 更早、更多的形成"
+        ]
+      },
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": [
+        "IAA 氧化酶（IAAO）能氧化分解 IAA。研究者进一步检测了实验组和对照组 IAAO 活性和内源 IAA 含量，结果如图2。",
+        {
+          "asset": "a012",
+          "caption": "图2"
+        },
+        "据图2推测，施加 IAA 后促进 Ar 生长的原因是______。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "外源 IAA 通过提高 IAAO 的活性，降低内源 IAA 含量，达到适宜 Ar 生长的 IAA 浓度"
+      },
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": [
+        "在生长素介导的信号转导机制中，ARF 和 AUX 起到重要作用（图3）。研究者进一步检测了 ARF 基因的相对表达量（图4）。结合图3和图4阐释施加 IAA 促进莲藕 Ar 形成的分子机制。",
+        {
+          "asset": "a013",
+          "caption": "图3"
+        },
+        {
+          "asset": "a014",
+          "caption": "图4"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "施加 IAA 一方面能促进合成 ARF；另一方面，IAA 与 AUX 结合使其降解，解除了对 ARF 的抑制。ARF 能够促进 IAA 响应基因进行表达，促进细胞增殖、分化，从而促进 Ar 的形成。"
+      },
+      "pages": [
+        6
+      ]
+    }
+  ]
+}

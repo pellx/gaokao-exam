@@ -1,0 +1,85 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|海淀|物理|",
+  "id": "q020",
+  "label": "20.",
+  "type": "composite",
+  "score": 12,
+  "pages": [
+    8
+  ],
+  "stem": "黑洞是一种质量非常大、半径非常小的天体。天文学家跟踪观测了银河系中心附近恒星的运行轨迹，推测出银河系中心存在质量为M的黑洞。已知相距为r、质量分别为 $m_1$ 和 $m_2$ 的两质点之间的引力势能 $E_p=-\\frac{Gm_1m_2}{r}$，G为引力常量。仅考虑黑洞对物质的引力作用。",
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "composite",
+      "stem": "银河系中心黑洞会不断吞噬周围的星际物质，这些物质在被吞噬的过程中会先进入“吸积盘”，并产生电磁辐射。为了研究进入吸积盘中物质产生的电磁辐射，某同学建立如下简化模型：在被吞噬过程中，吸积盘各处物质绕黑洞旋转，机械能不断转化为电磁辐射，在运动过程中其轨道半径不断减小，但每一圈的运动仍可视为匀速圆周运动。",
+      "parts": [
+        {
+          "id": "p1a",
+          "label": "a.",
+          "type": "calculation",
+          "stem": "求吸积盘中到黑洞距离为r处物质的线速度大小v。",
+          "answer": {
+            "source": "question_document",
+            "content": "$v=\\sqrt{\\frac{GM}{r}}$"
+          },
+          "analysis": "设吸积盘中到黑洞距离为r处物质的质量为m，根据 $G\\frac{Mm}{r^2}=m\\frac{v^2}{r}$，得 $v=\\sqrt{\\frac{GM}{r}}$"
+        },
+        {
+          "id": "p1b",
+          "label": "b.",
+          "type": "calculation",
+          "stem": "设单位时间内有质量为 $m_t$ 的物质进入吸积盘。已知吸积盘中各处物质的质量分布是稳定的，不随时间变化。求吸积盘中距离黑洞 $r_1$ 到 $r_2$ 区域（$r_1<r_2$）的电磁辐射功率P。",
+          "answer": {
+            "source": "question_document",
+            "content": "$P=\\frac{1}{2}GMm_t\\left(\\frac{1}{r_1}-\\frac{1}{r_2}\\right)$"
+          },
+          "analysis": [
+            "设 $\\Delta t$ 时间内，距离黑洞 $r_1$ 到 $r_2$ 区域进入吸积盘的物质的质量为 $\\Delta m$，这些物质机械能的减少量为 $\\Delta E$，则 $\\Delta m=m_t\\Delta t$",
+            "根据能量守恒 $\\frac{1}{2}\\Delta m v_1^2+\\left(-\\frac{GM\\cdot\\Delta m}{r_1}\\right)+\\Delta E=\\frac{1}{2}\\Delta m v_2^2+\\left(-\\frac{GM\\cdot\\Delta m}{r_2}\\right)$，又 $P=\\frac{\\Delta E}{\\Delta t}$，得 $P=\\frac{1}{2}GMm_t\\left(\\frac{1}{r_1}-\\frac{1}{r_2}\\right)$"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": "某黑洞质量 $M_B$ 约为 $8.6\\times10^{36}\\ \\mathrm{kg}$，绕其做椭圆轨道运动的S0-2星体，到黑洞的最近距离 $r_0$ 约为 $1.8\\times10^{15}\\ \\mathrm{m}$。黑洞到地球的平均距离 $r_E$ 约为 $2.5\\times10^{20}\\ \\mathrm{m}$。在地球上观测S0-2星体距离黑洞最近时发出的一条氢原子特征谱线，观测到的波长 $\\lambda$ 大于其静止波长 $\\lambda_0$，这种现象称为“红移”。定义红移值 $z=\\frac{\\lambda-\\lambda_0}{\\lambda_0}$。",
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "a.",
+          "type": "calculation",
+          "stem": "某同学认为可以用“引力红移”理论解释这一现象，即光子在黑洞引力场中远离黑洞时其能量会减小。光子能量 $E=h\\nu=mc^2$，式中h为普朗克常量，$\\nu$ 为光的频率，m为光子的等效质量，c为真空中的光速。在传播过程中光子等效质量的变化量远小于m。已知 $G=6.67\\times10^{-11}\\ \\mathrm{N\\cdot m^2\\cdot kg^{-2}}$，$c=3\\times10^8\\ \\mathrm{m\\cdot s^{-1}}$。根据红移值的定义，应用引力红移理论，估算上述氢原子特征谱线由引力引起的红移值 $z_g$。（结果保留一位有效数字）",
+          "answer": {
+            "source": "question_document",
+            "content": "$z_g\\approx\\frac{GM_B}{c^2r_0}$，$z_g=4\\times10^{-6}$"
+          },
+          "analysis": [
+            "设光在黑洞附近时的频率为 $\\nu_0$、波长为 $\\lambda_{g0}$，光子的等效质量为 $m_0$，地球上接收到光的频率为 $\\nu$、波长为 $\\lambda_g$，光子的等效质量为m。光子从黑洞附近传播到地球的过程中，仅在黑洞引力场作用下，根据能量守恒 $h\\nu_0+\\left(-\\frac{GM_Bm_0}{r_0}\\right)=h\\nu+\\left(-\\frac{GM_Bm}{r_E}\\right)$ ①",
+            "又 $\\nu_0=\\frac{c}{\\lambda_{g0}}$ ②，$\\nu=\\frac{c}{\\lambda_g}$ ③，和 $h\\nu_0=m_0c^2$ ④，$h\\nu=mc^2$ ⑤",
+            "联立①②③④⑤可得 $h\\nu_0\\left(1-\\frac{GM_B}{r_0c^2}\\right)=h\\nu\\left(1-\\frac{GM_B}{r_Ec^2}\\right)$",
+            "由题中条件知，$r_0\\ll r_E$，得 $z_g\\approx\\frac{GM_B}{c^2r_0}$，所以 $z_g=4\\times10^{-6}$"
+          ]
+        },
+        {
+          "id": "p2b",
+          "label": "b.",
+          "type": "short_answer",
+          "stem": "已知 $\\lambda=121.9\\ \\mathrm{nm}$，$\\lambda_0=121.6\\ \\mathrm{nm}$。基于（2）a的结果，分析判断由引力引起的红移是否为产生红移现象的主要原因。",
+          "answer": {
+            "source": "question_document",
+            "content": "根据 $z=\\frac{\\lambda-\\lambda_0}{\\lambda_0}$，实际观测的红移值为 $z\\approx2\\times10^{-3}$。因为 $z_g\\ll z$，所以引力引起的红移不是产生红移现象的主要原因。"
+          }
+        }
+      ]
+    }
+  ],
+  "materials": [
+    "m001",
+    "m003"
+  ]
+}

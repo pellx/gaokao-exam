@@ -1,0 +1,99 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|三模|人大附中|物理|三模",
+  "id": "q017",
+  "label": "17.",
+  "type": "composite",
+  "score": 9,
+  "stem": [
+    "（9分）如图所示，狄骅同学用轻质细线系着质量为 $m$ 的小球，做以 $P$ 为顶点、摆长为 $L$ 的角速度不同的圆锥摆运动，感受细线拉力的变化。其操作过程是：使小球以角速度 $\\omega$ 在水平面内做匀速圆周运动，随后加速转动，最终使小球以角速度 $2\\omega$ 在水平面内做匀速圆周运动。已知两次匀速圆周运动 $P$ 点空间位置相同，重力加速度为 $g$，不计空气阻力。求：",
+    {
+      "asset": "a_s01_p007_f06"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "score": 3,
+      "stem": "以角速度 $\\omega$ 匀速圆周运动一圈的过程中，小球所受重力的冲量 $I_G$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$I_G=\\frac{2\\pi mg}{\\omega}$，方向竖直向下。"
+      },
+      "analysis": [
+        "运动一圈的过程所用时间为 $t=\\frac{2\\pi}{\\omega}$。【1分】",
+        "小球重力的冲量大小 $I_G=mgt$。【1分】",
+        "解得 $I_G=\\frac{2\\pi mg}{\\omega}$，方向竖直向下。【1分】"
+      ],
+      "pages": [
+        7,
+        9
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "以角速度 $\\omega$ 匀速圆周运动时，小球所受细线拉力的大小 $F$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$F=m\\omega^2L$"
+      },
+      "analysis": [
+        "当角速度为 $\\omega$ 时，设细线与竖直方向夹角为 $\\theta$，则小球圆周运动的半径为 $r=L\\sin\\theta$。【1分】",
+        "对小球分析，如图甲。",
+        {
+          "asset": "a_s01_p009_f04",
+          "caption": "图甲"
+        },
+        "由牛顿第二定律可知 $F\\sin\\theta=m\\omega^2r$。【1分】",
+        "解得 $F=m\\omega^2L$。【1分】"
+      ],
+      "pages": [
+        7,
+        9
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "stem": "从以 $\\omega$ 匀速圆周运动到最终以 $2\\omega$ 匀速圆周运动的过程中，细线对小球做的功 $W$。",
+      "answer": {
+        "source": "question_document",
+        "content": "$W=\\frac{3}{2}m\\omega^2L^2+\\frac{9mg^2}{8\\omega^2}$"
+      },
+      "analysis": [
+        "当角速度为 $\\omega$ 时，设细线与竖直方向夹角为 $\\theta$，$P$ 点到圆周运动的圆心的距离为 $h_1$，对小球分析，如图",
+        {
+          "asset": "a_s01_p009_f04"
+        },
+        "由牛顿第二定律，可知 $mg\\tan\\theta=m\\omega^2h_1\\tan\\theta$ 可得 $h_1=\\frac{g}{\\omega^2}$",
+        "由几何关系知 $L^2=r^2+h_1^2$",
+        "此时 $v_1=\\omega r$ 可得当角速度为 $\\omega$ 时 $v_1=\\sqrt{\\omega^2L^2-\\frac{g^2}{\\omega^2}}$",
+        "当角速度为 $2\\omega$ 时，设细线与竖直方向夹角为 $\\alpha$，$P$ 点到圆周运动的圆心的距离为 $h_2$，对小球分析，如图",
+        {
+          "asset": "a_s01_p010_f02"
+        },
+        "由牛顿第二定律，可知 $mg\\tan\\alpha=4m\\omega^2h_2\\tan\\alpha$ 可得 $h_2=\\frac{g}{4\\omega^2}$",
+        "同理可得 $v_2=\\sqrt{(2\\omega)^2L^2-\\frac{g^2}{(2\\omega)^2}}$",
+        "【1分】计算出 $h_1$、$h_2$、$v_1$、$v_2$ 任意一个正确表达式可得1分，最多得1分",
+        "从以 $\\omega$ 匀速圆周运动到最终以 $2\\omega$ 匀速圆周运动的过程中，对小球，运用动能定理，可得",
+        "$W+[-mg(h_1-h_2)]=\\frac{1}{2}mv_2^2-\\frac{1}{2}mv_1^2$【1分】",
+        "解得 $W=\\frac{3}{2}m\\omega^2L^2+\\frac{9mg^2}{8\\omega^2}$【1分】"
+      ],
+      "pages": [
+        7,
+        9,
+        10
+      ]
+    }
+  ],
+  "pages": [
+    7,
+    9,
+    10
+  ]
+}

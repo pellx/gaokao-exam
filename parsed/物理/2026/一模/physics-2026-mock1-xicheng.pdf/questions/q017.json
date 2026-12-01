@@ -1,0 +1,68 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|西城|物理|",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "materials": [
+    "m002"
+  ],
+  "stem": "某兴趣小组研究无人机“投弹”，要进行多种飞行方式、投弹方式的测试。已知，“炮弹”的质量 $m=0.1\\ \\mathrm{kg}$，重力加速度 $g=10\\ \\mathrm{m/s^2}$，不计空气阻力。",
+  "score": 9,
+  "pages": [
+    7
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "无人机在距离水平地面 $h=20\\ \\mathrm{m}$ 的高度以 $v_0=5\\ \\mathrm{m/s}$ 的速度沿水平方向匀速飞行，在某时刻释放了一个“炮弹”。求“炮弹”落地点与释放点之间的水平距离 $x$。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "“炮弹”离开无人机后做平抛运动，有 $x=v_0t$，$h=\\frac{1}{2}gt^2$",
+          "解得 $x=10\\ \\mathrm{m}$"
+        ]
+      },
+      "score": 3
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": "无人机从地面由静止开始竖直向上做加速度 $a=1\\ \\mathrm{m/s^2}$ 的加速直线运动，4s末释放了一个“炮弹”。求：",
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "a.",
+          "type": "calculation",
+          "stem": "“炮弹”离开无人机时的速度大小 $v$；",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "“炮弹”从无人机脱离前做匀加速直线运动，有 $v=at'$",
+              "解得 $v=4\\ \\mathrm{m/s}$"
+            ]
+          },
+          "score": 3
+        },
+        {
+          "id": "p2b",
+          "label": "b.",
+          "type": "calculation",
+          "stem": "“炮弹”落地时的动能大小 $E_k$。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "“炮弹”从无人机脱离时距地面的高度 $h'=\\frac{1}{2}at'^2$",
+              "“炮弹”从无人机脱离后，根据动能定理，有 $mgh'=E_k-\\frac{1}{2}mv^2$",
+              "解得 $E_k=8.8\\ \\mathrm{J}$"
+            ]
+          },
+          "score": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|二模|朝阳|生物|",
+  "id": "q021",
+  "label": "21",
+  "type": "composite",
+  "stem": "栽培水稻（二倍体）主要有亚洲栽培稻和非洲栽培稻两种类型，二者育性均正常，杂交可以产生具有杂种优势的后代，但远缘杂交带来的杂种不育现象，严重限制了杂种优势的利用。研究人员对杂种不育的相关基因进行了研究。",
+  "score": 12,
+  "pages": [
+    10
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "亚洲栽培稻与非洲栽培稻进行杂交，得$F_1$，$F_1$自交得$F_2$，观察每一代植株的花粉育性。亲本花粉育性正常，$F_1$花粉一半不育，$F_2$植株花粉可育与一半不育之比为1:1。请写出$F_1$产生的雌配子种类数及比例______。",
+      "answer": {
+        "source": "question_document",
+        "content": "两种、1:1"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": "研究发现非洲栽培稻与花粉育性相关的基因G。",
+      "parts": [
+        {
+          "id": "p1",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "将非洲栽培稻的一个G基因敲除（基因型记为Gg）并自交，后代中GG、Gg、gg的个体数之比为107:123:16。以上结果可知，Gg个体产生的不含______基因的花粉育性极低（不育）。",
+          "answer": {
+            "source": "question_document",
+            "content": "G"
+          }
+        },
+        {
+          "id": "p2",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "Gg做母本与亚洲栽培稻杂交，$F_1$的基因型有______种。",
+          "answer": {
+            "source": "question_document",
+            "content": "两"
+          }
+        },
+        {
+          "id": "p3",
+          "label": "③",
+          "type": "fill_blank",
+          "stem": "观察发现gg个体花粉全可育。综合以上信息可知在花粉半不育性状产生中，G基因的作用是______。",
+          "answer": {
+            "source": "question_document",
+            "content": "杀死不含G基因的雄配子（保护含G基因的花粉）"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": "Gg细胞中转入一个G基因，整合至染色体上，获得的转基因个体花粉育性有大幅度提高，则G基因被转入的位置及花粉可育的占比是：位置一及占比______；位置二及占比______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "被转入到原G基因的非同源染色体上，3/4",
+          "被转入g基因所在染色体上，1（或比例介于0.75-1之间）"
+        ]
+      }
+    }
+  ]
+}

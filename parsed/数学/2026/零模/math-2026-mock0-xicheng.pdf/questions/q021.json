@@ -1,0 +1,36 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|零模|北师大实验中学|数学|",
+  "id": "q021",
+  "label": "21",
+  "type": "composite",
+  "stem": [
+    "设数列 $A:x_1,x_2,\\cdots,x_n$（$n\\ge 3$），定义集合",
+    "$$S(A,k)=\\left\\{s\\ \\middle|\\ s=\\dfrac{x_{i_1}+x_{i_2}+\\cdots+x_{i_k}}{k},\\ 1\\le i_1<i_2<\\cdots<i_k\\le n\\right\\},$$",
+    "其中 $k$（$2\\le k\\le n$）为给定的正整数．"
+  ],
+  "score": 15,
+  "pages": [
+    4
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "(I)",
+      "type": "calculation",
+      "stem": "若 $A:0,2,4$，求 $S(A,2)$；"
+    },
+    {
+      "id": "p2",
+      "label": "(II)",
+      "type": "proof",
+      "stem": "若 $A$ 中的项 $x_i\\in S(A,n-1)$（$i=1,2,\\cdots,n$），求证：$A$ 为常数列；"
+    },
+    {
+      "id": "p3",
+      "label": "(III)",
+      "type": "proof",
+      "stem": "记集合 $S(A,k)$ 的最大元素为 $s_k$，求证：$s_{k+1}\\le s_k$（$2\\le k\\le n-1$）．"
+    }
+  ]
+}

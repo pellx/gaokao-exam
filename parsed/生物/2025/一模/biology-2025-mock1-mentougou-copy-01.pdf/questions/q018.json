@@ -1,0 +1,87 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2025|一模|门头沟|生物|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "stem": "学习以下材料，回答（1）～（4）题。",
+  "materials": [
+    "m001"
+  ],
+  "score": 11,
+  "pages": [
+    7
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "光除了作为信号参与调控外，还能被叶绿体______上的光合色素吸收用于光合作用，在此过程中的能量变化为：光能→______→糖类等有机物中的化学能。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "类囊体薄膜",
+          "ATP和NADPH中的化学能"
+        ]
+      },
+      "score": 4
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": "某实验室获得的拟南芥突变体无法合成CPKs，若将种子置于红光下培养一段时间，其表型为______。",
+      "answer": {
+        "source": "question_document",
+        "content": "下胚轴较长，子叶维持闭合"
+      },
+      "score": 2
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "single_choice",
+      "stem": "基于对文中内容的理解，下列相关叙述错误的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "用钙离子抑制剂处理植物时，红光诱导的phyB入核会被抑制"
+        },
+        {
+          "key": "B",
+          "content": "phyB被红光激活或CPKs被钙离子激活都会直接促进phyB磷酸化"
+        },
+        {
+          "key": "C",
+          "content": "phyB既能接受光信号，也能作用于转录因子PIFs从而调节基因表达"
+        },
+        {
+          "key": "D",
+          "content": "光形态建成相关基因的表达利于植物适应出土后的环境进行光合作用"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 2
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "结合文中内容，比较植物对盐胁迫和红光这两种信号响应和转导途径的异同点。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "相同点：都通过受体接受环境信号；引发胞质钙浓度升高并激活CPKs",
+          "不同点：环境信号受体不同；响应的基因不同"
+        ]
+      },
+      "score": 3
+    }
+  ]
+}

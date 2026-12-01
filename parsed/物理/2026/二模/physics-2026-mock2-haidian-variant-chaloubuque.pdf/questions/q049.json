@@ -1,0 +1,59 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|海淀|物理|查漏补缺",
+  "id": "q049",
+  "label": "49",
+  "type": "composite",
+  "stem": [
+    "如图1所示为永磁式径向电磁阻尼器，由永磁体、定子、驱动轴和转子组成，永磁体安装在转子上，驱动轴驱动转子转动，定子上的线圈切割“旋转磁场”产生感应电流，从而产生制动力。如图2所示，单个永磁体的质量为$m$，长为$L_1$、宽为$L_2$（宽度相对于所在处的圆周长度小得多，可近似为一段小圆弧）、厚度很小可忽略不计，永磁体的间距为$L_2$，永磁体在转子圆周上均匀分布，相邻磁体磁极安装方向相反，靠近磁体表面处的磁场可视为匀强磁场，方向垂直表面向上或向下，磁感应强度大小为$B$，相邻磁体间的磁场互不影响。定子的圆周上固定着多组金属线圈，每组线圈有两个矩形线圈组成，连接方式如图2所示，每个矩形线圈的匝数为$N$、电阻为$R$，长为$L_1$，宽为$L_2$，线圈的间距为$L_2$。转子半径为$r$，转轴及转子质量不计，定子和转子之间的缝隙忽略不计。",
+    {
+      "asset": "a_s01_p014_f01",
+      "caption": "图1、图2、图3"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "求电磁阻尼器中线圈的个数$n_1$和永磁体的个数$n_2$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$n_1=\\frac{\\pi r}{2L_2}$，$n_2=\\frac{\\pi r}{L_2}$"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "当转子角速度为$\\omega$时，求流过每组线圈电流$I$的大小：",
+      "answer": {
+        "source": "question_document",
+        "content": "$I=\\frac{NBL_1\\omega r}{R}$"
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "stem": "若转子的初始角速度为$\\omega_0$，求转子转过的最大角度$\\theta_m$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\theta_m=\\frac{mR\\omega_0}{N^2B^2L_1^2}$"
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "calculation",
+      "stem": "若在外力作用下转子加速，转子角速度$\\omega$随转过的角度$\\theta$的图像如图3所示，求转过$\\theta_1$过程中外力做的功$W_{\\text{外}}$。",
+      "answer": {
+        "source": "question_document",
+        "content": "$W_{\\text{外}}=\\frac{\\pi\\omega_1\\theta_1N^2B^2L_1^2r^3}{2RL_2}+\\frac{\\pi m\\omega_1^2r^3}{2L_2}$"
+      }
+    }
+  ],
+  "pages": [
+    14
+  ]
+}

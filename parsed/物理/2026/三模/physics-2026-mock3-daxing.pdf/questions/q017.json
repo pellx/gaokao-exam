@@ -1,0 +1,74 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|三模|北京精华学校|物理|三模",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "score": 9,
+  "pages": [
+    8
+  ],
+  "stem": [
+    "如图所示，高度$h=0.8\\mathrm{m}$的水平桌面上放置两个相同物块$A$、$B$，质量$m_A=m_B=0.1\\mathrm{kg}$。$A$、$B$间夹一压缩量$\\Delta x=0.1\\mathrm{m}$的轻弹簧，弹簧与$A$、$B$不拴接。同时由静止释放$A$、$B$，弹簧恢复原长时$A$恰好从桌面左端沿水平方向飞出，水平射程$x_A=0.4\\mathrm{m}$；$B$脱离弹簧后沿桌面滑行一段距离$x_B=0.25\\mathrm{m}$后停止。$A$、$B$均视为质点，取重力加速度$g=10\\mathrm{m/s^2}$。求：",
+    {
+      "asset": "a_s01_p008_f01"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "pages": [
+        8
+      ],
+      "stem": "脱离弹簧时$A$的速度大小$v_A$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$v_A=1\\mathrm{m/s}$"
+      },
+      "analysis": [
+        "弹簧恢复原长时$A$恰好从桌面左端沿水平方向飞出，$A$飞出后做平抛运动，由平抛运动的规律可得：",
+        "水平射程：$x_A=v_A t$------1分",
+        "下落高度：$h=\\frac{1}{2}gt^2$------1分",
+        "联立解得：$v_A=1\\mathrm{m/s}$------1分"
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "pages": [
+        8
+      ],
+      "stem": "脱离弹簧时$B$的速度大小$v_B$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$v_B=1\\mathrm{m/s}$"
+      },
+      "analysis": [
+        "物块$A$、$B$与弹簧作用过程，由题意可知物块$A$、$B$受到的滑动摩擦力等大反向，则物块$A$、$B$与弹簧组成的系统合外力为零，满足动量守恒定律，以向右为正方向，则有：",
+        "$-m_Av_A+m_Bv_B=0$------2分",
+        "解得：$v_B=1\\mathrm{m/s}$------1分"
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "pages": [
+        8
+      ],
+      "stem": "物块与桌面间的动摩擦因数$\\mu$。",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\mu=0.2$"
+      },
+      "analysis": [
+        "对$B$脱离弹簧后沿桌面滑行一段距离$x_B=0.25\\mathrm{m}$后停止的过程，根据动能定理得：",
+        "$-\\mu m_B g x_B=0-\\frac{1}{2}m_Bv_B^2$------2分",
+        "解得物块与桌面间的动摩擦因数为$\\mu=0.2$------1分"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|昌平|物理|",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "stem": [
+    "有一项荡绳过河的运动项目，可简化为如图所示的模型，不可伸长的轻绳一端固定在$O$点，运动员（可看作质点）抓住绳子另一端从高台边缘$A$点无初速度离开，在最低点$B$松开绳子，落在水平地面上的$C$点。已知绳的长度为$l$，$AO$与竖直方向的夹角为$\\theta$，$A$、$C$间的竖直高度为$h$，运动员的质量为$m$，重力加速度为$g$，忽略空气阻力。求：",
+    {
+      "asset": "a_s01_p006_f02"
+    }
+  ],
+  "score": 9,
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "到达$B$点时运动员的速度大小$v_B$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$v_B=\\sqrt{2gl(1-\\cos\\theta)}$"
+      },
+      "analysis": [
+        "由$A$到$B$过程中机械能守恒",
+        "$$mgl(1-\\cos\\theta)=\\frac{1}{2}mv_B{}^2$$"
+      ],
+      "score": 3,
+      "pages": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "到达$B$点（未松开绳）时绳对运动员的拉力大小$F$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$F=(3-2\\cos\\theta)mg$"
+      },
+      "analysis": [
+        "到达点$B$，根据牛顿第二定律",
+        "$$F-mg=\\frac{mv_B{}^2}{l}$$"
+      ],
+      "score": 3,
+      "pages": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "stem": "落地时运动员的速度大小$v_C$。",
+      "answer": {
+        "source": "question_document",
+        "content": "$v_C=\\sqrt{2gh}$"
+      },
+      "analysis": [
+        "由$A$到$C$过程中机械能守恒",
+        "$$mgh=\\frac{1}{2}mv_C{}^2$$"
+      ],
+      "score": 3,
+      "pages": [
+        6,
+        9
+      ]
+    }
+  ],
+  "pages": [
+    6,
+    9
+  ]
+}

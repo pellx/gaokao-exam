@@ -1,0 +1,116 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|朝阳|化学|",
+  "id": "q016",
+  "label": "16",
+  "type": "composite",
+  "materials": [
+    "m001",
+    "m003"
+  ],
+  "stem": "纯碱（$\\mathrm{Na_2CO_3}$）制备方法的发展体现了化学科学与技术的不断进步。",
+  "score": 12,
+  "pages": [
+    7
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "用离子方程式表示 $\\mathrm{Na_2CO_3}$ 溶液显碱性的原因：______。",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\mathrm{CO_3^{2-}}+\\mathrm{H_2O}\\rightleftharpoons\\mathrm{HCO_3^-}+\\mathrm{OH^-}$（2分）"
+      },
+      "score": 2
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": "自古我国西北盐湖地区就有“夏天晒盐、冬天捞碱”的传统。“冬天捞碱”体现了 $\\mathrm{Na_2CO_3}$ 的溶解度______的特点。",
+      "answer": {
+        "source": "question_document",
+        "content": "随温度降低显著减小（2分）"
+      },
+      "score": 2
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": "18世纪，用 $\\mathrm{Na_2SO_4}$、C、$\\mathrm{CaCO_3}$ 混合加热制得 $\\mathrm{Na_2CO_3}$，同时生成CaS和CO。该反应的化学方程式是______。",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\mathrm{Na_2SO_4}+4\\mathrm{C}+\\mathrm{CaCO_3}\\xrightarrow{\\Delta}\\mathrm{CaS}+\\mathrm{Na_2CO_3}+4\\mathrm{CO}\\uparrow$（2分）"
+      },
+      "score": 2
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "composite",
+      "stem": [
+        "20世纪初，我国化学工业科学家侯德榜创造性地提出了侯氏制碱法，流程如下。",
+        {
+          "asset": "a016"
+        },
+        "已知：",
+        {
+          "table": {
+            "header": [
+              "盐",
+              "NaCl",
+              "$\\mathrm{NH_4Cl}$",
+              "$\\mathrm{NaHCO_3}$"
+            ],
+            "rows": [
+              [
+                "溶解度/g（20 ℃，100 g $\\mathrm{H_2O}$）",
+                "35.9",
+                "37.2",
+                "9.6"
+              ]
+            ]
+          }
+        }
+      ],
+      "parts": [
+        {
+          "id": "r1",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "“碳酸化”过程中发生主要反应的化学方程式是______。",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\mathrm{NaCl}+\\mathrm{NH_3}+\\mathrm{CO_2}+\\mathrm{H_2O}=\\mathrm{NaHCO_3}\\downarrow+\\mathrm{NH_4Cl}$（2分）"
+          },
+          "score": 2
+        },
+        {
+          "id": "r2",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "在20 ℃时进行“碳酸化”，结合数据分析优先析出 $\\mathrm{NaHCO_3}$ 的原因：______。",
+          "answer": {
+            "source": "question_document",
+            "content": "随着 $\\mathrm{CO_2}$ 的通入，$c(\\mathrm{HCO_3^-})$ 逐渐增大，$\\mathrm{NaHCO_3}$ 的溶解度最小，先达到饱和（或生成 $\\mathrm{NaHCO_3}$ 与 $\\mathrm{NH_4Cl}$ 的质量比为84/53.5，大于两者溶解度之比9.6/37.2，$\\mathrm{NaHCO_3}$ 先达到饱和析出，2分）"
+          },
+          "score": 2
+        },
+        {
+          "id": "r3",
+          "label": "③",
+          "type": "fill_blank",
+          "stem": "母液Ⅰ“吸氨”有利于“盐析”时NaCl的溶解，结合方程式解释原因：______。",
+          "answer": {
+            "source": "question_document",
+            "content": "通入 $\\mathrm{NH_3}$ 发生：$\\mathrm{NH_3}+\\mathrm{HCO_3^-}=\\mathrm{NH_4^+}+\\mathrm{CO_3^{2-}}$，$c(\\mathrm{NH_4^+})$ 增大，促进“冷析”过程 $\\mathrm{NH_4Cl}$ 析出，$c(\\mathrm{Cl^-})$ 减小，有利于“盐析”时NaCl的溶解（2分）"
+          },
+          "score": 2
+        }
+      ]
+    }
+  ]
+}

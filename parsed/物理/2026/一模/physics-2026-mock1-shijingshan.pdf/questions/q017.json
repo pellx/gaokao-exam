@@ -1,0 +1,71 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|石景山|物理|",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "materials": [
+    "m001",
+    "m003"
+  ],
+  "stem": [
+    "如图所示为游乐场“旋转飞椅”的简化原理图。处于水平面内的圆形转盘，可绕穿过其中心的竖直轴转动。让转盘由静止开始逐渐加速转动，经过一段时间后，游客与转盘一起做匀速圆周运动，达到稳定状态，此时轻绳与竖直方向夹角为$\\theta$。已知绳长为$L$且不可伸长，悬点与转轴中心的距离为$r$，座椅与游客可视为质点，总质量为$m$，重力加速度为$g$，不计空气阻力，求：",
+    {
+      "asset": "a024"
+    }
+  ],
+  "score": 9,
+  "pages": [
+    7
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "轻绳拉力的大小$T$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$T=\\frac{mg}{\\cos\\theta}$"
+      },
+      "analysis": "在竖直方向受力平衡$T\\cos\\theta=mg$，解得$T=\\frac{mg}{\\cos\\theta}$。",
+      "score": 3,
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "转盘角速度的大小$\\omega$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\omega=\\sqrt{\\frac{g\\tan\\theta}{r+L\\sin\\theta}}$"
+      },
+      "analysis": "根据牛顿第二定律$mg\\tan\\theta=m\\omega^2(r+L\\sin\\theta)$，解得$\\omega=\\sqrt{\\frac{g\\tan\\theta}{r+L\\sin\\theta}}$。",
+      "score": 3,
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "stem": "从静止到稳定转动，轻绳拉力对座椅与游客做的功$W$。",
+      "answer": {
+        "source": "question_document",
+        "content": "$W=mgL(1-\\cos\\theta)+\\frac{1}{2}mg\\tan\\theta(r+L\\sin\\theta)$"
+      },
+      "analysis": [
+        "稳定转动时，座椅和游客的速度$v=\\omega(r+L\\sin\\theta)$。",
+        "从静止到稳定转动，根据动能定理$W-mgL(1-\\cos\\theta)=\\frac{1}{2}mv^2$，解得$W=mgL(1-\\cos\\theta)+\\frac{1}{2}mg\\tan\\theta(r+L\\sin\\theta)$。"
+      ],
+      "score": 3,
+      "pages": [
+        7
+      ]
+    }
+  ]
+}

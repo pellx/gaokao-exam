@@ -1,0 +1,169 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|二模|昌平|化学|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "score": 13,
+  "stem": [
+    "电镀污泥（主要成分是CuO，含有Fe₂O₃等）是电镀废水处理过程中产生的废弃物，其无害化处理和资源化回收技术一直是研究热点。一种综合回收的工艺路线如下：",
+    {
+      "asset": "a024"
+    },
+    "资料：",
+    "ⅰ．萃取剂由N902（可用HR表示）溶解在煤油中制得，萃取金属离子的反应如下：$\\mathrm{M^{n+}(aq) + nHR(org) \\rightleftharpoons MR_n(org) + nH^+(aq)}$（Mⁿ⁺：Cu²⁺、Fe³⁺；org：有机相；aq：水相）",
+    "ⅱ．常用分配系数表示萃取达到平衡时溶质X在两溶剂中的浓度之比，常用萃取率表示有机相中溶质X的物质的量与初始总物质的量之比。即：",
+    "分配系数＝$\\dfrac{c_{\\mathrm{org}}(X)}{c_{\\mathrm{aq}}(X)}$　萃取率＝$\\dfrac{n_{\\mathrm{org}}(X)}{n_总(X)}\\times100\\%$"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "浸出时，反应的离子方程式主要是：______、$\\mathrm{CuO + 2H^+ = Cu^{2+} + H_2O}$。",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\mathrm{Fe_2O_3 + 6H^+ = 2Fe^{3+} + 3H_2O}$"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": "操作ⅰ是______。",
+      "answer": {
+        "source": "question_document",
+        "content": "萃取分液"
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": "操作ⅱ中发生反应的离子方程式为______。",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\mathrm{Fe^{3+} + 3NH_3\\cdot H_2O = Fe(OH)_3\\downarrow + 3NH_4^+}$"
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "composite",
+      "stem": "本实验中Cu²⁺的分配系数为50。",
+      "parts": [
+        {
+          "id": "p1",
+          "label": "①",
+          "type": "calculation",
+          "stem": "一次性取用20 mL萃取剂与100 mL浸出液充分振荡。Cu²⁺的萃取率为______。",
+          "answer": {
+            "source": "question_document",
+            "content": "90.9%"
+          }
+        },
+        {
+          "id": "p2",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": [
+            "相关研究认为可采用多级萃取获得更高的萃取率。一种三级萃取的设计示意图及模拟实验得到的数据表如下：",
+            {
+              "asset": "a025"
+            },
+            {
+              "table": {
+                "header": [
+                  "萃取处理",
+                  "总萃取率%"
+                ],
+                "rows": [
+                  [
+                    "1级",
+                    "83.3%"
+                  ],
+                  [
+                    "2级",
+                    "97.2%"
+                  ],
+                  [
+                    "3级",
+                    "99.9%"
+                  ]
+                ]
+              }
+            },
+            "通过比较①和②中______（填“1级”、“2级”或“3级”）中Cu²⁺的萃取率，可分析得到结论：多级萃取的效果好于一次性萃取。"
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "2级"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "label": "（5）",
+      "type": "composite",
+      "stem": [
+        "实验表明，有机相中的铜离子可被硫酸反萃，所用硫酸浓度不同，会影响铜反萃率，经过足够长的时间后，实验结果如图所示。",
+        {
+          "asset": "a026"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p1",
+          "label": "①",
+          "type": "short_answer",
+          "stem": "结合化学用语解释随硫酸浓度增大，铜反萃率提升的原因：______。",
+          "answer": {
+            "source": "question_document",
+            "content": "Cu²⁺(aq) + 2HR(org) ⇌ CuR₂(org) + 2H⁺(aq)，c(H⁺)增大，平衡逆移，c(Cu²⁺)增大，铜反萃率提升"
+          }
+        },
+        {
+          "id": "p2",
+          "label": "②",
+          "type": "short_answer",
+          "stem": "在硫酸浓度为2 mol·L⁻¹时，其他条件不变，只升高温度，______（“能”、“不能”、“无法判断”）提升反萃率，理由是______。",
+          "answer": {
+            "source": "question_document",
+            "content": "无法判断，没有萃取反应的热效应（ΔH）数据，因此无法判断当温度升高时，反萃平衡的移动方向"
+          }
+        },
+        {
+          "id": "p3",
+          "label": "③",
+          "type": "multiple_choice",
+          "stem": "下列说法正确的是______。",
+          "options": [
+            {
+              "key": "a",
+              "content": "一般选用4 mol·L⁻¹硫酸进行本步操作"
+            },
+            {
+              "key": "b",
+              "content": "反萃后得到CuSO₄晶体的操作是：蒸发浓缩、趁热过滤、洗涤干燥"
+            },
+            {
+              "key": "c",
+              "content": "操作后HR可循环利用"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "a",
+              "c"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "pages": [
+    8
+  ]
+}

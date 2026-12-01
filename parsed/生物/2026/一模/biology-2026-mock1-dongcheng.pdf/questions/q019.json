@@ -1,0 +1,83 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|东城|生物|",
+  "id": "q019",
+  "label": "19",
+  "type": "composite",
+  "stem": "RPW能显著增强植物对白粉病病菌（一种真菌）的抗性。研究人员对乙烯和RPW在防御白粉病病菌过程中的关系进行研究。",
+  "score": 11,
+  "pages": [
+    8
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "乙烯主要对果实有______作用，还能够参与病菌的防御。ACC氧化酶（ACO）可催化ACC转化成乙烯。",
+      "answer": {
+        "source": "question_document",
+        "content": "促进成熟"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": [
+        "研究人员构建拟南芥突变体并接种白粉病病菌，10天后统计叶片上孢子数量，图1结果说明乙烯能______RPW抗白粉病的作用。用台盼蓝染液对叶片染色，结果如图2。结合两图，推测RPW抗白粉病是通过______。",
+        "组1：对照组　　组2：RPW过表达突变体",
+        "组3：ACO缺失突变体　　组4：RPW过表达+ACO缺失双突变体",
+        {
+          "asset": "a014",
+          "caption": "图1"
+        },
+        {
+          "asset": "a015",
+          "caption": "图2"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "抑制",
+          "诱导被感染的细胞死亡，抑制白粉病病菌在植株叶片上的增殖"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": [
+        "为进一步研究RPW与乙烯之间的关系，研究人员将构建的RPW-HA融合基因、ACO-Flag融合基因的表达载体导入植物叶片，36小时后，将叶片研磨，取上清液分成两份，一份对总蛋白进行检测，另一份用Flag抗体偶联的琼脂糖珠处理，收集琼脂糖珠上的蛋白进行检测。图3结果支持RPW通过与ACO结合增加ACO的稳定性，减少ACO降解，从而增加乙烯含量。请在答题卡的图中补充相应的实验结果。",
+        {
+          "asset": "a016",
+          "caption": "图3"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          {
+            "asset": "a017"
+          }
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "综合上述研究，完善植株抵抗病菌反应的机制图，请在答题卡方框中选填“RPW”“ACO”“乙烯”，用箭头连接，并标注它们之间的关系（“＋”表示正调控，“－”表示负调控）。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          {
+            "asset": "a018"
+          }
+        ]
+      }
+    }
+  ]
+}

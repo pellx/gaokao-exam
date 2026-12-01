@@ -1,0 +1,107 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|房山|生物|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "stem": [
+    "光呼吸是植物在光照下消耗$\\mathrm{O}_{2}$并释放$\\mathrm{CO}_{2}$的代谢过程（图1），其代谢产物2-磷酸乙醇酸（2-PG）对光合作用相关酶有毒害作用且易造成碳丢失。",
+    {
+      "asset": "a008",
+      "caption": "图1"
+    }
+  ],
+  "score": 12,
+  "pages": [
+    7
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "R酶是一种双功能酶，据图1分析R酶的功能是______，其作用场所是______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "催化$\\mathrm{C}_{5}$与$\\mathrm{CO}_{2}$或与$\\mathrm{O}_{2}$的结合",
+          "叶绿体基质"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": [
+        "PGLP是催化2-PG降解的光呼吸关键酶。",
+        {
+          "asset": "a009",
+          "caption": "图2"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "PGLP突变体在正常浓度$\\mathrm{CO}_{2}$中发黄死亡（图2）。研究发现，叶绿体内的无机磷酸库是有限的，磷酸被2-PG大量“占用”会导致光反应产物______合成受阻，同时2-PG抑制$\\mathrm{C}_{5}$再生，2-PG积累对光合作用代谢产生毒害作用。",
+          "answer": {
+            "source": "question_document",
+            "content": "ATP、NADPH"
+          }
+        },
+        {
+          "id": "p2b",
+          "label": "②",
+          "type": "drawing",
+          "stem": "依据R酶的特性，推测高浓度$\\mathrm{CO}_{2}$环境中PGLP突变体的$\\mathrm{CO}_{2}$吸收速率，在答题卡中画出。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              {
+                "asset": "a010"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": [
+        "RNA剪接是将前体RNA中的内含子转录序列剪切，将外显子转录序列连接形成成熟mRNA的过程（图3）。为探究突变体前体RNA剪接情况，科研人员进行如下操作：提取______的RNA→______→DNA→______→电泳，依据图4结果做出判断并说明理由。",
+        {
+          "asset": "a011",
+          "caption": "图3"
+        },
+        {
+          "asset": "a012",
+          "caption": "图4（t1-t4不同PGLP突变体）"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "野生型和不同突变体",
+          "逆转录",
+          "PCR",
+          "判断：突变导致前体mRNA剪接异常",
+          "理由：野生型电泳结果只有一条带，而突变体有多条带，说明突变体产生多种长度异常的mRNA"
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "为降低光呼吸造成的能量与物质损耗，研究者通过转基因技术在植物叶绿体中引入代谢旁路，使2-PG在叶绿体内直接被降解并释放$\\mathrm{CO}_{2}$。与原光呼吸途径相比，该策略能提高光合产量的机制是______。",
+      "answer": {
+        "source": "question_document",
+        "content": "在叶绿体基质中直接释放$\\mathrm{CO}_{2}$，提高了R酶周围的$\\mathrm{CO}_{2}$浓度，减少2-PG积累，减轻对植物的毒害，促进了光合作用"
+      }
+    }
+  ]
+}

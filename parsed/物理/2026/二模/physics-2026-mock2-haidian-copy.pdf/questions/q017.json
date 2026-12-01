@@ -1,0 +1,60 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|海淀|物理|",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "score": 9,
+  "pages": [
+    6,
+    9
+  ],
+  "stem": "木块静止在光滑的水平桌面上，一子弹水平射入木块并嵌入其中，之后木块从桌面边缘抛出落至地面。落地点到桌面边缘的水平距离为$x$。已知子弹和木块的质量分别为$m$和$2m$，桌面到地面的高度为$2x$，重力加速度为$g$。不计空气阻力。求：",
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "木块从桌面边缘抛出时的速度大小$v$。",
+      "answer": {
+        "source": "question_document",
+        "content": "$v=\\frac{\\sqrt{gx}}{2}$"
+      },
+      "analysis": "子弹和木块一起从桌面边缘飞出后做平抛运动，水平方向为匀速运动 $x=vt$，竖直方向为自由落体运动 $2x=\\frac{1}{2}gt^2$，得 $v=\\frac{\\sqrt{gx}}{2}$。",
+      "pages": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "子弹射入木块前的速度大小$v_0$。",
+      "answer": {
+        "source": "question_document",
+        "content": "$v_0=\\frac{3\\sqrt{gx}}{2}$"
+      },
+      "analysis": "根据动量守恒 $mv_0=3mv$，得 $v_0=\\frac{3\\sqrt{gx}}{2}$。",
+      "pages": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "stem": "子弹嵌入木块过程中产生的热量$Q$。",
+      "answer": {
+        "source": "question_document",
+        "content": "$Q=\\frac{3}{4}mgx$"
+      },
+      "analysis": "根据能量守恒 $\\frac{1}{2}mv_0^2=\\frac{1}{2}\\cdot 3mv^2+Q$，得 $Q=\\frac{3}{4}mgx$。",
+      "pages": [
+        6,
+        9
+      ]
+    }
+  ]
+}

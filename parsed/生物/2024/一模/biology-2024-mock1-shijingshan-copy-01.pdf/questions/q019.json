@@ -1,0 +1,96 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|一模|石景山|生物|",
+  "id": "q019",
+  "label": "19",
+  "type": "composite",
+  "stem": "学习以下材料，回答（1）～（4）题。",
+  "materials": [
+    "m001"
+  ],
+  "score": 10,
+  "pages": [
+    8
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "水平放置植物时，重力可导致根向地侧生长素含量______背地侧，向地侧生长速度______背地侧，进而造成根向地生长。",
+      "answer": {
+        "source": "question_document",
+        "rubric": [
+          {
+            "content": "多于",
+            "score": 1
+          },
+          {
+            "content": "慢于"
+          }
+        ]
+      },
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "short_answer",
+      "stem": "请结合文中图示，描述水平放置幼苗时，LAZY 蛋白分布发生的变化。",
+      "answer": {
+        "source": "question_document",
+        "content": "大部分 LAZY 蛋白从柱细胞原底部一侧的细胞膜转移至重力方向一侧的细胞膜"
+      },
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": [
+        "研究者对 pLAZY 与 TOC 之间的关系开展研究，所应用技术的原理见下图（其中 AD 与 BD 只有充分接近时才可激活 LacZ 转录）。分别构建 AD-pLAZY 和 BD-TOC 的融合基因表达载体，导入酵母菌中，将上述酵母菌接种到特定的培养基上，观察到蓝色菌落，说明______。",
+        {
+          "asset": "a014"
+        },
+        "注：X 和 Y 代表待检测的目标蛋白；表达 LacZ 的酵母菌在特定培养基上菌落呈蓝色。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "pLAZY 与 TOC 可发生结合"
+      },
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "综合上述信息，解释水平放置植物一段时间后，根向地生长的机制。",
+      "answer": {
+        "source": "question_document",
+        "rubric": [
+          {
+            "content": "LAZY 磷酸化后与淀粉体上的 TOC 结合",
+            "score": 1
+          },
+          {
+            "content": "pLAZY 随淀粉体沉降重新分布",
+            "score": 1
+          },
+          {
+            "content": "促进 PIN3 再定位",
+            "score": 1
+          }
+        ]
+      },
+      "pages": [
+        8
+      ]
+    }
+  ]
+}

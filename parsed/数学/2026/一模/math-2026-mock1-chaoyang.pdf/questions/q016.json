@@ -1,0 +1,63 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|朝阳|数学|",
+  "id": "q016",
+  "label": "（16）",
+  "type": "composite",
+  "score": 13,
+  "pages": [
+    3
+  ],
+  "stem": "在 $\\triangle ABC$ 中，$\\sqrt{3}c\\sin B-b\\sin2C=0$．",
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（Ⅰ）",
+      "type": "calculation",
+      "stem": "求 $\\angle C$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\frac{\\pi}{6}$"
+      },
+      "score": 6,
+      "analysis": [
+        "解：因为 $\\sqrt{3}c\\sin B-b\\sin2C=0$，",
+        "由正弦定理 $\\frac{b}{\\sin B}=\\frac{c}{\\sin C}$，得 $\\sqrt{3}\\sin C\\sin B-\\sin B\\sin2C=0$．",
+        "所以 $\\sqrt{3}\\sin C\\sin B-2\\sin B\\sin C\\cos C=0$．",
+        "因为 $B,C\\in(0,\\pi)$，所以 $\\sin B\\neq0,\\sin C\\neq0$．",
+        "所以 $\\sqrt{3}-2\\cos C=0$，即 $\\cos C=\\frac{\\sqrt{3}}{2}$．",
+        "又因为 $C\\in(0,\\pi)$，所以 $\\angle C=\\frac{\\pi}{6}$．"
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（Ⅱ）",
+      "type": "calculation",
+      "stem": [
+        "若 $a=2\\sqrt{3}$，再从条件①、条件②、条件③这三个条件中选择一个作为已知，使得 $\\triangle ABC$ 有两个，求这两个三角形的面积．",
+        "条件①：$b=4$；",
+        "条件②：$\\sin A=\\frac{\\sqrt{21}}{7}$；",
+        "条件③：$c=\\sqrt{7}$．",
+        "注：如果选择的条件不符合要求，第（Ⅱ）问得 $0$ 分；如果选择多个符合要求的条件分别解答，按第一个解答计分．"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "选择条件②：$\\frac{5\\sqrt{3}}{2}$，$\\frac{\\sqrt{3}}{2}$．",
+          "选择条件③：以下同选条件②．"
+        ]
+      },
+      "analysis": [
+        "选择条件②：$\\sin A=\\frac{\\sqrt{21}}{7}$．",
+        "由正弦定理 $\\frac{a}{\\sin A}=\\frac{c}{\\sin C}$，得 $c=\\frac{a}{\\sin A}\\sin C=\\frac{2\\sqrt{3}}{\\frac{\\sqrt{21}}{7}}\\times\\frac{1}{2}=\\sqrt{7}$．",
+        "由余弦定理 $c^2=b^2+a^2-2ab\\cos C$，得 $b^2-6b+5=0$，",
+        "解得 $b=5$ 或 $b=1$．经检验知 $\\triangle ABC$ 有两个．",
+        "当 $b=5$ 时，$S_{\\triangle ABC}=\\frac{1}{2}ab\\sin C=\\frac{1}{2}\\times2\\sqrt{3}\\times5\\times\\sin\\frac{\\pi}{6}=\\frac{5\\sqrt{3}}{2}$；",
+        "当 $b=1$ 时，$S_{\\triangle ABC}=\\frac{1}{2}ab\\sin C=\\frac{1}{2}\\times2\\sqrt{3}\\times1\\times\\sin\\frac{\\pi}{6}=\\frac{\\sqrt{3}}{2}$．",
+        "选择条件③：$c=\\sqrt{7}$．",
+        "由余弦定理 $c^2=b^2+a^2-2ab\\cos C$，得 $b^2-6b+5=0$，解得 $b=5$ 或 $b=1$．",
+        "以下同选条件②．"
+      ]
+    }
+  ]
+}

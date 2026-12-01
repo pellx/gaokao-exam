@@ -1,0 +1,137 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2025|一模|房山|生物|",
+  "id": "q019",
+  "label": "19",
+  "type": "composite",
+  "stem": "动物体内的白色脂肪细胞(WAT)转化为棕色脂肪细胞(BAT)即白脂棕色化，可促进脂肪消耗，增加产热，提高瘦肉率。",
+  "score": 12,
+  "pages": [
+    7,
+    8
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": [
+        "图1 所示为有氧呼吸第______阶段，H$^+$通过复合体Ⅰ、Ⅲ、Ⅳ转运至线粒体膜间隙，并顺浓度梯度通过______(细胞结构)上的ATP 合酶，生成大量 ATP。",
+        {
+          "asset": "a019",
+          "caption": "图1、图2"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "三",
+          "线粒体内膜"
+        ],
+        "rubric": [
+          {
+            "content": "三",
+            "score": 1
+          },
+          {
+            "content": "线粒体内膜",
+            "score": 1
+          }
+        ]
+      },
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": "图2 是小鼠WAT 和BAT 细胞结构模式图，请分析图1、图2 回答问题。",
+      "pages": [
+        8
+      ],
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "①",
+          "type": "short_answer",
+          "stem": "从结构和功能相适应的角度分析，白脂棕色化之后产热效率提高的原因______。",
+          "answer": {
+            "source": "question_document",
+            "content": "巨大脂肪滴变为许多小脂肪滴，相对表面积增大易于氧化分解产热；线粒体数量增多，产热增加"
+          }
+        },
+        {
+          "id": "p2b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "N9 是复合体Ⅰ上的亚基，通过调节NAD$^+$/NADH 平衡提高白脂棕色化相关基因 UCP 的表达，促进白脂棕色化，进而______使机体产热增加，加速脂肪消耗补充能量。",
+          "answer": {
+            "source": "question_document",
+            "content": "使H$^+$通过UCP 转运至线粒体基质(减小了H$^+$跨膜浓度梯度)，减少ATP 合成占比"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "composite",
+      "stem": "线粒体的脱氢酶DLD 可促进白脂棕色化，为探究DLD 与N9 的关系，进行相关实验。",
+      "pages": [
+        8
+      ],
+      "parts": [
+        {
+          "id": "p3a",
+          "label": "①",
+          "type": "short_answer",
+          "stem": [
+            "将含 DLD 基因或含 N9 基因的过表达载体按不同组合转入细胞中，图3 结果说明______。",
+            {
+              "asset": "a020",
+              "caption": "图3、图4"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "DLD 增强了 N9 对 UCP 表达的促进作用"
+          },
+          "score": 1
+        },
+        {
+          "id": "p3b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": [
+            "利用免疫共沉淀技术研究 DLD 与 N9 的互作情况，构建两种重组质粒分别表达Flag-DLD融合蛋白、His-N9 融合蛋白，并获得转入不同质粒组合的细胞。先利用抗体甲偶联磁珠对各组总蛋白进行收集，将收集的蛋白电泳，再分别用抗体乙与抗体丙进行检测，结果如图4。实验结果表明DLD 与N9 存在互作，请根据实验步骤及结果选择对应位置的抗体。",
+            "甲：______　乙：______　丙：______",
+            "A.抗 Flag 抗体　　B.抗 His 抗体　　C.抗 UCP 抗体　　D.无关抗体"
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "A、B、A"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "DLD 基因在哺乳动物中具有保守性，有人提出可通过研发药物提高DLD 基因表达，达到减肥效果。请从稳态与平衡的角度辩证评价该方案并说明理由。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "合理：提高DLD 含量可与N9 结合共同促进白脂棕色化相关基因UCP 基因表达，促进白脂棕色化，消耗更多脂肪，达到减肥效果。",
+          "不合理：UCP 基因表达水平提高后会增加产热，可能会破坏机体体温平衡的稳态。"
+        ]
+      },
+      "pages": [
+        8
+      ]
+    }
+  ]
+}

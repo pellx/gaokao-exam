@@ -1,0 +1,92 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|丰台|物理|",
+  "id": "q020",
+  "label": "20",
+  "type": "composite",
+  "stem": [
+    "（12分）",
+    "引力波探测为研究天体系统的演化提供了重要手段。为深入理解引力波辐射的物理机制，可研究一个理想化的双星系统：两颗质量均为 $m$ 的星体，仅在万有引力作用下绕其连线中点做匀速圆周运动。已知两星体间的引力势能为 $E_p=-G\\frac{m^2}{r}$，其中两星体间距为 $r$，引力常量为 $G$，取无穷远处引力势能为零。某同学建立如下两种模型：",
+    "模型Ⅰ：假设双星系统的能量取分立值，能级结构类似于氢原子，即第 $n$ 个能级的能量可表示为 $E_n=-\\frac{A}{n^2}$（$A>0$，$n=1,2,3\\cdots\\cdots$），其中 $n=1$ 对应双星系统能量最低的定态。",
+    "模型Ⅱ：假设双星系统因持续辐射引力波而损失能量，导致 $r$ 连续减小，辐射的引力波功率 $P$ 可表示为 $P=\\frac{64G^4m^5}{5c^5r^5}$，其中 $c$ 为光速，此过程可以认为天体的质量保持不变。"
+  ],
+  "score": 12,
+  "pages": [
+    8
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "求双星系统总能量 $E$ 与两星间距 $r$ 的关系式；",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "对单个星体，由万有引力提供向心力得",
+          "$$G\\frac{m^2}{r^2}=m\\frac{v^2}{r_1},\\quad r_1=\\frac{1}{2}r$$",
+          "对双星系统，系统的总动能",
+          "$$E_k=2E_0,\\quad 其中E_0=\\frac{1}{2}mv^2$$",
+          "得 $$E_k=\\frac{Gm^2}{2r}$$",
+          "故双星系统的能量",
+          "$$E=E_k+E_p=-\\frac{Gm^2}{2r}$$"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        8,
+        11
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "在模型Ⅰ中，若已知双星系统从 $n=2$ 能级跃迁到 $n=1$ 能级时辐射的引力波能量为 $\\Delta E$。求基态时两星体间距 $r_1$ 的表达式（用 $\\Delta E$、$G$、$m$ 表示）；",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "双星系统从 $n=2$ 能级跃迁到 $n=1$ 能级能量减少量为",
+          "$$\\Delta E'=E_2-E_1=-\\frac{A}{4}-(-A)=\\frac{3}{4}A$$",
+          "根据能量守恒得",
+          "$$\\Delta E=\\Delta E'=\\frac{3}{4}A\\quad 得\\quad A=\\frac{4}{3}\\Delta E$$",
+          "由（1）知",
+          "$$E_1=-\\frac{Gm^2}{2r_1}=-A$$",
+          "得 $$r_1=\\frac{3Gm^2}{8\\Delta E}$$"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        8,
+        11
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": "在模型Ⅱ中，经过一段时间 $\\Delta t$，两星体间距减小了 $\\Delta r$（$\\Delta r\\ll r$），辐射引力波的能量为 $E_{\\text{波}}=P\\cdot\\Delta t$。某同学认为两星体间距 $r$ 会减小得越来越快。你是否同意他的想法，请说明理由。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "同意。双星系统间距由 $r$ 变为 $r-\\Delta r$ 时，系统能量减少量为",
+          "$$\\Delta E=-\\frac{Gm^2}{2r}-\\left[-\\frac{Gm^2}{2(r-\\Delta r)}\\right]=\\frac{Gm^2\\Delta r}{2r(r-\\Delta r)}$$",
+          "当 $r\\gg\\Delta r$ 时有",
+          "$$\\Delta E=\\frac{Gm^2\\Delta r}{2r^2}$$",
+          "由能量守恒得",
+          "$$\\Delta E=E_{\\text{波}}$$",
+          "即",
+          "$$\\frac{64G^4m^5}{5c^5r^5}\\Delta t=\\frac{Gm^2\\Delta r}{2r^2}$$",
+          "化简得",
+          "$$\\frac{\\Delta r}{\\Delta t}=\\frac{128G^3m^3}{5c^5r^3}\\quad 即\\quad \\frac{\\Delta r}{\\Delta t}\\propto\\frac{1}{r^3}$$",
+          "因此，随着两星体间距离 $r$ 的减小，$\\frac{\\Delta r}{\\Delta t}$ 增加，该同学的说法正确。"
+        ]
+      },
+      "score": 5,
+      "pages": [
+        8,
+        11
+      ]
+    }
+  ]
+}

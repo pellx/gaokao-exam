@@ -1,0 +1,119 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|西城|生物|",
+  "id": "q021",
+  "label": "21.",
+  "type": "composite",
+  "materials": [
+    "m002",
+    "m003"
+  ],
+  "stem": "学习以下材料，回答（1）～（5）题。",
+  "score": 12,
+  "pages": [
+    10
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "short_answer",
+      "stem": "在复制原点附近，T7 溶菌酶与 T7 RNA 聚合酶结合后______过程被终止，已合成的 RNA 链被 T7 DNA 聚合酶利用，以复制 T7 DNA。",
+      "answer": {
+        "source": "question_document",
+        "content": "转录"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "short_answer",
+      "stem": "为实现目标基因在宿主菌内的持续超突变，在开发 T7-OR 复制系统时，对 T7 溶菌酶和 T7 DNA 聚合酶的改造分别是______。",
+      "answer": {
+        "source": "question_document",
+        "content": "使 T7 溶菌酶降解细菌细胞壁功能缺失；降低 T7 DNA 聚合酶的保真性"
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "composite",
+      "stem": [
+        "获取用于 β-内酰胺酶基因加速进化的 R 菌株时，下列组件应构建到图 2 中哪种结构上。",
+        {
+          "asset": "a020",
+          "caption": "图2"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p1",
+          "label": "①",
+          "type": "short_answer",
+          "stem": "T7 DNA 聚合酶基因______；",
+          "answer": {
+            "source": "question_document",
+            "content": "质粒 1"
+          }
+        },
+        {
+          "id": "p2",
+          "label": "②",
+          "type": "short_answer",
+          "stem": "T7 复制原点______；",
+          "answer": {
+            "source": "question_document",
+            "content": "质粒 2"
+          }
+        },
+        {
+          "id": "p3",
+          "label": "③",
+          "type": "short_answer",
+          "stem": "β-内酰胺酶基因______。",
+          "answer": {
+            "source": "question_document",
+            "content": "质粒 2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "multiple_choice",
+      "stem": "关于 β-内酰胺酶进化实验和 T7-OR 复制系统的叙述，正确的有______。",
+      "options": [
+        {
+          "key": "A",
+          "content": "目标基因快速高频突变，依赖系统导致的高突变率和大肠杆菌快速繁殖能力"
+        },
+        {
+          "key": "B",
+          "content": "该系统使酶活性提升 5000 倍，说明可通过定向突变提升蛋白质功能"
+        },
+        {
+          "key": "C",
+          "content": "进化出的突变位点与临床耐药菌高度一致，体现实验室进化结果的实用性"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A",
+          "C"
+        ]
+      }
+    },
+    {
+      "id": "p5",
+      "label": "（5）",
+      "type": "short_answer",
+      "stem": "请说明 T7-OR 复制系统与传统诱变相比在基因加速进化方面的优势。",
+      "answer": {
+        "source": "question_document",
+        "content": "仅针对外源目标基因进行突变，不导致宿主菌自身基因突变，宿主菌成活率高，目标基因持续超突变，进化速度快。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|二模|海淀|生物|查漏补缺",
+  "id": "q030",
+  "label": "25",
+  "type": "composite",
+  "stem": "学习以下材料，回答（1）～（4）题。",
+  "materials": [
+    "m002",
+    "m014"
+  ],
+  "parts": [
+    {
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "在叶绿体类囊体上的光合色素吸收光能后，将水分解为______和H$^+$，同时产生电子，经过电子传递链，最终与H$^+$和NADP$^+$结合形成______，同时在酶的参与下利用H$^+$跨膜产生的势能生成ATP。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "氧气",
+          "NADPH"
+        ]
+      },
+      "id": "p1"
+    },
+    {
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": "环式电子传递与线性电子传递相比，能够______（填“提高”或“降低”）ATP/NADPH比例，提高暗反应的效率。",
+      "answer": {
+        "source": "question_document",
+        "content": "提高"
+      },
+      "id": "p2"
+    },
+    {
+      "label": "（3）",
+      "type": "multiple_choice",
+      "stem": "对文中强光胁迫下植物光合电子传递链调控机制的理解，正确的叙述包括（　　）（多选）",
+      "options": [
+        {
+          "key": "A",
+          "content": "强光下，C37仅调控光合电子传递链中的线性电子传递过程"
+        },
+        {
+          "key": "B",
+          "content": "强光下，C37通过与Cyt b6/f结合，提高Cyt b6/f到PSⅠ的电子传递效率"
+        },
+        {
+          "key": "C",
+          "content": "C37可减少ROS积累，保证了强光下光反应的顺利进行"
+        },
+        {
+          "key": "D",
+          "content": "C37突变体转入高表达的C37基因，可降低强光下的细胞凋亡率"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "id": "p3"
+    },
+    {
+      "label": "（4）",
+      "type": "fill_blank",
+      "stem": "研究发现，类囊体腔内H$^+$浓度适当增加，可以保护PSⅡ免受强光破坏。综合上述所有信息，从适应的角度阐释环式电子传递对于植物应对光胁迫的意义。",
+      "answer": {
+        "source": "question_document",
+        "content": "ATP/NADPH比例上升，提高暗反应的效率。"
+      },
+      "id": "p4"
+    }
+  ],
+  "pages": [
+    13
+  ]
+}

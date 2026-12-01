@@ -1,0 +1,50 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|昌平|数学|",
+  "id": "q016",
+  "label": "（16）",
+  "type": "composite",
+  "stem": "在 $\\triangle ABC$ 中，$2b\\sin C=\\sqrt{6}$，$\\cos B=-\\frac{1}{2}$，$\\angle A$ 的平分线与 $BC$ 交于点 $D$.",
+  "score": 13,
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（Ⅰ）",
+      "type": "calculation",
+      "stem": "求 $c$ 的值；",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\sqrt{2}$"
+      },
+      "analysis": "在 $\\triangle ABC$ 中，因为 $\\cos B=-\\frac{1}{2}$，$0<\\angle B<\\pi$，所以 $\\angle B=\\frac{2\\pi}{3}$. 由正弦定理 $\\frac{b}{\\sin B}=\\frac{c}{\\sin C}$ 及 $2b\\sin C=\\sqrt{6}$ 得 $c\\sin\\frac{2\\pi}{3}=\\frac{\\sqrt{6}}{2}$. 所以 $c=\\sqrt{2}$."
+    },
+    {
+      "id": "p2",
+      "label": "（Ⅱ）",
+      "type": "calculation",
+      "stem": [
+        "再从条件①、条件②、条件③这三个条件中选择一个作为已知，使 $\\triangle ABC$ 存在且唯一确定，求 $AD$ 的长.",
+        "条件①：$BC$ 边上的高为 $\\sqrt{3}$；",
+        "条件②：$\\triangle ABC$ 的面积为 $\\frac{\\sqrt{3}}{2}$；",
+        "条件③：$\\triangle ABC$ 的周长为 $\\sqrt{6}+2\\sqrt{2}$.",
+        "注：如果选择的条件不符合要求，第（Ⅱ）得 0 分；如果选择多个符合要求的条件分别解答，按第一个解答计分."
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "$\\sqrt{3}$"
+      },
+      "analysis": [
+        "选择条件②：$\\triangle ABC$ 的面积为 $\\frac{\\sqrt{3}}{2}$.",
+        "由（Ⅰ）知 $c=\\sqrt{2}$，$\\frac{1}{2}ac\\sin B=\\frac{\\sqrt{3}}{2}$，解得 $a=\\sqrt{2}$. 所以 $\\triangle ABC$ 为等腰三角形. 所以 $\\angle A=\\frac{\\pi}{6}$.",
+        "因为 $AD$ 为 $\\angle A$ 的平分线，所以 $\\angle ADB=\\frac{\\pi}{4}$. 由正弦定理 $\\frac{AD}{\\sin B}=\\frac{AB}{\\sin\\angle ADB}$，得 $AD=\\frac{\\sqrt{2}\\times\\frac{\\sqrt{3}}{2}}{\\frac{\\sqrt{2}}{2}}=\\sqrt{3}$.",
+        "选择条件③：$\\triangle ABC$ 的周长为 $\\sqrt{6}+2\\sqrt{2}$.",
+        "因为 $\\triangle ABC$ 的周长为 $\\sqrt{6}+2\\sqrt{2}$，由（Ⅰ）知 $c=\\sqrt{2}$，所以 $a+b=\\sqrt{6}+\\sqrt{2}$.",
+        "由余弦定理 $b^2=a^2+c^2-2ac\\cos B$ 得 $(\\sqrt{6}+\\sqrt{2}-a)^2=a^2+2-2\\sqrt{2}a\\times(-\\frac{1}{2})$. 解得 $a=\\sqrt{2}$. 所以 $\\triangle ABC$ 为等腰三角形. 所以 $\\angle A=\\frac{\\pi}{6}$.",
+        "因为 $AD$ 为 $\\angle A$ 的平分线，所以 $\\angle ADB=\\frac{\\pi}{4}$. 由正弦定理 $\\frac{AD}{\\sin B}=\\frac{AB}{\\sin\\angle ADB}$，得 $AD=\\frac{\\sqrt{2}\\times\\frac{\\sqrt{3}}{2}}{\\frac{\\sqrt{2}}{2}}=\\sqrt{3}$."
+      ]
+    }
+  ],
+  "pages": [
+    3
+  ]
+}

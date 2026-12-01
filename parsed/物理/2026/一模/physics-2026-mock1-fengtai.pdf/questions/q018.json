@@ -1,0 +1,90 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|丰台|物理|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "stem": [
+    "（9分）",
+    "如图所示，电阻为 $r$ 的导体棒在外力的作用下沿光滑导线框向右做匀速运动，线框中接有阻值为 $R$ 的电阻。线框放在磁感应强度为 $B$ 的匀强磁场中，磁场方向垂直于线框平面。导体棒 $ab$ 的长度为 $l$，导体棒的速度为 $v$，线框的电阻不计。",
+    {
+      "asset": "a024"
+    }
+  ],
+  "score": 9,
+  "pages": [
+    7
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "composite",
+      "stem": "由法拉第电磁感应定律可得出导体棒产生的电动势 $E=Blv$，求：",
+      "pages": [
+        7
+      ],
+      "parts": [
+        {
+          "id": "p1a",
+          "label": "a.",
+          "type": "short_answer",
+          "stem": "比较导体棒 $ab$ 两端电势的高低，并求出导体棒两端电压 $U$；",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "根据楞次定律，导体棒中的电流方向为由 $a$ 到 $b$，得",
+              "$$\\varphi_a<\\varphi_b$$",
+              "根据法拉第电磁感应定律、闭合电路欧姆定律",
+              "$$E=Blv,\\quad I=\\frac{E}{R+r},\\quad U=IR$$",
+              "得 $$U=\\frac{BlvR}{R+r}$$"
+            ]
+          },
+          "score": 3,
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "p1b",
+          "label": "b.",
+          "type": "short_answer",
+          "stem": "导体棒受到外力的大小 $F$；",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "导体棒向右运动过程中受到与运动方向相反的安培力 $F_{\\text{安}}$，由导体棒匀速运动可知",
+              "$$F=F_{\\text{安}},\\quad F_{\\text{安}}=BIL$$",
+              "得 $$F=\\frac{B^2l^2v}{R+r}$$"
+            ]
+          },
+          "score": 3,
+          "pages": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "proof",
+      "stem": "电动势的定义为 $E=\\frac{W}{q}$，其中 $W$ 是电源内部非静电力移动电荷量为 $q$ 的电荷所做的功。请结合电动势的定义，推导导体棒产生的电动势 $E=Blv$。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "导体棒向右运动时，导体棒中的自由电子 $e$ 受到沿导体棒方向的洛伦兹力充当非静电力",
+          "$$F_{\\text{洛}}=evB$$",
+          "自由电子 $e$ 在非静电力的作用下从导体棒 $b$ 端运动到 $a$ 端的过程中，非静电力做功",
+          "$$W=evBl$$",
+          "根据电动势的定义可得",
+          "$$E=\\frac{W}{e}=Blv$$"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        7
+      ]
+    }
+  ]
+}

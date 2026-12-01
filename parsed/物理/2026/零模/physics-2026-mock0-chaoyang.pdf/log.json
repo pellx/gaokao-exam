@@ -1,0 +1,14 @@
+{
+  "format": "exam-log/v2",
+  "paper": "2026|零模|八十中|物理|",
+  "extraction": {
+    "status": "verified",
+    "tool": "PyMuPDF 1.28.6（文本定位与嵌入图提取）、pypdf 6.21.4、Poppler pdftotext -layout（交叉核对）；逐页对照渲染图复核",
+    "notes": [
+      "答案与解析位于同一 PDF 的第 12—17 页，故 answer.source 统一记为 question_document，未另列 answer_files。",
+      "卷面仅统一给出“多选题选全得 3 分，漏选得 2 分，有错选不得分”，未逐题标注单选或多选，故第 1—14 题均按 multiple_choice 记录；各题正确选项个数见 answer.choices。",
+      "第 16 题第（4）问解析中的图像与第（3）问选项 B 在 PDF 内为同一图像对象（xref 227），按资源去重原则复用 a018。",
+      "第 2 题选项 B、D 中的 ${}_{92}^{213}\\mathrm{U}$ 按原卷保留，未改动原题数值。"
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|西城|生物|",
+  "id": "q019",
+  "label": "19.",
+  "type": "composite",
+  "materials": [
+    "m002"
+  ],
+  "stem": "肿瘤细胞可分泌乳酸，肿瘤微环境中乳酸积累会减弱细胞毒性 T 淋巴细胞（Tc 细胞）的杀伤能力。",
+  "score": 12,
+  "pages": [
+    8
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "short_answer",
+      "stem": "从免疫系统的功能分析，肿瘤微环境中乳酸积累可帮助肿瘤细胞逃避______。",
+      "answer": {
+        "source": "question_document",
+        "content": "免疫监视"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "short_answer",
+      "stem": [
+        "Tc 细胞可通过分泌肿瘤坏死因子（TNF）等发挥杀伤作用。用 M 蛋白抑制剂、乳酸处理活化的 Tc 细胞，分选高表达 TNF 的 Tc 细胞，结果如图1所示（数值为高表达 TNF 的 Tc 细胞占全部 Tc 细胞的百分比）。结果表明乳酸可通过 M 蛋白抑制 Tc 细胞活性，依据是______。",
+        {
+          "asset": "a014",
+          "caption": "图1"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "高表达 TNF 的 Tc 占全部 Tc 的百分比：第 1 组-第 2 组＞第 3 组-第 4 组"
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "composite",
+      "stem": [
+        "为探究 M 蛋白抑制 Tc 细胞活性的机制，利用甲乙丙三种转基因小鼠，通过杂交和筛选，获得仅在 T 细胞中 M 基因被敲除且 T 细胞能表达特定抗原受体 D 的小鼠。",
+        {
+          "asset": "a015",
+          "caption": "图2"
+        },
+        "注：LoxP 为一段特殊的 DNA 序列，被 A 基因编码的重组酶识别并剪切后，两个 LoxP 之间的序列将被删除。T 启动子是 T 细胞特异性启动子。D 基因编码的抗原受体能够特异性识别卵清蛋白肽段。"
+      ],
+      "parts": [
+        {
+          "id": "p1",
+          "label": "①",
+          "type": "short_answer",
+          "stem": "获取基因型为______的纯合小鼠作为实验组。",
+          "answer": {
+            "source": "question_document",
+            "content": "M'M'AADD"
+          }
+        },
+        {
+          "id": "p2",
+          "label": "②",
+          "type": "short_answer",
+          "stem": [
+            "提取实验组和对照组小鼠 Tc 细胞，用______处理以活化 Tc 细胞。检测小鼠活化的 Tc 细胞膜上葡萄糖转运蛋白 1（GLUT1）的含量，结果如图3所示。",
+            {
+              "asset": "a016",
+              "caption": "图3"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "卵清蛋白肽段（呈递的抗原肽）、细胞因子"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": [
+        "综合以上研究，补充完善乳酸减弱 Tc 细胞杀伤能力的机制。",
+        "乳酸促进 Tc 细胞 M 基因表达 → ______ → Tc 细胞的肿瘤杀伤能力减弱"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "抑制 Tc 细胞摄取葡萄糖进而抑制其合成 TNF"
+      }
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2025|二模|朝阳|生物|",
+  "id": "q019",
+  "label": "19",
+  "type": "composite",
+  "stem": "学习以下材料，回答（1）～（5）题。",
+  "materials": [
+    "m001"
+  ],
+  "score": 10,
+  "pages": [
+    10
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "ecDNA缺少着丝粒，因此复制后的ecDNA不能在______的作用下均分给两个子细胞。",
+      "answer": {
+        "source": "question_document",
+        "content": "纺锤体"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": "ecDNA的染色质状态更开放，其上的MDM2基因表达量______，能促进细胞癌变和已癌变细胞的增殖。",
+      "answer": {
+        "source": "question_document",
+        "content": "较高"
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": "研究者进行外源DNA插入操作后，用含______的培养液筛选出成功插入的细胞。",
+      "answer": {
+        "source": "question_document",
+        "content": "潮霉素和嘌呤霉素"
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": [
+        "Cre酶可以将DNA上两个相同loxP位点之间的片段切割后环化（图2）。用Cre酶处理已插入片段1和片段2的12号染色体（图3），产生图1所示ecDNA。请写出片段2上各字母代表的表达元件。",
+        {
+          "asset": "a017",
+          "caption": "图2"
+        },
+        {
+          "asset": "a018",
+          "caption": "图3"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "a. 潮霉素抗性基因、b. GFP基因上游序列、c. 红色荧光蛋白基因"
+      }
+    },
+    {
+      "id": "p5",
+      "label": "（5）",
+      "type": "short_answer",
+      "stem": "请根据潮霉素培养实验和小鼠肝细胞诱导实验推测携带原癌基因的ecDNA在癌细胞中广泛存在的原因。",
+      "answer": {
+        "source": "question_document",
+        "content": "若含原癌基因的ecDNA产生于正常细胞中，会促进细胞癌变，是部分癌症的发生原因；若含原癌基因的ecDNA产生于已癌变细胞中，会促进细胞增殖，使这些细胞占据竞争优势。"
+      }
+    }
+  ]
+}

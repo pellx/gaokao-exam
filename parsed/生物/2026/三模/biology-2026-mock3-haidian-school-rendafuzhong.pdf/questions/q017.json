@@ -1,0 +1,96 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|三模|人大附中|生物|三模",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "stem": "光合海蛞蝓在食用海洋藻类后能够将部分叶绿体吸收和储存在特化的细胞中，身体呈现绿色半透明状。",
+  "score": 12,
+  "pages": [
+    6
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "叶绿体内部有许多由类囊体堆叠而成的基粒，其膜上分布进行光合作用所需的________。",
+      "answer": {
+        "source": "question_document",
+        "content": "光合色素和酶"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": "为了研究被吸收叶绿体的功能，研究者将停止喂食三天的光合海蛞蝓放在含 NaH$^{13}$CO$_3$ 的海水中，结果显示光照下光合海蛞蝓分泌的黏液有机物中 $^{13}$C 相对含量显著高于黑暗组。",
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "实验前光合海蛞蝓停止喂食处理的主要目的是________。",
+          "answer": {
+            "source": "question_document",
+            "content": "防止肠道中残留藻类光合作用合成含 $^{13}$C 有机物，被光合海蛞蝓吸收，进而影响粘液中 $^{13}$C 含量"
+          }
+        },
+        {
+          "id": "p2b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "实验结果说明被吸收叶绿体能利用 NaH$^{13}$CO$_3$ 产生的 CO$_2$ 进行光合作用，且________。",
+          "answer": {
+            "source": "question_document",
+            "content": "合成的有机物能被光合海蛞蝓利用"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "composite",
+      "stem": "研究者进一步研究了光合海蛞蝓对被吸收叶绿体功能的影响。",
+      "parts": [
+        {
+          "id": "p3a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "研究者破碎海蛞蝓细胞后，通过________技术得到分离的叶绿体，进一步检测发现这些叶绿体外包裹一层动物来源的膜结构，膜上发现两种关键蛋白：ATP 敏感的阳离子通道蛋白 P2X4 和质子泵 VHA，分别能够向外转运钠钾等阳离子和向内转运氢离子。",
+          "answer": {
+            "source": "question_document",
+            "content": "差速离心"
+          }
+        },
+        {
+          "id": "p3b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": [
+            "用相应试剂处理光合海蛞蝓检测水中氧气含量，结果如下图：",
+            {
+              "asset": "a006"
+            },
+            "结果显示，P2X4 抑制剂处理能够使叶绿体的光合作用速率下降约________%，说明 P2X4 促进了被吸收叶绿体的光合作用。"
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "28"
+          }
+        },
+        {
+          "id": "p3c",
+          "label": "③",
+          "type": "short_answer",
+          "stem": "综合上述研究和相关信息，提出合理假设解释 P2X4 促进被吸收叶绿体光合作用的机制。",
+          "answer": {
+            "source": "question_document",
+            "content": "P2X4，被 ATP 激活，促进阳离子外流，进而促进 VHA 向内转运氢离子，氢离子与碳酸氢根反应，增加 CO$_2$ 供应，促进叶绿体光合作用。"
+          }
+        }
+      ]
+    }
+  ]
+}

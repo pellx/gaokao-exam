@@ -1,0 +1,106 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|房山|物理|",
+  "id": "q016",
+  "label": "16",
+  "type": "composite",
+  "materials": [
+    "m002"
+  ],
+  "stem": [
+    "某同学通过实验测量粗细均匀，电阻值约为5Ω的金属丝的电阻率。",
+    "该同学采用图15所示的电路测量金属丝的电阻$R_x$。现有电源（电动势为3.0 V，内阻不计），电压表（量程0~3 V，内阻约 3 kΩ），电流表（量程0~0.6 A，内阻约 0.125 Ω），开关和导线若干，以及下列器材：",
+    {
+      "asset": "a_s01_p005_f03"
+    }
+  ],
+  "score": 10,
+  "pages": [
+    5,
+    6
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": [
+        "A．滑动变阻器（0~5 Ω，3 A）",
+        "B．滑动变阻器（0~1000 Ω，0.5 A）",
+        "为了调节方便，滑动变阻器应选用________。（选填实验器材前的字母"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "A"
+      },
+      "score": 2,
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": "电压表应连接________点（选填“$M$”或“$N$”）。",
+      "answer": {
+        "source": "question_document",
+        "content": "M"
+      },
+      "score": 2,
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": "若测得金属丝直径为$d$，长度为$L$，电阻为$R$，则该金属丝电阻率测量值的表达式$\\rho=$________。仅考虑电表内阻影响，电阻率的测量值________真实值（选填“>”或“<”）。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$\\frac{\\pi d^2R}{4L}$",
+          "<"
+        ],
+        "rubric": [
+          {
+            "content": "$\\frac{\\pi d^2R}{4L}$",
+            "score": 2
+          },
+          {
+            "content": "<",
+            "score": 2
+          }
+        ]
+      },
+      "score": 4,
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "drawing",
+      "stem": [
+        "请根据实验要求，用笔画线代替导线，在图16中将实验电路连接完整。",
+        {
+          "asset": "a_s01_p006_f03",
+          "caption": "图16"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          {
+            "asset": "a_s01_p009_f01"
+          }
+        ]
+      },
+      "pages": [
+        6
+      ]
+    }
+  ]
+}

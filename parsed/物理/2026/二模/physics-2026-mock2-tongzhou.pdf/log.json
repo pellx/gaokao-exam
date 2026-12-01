@@ -1,0 +1,14 @@
+{
+  "format": "exam-log/v2",
+  "paper": "2026|二模|通州|物理|",
+  "extraction": {
+    "status": "verified",
+    "tool": "local-hybrid-v1: PP-OCRv5 + DocLayout-YOLO，逐页对照 210 dpi 原页图人工核读",
+    "notes": [
+      "原卷为扫描件，无文本层；文字经 PP-OCRv5 识别后逐页对照原图核读，公式按原图字形转为 LaTeX。",
+      "原卷未附答案或解析，source.answer_files 为空，故各题 answer、analysis 均未生成。",
+      "第 3 题 B 选项图与第 6、16 题部分配图存在原卷扫描噪点或水印，已按原图保留。",
+      "第 16 题第（4）问的两个空共用同一句末条件“（用 k、b、g 表示）”，为避免改写原句，保留为一个最小作答单元。"
+    ]
+  }
+}

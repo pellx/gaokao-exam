@@ -1,0 +1,77 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|西城|生物|",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "stem": "以HeLa细胞为材料，对核膜的重建机制进行了研究。",
+  "score": 12,
+  "pages": [
+    6
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "蛋白B介导染色质与核膜连接，是核膜重建的关键因子。蛋白激酶V对蛋白B的磷酸化降低了蛋白B与染色质和核膜的亲和力，驱动了有丝分裂______（时期）核膜的解体。",
+      "answer": {
+        "source": "question_document",
+        "content": "前期"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": [
+        "蛋白L缺失会导致核膜重建异常。研究者构建稳定表达蛋白B-绿色荧光蛋白融合蛋白的细胞，检测染色质区域荧光强度，结果如图1。由图1可知，蛋白L______染色质上蛋白B的募集。",
+        {
+          "asset": "a007",
+          "caption": "图1"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "促进"
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": [
+        "为探究核膜重建时蛋白L调控蛋白B磷酸化水平的机制，将蛋白L、蛋白B、ATP与蛋白激酶V共同孵育，一段时间后检测磷酸化蛋白B，结果如图2。",
+        {
+          "asset": "a008",
+          "caption": "图2"
+        },
+        "有两种假设可解释图2所示结果。假设1是______，假设2是______。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "蛋白L抑制激酶V对蛋白B的磷酸化",
+          "蛋白L将磷酸化的蛋白B去磷酸化"
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": [
+        "蛋白L可招募蛋白磷酸酶A至染色质区域。将磷酸化的蛋白B与λ磷酸酶（可对靶蛋白进行去磷酸化）或磷酸酶A一起孵育，一段时间后检测，结果如图3。",
+        {
+          "asset": "a009",
+          "caption": "图3"
+        },
+        "综合以上研究，阐明核膜重建的机制。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "蛋白L抑制蛋白激酶V对蛋白B的磷酸化，同时招募磷酸酶A对磷酸化的蛋白B进行去磷酸化。去磷酸化的蛋白B被募集至染色质，进而促进核膜重建。"
+      }
+    }
+  ]
+}

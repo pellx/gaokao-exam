@@ -1,0 +1,58 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|三模|十一学校顺义学校|物理|三模",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "stem": [
+    "如图所示，光滑水平面$AB$与粗糙的竖直半圆轨道$BCD$在$B$点相切，半圆轨道$BCD$的半径$R=0.4\\mathrm{m}$，$D$是半圆轨道的最高点。将一质量$m=0.1\\mathrm{kg}$的物体（可视为质点）向左压缩轻弹簧至$A$点后由静止释放，在弹力作用下物体获得一向右速度，并脱离弹簧在水平面$AB$上做直线运动，其经过$B$点时的速度$v_B=5\\mathrm{m/s}$，之后物体沿半圆轨道运动，恰好能通过$D$点。取重力加速度$g=10\\mathrm{m/s^2}$。求：",
+    {
+      "asset": "a021"
+    }
+  ],
+  "score": 9,
+  "pages": [
+    6
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "弹簧被压缩至$A$点时的弹性势能$E_p$。",
+      "answer": {
+        "source": "question_document",
+        "content": "$E_p=1.25\\mathrm{J}$"
+      },
+      "analysis": [
+        "由能量守恒可知，弹簧弹性势能完全转化为物体的动能 $E_p=\\frac{1}{2}mv_B^2$",
+        "可得弹簧被压缩至$A$点时的弹性势能 $E_p=1.25\\mathrm{J}$"
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "物体通过$D$点时的速度大小$v_D$。",
+      "answer": {
+        "source": "question_document",
+        "content": "$v_D=2\\mathrm{m/s}$"
+      },
+      "analysis": "物体恰好能通过$D$点，则根据牛顿运动定律有 $mg=m\\frac{v_D^2}{R}$ 解得 $v_D=2\\mathrm{m/s}$"
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "stem": "物体沿半圆轨道$BCD$运动过程中克服阻力所做的功$W$。",
+      "answer": {
+        "source": "question_document",
+        "content": "$W=0.25\\mathrm{J}$"
+      },
+      "analysis": [
+        "物体沿半圆轨道$BCD$运动过程中由动能定理有 $-mg2R-W=\\frac{1}{2}mv_D^2-\\frac{1}{2}mv_B^2$",
+        "解得 $W=0.25\\mathrm{J}$"
+      ]
+    }
+  ]
+}

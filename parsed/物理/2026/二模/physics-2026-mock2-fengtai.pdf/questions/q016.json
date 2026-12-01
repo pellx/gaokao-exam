@@ -1,0 +1,173 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|丰台|物理|",
+  "id": "q016",
+  "label": "16",
+  "type": "composite",
+  "materials": [
+    "m002"
+  ],
+  "score": 10,
+  "pages": [
+    5
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "composite",
+      "stem": [
+        "某实验小组利用如图甲所示的装置做“验证机械能守恒定律”的实验。",
+        {
+          "asset": "a_s01_p005_f04",
+          "caption": "图甲"
+        }
+      ],
+      "pages": [
+        5
+      ],
+      "parts": [
+        {
+          "id": "p1a",
+          "label": "①",
+          "type": "multiple_choice",
+          "stem": "除带夹子的重锤、纸带、铁架台（含铁夹）、打点计时器、导线及开关外，在下列器材中，还必须使用的器材是",
+          "options": [
+            {
+              "key": "A",
+              "content": "交流电源"
+            },
+            {
+              "key": "B",
+              "content": "刻度尺"
+            },
+            {
+              "key": "C",
+              "content": "天平（含砝码）"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "A",
+              "B"
+            ]
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "p1b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": [
+            "实验时，由静止释放重锤，得到如图乙所示的一条纸带，其中O为打点计时器打下的第一个点，由此可知纸带______（填“左”或“右”）端连接重锤；在纸带上选取三个连续打出的点A、B、C，测得它们到起始点O的距离分别为 $h_1$、$h_2$、$h_3$，已知打点计时器打点的周期为T，重力加速度为g。从打O点到打B点的过程中，若满足______，则重锤在上述过程中机械能守恒。",
+            {
+              "asset": "a_s01_p005_f01",
+              "caption": "图乙"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "左",
+              "$gh_2=\\frac{(h_3-h_1)^2}{8T^2}$"
+            ]
+          },
+          "pages": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": [
+        "某同学发现利用如图丙所示的装置也可以完成“验证机械能守恒定律”的实验，其操作步骤如下：",
+        "①在铁架台的O点固定一个力传感器，将一根长为L且不可伸长的细线一端与力传感器相连，另一端系一个质量为m的小球；",
+        "②将小球向右拉至某一高度由静止释放（细线一直保持紧绷状态，小球始终在竖直平面内运动）；",
+        "③记录释放点小球球心与最低点小球球心的高度差h以及小球在运动过程中力传感器示数的最大值F；",
+        "④改变h，重复②③步骤，绘制F与h的图像。",
+        {
+          "asset": "a_s01_p005_f02",
+          "caption": "图丙"
+        },
+        "该同学理论分析认为，如果小球运动的过程中机械能守恒，F-h图线应如图丁中的虚线所示，其与纵轴的交点坐标为(0,b)。",
+        {
+          "asset": "a_q16_ding",
+          "caption": "图丁"
+        }
+      ],
+      "pages": [
+        5
+      ],
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "（未编号）",
+          "type": "fill_blank",
+          "stem": "已知重力加速度为g，则b=______。",
+          "answer": {
+            "source": "question_document",
+            "content": "$b=mg$"
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "p2b",
+          "label": "（未编号）",
+          "type": "single_choice",
+          "stem": "若空气阻力对小球运动的影响不可忽略，实验得到的图线（实线）与理论图线（虚线）之间的关系可能正确的是",
+          "options": [
+            {
+              "key": "A",
+              "content": [
+                {
+                  "asset": "a_q16_a"
+                }
+              ]
+            },
+            {
+              "key": "B",
+              "content": [
+                {
+                  "asset": "a_q16_b"
+                }
+              ]
+            },
+            {
+              "key": "C",
+              "content": [
+                {
+                  "asset": "a_q16_c"
+                }
+              ]
+            },
+            {
+              "key": "D",
+              "content": [
+                {
+                  "asset": "a_q16_d"
+                }
+              ]
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "D"
+            ]
+          },
+          "pages": [
+            5
+          ]
+        }
+      ]
+    }
+  ]
+}

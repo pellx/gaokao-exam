@@ -1,0 +1,75 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|西城|生物|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "stem": "学习以下材料，回答（1）～（4）题。",
+  "materials": [
+    "m001"
+  ],
+  "score": 10,
+  "pages": [
+    7
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "自噬溶酶体中存在大量的______，能将其中的物质和细胞器降解后再利用。",
+      "answer": {
+        "source": "question_document",
+        "content": "水解酶"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": "研究者通过比较______来区分高自噬癌细胞和低自噬癌细胞。",
+      "answer": {
+        "source": "question_document",
+        "content": "GFP与RFP荧光强度比值的大小"
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "multiple_choice",
+      "stem": "下列实验结果中，支持“胰腺癌细胞通过整合素感知层粘连蛋白来调控Hippo通路进而调节其自噬水平”的有______。",
+      "options": [
+        {
+          "key": "A",
+          "content": "在缺乏整合素的细胞中，YAP1蛋白被大量降解"
+        },
+        {
+          "key": "B",
+          "content": "敲低整合素会导致胰腺癌细胞自噬水平显著增加"
+        },
+        {
+          "key": "C",
+          "content": "层粘连蛋白丰富区域的癌细胞核内YAP1水平高于层粘连蛋白缺乏区域的癌细胞"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "请提出一种提高胰腺癌治疗效果的思路。",
+      "answer": {
+        "source": "question_document",
+        "content": "自噬抑制类药物与化疗药物联合用药"
+      }
+    }
+  ]
+}

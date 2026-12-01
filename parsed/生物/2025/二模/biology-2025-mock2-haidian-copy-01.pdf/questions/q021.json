@@ -1,0 +1,88 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2025|二模|海淀|生物|",
+  "id": "q021",
+  "label": "21",
+  "type": "composite",
+  "stem": "细胞周期是靠细胞内部精确的调控实现的，研究细胞周期的调控机制对防治癌症有重要意义。",
+  "score": 12,
+  "pages": [
+    10
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "连续分裂的细胞，________，为一个细胞周期。",
+      "answer": {
+        "source": "question_document",
+        "content": "从一次分裂完成时开始到下一次分裂完成时为止"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": [
+        "细胞周期调控的经典模型如图1所示，有丝分裂原是一类能刺激细胞启动有丝分裂的信号分子，可影响一系列下游蛋白质的活性。",
+        {
+          "asset": "a016",
+          "caption": "图1"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "当Rb的活性低于某一临界值时，由于CDK2对Rb活性存在________调节，即使有丝分裂原消失，Rb活性也会持续下降，细胞正常完成细胞周期；当Rb的活性高于临界值时，若有丝分裂原消失，细胞会退出细胞周期。“R点”是Rb活性等于临界值的关键调控点，该调控过程应发生在DNA复制之前。",
+          "answer": {
+            "source": "question_document",
+            "content": "反馈（或“正反馈”）"
+          }
+        },
+        {
+          "id": "p2b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "研究者用CDK4抑制剂处理人类宫颈癌细胞（模拟有丝分裂原消失），一段时间后检测退出细胞周期的宫颈癌细胞中的DNA数目，发现部分细胞中DNA数目________（选填“<”“=”“>”）46条，说明这些细胞在R点后才退出细胞周期，不符合经典模型。",
+          "answer": {
+            "source": "question_document",
+            "content": ">"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": [
+        "为探究上述细胞退出细胞周期的机制，研究者利用已通过R点的宫颈癌细胞进行图2所示实验。已知CNA蛋白有助于CDK2活性的维持。据（2）和图2结果推测，有丝分裂原消失，①________，CDK2②________，部分细胞在R点后退出细胞周期。",
+        {
+          "asset": "a017",
+          "caption": "图2"
+        },
+        "注：“+”表示添加，“-”表示未添加。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "① CDK4活性降低，导致Rb活性升高",
+          "② 活性降低，减弱对Rb活性的抑制，导致Rb活性超过临界值"
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "结合上述研究成果，提出一条治疗癌症的思路。",
+      "answer": {
+        "source": "question_document",
+        "content": "开发靶向抑制CDK4活性（或“提高Rb活性”“抑制CNA活性”“抑制CDK2活性”）的药物"
+      }
+    }
+  ]
+}

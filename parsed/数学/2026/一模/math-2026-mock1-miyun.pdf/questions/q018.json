@@ -1,0 +1,51 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|密云|数学|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "stem": "在 $\\triangle ABC$ 中，$a^2=b^2+c^2+bc$，$b=4$。",
+  "analysis": [
+    "（1）利用余弦定理求解即可；（2）条件①，由 $\\cos B$ 的值得到 $B$ 的范围，结合 $A$ 的值得到这样的三角形不存在；条件②，由 $\\tan C$ 的值得到 $C$ 的范围，利用同角关系式求出 $\\sin C,\\cos C$，利用 $\\sin B=\\sin(A+C)$ 结合两角和的正弦公式求出 $\\sin B$，利用正弦定理求出 $a$，利用三角形的面积公式求出 $S_{\\triangle ABC}$；条件③，由 $b\\cos C+c\\cos B=2\\sqrt{7}$ 利用正弦定理进行边化角，结合两角和的正弦公式求出 $a$，利用正弦定理求出 $\\sin B$，利用同角关系式求出 $\\cos B$，由 $\\sin C=\\sin(A+B)$ 结合两角和的正弦公式求出 $\\sin C$，利用三角形的面积公式求出 $S_{\\triangle ABC}$。"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "求 $\\angle A$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\frac{2\\pi}{3}$"
+      },
+      "analysis": [
+        "$\\because a^2=b^2+c^2+bc$，$\\therefore b^2+c^2-a^2=-bc$，$\\therefore 2bc\\cos A=-bc$，$\\therefore\\cos A=-\\frac{1}{2}$，$\\therefore A=\\frac{2\\pi}{3}$。"
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "short_answer",
+      "stem": [
+        "再从条件①、条件②、条件③这三个条件中选择一个作为已知，使得 $\\triangle ABC$ 存在，求 $\\triangle ABC$ 的面积。",
+        "条件①：$\\cos B=-\\frac{1}{3}$；",
+        "条件②：$\\tan C=\\frac{\\sqrt{3}}{5}$；",
+        "条件③：$b\\cos C+c\\cos B=2\\sqrt{7}$。",
+        "注：如果选择的条件不符合要求，第（2）问得0分；如果选择多个符合要求的条件分别解答，按第一个解答计分。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "条件①：不存在这样的三角形；条件②：存在这样的三角形，$\\triangle ABC$ 的面积 $2\\sqrt{3}$；条件③：存在这样的三角形，$\\triangle ABC$ 的面积 $2\\sqrt{3}$。"
+      },
+      "analysis": [
+        "条件①，$\\because\\cos B=-\\frac{1}{3}<0$，$\\therefore\\frac{\\pi}{2}<B<\\pi$，$\\because A=\\frac{2\\pi}{3}$，$\\therefore A+B>\\pi$，不符合题意，不存在这样的三角形；",
+        "条件②，$\\because\\tan C=\\frac{\\sqrt{3}}{5}>0$，$\\therefore0<C<\\frac{\\pi}{2}$，$\\because\\begin{cases}\\frac{\\sin C}{\\cos C}=\\frac{\\sqrt{3}}{5},\\\\\\sin^2C+\\cos^2C=1\\end{cases}$，$\\therefore\\begin{cases}\\sin C=\\frac{\\sqrt{21}}{14},\\\\\\cos C=\\frac{5\\sqrt{7}}{14}\\end{cases}$，$\\therefore\\sin B=\\sin(A+C)=\\sin A\\cos C+\\cos A\\sin C=\\frac{\\sqrt{3}}{2}\\times\\frac{5\\sqrt{7}}{14}-\\frac{1}{2}\\times\\frac{\\sqrt{21}}{14}=\\frac{\\sqrt{21}}{7}$，$\\because\\frac{a}{\\sin A}=\\frac{b}{\\sin B}$，$b=4$，$\\therefore\\frac{a}{\\sin\\frac{2\\pi}{3}}=\\frac{4}{\\frac{\\sqrt{21}}{7}}$，$\\therefore a=2\\sqrt{7}$，$\\therefore S_{\\triangle ABC}=\\frac{1}{2}ab\\sin C=\\frac{1}{2}\\times2\\sqrt{7}\\times4\\times\\frac{\\sqrt{21}}{14}=2\\sqrt{3}$；",
+        "条件③，$\\because b\\cos C+c\\cos B=2\\sqrt{7}$，$\\therefore2R\\sin B\\cos C+2R\\sin C\\cos B=2\\sqrt{7}$，其中 $R$ 为 $\\triangle ABC$ 的外接圆的半径，$\\therefore2R(\\sin B\\cos C+\\sin C\\cos B)=2\\sqrt{7}$，$\\therefore2R\\sin(B+C)=2\\sqrt{7}$，$\\therefore2R\\sin A=2\\sqrt{7}$，$\\therefore a=2\\sqrt{7}$，$\\because\\frac{a}{\\sin A}=\\frac{b}{\\sin B}$，$b=4$，$\\therefore\\frac{2\\sqrt{7}}{\\sin\\frac{2\\pi}{3}}=\\frac{4}{\\sin B}$，$\\therefore\\sin B=\\frac{\\sqrt{21}}{7}$，$\\therefore\\cos B=\\frac{2\\sqrt{7}}{7}$，$\\therefore\\sin C=\\sin(A+B)=\\sin A\\cos B+\\cos A\\sin B$，$\\therefore\\sin C=\\frac{\\sqrt{3}}{2}\\times\\frac{2\\sqrt{7}}{7}-\\frac{1}{2}\\times\\frac{\\sqrt{21}}{7}=\\frac{\\sqrt{21}}{14}$，$\\therefore S_{\\triangle ABC}=\\frac{1}{2}ab\\sin C=\\frac{1}{2}\\times2\\sqrt{7}\\times4\\times\\frac{\\sqrt{21}}{14}=2\\sqrt{3}$。"
+      ]
+    }
+  ],
+  "pages": [
+    3,
+    4
+  ]
+}

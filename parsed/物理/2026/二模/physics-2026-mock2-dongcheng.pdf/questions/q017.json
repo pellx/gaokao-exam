@@ -1,0 +1,64 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|东城|物理|",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "score": 9,
+  "pages": [
+    7,
+    11,
+    12
+  ],
+  "stem": [
+    "如图所示，虚线右侧存在竖直向下的有界匀强磁场，磁感应强度大小$B=0.1\\ \\mathrm{T}$。光滑水平面上的正方形金属线框$abcd$，$cd$边与磁场左边界重合，在此位置时线框的速度$v=4\\ \\mathrm{m/s}$，方向水平向右，在水平外力$F$作用下匀速进入磁场区域。已知线框的电阻$R=0.4\\ \\Omega$，边长$L=0.1\\ \\mathrm{m}$，线框运动过程中$ab$、$cd$两边始终与磁场边界平行。在线框进入磁场的过程中，求：",
+    {
+      "asset": "a_s01_p007_f02"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "$cd$边切割磁感线产生的感应电动势$E$；",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "由$cd$边切割磁感线可得：$E=BLv$",
+          "代入数据可得：$E=0.04\\ \\mathrm{V}$"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "外力$F$的大小；",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "根据闭合电路欧姆定律：$I=\\frac{E}{R}$",
+          "线框所受安培力：$F_A=BIL$",
+          "代入数据可得：$F_A=1\\times10^{-3}\\ \\mathrm{N}$",
+          "根据平衡方程：$F=F_A$",
+          "可得：$F=1\\times10^{-3}\\ \\mathrm{N}$"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "stem": "线框中产生的焦耳热$Q$。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "根据焦耳定律：$Q=I^2Rt$",
+          "其中：$t=\\frac{L}{v}$",
+          "代入数据可得：$Q=1\\times10^{-4}\\ \\mathrm{J}$"
+        ]
+      }
+    }
+  ]
+}

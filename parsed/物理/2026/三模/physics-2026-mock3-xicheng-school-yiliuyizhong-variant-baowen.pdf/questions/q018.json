@@ -1,0 +1,64 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|三模|一六一中|物理|保温",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "score": 9,
+  "pages": [
+    6
+  ],
+  "stem": [
+    "【2025西城区高三2模T18】游乐场的“太空梭”先把座舱拉升到一定高度处释放，座舱下落到制动位置时，触发电磁制动开始减速。将座舱简化为正方形线框$abcd$，如图所示，线框下方存在宽度为$L$的匀强磁场区域，该区域的上下边界水平，磁感应强度的大小为$B$。线框从距磁场上边界高度为$h$处由静止开始自由下落。线框$ab$边进入磁场时开始减速，$cd$边穿出磁场时的速度是$ab$边进入磁场时速度的$\\frac{1}{2}$。已知线框的边长为$L$，质量为$m$，电阻为$R$，重力加速度大小为$g$，线框下落过程中$ab$边始终与磁场边界平行，不计空气阻力。求：",
+    {
+      "asset": "a_s01_p006_f01"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "线框$ab$边刚进入磁场时，产生的感应电动势大小$E$；",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "设$ab$边进入磁场时的速度大小为$v$ 有$v^2=2gh$",
+          "$ab$边进入磁场时感应电动势$E=BLv$",
+          "得$E=BL\\sqrt{2gh}$"
+        ]
+      },
+      "score": 3
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "线框穿过磁场区域的过程中最大加速度的大小$a$；",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$ab$边进入磁场时，线框的加速度最大",
+          "根据闭合电路欧姆定律，线框中感应电流的大小$I=\\frac{BLv}{R}$",
+          "$ab$边受到安培力的大小$F=BIL$",
+          "根据牛顿第二定律有$F-mg=ma$ 得$a=\\frac{B^2L^2}{mR}\\sqrt{2gh}-g$"
+        ]
+      },
+      "score": 3
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "stem": "线框穿过磁场区域的过程中产生的焦耳热$Q$。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "线框穿过磁场的过程中，根据能量守恒定律有",
+          "$Q=mg2L+\\frac{1}{2}mv^2-\\frac{1}{2}m\\left(\\frac{v}{2}\\right)^2=2mgL+\\frac{3}{4}mgh$"
+        ]
+      },
+      "score": 3
+    }
+  ]
+}

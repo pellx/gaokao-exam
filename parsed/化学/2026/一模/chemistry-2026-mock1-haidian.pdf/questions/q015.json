@@ -1,0 +1,154 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|海淀|化学|",
+  "id": "q015",
+  "label": "15.",
+  "type": "composite",
+  "stem": [
+    "利用 $\\mathrm{TiO_2}$/(4-MBA) 探针识别 DNA 分子中碱基的技术在生物大分子检测等领域有重要应用前景。"
+  ],
+  "materials": [
+    "m002"
+  ],
+  "score": 11,
+  "pages": [
+    6
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "O 在元素周期表中的位置是____；基态 Ti 原子的价电子排布式为____。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "第二周期 VIA 族",
+          "$\\mathrm{3d^24s^2}$"
+        ]
+      },
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": [
+        "$\\mathrm{TiO_2}$ 最常见的晶型是金红石晶型，晶胞如右图。",
+        {
+          "asset": "a021"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "晶胞中的黑球为____（填“$\\mathrm{Ti^{4+}}$”或“$\\mathrm{O^{2-}}$”）。",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\mathrm{O^{2-}}$"
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "p2b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "已知金红石型 $\\mathrm{TiO_2}$ 晶体的密度为 ρ g·cm$^{-3}$，阿伏加德罗常数的值为 $N_A$，则晶胞的体积为____cm$^3$。",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\dfrac{160}{\\rho N_A}$"
+          },
+          "score": 2,
+          "pages": [
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": [
+        "$\\mathrm{TiO_2}$/(4-MBA) 探针中，纳米级 $\\mathrm{TiO_2}$ 与 4-MBA",
+        {
+          "asset": "a022"
+        },
+        "分子的 S 原子通过配位键结合。二者能形成配位键的原因是____（已知：纳米级 $\\mathrm{TiO_2}$ 表面的 $\\mathrm{Ti^{4+}}$ 的配位不饱和）。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "$\\mathrm{TiO_2}$ 表面 $\\mathrm{Ti^{4+}}$ 有空轨道，4-MBA 中的 S 原子有孤电子对，可形成配位键"
+      },
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "composite",
+      "stem": [
+        "$\\mathrm{TiO_2}$/(4-MBA) 探针与不同碱基之间形成的非共价相互作用（如氢键、范德华力等）强弱不同，据此可实现对 DNA 碱基的识别。",
+        "已知：",
+        {
+          "asset": "a023"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p4a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": [
+            {
+              "asset": "a024"
+            },
+            "质子化胞嘧啶或胞嘧啶中，a 处 N 原子的杂化类型为____。"
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "$\\mathrm{sp^2}$"
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "p4b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": [
+            {
+              "asset": "a024"
+            },
+            "ii. 通常，氢键“X-H…Y”中的 Y 原子需含有孤电子对。",
+            "4-MBA 与质子化胞嘧啶或胞嘧啶的 a 处形成氢键的难易受 pH 影响，相较而言，____（填“pH=2”或“pH=10”）的体系中，二者更易形成氢键；在框图中将微粒的结构简式补充完整，并画出该 pH 条件下的氢键。",
+            {
+              "asset": "a025"
+            },
+            "注：“~”表示 4-MBA 中的 S 与 $\\mathrm{TiO_2}$ 配位后的结构。"
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "pH=2",
+              {
+                "asset": "a034"
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        }
+      ]
+    }
+  ]
+}

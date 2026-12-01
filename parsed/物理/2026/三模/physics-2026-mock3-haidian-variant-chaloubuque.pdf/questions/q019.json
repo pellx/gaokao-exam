@@ -1,0 +1,56 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|三模|海淀|物理|查漏补缺",
+  "id": "q019",
+  "label": "19．",
+  "type": "composite",
+  "pages": [
+    5,
+    6
+  ],
+  "stem": [
+    "为了降低潜艇噪音，提高其前进速度，可用电磁推进器替代螺旋桨。潜艇下方有左、右两组推进器，每组由6个相同的用绝缘材料制成的直线通道推进器构成，其原理示意图如下。在直线通道内充满电阻率$\\rho＝0.2\\Omega\\!\\cdot\\!\\mathrm{m}$的海水，通道中$a\\times b\\times c＝0.3\\mathrm{m}\\times0.4\\mathrm{m}\\times0.3\\mathrm{m}$的空间内，存在由超导线圈产生的匀强磁场，其磁感应强度$B＝6.4\\mathrm{T}$、方向垂直通道侧面向外。磁场区域上、下方各有$a\\times b＝0.3\\mathrm{m}\\times0.4\\mathrm{m}$的金属板M、N，当其与推进器专用直流电源相连后，在两板之间的海水中产生了从N到M，大小恒为$I＝1.0\\times10^3\\mathrm{A}$的电流，设电流只存在于磁场区域。不计电源内阻及导线电阻，海水密度$\\rho＝1.0\\times10^3\\mathrm{kg/m^3}$。",
+    {
+      "asset": "a_s01_p006_f01"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "short_answer",
+      "stem": "求一个直线通道推进器内磁场对通电海水的作用力大小，并判断其方向。",
+      "answer": {
+        "source": "question_document",
+        "content": "$F＝1.92\\times10^3\\mathrm{N}$，方向向右（或与海水出口方向相同）"
+      },
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "short_answer",
+      "stem": "在不改变潜艇结构的前提下，简述潜艇如何转弯？如何倒车？",
+      "answer": {
+        "source": "question_document",
+        "content": "考虑到潜艇下方有左、右2组推进器，可以开启或关闭不同个数的左右两侧的直线通道推进器，实施转弯。改变电流方向，或者磁场方向，可以改变海水所受磁场力的方向，根据牛顿第三定律，使潜艇“倒车”。"
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": "当潜艇以恒定速度$v_0＝30\\mathrm{m/s}$前进时，海水在出口处相对于推进器的速度$v＝34\\mathrm{m/s}$，思考专用直流电源所提供的电功率如何分配，求出相应功率的大小。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "电源提供的电功率中的第一部分：$P_1＝6.9\\times10^5\\mathrm{W}$",
+          "第二部分：$P_2＝6.0\\times10^6\\mathrm{W}$",
+          "第三部分：$P_3＝4.6\\times10^4\\mathrm{W}$"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|三模|北京精华学校|生物|三模",
+  "id": "q016",
+  "label": "16",
+  "type": "composite",
+  "stem": "为研究beclin1基因与人类癌症的发生是否有关，研究人员构建了beclin1基因杂合子小鼠（beclin1$^{+/-}$）并进行了一系列实验。",
+  "score": 12,
+  "pages": [
+    5
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "研究人员获得了小鼠beclin1 cDNA部分序列后，利用______技术获取该基因全部碱基序列。",
+      "answer": {
+        "source": "question_document",
+        "content": "PCR和测序技术"
+      },
+      "score": 2
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": "将靶向敲除一个beclin1基因的胚胎干细胞注射到小鼠______中，获得嵌合体小鼠。将嵌合体雄鼠与野生型雌鼠交配，利用DNA分子杂交技术对F₁代小鼠DNA进行分析，从而验证突变基因可以进行传递。beclin1$^{+/-}$小鼠相互交配，获得156只野生型小鼠（beclin1$^{+/+}$）和298只beclin1$^{+/-}$小鼠，说明______。",
+      "answer": {
+        "source": "question_document",
+        "rubric": [
+          {
+            "content": "囊胚（早期胚胎）",
+            "score": 1
+          },
+          {
+            "content": "纯合基因敲除小鼠（beclin1$^{-/-}$小鼠）的胚胎死亡",
+            "score": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "composite",
+      "stem": "利用BrdU掺入染色法对5周龄beclin1$^{+/-}$雌性小鼠乳腺发育过程中上皮细胞的增殖情况进行了定量分析。",
+      "parts": [
+        {
+          "id": "p1",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": [
+            "BrdU是一种胸腺嘧啶核苷的类似物，可代替胸腺嘧啶掺入到细胞新合成的______中。掺入的BrdU可通过抗BrdU单克隆抗体进行检测，从而判断细胞的增殖能力，结果如图所示。",
+            {
+              "asset": "a008"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "DNA"
+          },
+          "score": 1
+        },
+        {
+          "id": "p2",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "上图显示，beclin1$^{+/-}$小鼠乳腺上皮细胞中BrdU阳性细胞所占比例______，表明beclin1基因缺陷可导致______。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "显著增加（高于野生型）",
+                "score": 1
+              },
+              {
+                "content": "（DNA合成显著增加）乳腺上皮细胞异常增殖",
+                "score": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "composite",
+      "stem": "依据上述实验结果，有人提出beclin1基因是一个“单倍体”不足的______基因（选填“原癌基因”“抑癌基因”），即当一个beclin1基因失活，另一个基因正常时，beclin1基因就可以促进肿瘤的发生。为支持该推测，科研人员从DNA分子和蛋白质水平寻找证据：",
+      "answer": {
+        "source": "question_document",
+        "content": "抑癌"
+      },
+      "score": 1,
+      "parts": [
+        {
+          "id": "p1",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "DNA分子水平：检测beclin1$^{+/-}$小鼠体内癌细胞中______，如正常，则支持；",
+          "answer": {
+            "source": "question_document",
+            "content": "野生型基因的碱基序列"
+          },
+          "score": 2
+        },
+        {
+          "id": "p2",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "蛋白质水平：______，则支持。",
+          "answer": {
+            "source": "question_document",
+            "content": "癌细胞中beclin1蛋白含量低于正常细胞"
+          },
+          "score": 2
+        }
+      ]
+    }
+  ]
+}

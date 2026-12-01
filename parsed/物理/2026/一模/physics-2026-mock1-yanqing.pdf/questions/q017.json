@@ -1,0 +1,81 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|延庆|物理|",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "stem": [
+    "如图16，小物块$A$的质量为$m_1=0.20\\,\\mathrm{kg}$，小物块$B$的质量为$m_2=0.10\\,\\mathrm{kg}$，$B$静止在轨道水平段的末端。$A$以水平速度$v_0$与$B$碰撞，碰后两物块粘在一起水平抛出。抛出点距离水平地面的竖直高度为$h=1.25\\,\\mathrm{m}$，两物块落地点距离轨道末端的水平距离为$s=0.50\\,\\mathrm{m}$，取重力加速度$g=10\\,\\mathrm{m/s^2}$。（忽略空气阻力）求：",
+    {
+      "asset": "a_s01_p005_f02b",
+      "caption": "图16"
+    }
+  ],
+  "score": 9,
+  "pages": [
+    5,
+    7
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "两物块在空中运动的时间$t$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$t=0.50\\,\\mathrm{s}$"
+      },
+      "analysis": [
+        "竖直方向为自由落体运动，由",
+        "$$h=\\frac{1}{2}gt^2$$（1分）",
+        "得 $t=0.50\\,\\mathrm{s}$（1分）"
+      ],
+      "pages": [
+        5,
+        7
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "两物块碰前$A$的速度$v_0$的大小；",
+      "answer": {
+        "source": "question_document",
+        "content": "$v_0=1.5\\,\\mathrm{m/s}$"
+      },
+      "analysis": [
+        "设$A$、$B$碰后速度为$v$，水平方向为匀速运动，由",
+        "$$s=vt$$（1分）",
+        "得 $v=1.0\\,\\mathrm{m/s}$（1分）",
+        "根据动量守恒定律，由",
+        "$$m_1v_0=(m_1+m_2)v$$（1分）",
+        "得 $v_0=1.5\\,\\mathrm{m/s}$（1分）"
+      ],
+      "pages": [
+        5,
+        7
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "stem": "两物块碰撞过程中损失的机械能$\\Delta E$。",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\Delta E=0.075\\,\\mathrm{J}$"
+      },
+      "analysis": [
+        "两物体碰撞过程中损失的机械能",
+        "$$\\Delta E=\\frac{1}{2}m_1v_0^2-\\frac{1}{2}(m_1+m_2)v^2$$（2分）",
+        "得 $\\Delta E=0.075\\,\\mathrm{J}$（1分）"
+      ],
+      "pages": [
+        5,
+        7
+      ]
+    }
+  ]
+}

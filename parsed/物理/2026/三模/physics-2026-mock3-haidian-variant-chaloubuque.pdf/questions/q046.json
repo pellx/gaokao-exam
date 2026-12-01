@@ -1,0 +1,48 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|三模|海淀|物理|查漏补缺",
+  "id": "q046",
+  "label": "48．",
+  "type": "composite",
+  "pages": [
+    14
+  ],
+  "stem": [
+    "如图所示，边长为$L$的正方形线圈$abcd$的匝数为$n$，$ad$边的中点和$bc$边的中点的连线$OO'$恰好位于匀强磁场的边界上，磁感应强度为$B$，线圈与外电阻$R$构成闭合电路，整个线圈的电阻为$r$。现在让线圈以$OO'$连线为轴，以角速度$\\omega$匀速转动，从图示时刻开始计时，求：",
+    {
+      "asset": "a_s01_p014_f02"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "short_answer",
+      "stem": "从线圈经过图示位置开始计时，写出线圈内的感应电动势的瞬时值$e$随时间$t$变化的表达式；",
+      "answer": {
+        "source": "question_document",
+        "content": "$e=E_m\\sin\\omega t=\\frac{1}{2}nBL^2\\omega\\sin\\omega t$"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "short_answer",
+      "stem": "求通过电阻$R$的电流有效值$I_{有效}$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$I_{有效}=\\frac{E_{有效}}{R+r}=\\frac{\\sqrt{2}nBL^2\\omega}{4(R+r)}$"
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": "求一个周期内，电路中产生的焦耳热$Q$。",
+      "answer": {
+        "source": "question_document",
+        "content": "$Q=\\frac{\\pi^2n^2B^2L^2\\omega}{4(R+r)}$"
+      }
+    }
+  ]
+}

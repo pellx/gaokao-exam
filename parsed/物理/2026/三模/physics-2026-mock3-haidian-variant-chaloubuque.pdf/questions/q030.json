@@ -1,0 +1,48 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|三模|海淀|物理|查漏补缺",
+  "id": "q030",
+  "label": "32．",
+  "type": "composite",
+  "pages": [
+    9
+  ],
+  "stem": [
+    "霍尔推进器某局部区域可抽象成如图所示的模型。$Oxy$平面内存在竖直向下的匀强电场和垂直坐标平面向里的匀强磁场，磁感应强度为$B$。质量为$m$、电荷量为$e$的电子从O点沿$x$轴正方向水平入射。入射速度为$v_0$时，电子沿$x$轴做直线运动；入射速度小于$v_0$时，电子的运动轨迹如图中的虚线所示，且在最高点与在最低点所受的合力大小相等。不计重力及电子间相互作用。",
+    {
+      "asset": "a_s01_p009_f02"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "short_answer",
+      "stem": "求电场强度的大小$E$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$E＝Bv_0$"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "short_answer",
+      "stem": "若电子入射速度为$\\frac{v_0}{4}$，求运动到速度为$\\frac{v_0}{2}$时位置的纵坐标$y_1$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$y_1=\\frac{3mv_0}{32eB}$"
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": "若电子入射速度在$0<v<v_0$范围内均匀分布，求能到达纵坐标$y_2=\\frac{mv_0}{5eB}$位置的电子数$N$占总电子数$N_0$的百分比。",
+      "answer": {
+        "source": "question_document",
+        "content": "90%"
+      }
+    }
+  ]
+}

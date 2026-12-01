@@ -1,0 +1,58 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|顺义|物理|",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "score": 9,
+  "pages": [
+    7
+  ],
+  "stem": [
+    "如图所示，一颗子弹以水平速度 $v_0$ 射向静止在光滑水平地面上的木块，最终留在木块内，从子弹接触木块到两者相对静止的时间为 $\\Delta t$，已知子弹质量为m，木块质量为M，不计空气阻力。求：",
+    {
+      "asset": "a_s01_p007_f01"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "子弹相对木块静止时的速度大小 $v$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$mv_0=(M+m)v$ $v=\\frac{m}{M+m}v_0$"
+      },
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "子弹对木块的平均作用力大小F；",
+      "answer": {
+        "source": "question_document",
+        "content": "$F\\Delta t=Mv$ $F=\\frac{Mm}{(M+m)\\Delta t}v_0$"
+      },
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "stem": "子弹和木块组成的系统损失的机械能 $\\Delta E$",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\frac{1}{2}mv_0^2=\\frac{1}{2}(M+m)v^2+\\Delta E$ $\\Delta E=\\frac{M}{2(M+m)}mv_0^2$"
+      },
+      "pages": [
+        7
+      ]
+    }
+  ]
+}

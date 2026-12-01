@@ -1,0 +1,100 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2025|三模|八十中|生物|考前热身",
+  "id": "q020",
+  "label": "20",
+  "type": "composite",
+  "stem": "学习以下材料，回答（1）～（4）题。",
+  "materials": [
+    "m001"
+  ],
+  "score": 12,
+  "pages": [
+    8
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "细菌的基因转录是以______为模板合成mRNA的过程。除mRNA以外，参与细菌基因表达的其他RNA有______。",
+      "answer": {
+        "source": "question_document",
+        "rubric": [
+          {
+            "content": "DNA的一条链",
+            "score": 2
+          },
+          {
+            "content": "rRNA、tRNA",
+            "score": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "multiple_choice",
+      "stem": "对文中“基因转录激活策略”的理解，正确的叙述包括______。",
+      "options": [
+        {
+          "key": "A",
+          "content": "需转录激活因子及其调控的启动子联合使用"
+        },
+        {
+          "key": "B",
+          "content": "通过负反馈调节机制来实现目的基因过表达"
+        },
+        {
+          "key": "C",
+          "content": "解决了传统过表达受限于启动子强度的问题"
+        },
+        {
+          "key": "D",
+          "content": "可直接用于所有工程菌目标产物的工业生产"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A",
+          "C"
+        ]
+      },
+      "score": 2
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": "运用文中信息解释操纵子2无法转录而操纵子3转录量很高的原因。______",
+      "answer": {
+        "source": "question_document",
+        "content": "操纵子2转录时，A基因的模板链在近启动子E端部位形成强二级结构，阻止RNA聚合酶通过，导致转录水平低；操纵子3中，pig基因模板链在近启动子E端部位形成的二级结构强度较低，不影响转录。"
+      },
+      "score": 4
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "drawing",
+      "stem": [
+        "工程菌构建工作中，在将与特定启动子连接的目的基因导入受体菌前，往往用图3所示报告系统检测该启动子在受体菌中的活性。请对其进行改造，使其能反映表达载体导入后工程菌中启动子的真实活性。",
+        {
+          "asset": "a027",
+          "caption": "图3"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          {
+            "asset": "a028"
+          }
+        ]
+      },
+      "score": 2
+    }
+  ]
+}

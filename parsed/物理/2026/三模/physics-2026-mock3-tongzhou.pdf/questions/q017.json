@@ -1,0 +1,73 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|三模|通州|物理|查漏补缺",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "stem": [
+    "如图所示，在某物流分拣中心的分拣流水线上，一质量为 $m=0.1\\mathrm{kg}$ 的小货物以初速度 $v_0$ 从粗糙水平分拣台上某处开始运动，经时间 $t=0.4\\mathrm{s}$ 后以速度 $v=4\\mathrm{m/s}$ 飞离分拣台，最终落在水平地面上对应的分拣框中。货物与分拣台的动摩擦因数 $\\mu=0.25$，分拣台离地面高 $h=0.8\\mathrm{m}$，不计空气阻力，重力加速度 $g=10\\mathrm{m/s^2}$。求：",
+    {
+      "asset": "a_s01_p007_f02"
+    }
+  ],
+  "materials": [
+    "m002"
+  ],
+  "score": 9,
+  "pages": [
+    7
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "货物初速度 $v_0$ 的大小；",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "货物在水平桌面上做匀减速直线运动，由牛顿第二定律有 $\\mu mg=ma$",
+          "根据运动学公式，有 $v=v_0-at$",
+          "得 $v_0=5\\mathrm{m/s}$"
+        ]
+      },
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "货物落地点距飞出点的水平距离 $x$；",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "货物做平抛运动，在竖直方向上，有 $h=\\frac{1}{2}gt_1^2$",
+          "在水平方向上，有 $x=vt_1$",
+          "得 $x=1.6\\mathrm{m}$"
+        ]
+      },
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "stem": "货物落地时的速度大小 $v_1$。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "竖直方向上，有 $v_y=gt_1$",
+          "落地速度 $v_1=\\sqrt{v^2+v_y^2}$",
+          "得 $v_1=4\\sqrt{2}\\mathrm{m/s}$"
+        ]
+      },
+      "pages": [
+        7
+      ]
+    }
+  ]
+}

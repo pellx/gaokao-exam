@@ -1,0 +1,84 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2025|一模|海淀|生物|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "stem": "学习以下材料，回答（1）~（4）题。",
+  "materials": [
+    "m001"
+  ],
+  "score": 10,
+  "pages": [
+    6,
+    7
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "据图1推测，与胰岛素相比，sF响应血糖浓度变化的特点是________。",
+      "answer": {
+        "source": "question_document",
+        "content": "分泌量更高、分泌量达到峰值的时间更晚、含量下降更缓慢（或“作用时间更持久”）"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "short_answer",
+      "stem": "科研人员认为sF和胰岛素一样，都属于激素，写出2点理由：________。",
+      "answer": {
+        "source": "question_document",
+        "content": "通过体液运输；通过受体识别作用于靶器官；作为信使传递降糖信息；微量且高效（写出2点即可）"
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "multiple_choice",
+      "stem": "为验证文中对sF和cF功能的推测，科研人员检测特异性敲除骨骼变化，支持推测的证据包括________（多选）。",
+      "options": [
+        {
+          "key": "a",
+          "content": "饲喂食物后肝糖原增加量变小"
+        },
+        {
+          "key": "b",
+          "content": "饲喂食物后胰岛素分泌量上升幅度变大"
+        },
+        {
+          "key": "c",
+          "content": "运动中调节因子S下降幅度变大"
+        },
+        {
+          "key": "d",
+          "content": "运动中产热量下降"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "a",
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "在本文对F蛋白已有研究结论的基础上，提出一个可进一步探究的新问题",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "参考样例：",
+          "13、运动导致血糖降低这一生理效应如何调控F基因的表达？",
+          "14、sF和cF在调控降糖和降温过程中，两条信号通路是否有关联？",
+          "15、运动过程中，F蛋白如何影响运动能力？"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|朝阳|化学|",
+  "id": "q015",
+  "label": "15",
+  "type": "composite",
+  "materials": [
+    "m001",
+    "m003"
+  ],
+  "stem": "催化剂研究已成为合成氨工业技术改造和更新的关键。",
+  "score": 9,
+  "pages": [
+    6
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "composite",
+      "stem": "目前工业上主要以 $\\mathrm{N_2}$ 和 $\\mathrm{H_2}$ 为原料，使用铁基催化剂合成氨。铁基催化剂是以 $\\mathrm{Fe_3O_4}$ 为活性主体，添加 $\\mathrm{K_2O}$、$\\mathrm{Al_2O_3}$、$\\mathrm{CaO}$ 等助剂制成。",
+      "parts": [
+        {
+          "id": "r1",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "基态Fe原子未成对电子数为______。",
+          "answer": {
+            "source": "question_document",
+            "content": "4（1分）"
+          },
+          "score": 1
+        },
+        {
+          "id": "r2",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "$\\mathrm{Fe_3O_4}$、$\\mathrm{K_2O}$、$\\mathrm{Al_2O_3}$、$\\mathrm{CaO}$ 的化学键中离子键成分的百分数最高的是______。",
+          "answer": {
+            "source": "question_document",
+            "content": "K₂O（1分）"
+          },
+          "score": 1
+        },
+        {
+          "id": "r3",
+          "label": "③",
+          "type": "fill_blank",
+          "stem": "CaO作助剂与其熔点高有关。从结构角度解释CaO熔点高于 $\\mathrm{K_2O}$ 的原因：______。",
+          "answer": {
+            "source": "question_document",
+            "content": "两者均为离子晶体，Ca²⁺所带电荷数比K⁺高，半径比K⁺小，CaO中离子键更强（2分）"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": [
+        "α-Fe也可用作 $\\mathrm{N_2}$ 和 $\\mathrm{H_2}$ 合成氨的催化剂，其晶胞是立方体结构，边长为a nm，结构示意图如右。",
+        {
+          "asset": "a014"
+        }
+      ],
+      "parts": [
+        {
+          "id": "r1",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "每个Fe原子周围与它最近且距离相等的Fe原子有______个。",
+          "answer": {
+            "source": "question_document",
+            "content": "8（1分）"
+          },
+          "score": 1
+        },
+        {
+          "id": "r2",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "已知催化剂的活性与其表面单位面积含有Fe原子的个数有关。图中阴影所示的平面上每平方纳米（$\\mathrm{nm^2}$）含有的Fe原子个数为______。",
+          "answer": {
+            "source": "question_document",
+            "content": "1/a²（1分）"
+          },
+          "score": 1
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "composite",
+      "stem": [
+        "当前合成氨工艺的能耗较大，原料之一 $\\mathrm{H_2}$ 需要制备并纯化。我国科学家研制出的 α-$\\mathrm{MoC}_{1-x}$/Au 双催化剂实现了在温和条件下以 $\\mathrm{H_2O}$ 为氢源合成氨，其反应为：",
+        "$\\mathrm{N_2(g)}+3\\mathrm{CO(g)}+3\\mathrm{H_2O(g)}=2\\mathrm{NH_3(g)}+3\\mathrm{CO_2(g)}\\ \\ \\Delta H$"
+      ],
+      "parts": [
+        {
+          "id": "r1",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": [
+            "已知：$2\\mathrm{N_2(g)}+6\\mathrm{H_2O(g)}=4\\mathrm{NH_3(g)}+3\\mathrm{O_2(g)}\\ \\ \\Delta H_1$",
+            "$2\\mathrm{CO(g)}+\\mathrm{O_2(g)}=2\\mathrm{CO_2(g)}\\ \\ \\Delta H_2$",
+            "则 $\\Delta H=$______（用含 $\\Delta H_1$、$\\Delta H_2$ 的代数式表示）。"
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{1}{2}\\Delta H_1+\\frac{3}{2}\\Delta H_2$（1分）"
+          },
+          "score": 1
+        },
+        {
+          "id": "r2",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": [
+            "主要过程的催化机理示意图如下（部分微粒未表示）。",
+            {
+              "asset": "a015"
+            },
+            "已知：催化剂表面单位面积活性中心的数量影响催化过程，若活性中心被占据，催化循环会受阻；催化剂 α-$\\mathrm{MoC}_{1-x}$ 很难吸附CO。",
+            "与使用单一催化剂 α-$\\mathrm{MoC}_{1-x}$ 相比，使用 α-$\\mathrm{MoC}_{1-x}$/Au 双催化剂能提高单位时间内 $\\mathrm{NH_3}$ 的产率。说明双催化剂中Au的作用：______。"
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "催化剂Au能吸附CO，促进CO与O反应，空出催化剂α-MoC₁₋ₓ表面的活性中心B，供继续合成氨使用（2分）"
+          },
+          "score": 2
+        }
+      ]
+    }
+  ]
+}

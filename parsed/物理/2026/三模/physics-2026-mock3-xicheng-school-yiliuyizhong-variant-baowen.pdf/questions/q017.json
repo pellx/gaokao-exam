@@ -1,0 +1,58 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|三模|一六一中|物理|保温",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "score": 9,
+  "pages": [
+    6
+  ],
+  "stem": [
+    "【2025年西城1模T17】如图所示，小物块的质量$m=0.10\\mathrm{kg}$，以速度$v_0=2\\mathrm{m/s}$开始运动，运动至水平桌面右端抛出。物块的抛出点距水平地面的高度$h=0.80\\mathrm{m}$，落地点与桌面右端的水平距离$s=0.40\\mathrm{m}$，重力加速度$g=10\\mathrm{m/s^2}$。不计空气阻力。求：",
+    {
+      "asset": "a_s01_p006_f02"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "物块在空中运动的时间$t$；",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "物块离开桌面后做平抛运动",
+          "在竖直方向上有$h=\\frac{1}{2}gt^2$ 得$t=\\sqrt{\\frac{2h}{g}}=0.4\\mathrm{s}$"
+        ]
+      },
+      "score": 3
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "物块离开桌面右端时速度的大小$v$；",
+      "answer": {
+        "source": "question_document",
+        "content": "物块离开桌面时速度的大小$v=\\frac{s}{t}=1\\mathrm{m/s}$"
+      },
+      "score": 3
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "stem": "桌面摩擦力对物块做的功$W$。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "物块在水平桌面上的运动过程",
+          "根据动能定理有$W=\\frac{1}{2}mv^2-\\frac{1}{2}mv_0^2=-0.15\\mathrm{J}$"
+        ]
+      },
+      "score": 3
+    }
+  ]
+}

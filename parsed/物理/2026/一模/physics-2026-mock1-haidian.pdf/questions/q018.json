@@ -1,0 +1,72 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|海淀|物理|",
+  "id": "q018",
+  "label": "18.",
+  "type": "composite",
+  "score": 9,
+  "pages": [
+    7
+  ],
+  "stem": [
+    "如图所示，在磁感应强度大小为B、方向竖直向下的匀强磁场中，两根相距为L的平行长直金属导轨水平放置，左端接阻值为R的定值电阻。一长为L、电阻为r的导体棒放置在导轨上，与导轨接触良好。导体棒在外力作用下沿导轨以速度v向右做匀速运动。不计导轨电阻及导体棒与导轨间的摩擦，导体棒运动过程中始终与两导轨保持垂直。",
+    {
+      "asset": "a023"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "求电路中产生的感应电流I。",
+      "answer": {
+        "source": "question_document",
+        "content": "$I=\\frac{BLv}{R+r}$"
+      },
+      "analysis": [
+        "由法拉第电磁感应定律可得，感应电动势 $E=BLv$",
+        "根据闭合电路欧姆定律 $I=\\frac{E}{R+r}$",
+        "得 $I=\\frac{BLv}{R+r}$"
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "求导体棒两端的电压U。",
+      "answer": {
+        "source": "question_document",
+        "content": "$U=\\frac{R}{R+r}BLv$"
+      },
+      "analysis": "根据欧姆定律 $U=IR$，得 $U=\\frac{R}{R+r}BLv$"
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "stem": [
+        "已知导体棒内定向运动的电子数为N。设导体棒所受安培力为 $F_{\\text{安}}$，导体棒内定向运动的电子所受洛伦兹力的矢量和为 $F_{\\text{洛}}$，分析比较 $F_{\\text{安}}$ 与 $F_{\\text{洛}}$ 的大小关系。",
+        "（注意：解题过程中需要用到、但题目没有给出的物理量，要在解题中做必要的说明）"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "$F_{\\text{安}}<F_{\\text{洛}}$"
+      },
+      "analysis": [
+        "设电子的电荷量为e，导体棒内定向运动的电子随导轨棒运动的速度为v，沿导体棒定向运动的速度为u，答图2为一个电子的运动分析，",
+        {
+          "asset": "a027",
+          "caption": "答图2"
+        },
+        "则 $v_{\\text{合}}=\\sqrt{v^2+u^2}$；由 $I=\\frac{Neu}{L}$ 和 $F_{\\text{安}}=BIL$，得 $F_{\\text{安}}=N\\cdot Beu$",
+        "每一个自由电子受到的洛伦兹力为 $f_{\\text{洛}}=Bev_{\\text{合}}$，导体棒内定向运动的电子所受洛伦兹力的矢量和为 $F_{\\text{洛}}=N\\cdot Bev_{\\text{合}}$",
+        "因为 $u<v_{\\text{合}}$，所以 $F_{\\text{安}}<F_{\\text{洛}}$"
+      ]
+    }
+  ],
+  "materials": [
+    "m001",
+    "m003"
+  ]
+}

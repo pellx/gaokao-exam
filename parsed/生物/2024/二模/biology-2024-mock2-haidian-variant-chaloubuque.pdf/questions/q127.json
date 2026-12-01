@@ -1,0 +1,79 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|二模|海淀|生物|查漏补缺",
+  "id": "q127",
+  "label": "9",
+  "type": "composite",
+  "stem": "CRISPR/Cas9是一种基因编辑技术，科研人员对其进行了一系列改造。",
+  "materials": [
+    "m009"
+  ],
+  "parts": [
+    {
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": [
+        {
+          "asset": "a108",
+          "caption": "图1"
+        },
+        "Cas9蛋白能与人工设计的sgRNA形成复合体（如图1）。复合体中的sgRNA与目的基因按照______原则特异性结合。复合体在sgRNA引导下结合目的基因，Cas9蛋白切割目的基因造成双链断裂，细胞在修复断裂的DNA时会随机插入、删除或替换部分碱基对，从而引发______。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "碱基互补配对",
+          "基因突变"
+        ]
+      },
+      "id": "p1"
+    },
+    {
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": [
+        "将编码Cas9蛋白的基因改造后形成新基因dCas9，与Cas9蛋白相比，dCas9蛋白失去剪切活性，但与sgRNA结合等功能不变。构建能够表达dCas9的质粒A，设计系列与红荧光蛋白基因（RFP基因）上游不同部位结合的sgRNA序列（如图2），并以此为依据构建能表达sgRNA的质粒B，将质粒A、B共同导入含有RFP基因的大肠杆菌C中，测定大肠杆菌红色荧光强度，实验结果如图3所示。实验结果显示，对照组的红色荧光是sgRNA3组的______倍。由实验结果可以得出：______。",
+        {
+          "asset": "a109",
+          "caption": "图2"
+        },
+        {
+          "asset": "a110",
+          "caption": "图3"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "100",
+          "sgRNA结合部位距离转录起始点越近，抑制目的基因表达作用越强"
+        ]
+      },
+      "id": "p2"
+    },
+    {
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": "VP64蛋白可结合RNA聚合酶激活基因的转录，但VP64蛋白无法识别或结合特定的DNA片段。科研人员欲利用上述系统和VP64蛋白促进特定基因表达，请设计促进细胞中已存在的基因X表达的方案。",
+      "answer": {
+        "source": "question_document",
+        "content": "根据基因X的序列设计sgRNA，使其能识别X基因的RNA聚合酶识别序列，让VP64蛋白与该sgRNA结合形成复合体"
+      },
+      "id": "p3"
+    },
+    {
+      "label": "（4）",
+      "type": "fill_blank",
+      "stem": "请写出CRISPR/Cas9及其改造产品在科学研究中的应用。",
+      "answer": {
+        "source": "question_document",
+        "content": "利用CRISPR/Cas9及其改造产品进行基因定点诱变、特异性抑制某些有害基因或致病基因的表达"
+      },
+      "id": "p4"
+    }
+  ],
+  "pages": [
+    58,
+    59
+  ]
+}

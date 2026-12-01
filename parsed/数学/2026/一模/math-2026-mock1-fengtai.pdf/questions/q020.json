@@ -1,0 +1,130 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|丰台|数学|",
+  "id": "q020",
+  "label": "20",
+  "type": "composite",
+  "materials": [
+    "m003"
+  ],
+  "stem": "已知函数 $f(x)=\\frac{x^3+a}{\\mathrm{e}^{ax}}$.",
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（Ⅰ）",
+      "type": "calculation",
+      "stem": "当 $a=1$ 时，求曲线 $y=f(x)$ 在 $(0,f(0))$ 处的切线方程；",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "解：$a=1$ 时，$f(x)=\\frac{x^3+1}{\\mathrm{e}^x}$，所以 $f'(x)=\\frac{-x^3+3x^2-1}{\\mathrm{e}^x}$.",
+          "$f'(0)=-1$，$f(0)=1$，",
+          "所以曲线 $y=f(x)$ 在 $(0,f(0))$ 处的切线方程为 $y=-x+1$，",
+          "即 $x+y-1=0$."
+        ]
+      },
+      "score": 4
+    },
+    {
+      "id": "p2",
+      "label": "（Ⅱ）",
+      "type": "proof",
+      "stem": "若 $a\\geq\\sqrt{2}$，证明：当 $x\\in[0,+\\infty)$ 时，$f(x)\\leq a$；",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$f'(x)=\\frac{-ax^3+3x^2-a^2}{\\mathrm{e}^{ax}}$.",
+          "令 $g(x)=-ax^3+3x^2-a^2$，$x\\in[0,+\\infty)$，",
+          "则 $g'(x)=-3ax^2+6x=-3x(ax-2)$.",
+          "因为 $a\\geq\\sqrt{2}$，所以当 $x$ 变化时，$g'(x),g(x)$ 的变化情况如下表：",
+          {
+            "table": {
+              "rows": [
+                [
+                  "$g'(x)$",
+                  "$+$",
+                  "$0$",
+                  "$-$"
+                ],
+                [
+                  "$g(x)$",
+                  "$\\uparrow$",
+                  "极大值",
+                  "$\\downarrow$"
+                ]
+              ],
+              "header": [
+                "$x$",
+                "$\\left(0,\\frac{2}{a}\\right)$",
+                "$\\frac{2}{a}$",
+                "$\\left(\\frac{2}{a},+\\infty\\right)$"
+              ]
+            }
+          },
+          "所以 $g(x)_{\\max}=g\\left(\\frac{2}{a}\\right)=\\frac{4}{a^2}-a^2=\\frac{4-a^4}{a^2}\\leq0$.",
+          "由 $f'(x)=\\frac{g(x)}{\\mathrm{e}^{ax}}\\leq0$，可知 $f(x)$ 在 $[0,+\\infty)$ 上单调递减，",
+          "所以 $f(x)\\leq f(0)=a$."
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（Ⅲ）",
+      "type": "calculation",
+      "stem": "若存在 $x_0\\in[0,+\\infty)$，使 $f(x_0)<-a^2x_0+a$ 成立，求实数 $a$ 的取值范围.",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "由题意，存在 $x_0\\in[0,+\\infty)$，使 $f(x_0)<-a^2x_0+a$ 成立，",
+          "即存在 $x_0\\in[0,+\\infty)$，使 $x_0^3+a<(-a^2x_0+a)\\mathrm{e}^{ax_0}$ 成立，",
+          "即 $x_0^3+a+(a^2x_0-a)\\mathrm{e}^{ax_0}<0$ 成立.",
+          "令 $h(x)=x^3+a+(a^2x-a)\\mathrm{e}^{ax}$，$x\\in[0,+\\infty)$，",
+          "则 $h'(x)=x(3x+a^3\\mathrm{e}^{ax})$.",
+          "①当 $a\\geq0$ 时，在 $(0,+\\infty)$ 上 $h'(x)>0$，故 $h(x)$ 在 $[0,+\\infty)$ 单调递增，",
+          "所以 $h(x)\\geq h(0)=0$，不合题意.",
+          "②当 $a<0$ 时，令 $t(x)=3x+a^3\\mathrm{e}^{ax}$，$x\\in[0,+\\infty)$.",
+          "因为 $t'(x)=3+a^4\\mathrm{e}^{ax}>0$，所以 $t(x)$ 在 $[0,+\\infty)$ 单调递增，",
+          "又因为 $t(0)=a^3<0$，$t(-a^3)=a^3(-3+\\mathrm{e}^{-a^4})>0$，",
+          "所以存在 $x_0\\in(0,-a^3)$，使 $t(x_0)=0$.",
+          "所以当 $x$ 变化时，$t(x),h'(x),h(x)$ 的变化情况如下表：",
+          {
+            "table": {
+              "rows": [
+                [
+                  "$t(x)$",
+                  "$-$",
+                  "$0$",
+                  "$+$"
+                ],
+                [
+                  "$h'(x)$",
+                  "$-$",
+                  "$0$",
+                  "$+$"
+                ],
+                [
+                  "$h(x)$",
+                  "$\\downarrow$",
+                  "极小值",
+                  "$\\uparrow$"
+                ]
+              ],
+              "header": [
+                "$x$",
+                "$[0,x_0)$",
+                "$x_0$",
+                "$(x_0,+\\infty)$"
+              ]
+            }
+          },
+          "所以 $h(x_0)<h(0)=0$，符合题意.",
+          "综上，$a$ 的范围是 $(-\\infty,0)$."
+        ]
+      }
+    }
+  ],
+  "score": 15,
+  "pages": [
+    5
+  ]
+}

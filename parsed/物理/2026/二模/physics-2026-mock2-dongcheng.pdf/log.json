@@ -1,0 +1,21 @@
+{
+  "format": "exam-log/v2",
+  "paper": "2026|二模|东城|物理|",
+  "extraction": {
+    "status": "verified",
+    "tool": "local-hybrid-v1 (PP-OCRv5 + DocLayout-YOLO), Agent 逐页校读与组装",
+    "notes": [
+      "答案及评分标准位于同一 PDF 第11-14页，answer.source 均记为 question_document。第15页为平台介绍，未纳入试卷。",
+      "Q5 原卷配图中未见小球图形，仅见细绳与角度标注，已按原图登记。",
+      "Q3、Q7 的四个波形/轨迹选项由原页按选项分幅补裁；其余配图使用控制器候选资源。"
+    ]
+  },
+  "nodes": {
+    "q005": {
+      "needs_review": true,
+      "notes": [
+        "原卷木箱配图中仅见细绳与角度标注，未见小球图形；本条目按原图登记，未补画。"
+      ]
+    }
+  }
+}

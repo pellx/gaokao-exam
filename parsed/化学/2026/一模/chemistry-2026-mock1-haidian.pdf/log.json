@@ -1,0 +1,23 @@
+{
+  "format": "exam-log/v2",
+  "paper": "2026|一模|海淀|化学|",
+  "extraction": {
+    "status": "needs_review",
+    "tool": "PyMuPDF 2.1 页面渲染，逐页目视转录；Pillow 图片核对",
+    "notes": [
+      "原卷 1—12 页为扫描图像且无文字层，第 13 页为“北京高考在线”宣传页，非试卷内容，未提取。",
+      "答案印在同一 PDF 第 11—12 页，answer.source 统一为 question_document；未另设答案文件。",
+      "页面蓝色“北京高考在线 www.gaokzx.com”水印覆盖部分插图，裁剪时保留，未作擦除或改写。",
+      "Q17（5）②原答案印作“d；c 和 e”，但 Y 结构图中 e 序号不清晰，已按原答案转录并标注 needs_review。",
+      "Q17（4）原答案“ad”转录为 choices [a, d]；Q15（2）②原答案后印有“（2分）”，据此记录 score 2。"
+    ]
+  },
+  "nodes": {
+    "q017/p5/p5b": {
+      "needs_review": true,
+      "notes": [
+        "原答案印作“d；c 和 e”，但所给 Y 结构图中 e 序号不清晰，按原答案转录，待人工核对。"
+      ]
+    }
+  }
+}

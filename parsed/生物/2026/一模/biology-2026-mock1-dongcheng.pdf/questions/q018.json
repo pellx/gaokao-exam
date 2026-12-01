@@ -1,0 +1,78 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|东城|生物|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "stem": "再生是动物体应对结构损伤的重要过程。研究者对水螅的再生机制展开研究。",
+  "score": 12,
+  "pages": [
+    7
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": [
+        "图1水螅截断后，其再生端（HR）的干细胞需要经历______过程，完成再生。",
+        {
+          "asset": "a011",
+          "caption": "图1"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "分裂、分化"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": [
+        "胸腺嘧啶类似物BrdU能够进入细胞参与细胞分裂中的______过程，未参与到该过程的BrdU会被快速降解。截断后立即使用BrdU标记，结果如图2。分析可知，截断主要促进______区域的细胞增殖。",
+        {
+          "asset": "a012",
+          "caption": "图2"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "DNA复制",
+          "HR2"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": [
+        "截断后，HR1区域的细胞分泌大量信号蛋白Wnt3。检测截断2h后HR区域干细胞中调控细胞增殖的关键蛋白β-cat与BrdU的荧光标记情况如图3，结果表明Wnt3能促进细胞分裂，但不是通过影响β-cat的含量来实现的，依据是______。进一步观察到Wnt3敲低组细胞中β-cat分布在细胞质，对照组被BrdU标记的细胞中β-cat分布在细胞核，可最终确定Wnt3是通过______促进细胞增殖。",
+        {
+          "asset": "a013",
+          "caption": "图3"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "Wnt3敲低组未检测到BrdU的荧光，对照组可检测到；Wnt3敲低组与对照组的β-cat荧光亮度无显著差异",
+          "促进干细胞中β-cat从细胞质转运进入细胞核"
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "水螅的Wnt3/β-cat再生通路在人类中也存在，能在组织受损后被快速激活。某些个体在创伤修复时成纤维细胞过度增殖，易形成高出皮肤的瘢痕组织。请结合上述研究，对瘢痕组织的成因提出合理猜想。",
+      "answer": {
+        "source": "question_document",
+        "content": "某些个体的创伤部位Wnt3异常高表达或持续表达时间更长；某些个体成纤维细胞中进入细胞核的β-cat的量增加"
+      }
+    }
+  ]
+}

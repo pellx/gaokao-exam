@@ -1,0 +1,94 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2025|一模|西城|生物|",
+  "id": "q020",
+  "label": "20",
+  "type": "composite",
+  "score": 10,
+  "stem": [
+    "情绪是人脑的高级功能之一，若由于压力等引发的消极情绪长期积累可能会使人患抑郁症，检测发现患者突触间隙神经递质5-羟色胺（5-HT）含量降低。"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": [
+        "5-HT主要由大脑DRN神经元合成，如图1所示，当兴奋传至轴突末梢时，______向突触前膜移动并与之融合，以______方式释放5-HT，作用于大脑皮层及海马区突触后膜受体（R），在细胞间传递信号，产生愉悦感。5-HT发挥作用后可被转运体（SERT）回收到突触小体。DRN胞体膜上也有SERT和5-HT受体（$\\mathrm{R_H}$）。",
+        {
+          "asset": "a017",
+          "caption": "图1"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "突触小泡",
+          "胞吐"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "single_choice",
+      "stem": [
+        "胞体区（A区）的5-HT也可作用于$\\mathrm{R_H}$，调控DRN动作电位的发放频率，如图2所示。抗抑郁药物F能与SERT结合，但使用早期效果不佳。检测正常小鼠（甲）、抑郁小鼠（乙）和脑部注射F 2h后的抑郁小鼠（丙）A区胞外5-HT含量，结果如图3。",
+        {
+          "asset": "a018",
+          "caption": "图2"
+        },
+        {
+          "asset": "a019",
+          "caption": "图3"
+        },
+        "下列相关叙述错误的是______（单选）。"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "释放到B区5-HT的量与DRN动作电位发放频率正相关"
+        },
+        {
+          "key": "B",
+          "content": "药物F作用于SERT，促进释放更多5-HT"
+        },
+        {
+          "key": "C",
+          "content": "药物F使用早期DRN动作电位发放频率降低"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": [
+        "已知胞体内的N蛋白可与SERT结合。为进一步探究抑郁症小鼠A区5-HT增多的原因，将小鼠DRN神经元中的N基因敲低，检测胞体相关物质含量（图4）。结果说明N蛋白能______SERT转移到膜上。研究人员据此设计出阻断N蛋白与SERT结合的药物Z，弥补药物F的缺点。请用文字和箭头完善药物Z快速缓解抑郁的分子机制。",
+        {
+          "asset": "a020",
+          "caption": "图4"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "抑制",
+          {
+            "asset": "a021",
+            "caption": "参考答案（分子机制）"
+          }
+        ]
+      }
+    }
+  ],
+  "pages": [
+    9
+  ]
+}

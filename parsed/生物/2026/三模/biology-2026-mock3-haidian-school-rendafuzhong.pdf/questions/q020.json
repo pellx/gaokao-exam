@@ -1,0 +1,122 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|三模|人大附中|生物|三模",
+  "id": "q020",
+  "label": "20",
+  "type": "composite",
+  "stem": "工程化细胞植入是一种有前景的糖尿病治疗手段。",
+  "score": 12,
+  "pages": [
+    9
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "糖尿病分为 1 型（T1D）和 2 型（T2D）。T1D 是由于________细胞功能减退、分泌胰岛素减少所致，临床常用胰岛素注射治疗。T2D 患者早期胰岛素水平略有升高，但靶细胞对胰岛素的敏感性下降，随病情加重，分泌胰岛素的细胞逐渐受损，临床常用 GLP-1（肽类激素）提高靶细胞敏感性，并保护分泌胰岛素的细胞。",
+      "answer": {
+        "source": "question_document",
+        "content": "胰岛 B"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": [
+        "研究者把图示基因表达调控元件导入细胞，构建了响应小分子药物（可口服）表达相应激素的工程化细胞。",
+        {
+          "asset": "a010"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "据图分析，工程化细胞表达出胰岛素、GLP-1 需要的诱导条件分别是________。",
+          "answer": {
+            "source": "question_document",
+            "content": "格拉瑞韦、香草酸"
+          }
+        },
+        {
+          "id": "p2b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "使用他莫昔芬对工程化细胞基因表达的影响是________。",
+          "answer": {
+            "source": "question_document",
+            "content": "使用后再也无法表达出 GLP-1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "composite",
+      "stem": "研究者将上述工程化细胞用微胶囊包埋后植入小鼠体内，研究工程化细胞的疗效。",
+      "parts": [
+        {
+          "id": "p3a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "微胶囊膜允许胰岛素、GLP-1 及营养物质自由进出，阻止细胞和大分子物质进入囊内，以避免________。",
+          "answer": {
+            "source": "question_document",
+            "content": "移植细胞受到免疫排斥"
+          }
+        },
+        {
+          "id": "p3b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": [
+            "请为不同类型糖尿病小鼠选择适合的治疗方案。",
+            {
+              "table": {
+                "caption": "治疗方案",
+                "rows": [
+                  [
+                    "T1D 鼠",
+                    "i. ________"
+                  ],
+                  [
+                    "轻度 T2D 鼠",
+                    "ii. ________"
+                  ],
+                  [
+                    "中度 T2D 鼠",
+                    "iii. ________"
+                  ]
+                ]
+              }
+            },
+            "a. 单独用香草酸　b. 香草酸和格拉瑞韦联用　c. 香草酸和他莫昔芬联用",
+            "d. 单独用他莫昔芬　e. 三种药物联用　f. 格拉瑞韦和他莫昔芬联用"
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "f",
+              "a",
+              "b"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "与传统治疗相比，本治疗手段的优势是________。",
+      "answer": {
+        "source": "question_document",
+        "content": "一种工程化细胞能够治疗不同类型及不同病程的糖尿病；无需注射激素，仅需口服对应的小分子药物，即可调控表达所需激素"
+      }
+    }
+  ]
+}

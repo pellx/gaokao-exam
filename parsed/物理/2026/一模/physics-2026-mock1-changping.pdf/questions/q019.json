@@ -1,0 +1,165 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|昌平|物理|",
+  "id": "q019",
+  "label": "19",
+  "type": "composite",
+  "stem": [
+    "物理学中寻求“守恒量”已经成为物理学研究的一种重要思想方法。",
+    "情境一：如图1所示，质量为$m_1$的小球以速度$v_0$与静止在光滑水平面上质量为$m_2$的小球发生对心碰撞，碰后两小球粘在一起共同运动。",
+    "情境二：电路图如图2所示，电容器$A$的电容为$C_1$，电容器$B$的电容为$C_2$，把开关$S$接1接线柱，$A$充满电时极板间电压为$U_0$，再把开关$S$接2接线柱，$A$放电稳定后两电容器极板间电压相同。",
+    {
+      "asset": "a_s01_p007_f03",
+      "caption": "图1"
+    },
+    {
+      "asset": "a_s01_p007_f02",
+      "caption": "图2"
+    }
+  ],
+  "score": 10,
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "composite",
+      "parts": [
+        {
+          "id": "p1a",
+          "label": "a.",
+          "type": "calculation",
+          "stem": "求情境一中两小球碰后的速度大小$v$；",
+          "answer": {
+            "source": "question_document",
+            "content": "$v=\\frac{m_1}{m_1+m_2}v_0$"
+          },
+          "analysis": [
+            "根据动量守恒",
+            "$$m_1v_0=(m_1+m_2)v$$"
+          ],
+          "score": 2,
+          "pages": [
+            7,
+            10
+          ]
+        },
+        {
+          "id": "p1b",
+          "label": "b.",
+          "type": "calculation",
+          "stem": "求情境二中$A$放电稳定后极板间电压$U$；",
+          "answer": {
+            "source": "question_document",
+            "content": "$U=\\frac{C_1}{C_1+C_2}U_0$"
+          },
+          "analysis": [
+            "根据电荷守恒",
+            "$$C_1U_0=(C_1+C_2)U$$"
+          ],
+          "score": 3,
+          "pages": [
+            7,
+            10
+          ]
+        }
+      ],
+      "pages": [
+        7,
+        10
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "proof",
+      "stem": [
+        "$A$充电过程中极板间电压$u$随极板带电量$q$变化关系如图3所示。若$A$极板间电压为$U_0$时，储存的电场能为$E$。证明从开关$S$接2接线柱到$A$、$B$电压相同的过程中，损失的电场能为$\\Delta E=\\frac{C_2}{C_1+C_2}E$；",
+        {
+          "asset": "a_s01_p007_f01",
+          "caption": "图3"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "$\\Delta E=\\frac{C_2}{C_1+C_2}E$"
+      },
+      "analysis": [
+        "$u$-$q$图线与横轴所围的面积数值上等于电容器储存的电场能，设$A$极板间电压为$U_0$时，极板带电量为$Q$",
+        "$$E=\\frac{1}{2}QU_0$$",
+        "$$Q=C_1U_0$$",
+        "解得",
+        "$$E=\\frac{1}{2}C_1U_0{}^2$$",
+        "损失电场能为",
+        "$$\\Delta E=\\frac{1}{2}C_1U_0{}^2-\\frac{1}{2}(C_1+C_2)U^2$$",
+        "代入$U$可得",
+        "$$\\Delta E=\\frac{1}{2}C_1U_0{}^2-\\frac{1}{2}\\cdot\\frac{C_1^2}{C_1+C_2}U_0{}^2$$",
+        "则",
+        "$$\\Delta E=E-\\frac{C_1}{C_1+C_2}E=\\frac{C_2}{C_1+C_2}E$$"
+      ],
+      "score": 3,
+      "pages": [
+        7,
+        10
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": [
+        "类比情境一和情境二中的守恒量和能量转化情况，完成下表。（不需要书写计算过程）",
+        {
+          "table": {
+            "header": [
+              "情境一",
+              "情境二"
+            ],
+            "rows": [
+              [
+                "动量守恒",
+                " "
+              ],
+              [
+                " ",
+                "损失的电场能 $\\Delta E=\\frac{C_2}{C_1+C_2}E$"
+              ]
+            ]
+          }
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          {
+            "table": {
+              "header": [
+                "情境一",
+                "情境二"
+              ],
+              "rows": [
+                [
+                  "动量守恒",
+                  "电荷守恒"
+                ],
+                [
+                  "损失的机械能 $\\frac{m_2}{m_1+m_2}\\left(\\frac{1}{2}m_1v_0{}^2\\right)$",
+                  "损失的电场能 $\\frac{C_2}{C_1+C_2}E$"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      "score": 2,
+      "pages": [
+        7,
+        11
+      ]
+    }
+  ],
+  "pages": [
+    7,
+    10,
+    11
+  ]
+}

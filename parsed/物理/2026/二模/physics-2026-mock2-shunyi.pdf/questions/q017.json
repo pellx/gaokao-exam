@@ -1,0 +1,79 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|顺义|物理|",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "score": 9,
+  "pages": [
+    6
+  ],
+  "stem": [
+    "某人站在水平地面上，手握住绳（不可伸长）的一端，另一端系有质量为 $m$ 的小球，小球在竖直平面内以手为圆心做圆周运动。某次运动到最低点时，绳的拉力最大且刚好被拉断，小球以速度 $v_0$ 水平飞出，如图所示。已知手离地面的高度为 $d$，手与小球之间的绳长为 $0.25d$，绳的质量忽略不计，重力加速度为 $g$。",
+    {
+      "asset": "a019"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "composite",
+      "pages": [
+        6
+      ],
+      "stem": "无风时，绳断后小球做平抛运动。求：",
+      "parts": [
+        {
+          "id": "p1a",
+          "label": "a.",
+          "type": "calculation",
+          "pages": [
+            6
+          ],
+          "stem": "小球运动的水平位移大小 $x$；",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$d-0.25d=\\frac{1}{2}gt^2$",
+              "$x=v_0t$",
+              "$x=v_0\\sqrt{\\frac{3d}{2g}}$"
+            ]
+          }
+        },
+        {
+          "id": "p1b",
+          "label": "b.",
+          "type": "calculation",
+          "pages": [
+            6
+          ],
+          "stem": "绳能承受的最大拉力大小 $F$。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$F-mg=m\\frac{v_0^2}{0.25d}$",
+              "$F=mg+\\frac{4mv_0^2}{d}$"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "pages": [
+        6
+      ],
+      "stem": "若有风吹过时，小球落地时的速度为 $v$，求风对小球做的功 $W$。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "绳断至落地 $W+mg(d-0.25d)=\\frac{1}{2}mv^2-\\frac{1}{2}mv_0^2$",
+          "$W=\\frac{1}{2}mv^2-\\frac{1}{2}mv_0^2-\\frac{3}{4}mgd$"
+        ]
+      }
+    }
+  ]
+}

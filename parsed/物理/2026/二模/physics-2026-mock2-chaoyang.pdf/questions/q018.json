@@ -1,0 +1,52 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|朝阳|物理|",
+  "id": "q018",
+  "label": "18.",
+  "type": "composite",
+  "stem": [
+    "工地上工人常需要在不同高度间传递工具。如图所示，将质量 $m=1.0\\mathrm{kg}$ 的工具从离地高 $H=1.8\\mathrm{m}$ 处的 O 点以初速度 $v_0=10\\mathrm{m/s}$ 水平抛出，工具恰好落在质量 $M=9.0\\mathrm{kg}$ 的静止在水平地面上的小筐中，并立刻与之共同运动，匀减速滑行位移 $x=1.0\\mathrm{m}$，恰好到达指定地点。工具和小筐均可视为质点，二者碰撞时间极短。不计空气阻力，重力加速度 $g=10\\mathrm{m/s}^2$。求：",
+    {
+      "asset": "a020"
+    }
+  ],
+  "score": 9,
+  "pages": [
+    8
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "小筐与 O 点间的水平距离 $s$；",
+      "answer": {
+        "source": "question_document",
+        "content": "设工具平抛运动的时间为 $t$，工具在水平方向上匀速运动，有 $s=v_0t$ 竖直方向上作自由落体运动，有 $H=\\frac{1}{2}gt^2$ 得 $s=6.0\\mathrm{m}$"
+      },
+      "score": 3
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "工具刚落到小筐上时二者共同运动的速度大小 $v$；",
+      "answer": {
+        "source": "question_document",
+        "content": "在水平方向上根据动量守恒定律，有 $mv_0=(M+m)v$ 得 $v=1.0\\mathrm{m/s}$"
+      },
+      "score": 3
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "stem": "小筐与地面间的动摩擦因数 $\\mu$。",
+      "answer": {
+        "source": "question_document",
+        "content": "根据运动学公式有 $v^2=2ax$ 根据牛顿运动定律有 $\\mu(M+m)g=(M+m)a$ 得 $\\mu=0.05$"
+      },
+      "score": 3
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|西城|生物|",
+  "id": "q018",
+  "label": "18.",
+  "type": "composite",
+  "materials": [
+    "m002"
+  ],
+  "stem": "肝脏中的肝星状细胞（HSC）被激活会引起肝纤维化，甚至发展为肝硬化、肝细胞癌。研究 HSC 的激活机制有助于防治相关疾病。",
+  "score": 12,
+  "pages": [
+    7
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "short_answer",
+      "stem": [
+        "HSC 的激活和增殖依赖于有氧糖酵解代谢（图1）。在有氧条件下，葡萄糖在 HSC 的______中被 P 酶等分解为丙酮酸，继而在 L 酶作用下被还原成乳酸。有氧糖酵解能更快产生中间代谢产物和 ATP，以满足细胞快速增殖的需求。",
+        {
+          "asset": "a011",
+          "caption": "图1"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "细胞质基质"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "short_answer",
+      "stem": [
+        "已有研究发现，Wnt 蛋白与细胞膜上受体结合后，促进 β 连环蛋白进入细胞核，进而激活靶基因转录，该信号通路参与调节 HSC 有氧糖酵解。用 Wnt 蛋白处理 HSC 后，检测 HSC 中______，结果如图2。研究者由此推测，Wnt/β 连环蛋白信号通路对 L 酶基因表达进行直接调节，进而间接调节 P 酶基因表达。对 L 酶基因的进一步研究证实，L 酶基因是 β 连环蛋白的直接靶基因。",
+        {
+          "asset": "a012",
+          "caption": "图2"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "L 酶基因和 P 酶基因的 mRNA 含量"
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": [
+        "H 蛋白是一种转录因子。用 Wnt 蛋白处理 HSC，细胞中 H 蛋白总量及细胞核中 H 蛋白含量均提高。用蛋白质合成阻断剂环己亚胺处理 HSC，检测细胞中 H 蛋白含量，结果如图3。该结果表明______。",
+        {
+          "asset": "a013",
+          "caption": "图3"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "L 酶能抑制 H 蛋白的降解"
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "L 酶能与 H 蛋白结合并促进其进入细胞核，激活 P 酶基因和 L 酶基因转录。请综合以上信息，说明 HSC 能够被快速激活的主要原因。",
+      "answer": {
+        "source": "question_document",
+        "content": "L 酶抑制 H 蛋白降解并促进其入核，H 蛋白含量升高使 L 酶、P 酶更快合成。Wnt/β 连环蛋白信号通路通过正反馈机制，迅速提高有氧糖酵解速率，进而快速激活 HSC。"
+      }
+    },
+    {
+      "id": "p5",
+      "label": "（5）",
+      "type": "short_answer",
+      "stem": "依据该研究结果推测，可利用______来抑制 HSC 激活进而防治肝纤维化。",
+      "answer": {
+        "source": "question_document",
+        "content": "β 连环蛋白抑制剂/L 酶抑制剂/H 蛋白抑制剂"
+      }
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|海淀|化学|",
+  "id": "q016",
+  "label": "16.",
+  "type": "composite",
+  "stem": [
+    "DES（低共熔溶剂）是一类新型绿色高效浸出剂，利用 DES 分离回收废旧三元锂离子电池电极材料中的 Li、Mn、Co、Ni 元素，工艺流程如下图。",
+    {
+      "asset": "a026"
+    },
+    "已知：流程中的 DES 由 $\\mathrm{[(CH_3)_3N^+CH_2COOH]Cl^-}$ 与乙二醇按一定比例组成，浸出时通过 $\\mathrm{Cl^-}$ 的配位和醇的溶解、还原等作用调控金属离子的溶解性，实现选择性分离。"
+  ],
+  "materials": [
+    "m002"
+  ],
+  "score": 12,
+  "pages": [
+    7
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "composite",
+      "stem": [
+        "三元锂离子电池充放电过程的总反应：",
+        "$\\mathrm{Li_xC_6 + Li_{1-x}MeO_2 \\rightleftharpoons 6C + LiMeO_2}$（放电/充电）"
+      ],
+      "parts": [
+        {
+          "id": "p1a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "流程中，回收处理的是废旧锂离子电池的____（填“正”或“负”）极材料",
+          "answer": {
+            "source": "question_document",
+            "content": "正"
+          },
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "p1b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "在电极材料浸出分离前，需要使电池充分放电，一方面可避免拆解过程中产生危险，另一方面可提高____元素的回收率。",
+          "answer": {
+            "source": "question_document",
+            "content": "Li"
+          },
+          "pages": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": "加氨水生成 $\\mathrm{Ni(OH)_2}$ 沉淀的离子方程式为____。",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\mathrm{Ni^{2+} + 2NH_3\\cdot H_2O = Ni(OH)_2\\downarrow + 2NH_4^+}$"
+      },
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": "向沉淀 E 中加氨水、通 $\\mathrm{CO_2}$ 后得到 $\\mathrm{[Co(NH_3)_6]^{2+}}$，从平衡移动角度分析氨水和 $\\mathrm{CO_2}$ 的作用是____。",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\mathrm{Co(OH)_2(s) \\rightleftharpoons Co^{2+}(aq) + 2OH^-(aq)}$，$\\mathrm{NH_3}$ 与 $\\mathrm{Co^{2+}}$ 发生络合反应，$\\mathrm{CO_2}$ 能与 $\\mathrm{OH^-}$ 反应生成 $\\mathrm{CO_3^{2-}}$，使 $c(\\mathrm{Co^{2+}})$、$c(\\mathrm{OH^-})$ 减小，平衡正向移动"
+      },
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "composite",
+      "stem": [
+        "采用 DES 浸出时，浸出剂的组成比 [$m(\\mathrm{[(CH_3)_3N^+CH_2COOH]Cl^-})/m(\\text{乙二醇})$] 和用量比 [$m(\\text{电极材料})/m(\\mathrm{DES})$] 会影响分离效果。其他条件一定时，改变组成比和用量比，测定 Ni、Co 元素的浸出率，结果如下图。",
+        {
+          "asset": "a027"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p4a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "分离效果最佳的用量比和组成比分别为____、____。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "0.04",
+              "1:6"
+            ]
+          },
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "p4b",
+          "label": "②",
+          "type": "short_answer",
+          "stem": "用量比相同时，组成比为 1:9 的 Co 浸出率显著高于组成比为 1:6 的 Co 浸出率，结合已知信息解释原因：____。",
+          "answer": {
+            "source": "question_document",
+            "content": "用量比一定时，组成比小，$\\mathrm{[(CH_3)_3N^+CH_2COOH]Cl^-}$ 相对含量较小，$\\mathrm{Co^{2+}}$ 形成的 $\\mathrm{[CoCl_4]^-}$ 少；乙二醇含量较大，能溶解较多 $\\mathrm{Co^{2+}}$，使得 Co 元素浸出率增大"
+          },
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "p4c",
+          "label": "③",
+          "type": "short_answer",
+          "stem": "浸出后需要对 DES 进行回收利用。若浸出分离后各组所含的 $\\mathrm{[(CH_3)_3N^+CH_2COOH]Cl^-}$ 与乙二醇回收率均为 100%，回收到的 DES 组成比会变大，原因是____。",
+          "answer": {
+            "source": "question_document",
+            "content": "乙二醇还原金属阳离子，有消耗"
+          },
+          "pages": [
+            7
+          ]
+        }
+      ]
+    }
+  ]
+}

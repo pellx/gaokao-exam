@@ -1,0 +1,112 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2025|三模|八十中|生物|考前热身",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "stem": "研究者发现过量摄入果糖会导致癌症小鼠的肿瘤生长加快，并对其机制进行了探究。",
+  "score": 12,
+  "pages": [
+    5
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "葡萄糖是细胞的主要能源物质，还可以转变为______等细胞需要的物质。",
+      "answer": {
+        "source": "question_document",
+        "content": "脂肪、氨基酸"
+      },
+      "score": 2
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": [
+        "研究者以碳源分别为相同浓度的葡萄糖、果糖和无糖培养液培养癌细胞，检测细胞数量，又检测癌细胞摄入葡萄糖和果糖的速率，结果如图1。",
+        {
+          "asset": "a018",
+          "caption": "图1"
+        },
+        {
+          "asset": "a019"
+        },
+        "图1结果表明______。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "癌细胞可摄取果糖，但果糖对体外培养癌细胞的增殖无显著作用。"
+      },
+      "score": 2
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": "H酶是果糖进入分解代谢途径的关键酶，分布在肝细胞中，检测发现癌细胞中无H酶。研究者推测癌细胞无法直接分解代谢果糖，并开展如下实验检验推测：“以放射性同位素______分别标记葡萄糖、果糖→用标记葡萄糖或果糖为唯一碳源的培养基培养癌细胞→提取并检测细胞中糖类分解产物的放射性强度。”实验结果为______，证实了上述推测。",
+      "answer": {
+        "source": "question_document",
+        "rubric": [
+          {
+            "content": "$^{14}\\mathrm{C}$",
+            "score": 1
+          },
+          {
+            "content": "标记果糖组糖类分解产物放射性强度显著低于标记葡萄糖组，几乎为0。",
+            "score": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "composite",
+      "stem": [
+        "用H酶抑制剂处理高果糖饮食的癌症小鼠，与对照组相比，该组小鼠的果糖分解及肿瘤生长明显受到抑制。研究者推测果糖在肝脏中被分解，产生癌细胞增殖需要的营养物质，并开展图2实验以检验推测。",
+        {
+          "asset": "a020",
+          "caption": "图2"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p4a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "图2中a、b分别是______。",
+          "answer": {
+            "source": "question_document",
+            "content": "肝细胞和癌细胞"
+          },
+          "score": 1
+        },
+        {
+          "id": "p4b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "研究者对培养基1、2、3的成分进行比较，发现一种磷脂LPC在3组培养基中的含量变化为______，推测LPC就是目标物质。",
+          "answer": {
+            "source": "question_document",
+            "content": "从培养基1到2、3的含量先升高后降低"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "label": "（5）",
+      "type": "short_answer",
+      "stem": "为证实果糖在小鼠体内转化为LPC促使肿瘤快速增殖，研究者用LPC处理癌症小鼠，发现癌细胞增殖受到促进，除此之外，还应补充对______进行检测的实验。",
+      "answer": {
+        "source": "question_document",
+        "content": "用H酶抑制剂处理的高果糖饮食的癌症小鼠和对照组小鼠血浆LPC含量"
+      },
+      "score": 2
+    }
+  ]
+}

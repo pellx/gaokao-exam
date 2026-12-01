@@ -1,0 +1,109 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|石景山|生物|",
+  "id": "q020",
+  "label": "20",
+  "type": "composite",
+  "stem": "溶细胞素A（ClyA）与细胞膜接触时可形成跨膜孔道，直接导致靶细胞裂解。研究者拟利用该原理使结肠癌细胞裂解死亡，为结肠癌的治疗提供新策略。",
+  "score": 11,
+  "pages": [
+    8,
+    9
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "由于_______发生突变，正常结肠黏膜上皮细胞的分裂和生长失去控制，形成结肠癌细胞。研究发现，癌细胞主要通过_______呼吸，消耗大量葡萄糖并释放乳酸。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "原癌基因和抑癌基因",
+          "无氧"
+        ]
+      },
+      "score": 4
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": "大肠杆菌（EcN）能适应肿瘤组织低氧、酸性微环境，并在肿瘤组织内定植。研究者尝试利用大肠杆菌实现ClyA的靶向递送。",
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": [
+            "设计如图1所示的乳酸感应模块（gfp为绿色荧光蛋白基因），导入大肠杆菌，获得可合成ClyA的工程菌E1。当乳酸存在时，_______，E1发出绿色荧光。",
+            {
+              "asset": "a016",
+              "caption": "图1"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "LldR二聚体分解，解除对启动子R的抑制，gfp-ClyA基因表达"
+          },
+          "score": 2
+        },
+        {
+          "id": "p2b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": [
+            "将E1置于含不同浓度乳酸的培养液中（10mM为模拟肿瘤环境），一段时间后测定其荧光强度，结果如图2。该实验的目的是_______。",
+            {
+              "asset": "a017",
+              "caption": "图2"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "探究工程菌中的乳酸感应模块对乳酸浓度的响应情况"
+          },
+          "score": 2
+        },
+        {
+          "id": "p2c",
+          "label": "③",
+          "type": "drawing",
+          "stem": [
+            "对E1进行升级改造，通过导入信号转导模块使其可吸收近红外光并转化为热能，快速升高局部温度。在此基础上，研究者又构建一个基因表达载体，与图1所示载体共同导入，以实现ClyA蛋白仅在近红外光照射的肿瘤部位释放。请根据示例，选择合适的启动子和基因构建该基因表达载体。",
+            "备选启动子：启动子J、启动子R、启动子P",
+            "备选基因：TcI基因、Mel裂解肽基因、LldR基因",
+            "提示：温度升高可使TcI蛋白失去抑制启动子P的能力；Mel裂解肽可使细菌裂解",
+            "示例：",
+            {
+              "asset": "a018",
+              "caption": "示例"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": [
+              {
+                "asset": "a019",
+                "caption": "参考答案"
+              },
+              "启动子J—TcI基因—终止子，启动子P—Mel基因—终止子"
+            ]
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": "采用升级改造后的工程菌治疗结肠癌的优势为：可精准调控ClyA在结肠癌细胞处释放，_______。",
+      "answer": {
+        "source": "question_document",
+        "content": "减少对正常细胞的损伤"
+      },
+      "score": 1
+    }
+  ]
+}

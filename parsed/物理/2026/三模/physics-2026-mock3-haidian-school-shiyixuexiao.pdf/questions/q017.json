@@ -1,0 +1,53 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|三模|十一学校|物理|三模",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "stem": [
+    "如图17所示，光滑的圆弧轨道位于竖直平面内，半径为$R$，$OB$沿竖直方向，圆弧轨道上端$A$点距地面高度为$5R$。两个相同的可视为质点的小球，质量均为$m$，小球2静止在$B$点，小球1从$A$点由静止释放，滑动到$B$点，与静止的小球2碰撞后，粘在一起水平飞出，落在地面$C$点处。不计空气阻力，重力加速度为$g$。求：",
+    {
+      "asset": "a021",
+      "caption": "图17"
+    }
+  ],
+  "score": 9,
+  "pages": [
+    8
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "碰撞前瞬间小球1的速度大小$v$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$v=\\sqrt{2gR}$"
+      },
+      "analysis": "由机械能守恒定律 $mgR=\\frac{1}{2}mv^2$ 解得 $v=\\sqrt{2gR}$"
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "碰撞过程中系统损失的机械能$\\Delta E$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\Delta E=\\frac{1}{2}mgR$"
+      },
+      "analysis": "碰撞动量守恒 $mv=2m{v'}$ 能量守恒 $\\frac{1}{2}mv^2=\\frac{1}{2}\\times2m{v'}^2+\\Delta E$ 解得 $\\Delta E=\\frac{1}{2}mgR$（部分同学没代入$v$）"
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "stem": "落地点$C$与$B$点的水平距离$x$。",
+      "answer": {
+        "source": "question_document",
+        "content": "$x=2R$"
+      },
+      "analysis": "由平抛运动规律 $x=v't$，$4R=\\frac{1}{2}gt^2$ 解得 $x=2R$"
+    }
+  ]
+}

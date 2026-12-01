@@ -1,0 +1,83 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|二模|海淀|生物|查漏补缺",
+  "id": "q029",
+  "label": "24",
+  "type": "composite",
+  "stem": "学习以下材料，回答（1）～（4）题。",
+  "materials": [
+    "m002",
+    "m013"
+  ],
+  "parts": [
+    {
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "暗反应中生成的丙糖磷酸由C$_3$被______还原形成。除此之外，C$_5$还能形成C$_3$，C$_3$继续与CO$_2$结合形成2个C$_3$分子，这个过程叫CO$_2$的______。",
+      "answer": {
+        "source": "question_document",
+        "rubric": [
+          {
+            "content": "NADPH",
+            "score": 1
+          },
+          {
+            "content": "固定",
+            "score": 1
+          }
+        ]
+      },
+      "id": "p1"
+    },
+    {
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": "光合旺盛时，若植物合成的糖类以蔗糖等可溶性糖的形式储存在叶绿体中，可能导致叶绿体基质的浓度升高，引起叶绿体______（选填“吸水”或“失水”）。",
+      "answer": {
+        "source": "question_document",
+        "content": "吸水"
+      },
+      "id": "p2"
+    },
+    {
+      "label": "（3）",
+      "type": "multiple_choice",
+      "stem": "据图分析，下列描述正确的是（　　）",
+      "options": [
+        {
+          "key": "a",
+          "content": "丙糖磷酸既可以用于合成蔗糖，也可以用于合成淀粉"
+        },
+        {
+          "key": "b",
+          "content": "若TPT的转运活性受抑制，则经此转运体转运进叶绿体的Pi会减少"
+        },
+        {
+          "key": "c",
+          "content": "若合成丙糖磷酸的速率超过Pi转运进叶绿体的速率，则不利于淀粉的合成"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "a",
+          "b"
+        ]
+      },
+      "id": "p3"
+    },
+    {
+      "label": "（4）",
+      "type": "fill_blank",
+      "stem": "研究发现，TPT转运活性被抑制的转基因烟草叶绿体内淀粉合成量大大增加，但光合速率基本不变，并未表现出显著的生长差异。请根据文中信息推测原因。",
+      "answer": {
+        "source": "question_document",
+        "content": "TPT被抑制时，丙糖磷酸从叶绿体输出受阻，在叶绿体基质中大量合成淀粉，丙糖磷酸不会积累，未影响暗反应速率，光合速率不变。同时，淀粉分解形成为麦芽糖和葡萄糖，进入细胞质基质合成蔗糖，运至其他部位，用于生长"
+      },
+      "id": "p4"
+    }
+  ],
+  "pages": [
+    12
+  ]
+}

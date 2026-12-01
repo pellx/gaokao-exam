@@ -1,0 +1,92 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|石景山|生物|",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "stem": "水稻是我国最重要的粮食作物，PEL基因编码的蛋白（PEL）是一种与水稻光合作用相关的蛋白质。",
+  "score": 12,
+  "pages": [
+    6
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "composite",
+      "stem": [
+        "研究者利用基因编辑技术获得水稻PEL基因敲除突变体（PEL-KO）及过表达突变体（PEL-OE），检测光合作用相关指标，部分结果见图1、2（注：组1、2、3分别对应野生型、PEL-KO、PEL-OE）",
+        {
+          "asset": "a011",
+          "caption": "图1"
+        },
+        {
+          "asset": "a012",
+          "caption": "图2"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p1a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "叶绿素等光合色素在光合作用中的作用为______。图1结果表明，PEL对水稻叶绿体的发育起______作用。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "吸收与转化光能",
+              "抑制"
+            ]
+          },
+          "score": 4
+        },
+        {
+          "id": "p1b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "图2结果显示，$\\mathrm{CO_2}$浓度大于400ppm时，组2的光合速率最大。结合图1分析其原因是______。",
+          "answer": {
+            "source": "question_document",
+            "content": "组2的叶绿体数量多，叶绿素含量高，光反应强，可产生更多的NADPH和ATP，用于暗反应"
+          },
+          "score": 2
+        }
+      ],
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": [
+        "为了阐明PEL影响水稻光合作用的分子机制，研究者筛选鉴定出在细胞质中与PEL互作的一种蛋白质GLK（调控光合基因表达的转录因子）。将共表达GLK和PEL的细胞，用蛋白合成抑制剂（CHX）处理，并在不同时间收集样品进行电泳，部分结果如图3。",
+        {
+          "asset": "a013",
+          "caption": "图3"
+        },
+        "研究者认为，PEL与GLK结合，可促进GLK被蛋白酶体降解。实验中，CHX处理的目的是______；设置的对照组还应有：______。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "排除新合成的蛋白质对实验结果的影响",
+          "仅表达GLK的细胞，不添加蛋白酶体抑制剂，其他处理不变"
+        ]
+      },
+      "score": 4
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": "目前多种陆生植物都存在PEL基因的同源基因，而在藻类等水生单细胞光合生物中则较少见，早期光合生物从水生环境走向陆地时，面临的最大变化就是光照强度显著提升。请解释PEL基因的出现对光合生物向陆地生活进化的意义。",
+      "answer": {
+        "source": "question_document",
+        "content": "与水生生活相比，转为陆地生活后，环境中的光照强度显著增强，PEL基因的出现可抑制叶绿体的过度发育，减少光能捕获，避免强光损伤光合组织，有利于陆生植物更好地适应环境。"
+      },
+      "score": 2
+    }
+  ]
+}

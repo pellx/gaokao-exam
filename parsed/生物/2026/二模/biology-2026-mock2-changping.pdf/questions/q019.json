@@ -1,0 +1,92 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|昌平|生物|",
+  "id": "q019",
+  "label": "19",
+  "type": "composite",
+  "score": 10,
+  "pages": [
+    7,
+    8
+  ],
+  "materials": [
+    "m001"
+  ],
+  "stem": "学习以下材料，回答（1）~（4）题。",
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "光呼吸与细胞呼吸的相同点是______（答出两点即可）。文中的碳同化过程是指光合作用过程的______阶段。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "吸收$\\mathrm{O_2}$，产生$\\mathrm{CO_2}$，消耗有机物中的能量",
+          "暗反应"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": "植物在干旱天气和过强光照下，光反应速率______暗反应速率，光呼吸______，消耗光反应生成的多余NADPH和ATP，造成了能量的损耗，但也防止了强光对叶绿体的破坏，又可以为暗反应阶段提供原料。",
+      "answer": {
+        "source": "question_document",
+        "rubric": [
+          {
+            "content": "大于",
+            "score": 1
+          },
+          {
+            "content": "加强",
+            "score": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "multiple_choice",
+      "stem": "下列对具有典型光呼吸表型的拟南芥突变体相关叙述正确的是______",
+      "options": [
+        {
+          "key": "A",
+          "content": "AspRS3基因突变抑制部分核基因表达导致光呼吸减弱"
+        },
+        {
+          "key": "B",
+          "content": "AspRS3基因突变导致光呼吸酶活性降低导致光呼吸减弱"
+        },
+        {
+          "key": "C",
+          "content": "AspRS3基因突变的拟南芥在高浓度$\\mathrm{CO_2}$条件下能恢复正常生长"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A",
+          "B"
+        ],
+        "rubric": [
+          {
+            "content": "各1分，答C不得分"
+          }
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "请提出一条通过调控ABI5表达来提升碳氮利用效率、增加作物产量的新举措：______。",
+      "answer": {
+        "source": "question_document",
+        "content": "降低ABI5表达"
+      }
+    }
+  ]
+}

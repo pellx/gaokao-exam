@@ -1,0 +1,109 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|朝阳|生物|",
+  "id": "q020",
+  "label": "20",
+  "type": "composite",
+  "stem": "秋菊在长日照下进行茎叶营养生长，在短日照下则花芽分化进入生殖生长。研究者发现一种短肽（G）在秋菊开花调控中起重要作用。",
+  "score": 12,
+  "pages": [
+    9
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "植物开花调控往往是由环境信号和内部信号协同调控完成的，环境信号主要包括光照、________等，内部信号主要包括________等。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "温度",
+          "激素"
+        ]
+      },
+      "score": 2
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": "从长日照转入短日照后，G的表达量显著增加，且在花芽中积累。",
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "将野生型植株和G基因敲除株先经长日照培养，再转入短日照后，发现敲除株开花时间晚于野生型，表明G能够________秋菊开花。",
+          "answer": {
+            "source": "question_document",
+            "content": "促进"
+          },
+          "score": 2
+        },
+        {
+          "id": "p2b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": [
+            "转录因子SPL9促进开花基因表达。BD基因编码的BD蛋白与特定DNA序列结合，与BD蛋白构成融合蛋白的转录因子就可以足够靠近启动子进而调控下游基因表达。研究者以烟草叶片为材料，通过图1所示实验证明了“G增强SPL9的转录激活活性”。图1甲、乙组导入的表达载体分别是________。",
+            {
+              "asset": "a018",
+              "caption": "图1"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "bc、bce"
+          },
+          "score": 2
+        }
+      ],
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": [
+        "短日照会诱导茎尖在花期转变阶段$\\mathrm{Ca}^{2+}$积累。CAM7是$\\mathrm{Ca}^{2+}$信号转导途径中的关键因子。将G基因启动子与LUC基因连接并转入植物细胞中，同时导入其他基因，并施加$\\mathrm{Ca}^{2+}$处理，检测LUC相对表达量，结果如图2。",
+        {
+          "asset": "a019",
+          "caption": "图2"
+        },
+        "图2结果表明________。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "$\\mathrm{Ca}^{2+}$可解除CAM7对G基因表达的抑制作用"
+      },
+      "score": 2
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "fill_blank",
+      "stem": "GAI是赤霉素信号通路中的重要调控蛋白，可与CAM7形成复合体，增强CAM7对G基因表达的调控作用。赤霉素促进GAI降解。推测短日照条件下，相比单独施加$\\mathrm{Ca}^{2+}$或赤霉素处理，二者共同施加时，秋菊开花时间________。",
+      "answer": {
+        "source": "question_document",
+        "content": "提前"
+      },
+      "analysis": "扩展答案：更提前或显著提前",
+      "score": 2
+    },
+    {
+      "id": "p5",
+      "label": "（5）",
+      "type": "short_answer",
+      "stem": "园艺工作者需要进行花期调控，以满足特定节日或特殊场合的用花需求。根据以上研究，请为园艺工作者调控秋菊开花提供一条可行性措施。",
+      "answer": {
+        "source": "question_document",
+        "content": "改变光照时间"
+      },
+      "analysis": "扩展答案：进行短日照处理（如人工缩短光照时长至短于临界日长）；或喷施适宜浓度的赤霉素溶液；或喷施钙制剂（如$\\mathrm{CaCl}_2$溶液）。",
+      "score": 2
+    }
+  ]
+}

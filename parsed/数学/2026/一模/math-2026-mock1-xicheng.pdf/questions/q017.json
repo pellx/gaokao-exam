@@ -1,0 +1,79 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|西城|数学|",
+  "id": "q017",
+  "label": "（17）",
+  "type": "composite",
+  "score": 14,
+  "pages": [
+    4
+  ],
+  "materials": [
+    "m001",
+    "m004"
+  ],
+  "stem": [
+    "如图，在四棱锥 $P-ABCD$ 中，底面 $ABCD$ 为平行四边形，且 $AB\\perp AC$，$E$ 为 $PD$ 的中点，平面 $PAC\\perp$ 平面 $ABCD$．",
+    {
+      "asset": "a002"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（Ⅰ）",
+      "type": "proof",
+      "stem": "求证：$AB\\perp PA$；",
+      "analysis": [
+        "解：（Ⅰ）因为平面 $PAC\\perp$ 平面 $ABCD$，平面 $PAC\\cap$ 平面 $ABCD=AC$，$AB\\subset$ 平面 $ABCD$，",
+        "且 $AB\\perp AC$，",
+        "所以 $AB\\perp$ 平面 $PAC$．",
+        "又因为 $PA\\subset$ 平面 $PAC$，",
+        "所以 $AB\\perp PA$．…… 5分"
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（Ⅱ）",
+      "type": "calculation",
+      "stem": [
+        "若 $PA=AB=1$，$BC=2$，从条件①、条件②、条件③这三个条件中选择一个作为已知，使得四棱锥 $P-ABCD$ 存在，求平面 $PAE$ 与平面 $AEC$ 夹角的余弦值．",
+        "条件①：$CD\\perp PD$；",
+        "条件②：$AE=PE$；",
+        "条件③：$\\triangle ABC\\cong\\triangle APC$．",
+        "注：如果选择的条件不符合要求，第（Ⅱ）问得 0 分；如果选择多个符合要求的条件分别解答，按第一个解答计分．"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "$\\frac{\\sqrt{6}}{4}$"
+      },
+      "analysis": [
+        "（Ⅱ）选择条件②：",
+        "因为在 $\\triangle APD$ 中，$AE=PE=ED$，",
+        "所以 $\\triangle APD$ 为直角三角形，且 $PA\\perp AD$．",
+        "又因为 $AB\\perp PA$，$AB\\cap AD=A$，$AB,AD\\subset$ 平面 $ABCD$，",
+        "所以 $PA\\perp$ 平面 $ABCD$，",
+        "所以 $PA\\perp AC$，即 $PA,AB,AC$ 两两垂直．…… 7分",
+        "如图建立空间直角坐标系 $A-xyz$，则 $A(0,0,0)$，$C(0,\\sqrt{3},0)$，$P(0,0,1)$，$D(-1,\\sqrt{3},0)$，",
+        "$E\\left(-\\frac{1}{2},\\frac{\\sqrt{3}}{2},\\frac{1}{2}\\right)$，$\\overrightarrow{AP}=(0,0,1)$，$\\overrightarrow{AC}=(0,\\sqrt{3},0)$，$\\overrightarrow{AE}=\\left(-\\frac{1}{2},\\frac{\\sqrt{3}}{2},\\frac{1}{2}\\right)$．…… 8分",
+        {
+          "asset": "a003"
+        },
+        "设平面 $AEC$ 的法向量为 $\\boldsymbol{m}=(x,y,z)$，",
+        "则 $\\begin{cases}\\boldsymbol{m}\\cdot\\overrightarrow{AC}=0,\\\\\\boldsymbol{m}\\cdot\\overrightarrow{AE}=0,\\end{cases}$ 即 $\\begin{cases}\\sqrt{3}y=0,\\\\-\\frac{1}{2}x+\\frac{\\sqrt{3}}{2}y+\\frac{1}{2}z=0.\\end{cases}$",
+        "令 $x=1$，则 $z=1$．于是 $\\boldsymbol{m}=(1,0,1)$．…… 10分",
+        "设平面 $PAE$ 的法向量为 $\\boldsymbol{n}=(x_1,y_1,z_1)$，",
+        "则 $\\begin{cases}\\boldsymbol{n}\\cdot\\overrightarrow{AP}=0,\\\\\\boldsymbol{n}\\cdot\\overrightarrow{AE}=0,\\end{cases}$ 即 $\\begin{cases}z_1=0,\\\\-\\frac{1}{2}x_1+\\frac{\\sqrt{3}}{2}y_1+\\frac{1}{2}z_1=0.\\end{cases}$",
+        "令 $y_1=1$，则 $x_1=\\sqrt{3}$．于是 $\\boldsymbol{n}=(\\sqrt{3},1,0)$．…… 12分",
+        "因为 $\\cos\\langle\\boldsymbol{m},\\boldsymbol{n}\\rangle=\\frac{\\boldsymbol{m}\\cdot\\boldsymbol{n}}{|\\boldsymbol{m}||\\boldsymbol{n}|}=\\frac{\\sqrt{6}}{4}$，",
+        "所以平面 $PAE$ 与平面 $AEC$ 夹角的余弦值为 $\\frac{\\sqrt{6}}{4}$．…… 14分",
+        "选择条件③：",
+        "在 $\\triangle ABC$ 中，由 $AB\\perp AC$，$AB=1$，$BC=2$，得 $AC=\\sqrt{3}$．",
+        "又因为 $\\triangle ABC\\cong\\triangle APC$，$PA=AB=1$，$AC$ 为两个三角形的公共边，",
+        "所以 $\\angle PAC=\\angle BAC=90^{\\circ}$，即 $PA\\perp AC$，",
+        "故 $PA,AB,AC$ 两两垂直．…… 7分",
+        "以下与选择条件②相同，略．"
+      ]
+    }
+  ]
+}

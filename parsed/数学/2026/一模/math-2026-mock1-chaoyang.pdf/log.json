@@ -1,0 +1,30 @@
+{
+  "format": "exam-log/v2",
+  "paper": "2026|一模|朝阳|数学|",
+  "extraction": {
+    "status": "verified",
+    "tool": "PyMuPDF 文本提取与页面渲染，嵌入图提取/页面区域裁剪，逐页逐图视觉核对，jsonschema Draft 2020-12 校验",
+    "created_at": "2026-11-14T12:00:00+08:00",
+    "notes": [
+      "原卷 13 页：第 1–6 页为试题，第 7–13 页为参考答案；答案均在同一 PDF 内，故未列 source.answer_files，answer.source 均为 question_document。",
+      "第 16 题（Ⅱ）原卷“使得 △ABC 有两个，”后无宾语，按原卷原样保留。",
+      "第 21 题（Ⅲ）参考答案末尾集合写作 $|a_{m-1}-a_m|$，按原卷保留。",
+      "第 18 题（Ⅲ）原文只给出 M2、M3 的评级为 A 的概率 0.3、0.35，按原卷保留。",
+      "第 17 题（Ⅱ）参考答案中含坐标系的图作为 a004 收入 analysis。"
+    ]
+  },
+  "nodes": {
+    "q016/p2": {
+      "needs_review": true,
+      "notes": [
+        "原卷此处为“使得 △ABC 有两个，”，疑缺宾语，按原样转录。"
+      ]
+    },
+    "q021/p3": {
+      "needs_review": true,
+      "notes": [
+        "参考答案末尾集合写作 $|a_{m-1}-a_m|$，按原卷保留。"
+      ]
+    }
+  }
+}

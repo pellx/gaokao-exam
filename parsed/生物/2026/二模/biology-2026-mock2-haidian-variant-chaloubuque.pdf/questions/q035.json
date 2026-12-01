@@ -1,0 +1,104 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|海淀|生物|查漏补缺",
+  "id": "q035",
+  "label": "35",
+  "type": "composite",
+  "stem": "非编码小RNA（PiRNA）在生殖细胞中高表达，与W蛋白结合，对动物生殖过程具有显著影响。",
+  "score": 12,
+  "pages": [
+    15,
+    16,
+    19
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "composite",
+      "stem": [
+        "科研人员利用黄金仓鼠进行图1所示的实验。",
+        {
+          "asset": "a032",
+          "caption": "图1"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p1a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "将野生型杂交，用_______法将基因编辑相关的核酸片段等物质注入从雌鼠体内获得的2细胞胚胎中，使胚胎细胞中的W基因被破坏。将处理后的2细胞胚胎利用_______技术转移到已受孕的白化个体子宫内，获得子代后进行筛选。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "显微注射",
+              "胚胎移植"
+            ]
+          }
+        },
+        {
+          "id": "p1b",
+          "label": "②",
+          "type": "short_answer",
+          "stem": "本实验中，科研人员从子代幼鼠中筛选得到W基因突变体的思路是________。对其筛选得到的W基因突变体进行PCR检测，以确定基因编辑是否成功。",
+          "answer": {
+            "source": "question_document",
+            "content": "保留子代中表现型为野生型的个体"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": [
+        "科研人员观察野生型与W基因缺失突变体的卵裂过程，结果如图2。",
+        {
+          "asset": "a033",
+          "caption": "图2"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "①",
+          "type": "short_answer",
+          "stem": "据图分析，突变体卵裂的异常表现是________。",
+          "answer": {
+            "source": "question_document",
+            "content": "卵裂33 h后，停滞在2细胞胚胎期"
+          }
+        },
+        {
+          "id": "p2b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": [
+            "为研究突变体卵裂异常的原因，科研人员进一步对野生型与突变体卵裂过程中不同长度的PiRNA含量进行测定，结果如图3。",
+            {
+              "asset": "a034",
+              "caption": "图3"
+            },
+            "结果显示，与野生型相比，突变体卵裂过程中，长度大于20nt的PiRNA的变化是________。"
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "均低于野生型，且9 h和33 h与野生型的差异较44 h和52 h更大"
+          }
+        },
+        {
+          "id": "p2c",
+          "label": "③",
+          "type": "short_answer",
+          "stem": "综合上述结果推测，突变体卵裂异常的原因可能是_______。",
+          "answer": {
+            "source": "question_document",
+            "content": "W蛋白不表达，长度大于20 nt的PiRNA减少，二者结合量下降，卵裂停滞"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|海淀|物理|",
+  "id": "q019",
+  "label": "19.",
+  "type": "composite",
+  "score": 10,
+  "pages": [
+    7
+  ],
+  "stem": [
+    "透射电子显微镜是科研中的重要工具，可以通过电子透镜控制电子束轨迹探测物质的微观结构。",
+    "图1是电子透镜中电子枪和磁聚焦系统的简化示意图。一隔板将真空管分为Ⅰ、Ⅱ两个区域，隔板的中心有一小孔，右端为可平移接收板。区域Ⅰ中有电场（图中未画出），区域Ⅱ中有沿轴线向右的匀强磁场。电子经电场加速后，从小孔中心O点沿不同方向进入区域Ⅱ。已知磁感应强度大小为B，电子质量为m、电荷量为e，电子与真空管不发生碰撞。忽略电子间的相互作用。",
+    {
+      "asset": "a024",
+      "caption": "图1"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "single_choice",
+      "stem": [
+        "电子沿不同方向从O点进入区域Ⅱ，其与轴线方向有一定夹角的电子运动轨迹的投影可能是图2中的______。（沿轴线从左向右看）",
+        {
+          "asset": "a025",
+          "caption": "图2"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": "将进入区域Ⅱ电子的运动沿轴线方向和垂直于轴线方向分解，已知电子沿轴线方向速度分量的大小在 $[v_0, v_0+\\Delta v]$ 范围内（$\\Delta v$ 很小），电子沿垂直于轴线方向速度分量的大小在 $[0, v]$ 范围内。",
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "a.",
+          "type": "calculation",
+          "stem": "求从O点进入区域Ⅱ的所有电子，在运动过程中到轴线的最远距离s。",
+          "answer": {
+            "source": "question_document",
+            "content": "$s=\\frac{2mv}{eB}$"
+          },
+          "analysis": [
+            "进入区域Ⅱ的电子沿垂直于轴线方向受到洛伦兹力作用，做匀速圆周运动。设电子做匀速圆周运动的半径为r，根据 $evB=m\\frac{v^2}{r}$，得 $r=\\frac{mv}{eB}$",
+            "当 $s=2r$ 时，距离轴线最远，得 $s=\\frac{2mv}{eB}$"
+          ]
+        },
+        {
+          "id": "p2b",
+          "label": "b.",
+          "type": "calculation",
+          "stem": "求从O点进入区域Ⅱ的所有电子，第一次返回轴线的位置到O点的最小距离 $d_1$ 和最大距离 $d_2$。",
+          "answer": {
+            "source": "question_document",
+            "content": "$d_1=\\frac{2\\pi mv_0}{eB}$，$d_2=\\frac{2\\pi m(v_0+\\Delta v)}{eB}$"
+          },
+          "analysis": [
+            "进入区域Ⅱ的电子沿轴线方向不受磁场作用，做匀速直线运动，沿垂直于轴线方向做匀速圆周运动，周期相同，且每转动一个周期刚好都能回到轴线。设电子做匀速圆周运动的周期为T，根据 $T=\\frac{2\\pi r}{v}$，得 $T=\\frac{2\\pi m}{eB}$",
+            "当电子沿轴线运动的速度为 $v_0$ 时，距A点距离最近，速度为 $v_0+\\Delta v$ 时，距A点距离最远，根据 $x=vt$，得 $d_1=\\frac{2\\pi mv_0}{eB}$，$d_2=\\frac{2\\pi m(v_0+\\Delta v)}{eB}$"
+          ]
+        },
+        {
+          "id": "p2c",
+          "label": "c.",
+          "type": "calculation",
+          "stem": "在（2）a和b的基础上进一步研究，将接收板置于 $d_1$ 处，设此时电子落到接收板上离轴线的最远距离为 $s'$，求 $\\frac{s'}{s}$。",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{s'}{s}=\\sin\\frac{\\pi\\Delta v}{v_0+\\Delta v}$"
+          },
+          "analysis": [
+            "当接收板置于 $d_1$ 处时，速度为 $v_0$ 的电子刚好回到轴线上 $d_1$ 处。此时，速度为 $v_0+\\Delta v$ 的电子沿垂直于轴线方向做匀速圆周运动刚好到达P点，其运动时间为t，还需转动角度 $\\theta$ 回到轴线上 $d_2$ 处，弦OP即为最远距离 $s'$，如答图3所示",
+            {
+              "asset": "a028",
+              "caption": "答图3"
+            },
+            "则 $t=\\frac{d_1}{v_0+\\Delta v}$ ①；根据（2）b $T=\\frac{2\\pi m}{eB}$ ②；和 $\\theta=\\frac{T-t}{T}\\cdot 2\\pi$ ③；由几何关系得 $s'=s\\cdot\\sin\\frac{\\theta}{2}$ ④；联立①②③④，得 $\\frac{s'}{s}=\\sin\\left(\\frac{\\pi\\Delta v}{v_0+\\Delta v}\\right)$"
+          ]
+        }
+      ]
+    }
+  ],
+  "materials": [
+    "m001",
+    "m003"
+  ]
+}

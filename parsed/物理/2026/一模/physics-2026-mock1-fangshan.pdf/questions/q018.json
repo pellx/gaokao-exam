@@ -1,0 +1,71 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|房山|物理|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "materials": [
+    "m002"
+  ],
+  "stem": [
+    "飞行时间质谱仪可以通过测量离子飞行的时间，测量离子质量、比荷$\\frac{q}{m}$（电荷量与质量之比）。",
+    {
+      "asset": "a_s01_p006_f02",
+      "caption": "图18"
+    }
+  ],
+  "score": 9,
+  "pages": [
+    6
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "如图18甲所示，激光脉冲照射到样品板$O$处，会产生不同种类的带正电离子。离子在$O$处的初速度不计，经过电压为$U$的静电场加速后，射入长为$L$的漂移管，在管中沿轴线做匀速直线运动。某一电荷量为$q$的离子在漂移管中的运动时间为$T_1$，不考虑离子的重力和离子间的相互作用力，求该离子的质量$m$。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "设离子经过加速电场加速后的速度大小为$v$，$qU=\\frac{1}{2}mv^2$",
+          "离子在漂移管中做匀速直线运动，则$T_1=\\frac{L}{v}$，得$m=\\frac{2T_1^2qU}{L^2}$"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "为了增大离子在漂移管中的飞行路程，在右端增加电场强度为$E$、方向如图18乙所示的匀强电场反射区域$BC$，让离子穿过漂移管后，受电场的作用返回漂移管，再回到$A$端。求反射区域$BC$的最小间距$x$。",
+      "answer": {
+        "source": "question_document",
+        "content": "根据动能定理，有$qU-qEx=0$，得$x=\\frac{U}{E}$"
+      },
+      "score": 3,
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "stem": "改进后，若测得离子从进入$A$端至首次返回$A$端的飞行时间为$T_2$，能否测出离子的比荷？若能，请计算出离子的比荷；若不能，请说明理由。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "能，离子在漂移管中的速度$v=\\sqrt{\\frac{2qU}{m}}$，在反射区运动平均速度为$\\bar{v}$，有$\\bar{v}=\\frac{v}{2}$",
+          "离子从$A$运到$A$的时间为$T_2=\\frac{2L}{v}+\\frac{2x}{\\bar{v}}=\\frac{2L+4x}{v}$，得$\\frac{q}{m}=\\frac{2\\left(\\frac{2U}{E}+L\\right)^2}{UT_2^2}$"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        6
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|三模|通州|物理|查漏补缺",
+  "id": "q015",
+  "label": "15",
+  "type": "composite",
+  "stem": [
+    "某同学用如图1所示的电路测量某电源的电动势和内阻。",
+    {
+      "asset": "a_s01_p005_f01"
+    }
+  ],
+  "materials": [
+    "m002"
+  ],
+  "score": 8,
+  "pages": [
+    5
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "某同学记录多组电压 $U$ 和电流 $I$，作出的 $U-I$ 图线如图2。根据图线可得：该电源的电动势 $E=$ ________$\\mathrm{V}$，内阻 $r=$ ________$\\Omega$。（结果均保留三位有效数字）",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "1.45",
+          "1.30"
+        ]
+      },
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": "仅考虑电表内阻引起的实验误差，则本实验误差产生的原因是________；该误差导致 $E_{\\text{测}}$________$E_{\\text{真}}$，$r_{\\text{测}}$________$r_{\\text{真}}$（选填“＜”、“＞”或“＝”）。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "电压表分流作用，使得电流表测量值偏小",
+          "<",
+          "<"
+        ]
+      },
+      "pages": [
+        5
+      ]
+    }
+  ]
+}

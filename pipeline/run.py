@@ -4,6 +4,9 @@
   python -I -X utf8 pipeline/run.py parse  [--keys K ...] [--year 2026] [--limit N]
   python -I -X utf8 pipeline/run.py status [--papers]
   python -I -X utf8 pipeline/run.py eval   (--keys K ... | --limit N) [--out DIR]
+
+run --publish commits the changed parsed/ directories to a new results/<time>
+branch (see publish.py) instead of touching the base branch.
 """
 import sys
 from pathlib import Path
@@ -23,6 +26,7 @@ import llm_client as llm  # noqa: E402
 import local_parse  # noqa: E402
 import paper_io  # noqa: E402
 import prompts  # noqa: E402
+import publish  # noqa: E402
 from gateway import Gateway  # noqa: E402
 from orchestrator import Pipeline, Settings  # noqa: E402
 from risk import Policy  # noqa: E402
@@ -94,7 +98,7 @@ def build(args, root_state, queue_dir):
         fast = llm.load_config(timeout=args.timeout)
         strong = llm.load_config(timeout=args.timeout, model_variable='GAOKAO_MODEL_STRONG')
     except RuntimeError as error:
-        raise SystemExit(f'{error}. See pipeline/README.md for the GAOKAO_* settings.')
+        raise SystemExit(f'{error}. See README.md for the GAOKAO_* settings.')
     limiter = llm.RateLimiter(rpm=int(os.environ.get('GAOKAO_RPM') or 0), tpm=int(os.environ.get('GAOKAO_TPM') or 0))
     media = local_parse.LocalMedia(ROOT, HERE / 'local_cache', HERE / 'models/question_ocr',
                                    slot_dir=HERE / 'ocr_slots')
@@ -116,6 +120,11 @@ def command_run(args):
         results = pipeline.run(tasks)
     print(json.dumps({'results': dict(collections.Counter(results.values())), **store.summary()},
                      ensure_ascii=False, indent=2))
+    if args.publish:
+        try:
+            publish.publish(ROOT, base=args.base, push=not args.no_push)
+        except publish.PublishError as error:
+            raise SystemExit(f'publish: {error}')
 
 
 def command_parse(args):
@@ -180,6 +189,10 @@ def main():
     run = commands.add_parser('run', parents=[common, models])
     run.add_argument('--replace-drafts', action='store_true',
                      help='overwrite existing non-verified results not written by this pipeline')
+    run.add_argument('--publish', action='store_true',
+                     help='afterwards commit changed parsed/ directories to a new results/<time> branch')
+    run.add_argument('--base', default='main', help='branch the result branch starts from (default main)')
+    run.add_argument('--no-push', action='store_true', help='with --publish: create the branch locally only')
     run.set_defaults(handler=command_run)
     commands.add_parser('parse', parents=[common]).set_defaults(handler=command_parse)
     status = commands.add_parser('status')

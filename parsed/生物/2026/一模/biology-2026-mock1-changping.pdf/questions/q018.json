@@ -1,0 +1,99 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|昌平|生物|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "stem": "TMUV是一种可引起鸭严重疾病的RNA病毒。研究人员使用BHK-21细胞（仓鼠肾细胞）作为模型，开展对该病毒感染机制的研究。",
+  "score": 12,
+  "pages": [
+    7
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "科研人员向培养液中加入一种天然成分______，接种BHK-21细胞后转移至______仪器中培养。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "动物血清",
+          "$\\mathrm{CO_2}$培养箱"
+        ]
+      },
+      "score": 2
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": "将提取的BHK-21细胞所有膜蛋白分离纯化后，与TMUV一起孵育一段时间后洗脱，再利用______进行杂交。结果发现，膜蛋白中的G蛋白可与之形成杂交带，推测G蛋白在TMUV与细胞结合中发挥作用。",
+      "answer": {
+        "source": "question_document",
+        "content": "特异性识别病毒的抗体"
+      },
+      "score": 2
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "composite",
+      "stem": [
+        "G蛋白由两个结构域组成，分别位于氨基端和羧基端。科研人员将BHK-21细胞分别与不同类型抗体共孵育一段时间，去除未结合抗体后，进行TMUV感染，一段时间后提取病毒RNA并进行检测，结果如下图。",
+        {
+          "asset": "a012"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p3a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "对照组需加入______与BHK-21细胞共孵育。",
+          "answer": {
+            "source": "question_document",
+            "content": "无关抗体"
+          },
+          "score": 2
+        },
+        {
+          "id": "p3b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "该实验结果说明______。",
+          "answer": {
+            "source": "question_document",
+            "content": "TMUV通过G蛋白的氨基端与BHK-21细胞结合"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "fill_blank",
+      "stem": "基于上述研究，请提出两条预防鸭感染TMUV的方法：______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "敲除或修饰鸭的G蛋白基因",
+          "开发针对G蛋白氨基端的单克隆抗体药物"
+        ]
+      },
+      "score": 2
+    },
+    {
+      "id": "p5",
+      "label": "（5）",
+      "type": "fill_blank",
+      "stem": "研究人员利用与G基因mRNA互补的siRNA及无关siRNA开展实验，实验结果表明前者只能部分抑制病毒感染，请提出后续研究方向：______。",
+      "answer": {
+        "source": "question_document",
+        "content": "可进一步筛选TUMV的其他候选受体"
+      },
+      "score": 2
+    }
+  ]
+}

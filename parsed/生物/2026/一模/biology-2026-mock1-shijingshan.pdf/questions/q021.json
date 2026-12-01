@@ -1,0 +1,123 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|石景山|生物|",
+  "id": "q021",
+  "label": "21",
+  "type": "composite",
+  "stem": "甘氨酸广泛应用于工业和医疗中，可通过大肠杆菌（MG）发酵生产，但高浓度甘氨酸会影响MG膜的通透性，抑制其生长。研究者利用Tn5转座酶系统激活与甘氨酸耐受性相关基因的表达，以获得可用于生产的工程菌。",
+  "score": 11,
+  "pages": [
+    10
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "培养实验所用MG时，培养基的成分应包含水、蛋白胨、酵母提取物和无机盐，其中蛋白胨为MG提供______和维生素等。将工程菌用于生产前，需通过______培养基进行扩大培养。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "碳源、氮源",
+          "液体"
+        ]
+      },
+      "score": 4
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": [
+        "Tn5转座酶可特异识别两端含有ME序列的DNA片段（转座DNA），形成Tn5转座体，该转座体可随机插入靶DNA，见图1。基于此原理，研究者构建了Tn5介导的基因激活系统。",
+        {
+          "asset": "a021",
+          "caption": "图1"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": [
+            "首先，研究者构建以氯霉素抗性基因（cat）为标记基因的质粒1（图2a）。由于缺乏______，导致cat无法表达。",
+            {
+              "asset": "a022",
+              "caption": "图2"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "启动子"
+          },
+          "score": 1
+        },
+        {
+          "id": "p2b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "随后，将质粒1与Tn5系统（图2b）共同孵育，再转至MG中。先利用含氨苄青霉素与卡那霉素的培养基筛选，以确认______，再经筛选获得工程菌P-01，见图2c。",
+          "answer": {
+            "source": "question_document",
+            "content": "转座DNA与质粒1成功导入并表达"
+          },
+          "score": 2
+        },
+        {
+          "id": "p2c",
+          "label": "③",
+          "type": "fill_blank",
+          "stem": [
+            "为验证Tn5系统可激活基因表达，将MG和P-01在不同条件下培养，请完善右表中的实验方案及预期结果。（注：用“+/-”表示“有/无”菌落生长）",
+            {
+              "table": {
+                "header": [
+                  "菌落生长/添加物",
+                  "氯霉素",
+                  "Ⅰ"
+                ],
+                "rows": [
+                  [
+                    "MG",
+                    "-",
+                    "Ⅱ"
+                  ],
+                  [
+                    "P-01",
+                    "Ⅲ",
+                    "Ⅳ"
+                  ]
+                ]
+              }
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "氯霉素+aTC",
+              "-",
+              "-",
+              "+"
+            ]
+          },
+          "score": 2
+        }
+      ],
+      "pages": [
+        10
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": "写出利用图2b所示Tn5系统制备具有甘氨酸高耐受性工程菌的机理。",
+      "answer": {
+        "source": "question_document",
+        "content": "将Tn5系统导入大肠杆菌的基因组中，插入被抑制（或低表达）的甘氨酸耐受性相关基因上游，在aTC诱导下，该基因被激活表达，工程菌表现为甘氨酸高耐受性。"
+      },
+      "score": 2
+    }
+  ]
+}

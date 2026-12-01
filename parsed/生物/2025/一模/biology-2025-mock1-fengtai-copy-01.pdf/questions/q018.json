@@ -1,0 +1,81 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2025|一模|丰台|生物|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "stem": "植物对食草昆虫的防御依赖于复杂的激素调控。番茄防御斜纹夜蛾时，细胞分裂素（CK）发挥了重要作用，科研人员对此机制进行了研究。",
+  "score": 12,
+  "pages": [
+    7
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "植物激素的产生和分布不仅是______调控的结果，也受昆虫啃食、光照等______的影响。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "基因表达",
+          "环境因素"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "short_answer",
+      "stem": [
+        "模拟斜纹夜蛾啃食番茄幼苗，检测到处理后的叶片中诱导CK分解的相关酶基因表达上调；叶片中CK含量变化如图1。实验结果说明______。",
+        {
+          "asset": "a008",
+          "caption": "图1"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "斜纹夜蛾啃食促进番茄叶片中细胞分裂素降解"
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": [
+        "番茄外施CK 3天后，接种斜纹夜蛾幼虫，一段时间后记录幼虫体重变化，其目的是探究外施CK如何影响______。利用敲除CK受体基因的突变体s进行实验，验证了CK对该过程的负调控作用。请补充图2中①和②处的实验材料与处理方式，并在图中相应位置绘出能支持上述结论的结果。",
+        {
+          "asset": "a009",
+          "caption": "图2"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "番茄对斜纹夜蛾的防御",
+          "①突变体s+H$_2$O　②突变体s+CK",
+          {
+            "asset": "a010",
+            "caption": "参考答案给出的结果柱形图"
+          }
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "drawing",
+      "stem": "进一步研究发现CK能抑制对昆虫有毒害作用的固醇类物质合成。结合以上研究，完善CK在调控番茄生长-防御平衡中的作用机制（在方框中以文字和箭头的形式作答）。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          {
+            "asset": "a011",
+            "caption": "参考答案给出的机制图"
+          }
+        ]
+      }
+    }
+  ]
+}

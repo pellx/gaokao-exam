@@ -1,0 +1,52 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|石景山|数学|",
+  "id": "q016",
+  "label": "（16）",
+  "type": "composite",
+  "materials": [
+    "m003"
+  ],
+  "stem": "已知函数 $f(x)=2\\sqrt{3}\\sin x\\cos x+\\sin^2 x-\\cos^2 x$．",
+  "score": 13,
+  "pages": [
+    3
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（Ⅰ）",
+      "type": "calculation",
+      "stem": "求 $f(x)$ 的最小正周期及单调递增区间；",
+      "answer": {
+        "source": "question_document",
+        "content": "$T=\\pi$；单调递增区间为 $\\left[k\\pi-\\frac{\\pi}{6},k\\pi+\\frac{\\pi}{3}\\right](k\\in\\mathbf{Z})$"
+      },
+      "analysis": [
+        "$f(x)=\\sqrt{3}\\sin 2x-\\cos 2x=2\\sin\\left(2x-\\frac{\\pi}{6}\\right)$，",
+        "所以 $f(x)$ 的最小正周期为 $T=\\frac{2\\pi}{2}=\\pi$．",
+        "函数 $y=\\sin x$ 的单调递增区间为 $\\left[2k\\pi-\\frac{\\pi}{2},2k\\pi+\\frac{\\pi}{2}\\right](k\\in\\mathbf{Z})$．",
+        "由 $2k\\pi-\\frac{\\pi}{2}\\leqslant 2x-\\frac{\\pi}{6}\\leqslant 2k\\pi+\\frac{\\pi}{2}(k\\in\\mathbf{Z})$，得 $k\\pi-\\frac{\\pi}{6}\\leqslant x\\leqslant k\\pi+\\frac{\\pi}{3}(k\\in\\mathbf{Z})$．",
+        "所以 $f(x)$ 的单调递增区间为 $\\left[k\\pi-\\frac{\\pi}{6},k\\pi+\\frac{\\pi}{3}\\right](k\\in\\mathbf{Z})$．【6分】"
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（Ⅱ）",
+      "type": "calculation",
+      "stem": "在 $\\triangle ABC$ 中，$f(A)=2,b=3,c=2$，若 $\\angle A$ 的平分线交 $BC$ 于 $D$，求 $AD$ 的长.",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\frac{6\\sqrt{3}}{5}$"
+      },
+      "analysis": [
+        "因为 $f(A)=2$，所以 $2\\sin\\left(2A-\\frac{\\pi}{6}\\right)=2$，$\\sin\\left(2A-\\frac{\\pi}{6}\\right)=1$，",
+        "因为 $A\\in(0,\\pi)$，所以 $2A-\\frac{\\pi}{6}=\\frac{\\pi}{2}$，$A=\\frac{\\pi}{3}$．",
+        "因为 $AD$ 为 $\\angle A$ 的平分线，所以 $\\angle CAD=\\angle BAD=\\frac{\\pi}{6}$，",
+        "根据 $S_{\\triangle ACD}+S_{\\triangle ABD}=S_{\\triangle ACB}$，",
+        "有 $\\frac{1}{2}AC\\cdot AD\\cdot\\sin\\angle CAD+\\frac{1}{2}AB\\cdot AD\\cdot\\sin\\angle BAD=\\frac{1}{2}AC\\cdot AB\\cdot\\sin\\angle CAB$，",
+        "即 $\\frac{1}{2}\\times 3\\times AD\\times\\frac{1}{2}+\\frac{1}{2}\\times 2\\times AD\\times\\frac{1}{2}=\\frac{1}{2}\\times 3\\times 2\\times\\frac{\\sqrt{3}}{2}$，解得 $AD=\\frac{6\\sqrt{3}}{5}$．【13分】"
+      ]
+    }
+  ]
+}

@@ -10,7 +10,7 @@ import importlib.util
 import json
 import sqlite3
 from datetime import datetime, timezone
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 
 ROOT = Path(__file__).resolve().parents[1]
 DESTINATION = ROOT / 'Index.json'
@@ -22,8 +22,8 @@ paper_io = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(paper_io)
 
 
-def relative(path):
-    return path.resolve().relative_to(ROOT).as_posix()
+def relative(path, root=None):
+    return Path(path).resolve().relative_to(Path(root or ROOT).resolve()).as_posix()
 
 
 def sha256(path):
@@ -36,15 +36,23 @@ def file_record(path, category):
             'bytes': path.stat().st_size, 'sha256': sha256(path)}
 
 
-def category(path):
-    """paper.json, v2 question files and log.json are results; everything else is an asset."""
+def category_of(name, exists):
+    """Category of a parsed/ file given its repo-relative posix name and an exists(name) test.
+
+    paper.json, v2 question files and log.json are results; everything else is an asset.
+    """
+    path = PurePosixPath(name)
     if path.name == 'paper.json':
         return 'paper_json'
-    if path.suffix == '.json' and (path.parent / 'paper.json').is_file() and path.name == 'log.json':
+    if path.name == 'log.json' and exists(str(path.parent / 'paper.json')):
         return 'log_json'
-    if path.suffix == '.json' and path.parent.name == 'questions' and (path.parent.parent / 'paper.json').is_file():
+    if path.suffix == '.json' and path.parent.name == 'questions' and exists(str(path.parent.parent / 'paper.json')):
         return 'question_json'
     return 'processed_asset'
+
+
+def category(path):
+    return category_of(relative(path), lambda name: (ROOT / name).is_file())
 
 
 def leaf_count(nodes):
@@ -67,6 +75,67 @@ def load_source_pages():
     return json.loads(SOURCE_PAGES.read_text(encoding='utf-8-sig'))
 
 
+def paper_row(paper_path, queue_status=None, root=None):
+    """(Index.json row, errors, existing source paths) for one paper.json or v2 directory."""
+    root = Path(root or ROOT)
+    queue_status = queue_status or {}
+    paper_path = Path(paper_path)
+    errors, existing = [], set()
+    name = relative(paper_path, root)
+    try:
+        data = paper_io.load(paper_path)
+    except (OSError, ValueError) as error:
+        return ({'id': None, 'title': None, 'subject': None, 'year': None, 'kind': None,
+                 'district': None, 'school': None, 'variant': None,
+                 'paper_json': name, 'paper_sha256': sha256(paper_path),
+                 'source_files': [], 'extraction_status': 'invalid_json',
+                 'queue_status': 'unknown', 'top_level_questions': None,
+                 'leaf_questions': None, 'assets': None},
+                [{'path': name, 'error': str(error)}], existing)
+    metadata = data.get('paper', {})
+    source = data.get('source', {})
+    references = [source.get('file', '')]
+    references.extend(answer.get('file', '') for answer in source.get('answer_files', []))
+    sources = []
+    for reference in filter(None, references):
+        path = source_path(paper_path, reference)
+        try:
+            source_name = relative(path, root)
+        except ValueError:
+            errors.append({'path': name, 'error': f'Source outside project: {reference}'})
+            continue
+        sources.append(source_name)
+        if path.is_file():
+            existing.add(path)
+        else:
+            errors.append({'path': name, 'error': f'Missing source: {reference}'})
+    for asset_id, asset in data.get('assets', {}).items():
+        path = source_path(paper_path, asset.get('path', ''))
+        if not path.is_file():
+            errors.append({'path': name, 'error': f'Missing asset {asset_id}: {asset.get("path", "")}'})
+    row = {
+        'id': metadata.get('id'), 'title': metadata.get('title'),
+        'subject': metadata.get('subject'), 'year': metadata.get('year'),
+        'kind': metadata.get('kind'), 'district': metadata.get('district'),
+        'school': metadata.get('school'), 'variant': metadata.get('variant'),
+        'paper_json': name, 'paper_sha256': sha256(paper_path),
+        'source_files': sources, 'extraction_status': data.get('extraction', {}).get('status', 'unknown'),
+        'queue_status': queue_status.get(metadata.get('id'), 'not_in_queue'),
+        'top_level_questions': len(data.get('questions', [])),
+        'leaf_questions': leaf_count(data.get('questions', [])),
+        'assets': len(data.get('assets', {})),
+    }
+    return row, errors, existing
+
+
+def read_queue_status(state_db=None):
+    state_db = Path(state_db or STATE_DB)
+    if not state_db.is_file():
+        return {}
+    with sqlite3.connect(f'file:{state_db.as_posix()}?mode=ro', uri=True) as connection:
+        return dict(connection.execute('SELECT entry_key, status FROM papers').fetchall())
+
+
 def build():
     catalog = load_catalog()
     source_pages = load_source_pages()
@@ -77,70 +146,25 @@ def build():
     files = [file_record(path, 'raw') for path in raw_files]
     files.extend(file_record(path, category(path)) for path in parsed_files)
 
-    queue_status = {}
-    if STATE_DB.is_file():
-        with sqlite3.connect(f'file:{STATE_DB.as_posix()}?mode=ro', uri=True) as connection:
-            queue_status = dict(connection.execute('SELECT entry_key, status FROM papers').fetchall())
+    queue_status = read_queue_status()
 
     papers, errors = [], []
     referenced_sources = set()
     for paper_path in sorted((ROOT / 'parsed').rglob('paper.json'), key=lambda path: relative(path)):
-        try:
-            data = paper_io.load(paper_path)
-        except (OSError, ValueError) as error:
-            errors.append({'path': relative(paper_path), 'error': str(error)})
-            papers.append({
-                'id': None, 'title': None, 'subject': None, 'year': None, 'kind': None,
-                'district': None, 'school': None, 'variant': None,
-                'paper_json': relative(paper_path), 'paper_sha256': sha256(paper_path),
-                'source_files': [], 'extraction_status': 'invalid_json',
-                'queue_status': 'unknown', 'top_level_questions': None,
-                'leaf_questions': None, 'assets': None,
-            })
-            continue
-        metadata = data.get('paper', {})
-        source = data.get('source', {})
-        references = [source.get('file', '')]
-        references.extend(answer.get('file', '') for answer in source.get('answer_files', []))
-        sources = []
-        for reference in filter(None, references):
-            path = source_path(paper_path, reference)
-            try:
-                name = relative(path)
-            except ValueError:
-                errors.append({'path': relative(paper_path), 'error': f'Source outside project: {reference}'})
-                continue
-            sources.append(name)
-            if path.is_file():
-                referenced_sources.add(path)
-            else:
-                errors.append({'path': relative(paper_path), 'error': f'Missing source: {reference}'})
-        for asset_id, asset in data.get('assets', {}).items():
-            path = source_path(paper_path, asset.get('path', ''))
-            if not path.is_file():
-                errors.append({'path': relative(paper_path), 'error': f'Missing asset {asset_id}: {asset.get("path", "")}'})
-        papers.append({
-            'id': metadata.get('id'), 'title': metadata.get('title'),
-            'subject': metadata.get('subject'), 'year': metadata.get('year'),
-            'kind': metadata.get('kind'), 'district': metadata.get('district'),
-            'school': metadata.get('school'), 'variant': metadata.get('variant'),
-            'paper_json': relative(paper_path), 'paper_sha256': sha256(paper_path),
-            'source_files': sources, 'extraction_status': data.get('extraction', {}).get('status', 'unknown'),
-            'queue_status': queue_status.get(metadata.get('id'), 'not_in_queue'),
-            'top_level_questions': len(data.get('questions', [])),
-            'leaf_questions': leaf_count(data.get('questions', [])),
-            'assets': len(data.get('assets', {})),
-        })
+        row, row_errors, sources = paper_row(paper_path, queue_status)
+        papers.append(row)
+        errors.extend(row_errors)
+        referenced_sources.update(sources)
 
     unprocessed = [relative(path) for path in raw_files if path.resolve() not in referenced_sources]
     return {
         'format': 'exam-library-index/v1',
         'generated_at': datetime.now(timezone.utc).isoformat(),
-        'directories': {'raw': 'raw/', 'processed': 'parsed/', 'pipeline': 'pipeline/', 'archive': 'backup/'},
+        'directories': {'raw': 'raw/', 'processed': 'parsed/', 'pipeline': 'pipeline/'},
         'pipeline': {
-            'version': 'local-hybrid-v1', 'readme': 'pipeline/README.md',
+            'version': 'pipeline-v2', 'readme': 'README.md',
             'entrypoint': 'pipeline/run.py',
-            'schema': 'pipeline/docs/question-json-v1.schema.json',
+            'schema': 'pipeline/docs/question-json-v2.schema.json',
             'catalog': 'pipeline/manifests/papers_catalog.json',
             'source_pages': 'pipeline/manifests/source_pages.json',
             'rebuild_index': 'python -I pipeline/build_index.py',

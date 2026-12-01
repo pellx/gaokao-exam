@@ -1,0 +1,125 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|三模|十一学校顺义学校|物理|三模",
+  "id": "q015",
+  "label": "15",
+  "type": "composite",
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": [
+        "某同学用螺旋测微器测量一个圆柱导体的直径，测得读数如图所示，则该圆柱导体的直径为________mm。",
+        {
+          "asset": "a013",
+          "caption": "图1"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "3.273~3.276"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": [
+        "某同学在“探究平抛运动的特点”实验中，通过采集数据后得到部分运动轨迹如图所示。图中水平方向与竖直方向每小格的长度均为$l$，$P_1$、$P_2$和$P_3$是轨迹图线上的三个点，$P_1$和$P_2$、$P_2$和$P_3$之间的水平距离相等。那么，小球从$P_1$运动到$P_2$所用的时间为________，小球运动到$P_2$时的速度大小为_________。",
+        {
+          "asset": "a014",
+          "caption": "图2"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$2\\sqrt{\\frac{l}{g}}$",
+          "$5\\sqrt{gl}$"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "multiple_choice",
+      "stem": [
+        "某同学在“测定玻璃的折射率”的实验中，如图3所示，先将白纸平铺在木板上并用图钉固定，玻璃砖平放在白纸上，然后在白纸上确定玻璃砖的界面$aa'$和$bb'$。$O$为直线$AO$与$aa'$的交点。在直线$OA$上竖直地插上$P_1$、$P_2$两枚大头针。",
+        {
+          "asset": "a015",
+          "caption": "图3"
+        },
+        "该同学接下来要完成的必要步骤有________。"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "插上大头针$P_3$，使$P_3$仅挡住$P_2$的像"
+        },
+        {
+          "key": "B",
+          "content": "插上大头针$P_3$，使$P_3$挡住$P_1$的像和$P_2$的像"
+        },
+        {
+          "key": "C",
+          "content": "插上大头针$P_4$，使$P_4$仅挡住$P_3$"
+        },
+        {
+          "key": "D",
+          "content": "插上大头针$P_4$，使$P_4$挡住$P_3$和$P_1$、$P_2$的像"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B",
+          "D"
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "fill_blank",
+      "materials": [
+        "m002"
+      ],
+      "stem": "将摆线上端固定在铁架台上，下端系在小球上，做成图1所示的单摆。在测量单摆的摆长时，先用毫米刻度尺测得摆球悬挂后的摆线长$l$，再用游标卡尺测得摆球的直径为$d$（读数如图2所示）。从图2可知，摆球的直径为$d$=_________mm。",
+      "answer": {
+        "source": "question_document",
+        "content": "10.75"
+      }
+    },
+    {
+      "id": "p5",
+      "label": "（5）",
+      "type": "fill_blank",
+      "materials": [
+        "m002"
+      ],
+      "stem": "采集到磁感应强度$B$随时间$t$变化的图像如图3所示，则单摆的周期$T$=_________s。（结果保留3位有效数字）",
+      "answer": {
+        "source": "question_document",
+        "content": "1.82"
+      }
+    },
+    {
+      "id": "p6",
+      "label": "（6）",
+      "type": "fill_blank",
+      "materials": [
+        "m002"
+      ],
+      "stem": "根据以上测量的物理量，重力加速度$g$=_________（用$l$、$d$、$T$表示）。",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\frac{4\\pi^2(l+\\frac{d}{2})}{T^2}$"
+      }
+    }
+  ],
+  "pages": [
+    4,
+    5
+  ]
+}

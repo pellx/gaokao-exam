@@ -1,0 +1,88 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|二模|昌平|生物|",
+  "id": "q019",
+  "label": "19",
+  "type": "composite",
+  "score": 12,
+  "pages": [
+    8
+  ],
+  "stem": "光照强度是影响水稻产量的主要因素之一，研究者对水稻适应弱光的调控机制进行了系列研究。",
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "score": 2,
+      "stem": "弱光条件下，光反应产生的______减少导致水稻减产。",
+      "answer": {
+        "source": "question_document",
+        "content": "ATP、NADPH"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": [
+        "研究者推测RGA1基因与水稻对光的耐受性有关，用野生型（WT）、RGA1功能缺失突变体（d1）和RGA1过表达（OE）株系进行实验，每天光照和黑暗各12 h，第3 d测量结果如图1和图2。",
+        {
+          "asset": "a013",
+          "caption": "图1、图2"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "①",
+          "type": "fill_blank",
+          "score": 4,
+          "stem": "图1实验结果表明，在正常光照下RGA1基因______，在弱光条件下RGA1基因______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "对水稻存活率无显著影响",
+              "可显著提高水稻的存活率"
+            ]
+          }
+        },
+        {
+          "id": "p2b",
+          "label": "②",
+          "type": "fill_blank",
+          "score": 2,
+          "stem": "WT和d1对弱光耐受性的差异可能与能源物质消耗引起“碳饥饿”有关，据图2分析，请判断WT和d1“碳饥饿”程度的高低并说明理由：______。",
+          "answer": {
+            "source": "question_document",
+            "content": "d1“碳饥饿”程度更高，弱光条件下WT和d1净光合速率降幅无显著差异，d1的呼吸速率降幅更小"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "score": 4,
+      "stem": [
+        "图3表示线粒体内膜上的电子传递链，电子经一系列蛋白-色素复合体传递，同时$\\mathrm{H^+}$从线粒体基质运输到内外膜间隙，最后$\\mathrm{H^+}$通过复合体Ⅴ向内运输驱动ATP合成。在弱光条件下检测线粒体内膜上的AOX蛋白含量，发现d1高于WT。请分析RGA1基因对呼吸作用的影响机制：______（用关键词和箭头表示）。",
+        {
+          "asset": "a014",
+          "caption": "图3"
+        },
+        "注：Ⅰ～Ⅴ为5种不同的蛋白质复合体"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "RGA1表达↓→AOX↑→电子经AOX传递↑→电子传递给复合体Ⅲ、Ⅳ↓→［原卷此段被黑色色块遮挡，文字无法辨认］→ATP↓→呼吸作用↓→能源物质消耗↑",
+        "rubric": [
+          {
+            "content": "合理即可（4分）",
+            "score": 4
+          }
+        ]
+      }
+    }
+  ]
+}

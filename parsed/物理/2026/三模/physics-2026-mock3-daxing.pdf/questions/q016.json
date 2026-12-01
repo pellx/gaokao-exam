@@ -1,0 +1,113 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|三模|北京精华学校|物理|三模",
+  "id": "q016",
+  "label": "16",
+  "type": "composite",
+  "stem": [
+    "某同学在实验室测量一段圆柱形导电材料的电阻率。",
+    "已知圆柱形导电材料的电阻约为$6\\Omega$，除待测材料外，实验室备有的实验器材如下：",
+    "A.电源（电动势$E=4.0\\mathrm{V}$，内阻很小）",
+    "B.电压表$V_1$（$0\\sim3\\mathrm{V}$，内阻约$15\\mathrm{k}\\Omega$）",
+    "C.电压表$V_2$（$0\\sim15\\mathrm{V}$，内阻约$75\\mathrm{k}\\Omega$）",
+    "D.电流表$A_1$（$0\\sim0.6\\mathrm{A}$，内阻$r_A=2\\Omega$）",
+    "E.电流表$A_2$（$0\\sim3\\mathrm{A}$，内阻约$0.1\\Omega$）",
+    "F.滑动变阻器$R$（$0\\sim30\\Omega$）",
+    "G.开关、导线若干"
+  ],
+  "score": 10,
+  "pages": [
+    7,
+    8
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "score": 2,
+      "pages": [
+        7
+      ],
+      "stem": [
+        "用螺旋测微器测量其直径，如图所示，读数是________$\\mathrm{mm}$。",
+        {
+          "asset": "a_s01_p007_f01"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "$4.700$"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "score": 2,
+      "pages": [
+        7
+      ],
+      "stem": [
+        "为了调节方便，测量准确，实验中电压表应选________，电流表应选________。（均填写各器材前的字母代号）"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "B；D"
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "score": 2,
+      "pages": [
+        7
+      ],
+      "stem": [
+        "为了使圆柱形导电材料的两端电压能明显变化且线性较好，并使测量结果尽可能准确，应选用如图所示的________电路进行实验。",
+        {
+          "asset": "a_s01_p007_f03"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "丁"
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "fill_blank",
+      "score": 2,
+      "pages": [
+        7,
+        8
+      ],
+      "stem": [
+        "根据电路图测得多组电压表和电流表的示数$U$、$I$，作$U-I$图像，得到图像的斜率为$k$，若实验所用导电材料的长为$L$，横截面直径为$D$，则得到圆柱形导电材料的电阻率$\\rho=$________（用$k$、$L$、$D$表示）。",
+        {
+          "asset": "a_s01_p007_f03"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "$\\frac{\\pi kD^2}{4L}$"
+      }
+    },
+    {
+      "id": "p5",
+      "label": "（5）",
+      "type": "fill_blank",
+      "score": 2,
+      "pages": [
+        8
+      ],
+      "stem": "实验中发现电压表损坏，他又找到另外一个内阻为$R_1$的毫安表mA和定值电阻$R_2$替代电压表完成了实验。实验中毫安表mA和电流表的示数分别为$I_1$和$I$，改变滑片位置测得多组$I_1$、$I$数据，他作出了$I-I_1$图像为一条直线，测得该直线的斜率为$k$。则圆柱形导电材料的电阻率的表达式为________（用$k$、$L$、$D$、$R_1$、$R_2$表示）。",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\frac{\\pi D^2(R_1+R_2)}{4kL}$"
+      }
+    }
+  ]
+}

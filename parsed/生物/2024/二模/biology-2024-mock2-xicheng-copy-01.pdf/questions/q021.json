@@ -1,0 +1,125 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|二模|西城|生物|",
+  "id": "q021",
+  "label": "21",
+  "type": "composite",
+  "score": 13,
+  "pages": [
+    10
+  ],
+  "stem": "裸鼹鼠几乎不得癌症，其寿命可超过 30 年，同样大小的家鼠最长寿命为 4 年。为探究其原因，科研人员做了以下研究。",
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "将裸鼹鼠皮肤成纤维细胞置于______培养箱进行体外培养，经检测发现其分泌大量粘稠的高分子量透明质酸（HA），可抑制细胞过度增殖。",
+      "answer": {
+        "source": "question_document",
+        "content": "CO₂"
+      },
+      "pages": [
+        10
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": [
+        "研究者检测不同来源成纤维细胞中 HA 合成酶（HAS）的含量，结果如图1。另外，发现裸鼹鼠组织的 HA 降解酶（HAase）的活性远低于人和小鼠。结合图文信息，分析裸鼹鼠皮肤成纤维细胞分泌大量高分子量 HA 的原因是______。",
+        {
+          "asset": "a020",
+          "caption": "图1"
+        },
+        "结果显示，裸鼹鼠胚胎期 HA 合成酶低表达，推测其意义是______。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "裸鼹鼠体内 HA 合成酶 2 表达量（含量）高，促进 HA 合成；而 HA 降解酶活性低，减少分解",
+          "避免对胚胎期细胞分裂的抑制作用，保障正常生长发育"
+        ]
+      },
+      "pages": [
+        10
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "composite",
+      "stem": [
+        "为进一步研究高分子量 HA 能否提高小鼠的寿命，研究人员进行了下列实验（图2）。",
+        {
+          "asset": "a021",
+          "caption": "图2"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p3a",
+          "label": "①",
+          "type": "short_answer",
+          "stem": "通过转基因技术获得转基因小鼠 A：为了将目的基因插入小鼠 6 号染色体的特定位点，需在其两端设计与 6 号染色体同源序列，实现同源序列之间的重组。由此获得的转基因小鼠 A 暂时无法表达 HA 合成酶 2，原因是______。",
+          "answer": {
+            "source": "question_document",
+            "content": "启动子未直接与 HA 合成酶 2 的基因相连"
+          },
+          "score": 1,
+          "pages": [
+            10
+          ]
+        },
+        {
+          "id": "p3b",
+          "label": "②",
+          "type": "drawing",
+          "stem": "B 鼠为导入表达 CE 的纯合子，CE 也插入 6 号染色体的相同位点。外源雌激素可诱导 cre 重组酶活化，活化的 cre 重组酶能识别并切除 loxP 位点间的序列。A、B 鼠交配获得 C、D 鼠，请画出 C 鼠的基因组成情况。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              {
+                "asset": "a022",
+                "caption": "评分参考：C 鼠的基因组成"
+              }
+            ]
+          },
+          "pages": [
+            10
+          ]
+        },
+        {
+          "id": "p3c",
+          "label": "③",
+          "type": "short_answer",
+          "stem": "利用 C、D 鼠进行实验，测得实验组小鼠 HA 含量升高，癌症概率降低、炎症反应减少，寿命也得到了延长。请写出对照组的选材（“C”或“D”）及实验处理。",
+          "answer": {
+            "source": "question_document",
+            "content": "选材：D 鼠；处理：注射外源雌激素"
+          },
+          "pages": [
+            10
+          ]
+        }
+      ],
+      "pages": [
+        10
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "请简述本研究的应用前景。",
+      "answer": {
+        "source": "question_document",
+        "content": "高分子透明质酸未来可以应用于改善人类健康状况，治疗癌症和提升人类寿命等。"
+      },
+      "pages": [
+        10
+      ]
+    }
+  ]
+}

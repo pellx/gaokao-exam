@@ -1,0 +1,88 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|海淀|生物|",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "stem": "下丘脑是神经系统和内分泌系统的枢纽，在机体内环境稳态调节中发挥重要功能。",
+  "score": 12,
+  "pages": [
+    6
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "抗利尿激素（ADH，一种短肽）由下丘脑神经内分泌细胞的核糖体合成，经______加工和包装后进入囊泡。神经内分泌细胞的长轴突延伸进入神经垂体（垂体后叶），轴突末梢紧邻神经垂体内的毛细血管。神经冲动传来时，囊泡与细胞膜融合，ADH被释放，经体液运输作用于肾脏的______，调节渗透压。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "内质网（和高尔基体）",
+          "肾小管和集合管"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "short_answer",
+      "stem": [
+        "对健康受试者进行水负荷实验，即按体重以20 mL/kg的标准大量饮水，8小时内测定生理指标变化，结果如图1。",
+        {
+          "asset": "a008",
+          "caption": "图1"
+        },
+        "请运用所学知识解释图1中3～4小时尿量增加的原因。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "大量饮水后细胞外液渗透压降低，下丘脑渗透压感受器兴奋减弱，ADH分泌减少，肾小管和集合管对水的重吸收减少，尿量增加"
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "composite",
+      "stem": [
+        "下丘脑产生的促肾上腺皮质激素释放激素（CRH）作用于腺垂体（垂体前叶），促进促肾上腺皮质激素（ACTH）的释放。为探究ADH是否调控ACTH的释放，研究者用离体培养的大鼠腺垂体细胞进行实验，处理及结果如图2。",
+        {
+          "asset": "a009",
+          "caption": "图2"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p3a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "第4组ACTH释放量与第1组接近，表明ADH拮抗剂与ADH受体结合，但不能______。",
+          "answer": {
+            "source": "question_document",
+            "content": "激活受体引发下游信号"
+          }
+        },
+        {
+          "id": "p3b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "依据表中数据推测，ADH与CRH在调节ACTH释放中的关系为______。",
+          "answer": {
+            "source": "question_document",
+            "content": "ADH可以促进ACTH释放，并增强CRH促进ACTH释放的作用，二者具有协同作用"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "fill_blank",
+      "stem": "通过上述研究，可以概括出下丘脑在体液调节中的两类功能：一类是产生激素直接参与体液调节；另一类是通过______进行分层调控，间接调节内分泌功能。",
+      "answer": {
+        "source": "question_document",
+        "content": "分泌促激素释放激素作用于腺垂体"
+      }
+    }
+  ]
+}

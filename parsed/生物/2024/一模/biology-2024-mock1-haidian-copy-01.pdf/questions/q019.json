@@ -1,0 +1,102 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|一模|海淀|生物|",
+  "id": "q019",
+  "label": "19",
+  "type": "composite",
+  "stem": "学习以下材料，回答（1）～（4）题。",
+  "materials": [
+    "m001"
+  ],
+  "score": 12,
+  "pages": [
+    7,
+    8
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "生长素______运输，称为极性运输。",
+      "answer": {
+        "source": "question_document",
+        "content": "从形态学上端运输到形态学下端"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "multiple_choice",
+      "stem": "研究显示乙烯位于生长素调控上游，下列支持该论点的证据有______。",
+      "options": [
+        {
+          "key": "A",
+          "content": "乙烯处理后，生长素输出载体 2 和输入载体的表达增加"
+        },
+        {
+          "key": "B",
+          "content": "外源施加生长素极性运输阻断剂使植株呈明显的耐铝表型"
+        },
+        {
+          "key": "C",
+          "content": "加入乙烯合成抑制剂，可减弱铝毒害下 T 区生长素合成相关基因的表达"
+        },
+        {
+          "key": "D",
+          "content": "铝毒害时，乙烯受体突变体 T 区的生长素合成基因表达量低于野生型"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A",
+          "C",
+          "D"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "composite",
+      "stem": "据文中信息，分别阐释铝毒害对双子叶、单子叶植物根生长抑制的作用机制。",
+      "parts": [
+        {
+          "id": "p3a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "双子叶植物（如拟南芥）：______，导致 T 区中生长素浓度较高，根生长受抑制。",
+          "answer": {
+            "source": "question_document",
+            "content": "乙烯升高，T 区生长素合成基因表达升高，生长素合成增加；输出载体 2 和输入载体将生长素从 M 区运输至 T 区细胞"
+          }
+        },
+        {
+          "id": "p3b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "单子叶植物（如玉米）：______，从而造成根生长受抑制。",
+          "answer": {
+            "source": "question_document",
+            "content": "在生长素输出载体 Z 的作用下，导致根尖生长素浓度过低"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "结合文中信息，选择单子叶或双子叶作物之一，提出培育耐铝作物的思路。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "单子叶：减弱或敲除输出载体 Z 功能；转入增强 ALMT 功能的基因或 ALMT 基因。",
+          "双子叶：减弱或敲除输出载体 2、输入载体功能；增强输出载体 1 功能；转入增强 ALMT 功能的基因或 ALMT 基因。",
+          "（写出其中之一即可）"
+        ]
+      }
+    }
+  ]
+}

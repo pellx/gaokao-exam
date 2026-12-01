@@ -1,0 +1,141 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|三模|十一学校|物理|三模",
+  "id": "q016",
+  "label": "16",
+  "type": "composite",
+  "stem": "两组同学分别设计了实验方案验证机械能守恒定律。",
+  "score": 12,
+  "pages": [
+    6,
+    7
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "composite",
+      "stem": [
+        "甲小组同学利用图14所示装置验证机械能守恒定律。可选用的器材有：交流电源（频率50Hz）、铁架台、电子天平、重锤、打点计时器、纸带、刻度尺等。",
+        {
+          "asset": "a018",
+          "caption": "图14"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p1a",
+          "label": "①",
+          "type": "single_choice",
+          "stem": "关于该实验，下列说法正确的是______；",
+          "options": [
+            {
+              "key": "A",
+              "content": "为减小阻力，用电磁打点计时器比用电火花计时器更好"
+            },
+            {
+              "key": "B",
+              "content": "重物可以选择较轻的物体，以延长下落的时间，实验效果更好"
+            },
+            {
+              "key": "C",
+              "content": "释放纸带前应该使重物靠近打点计时器，先接通电源，再释放纸带"
+            },
+            {
+              "key": "D",
+              "content": "若打出的纸带前面一小段被损毁，利用纸带剩余部分也能验证机械能守恒定律"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "C",
+              "D"
+            ],
+            "content": "（部分同学多选A）"
+          }
+        },
+        {
+          "id": "p1b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": [
+            "图15所示是纸带上连续打出的五个点A、B、C、D、E到起点的距离。则打出B点时重锤下落的速度大小为______$\\mathrm{m/s}$。",
+            {
+              "asset": "a019",
+              "caption": "图15"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "1.8"
+          }
+        },
+        {
+          "id": "p1c",
+          "label": "③",
+          "type": "fill_blank",
+          "stem": "定义单次测量的相对误差$\\eta=\\left|\\frac{E_p-E_k}{E_p}\\right|\\times100\\%$，其中$E_p$是重锤重力势能的减小量，$E_k$是其动能增加量，当地重力加速度大小取$g=9.80\\mathrm{m/s^2}$；则以起点到B点来计算，实验相对误差为$\\eta=$______%（保留1位有效数字），若$\\eta<5\\%$，可认为在实验误差允许的范围内机械能守恒。",
+          "answer": {
+            "source": "question_document",
+            "content": "3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": [
+        "乙小组同学利用了光电门测速，用如图16甲所示的装置验证机械能守恒定律。将直径为$d$，质量为$m$的小球从A点由静止下落，小球球心正下方$H$（$H\\gg d$）处固定一个光电门B，小球经过光电门的挡光时间$t$可由计时器测出，重力加速度为$g$。",
+        {
+          "asset": "a020",
+          "caption": "图16"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "①",
+          "type": "single_choice",
+          "stem": "改变$H$，重复实验得到多组数据，用图象法处理数据，为了达到实验目的，应该画______；",
+          "options": [
+            {
+              "key": "A",
+              "content": "$t-H$图象"
+            },
+            {
+              "key": "B",
+              "content": "$t^2-H$图象"
+            },
+            {
+              "key": "C",
+              "content": "$\\frac{1}{t^2}-H$图象"
+            },
+            {
+              "key": "D",
+              "content": "$t-H^2$图象"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "C"
+            ]
+          }
+        },
+        {
+          "id": "p2b",
+          "label": "②",
+          "type": "short_answer",
+          "stem": "若小球下落时，球心偏向光电门激光束的左侧，俯视图如图16乙所示，则测量所得小球经过光电门B时的动能与真实值相比是偏大、偏小还是相等，请说明理由。",
+          "answer": {
+            "source": "question_document",
+            "content": "偏大，小球下落时由于球心偏向光电门激光束的左侧，可知用小球的直径表示挡光的位移，挡光的位移偏大，根据$v=\\frac{d}{t}$知，速度测量值偏大，则测量小球经过光电门B时的动能比真实值大。（必须最后答到动能上）"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -8,6 +8,7 @@ import argparse
 import hashlib
 import importlib.util
 import json
+import re
 from pathlib import Path, PurePosixPath
 
 HERE = Path(__file__).resolve().parent
@@ -73,6 +74,11 @@ def schema_errors(validator, value, label):
 def check_semantics(data, base):
     """Checks on the v1-shaped dict that JSON Schema cannot express. Returns (errors, stats)."""
     errors = []
+    # copy-NN only tells apart same-named downloads of one catalog entry; it is not part of a paper's identity.
+    paper = data.get("paper") or {}
+    for field in ("id", "variant"):
+        if re.search(r"copy-\d+", str(paper.get(field) or "")):
+            errors.append(f"paper.{field}: must not carry the raw file's copy-NN suffix")
 
     def check_file(relative, expected_hash, label):
         if not isinstance(relative, str) or not relative:

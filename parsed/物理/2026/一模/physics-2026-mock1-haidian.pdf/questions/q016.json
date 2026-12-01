@@ -1,0 +1,119 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|海淀|物理|",
+  "id": "q016",
+  "label": "16.",
+  "type": "composite",
+  "score": 10,
+  "pages": [
+    5,
+    6
+  ],
+  "stem": [
+    "用如图1所示的装置进行实验，让两个小球在斜槽末端对心碰撞可以验证动量守恒定律。图1中的O点为小球抛出点在记录纸上的垂直投影。实验时，先使球1多次从斜槽上位置S由静止释放，确定其平均落地点，记为P。然后，把半径相同的球2置于水平轨道的末端，再将球1从位置S由静止释放，与球2相碰，重复多次，分别确定碰后球1和球2的平均落地点，记为M和N，分别测出O点到平均落地点的距离OM、OP、ON。测得球1的质量为 $m_1$，球2的质量为 $m_2$，已知 $m_1>m_2$。（P、M、N在图中未画出）",
+    {
+      "asset": "a018",
+      "caption": "图1"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "single_choice",
+      "stem": "下列实验步骤中必要的是______。（选填选项前的字母）",
+      "options": [
+        {
+          "key": "A",
+          "content": "测量球1静止释放的高度h"
+        },
+        {
+          "key": "B",
+          "content": "测量抛出点距地面的高度H"
+        },
+        {
+          "key": "C",
+          "content": "测量两小球的半径"
+        },
+        {
+          "key": "D",
+          "content": "利用重锤线确定O点的位置"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "在误差允许范围内，若关系式______成立，说明两球碰撞前后动量守恒。",
+          "answer": {
+            "source": "question_document",
+            "content": "$m_1OP=m_1OM+m_2ON$"
+          }
+        },
+        {
+          "id": "p2b",
+          "label": "②",
+          "type": "single_choice",
+          "stem": [
+            "完成上述实验，图2中平均落地点位置可能正确的是______。",
+            {
+              "asset": "a019",
+              "caption": "图2"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "C"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": "某次实验时先将球1从斜槽上位置S静止释放，确定球1平均落地点P。然后将球2放在斜槽末端，发现球2沿斜槽滚动，于是调整斜槽末端水平，调整后斜槽末端离地面高度跟原来相同。从斜槽上位置S静止释放球1，与球2碰撞后，确定两球平均落地点M和N。若不考虑调整斜槽引起小球在空中运动时间的变化，则 $m_1OP$ ______ $m_1OM+m_2ON$。（选填“>”“=”或“<”）",
+      "answer": {
+        "source": "question_document",
+        "content": "<"
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "multiple_choice",
+      "stem": [
+        "某同学进一步研究两球是否发生弹性碰撞。设 $OP=x_1$、$ON=x_2$。在实验中仅换用不同质量的球1，重复实验，绘出 $\\frac{x_1}{x_2}-m_1$ 的图像；又仅换用不同质量的球2，重复实验，并绘出 $\\frac{x_1}{x_2}-m_2$ 的图像。图3中有可能反映两球发生弹性碰撞的是______。",
+        {
+          "asset": "a020",
+          "caption": "图3"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B",
+          "C"
+        ]
+      }
+    }
+  ],
+  "materials": [
+    "m001",
+    "m003"
+  ]
+}

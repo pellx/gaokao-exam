@@ -1,0 +1,116 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|零模|平谷|生物|",
+  "id": "q019",
+  "label": "19",
+  "type": "composite",
+  "stem": "学习以下材料，回答(1)~(5)问题。",
+  "materials": [
+    "m001"
+  ],
+  "score": 12,
+  "pages": [
+    8,
+    9
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "miRNA与mRNA的3′端非编码区通过________原则互补结合，从而在转录后水平上调控基因的表达。",
+      "answer": {
+        "source": "question_document",
+        "content": "碱基互补配对"
+      },
+      "score": 2
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "short_answer",
+      "stem": [
+        "P载体上有荧光素酶基因F，将SIRT基因3′端非编码区域片段连接到P载体的F下游，获得重组载体P-F-SIRT，转入CW细胞中，检测荧光素酶F的mRNA水平及蛋白质水平，如图3所示。实验发现：SIRT3′端非编码区域存在转录后调控区域，依据是________。",
+        {
+          "asset": "a015",
+          "caption": "图3"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "与对照组相比，实验组的F mRNA水平没有显著变化，而F蛋白水平降低。",
+        "rubric": [
+          {
+            "content": "2分，分要点给分，每个要点1分",
+            "score": 2
+          }
+        ]
+      },
+      "score": 2
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": "结合图1和图2分析，SIRT基因3′端非编码________片段可能是miRNA靶位点，原因是________。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "901-1300",
+          "CW细胞中miRNA与901-1300核苷酸片段结合，抑制了表达载体中F与SIRT基因mRNA的翻译或促进降解。"
+        ]
+      },
+      "score": 4
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "multiple_choice",
+      "stem": "结合全文的信息，下列说法正确的有",
+      "options": [
+        {
+          "key": "A",
+          "content": "miRNA结构稳定性差，易降解"
+        },
+        {
+          "key": "B",
+          "content": "miRNA编码蛋白引起细胞免疫排斥"
+        },
+        {
+          "key": "C",
+          "content": "可调控miR-34a或miR124靶向治疗前列腺癌"
+        },
+        {
+          "key": "D",
+          "content": "miRNA可用脂质载体递送到细胞内"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A",
+          "C",
+          "D"
+        ],
+        "rubric": [
+          {
+            "content": "全对2分，答对2个选项给1分，答对1个选项或有错误0分",
+            "score": 2
+          }
+        ]
+      },
+      "score": 2
+    },
+    {
+      "id": "p5",
+      "label": "（5）",
+      "type": "short_answer",
+      "stem": "你认为本文介绍的miRNA调控转录是否属于表观遗传学？请陈述原因。",
+      "answer": {
+        "source": "question_document",
+        "content": "属于表观遗传学，基因的碱基序列保持不变，基因的表达和表型发生可以遗传变化。"
+      },
+      "score": 2
+    }
+  ]
+}

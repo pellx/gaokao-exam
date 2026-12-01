@@ -1,0 +1,64 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|石景山|物理|",
+  "id": "q017",
+  "label": "17.",
+  "type": "composite",
+  "score": 9,
+  "pages": [
+    7
+  ],
+  "stem": [
+    "如图所示，光滑水平桌面上有一水平放置的轻质弹簧，弹簧一端固定在墙上，用质量为$m$的小物块A压弹簧的另一端。释放后，小物块在弹簧作用下从静止开始在桌面上运动，与弹簧分离后，继续滑行一段距离，与另一个质量也为$m$的小物块B发生正碰并粘在一起，沿桌面水平飞出。落地点与桌子边缘的水平距离为$x$，桌面高度为$h$。重力加速度为$g$，忽略空气阻力。求：",
+    {
+      "asset": "a_s01_p007_f01"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "score": 3,
+      "stem": "小物块AB离开桌面时的速度大小$v$；",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "两物块一起做平抛运动",
+          "竖直方向 $h=\\frac{1}{2}gt^2$",
+          "水平方向 $x=vt$",
+          "解得 $v=x\\sqrt{\\frac{g}{2h}}$"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "score": 3,
+      "stem": "释放前弹簧的弹性势能$E_p$；",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "两物块碰撞动量守恒 $mv_0=2mv$",
+          "弹簧弹性势能转化为物块A的动能 $E_p=\\frac{1}{2}mv_0^2$",
+          "解得 $E_p=\\frac{mgx^2}{h}$"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "score": 3,
+      "stem": "小物块AB碰撞过程损失的机械能$\\Delta E$。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "碰撞过程中损失的能量 $\\Delta E=\\frac{1}{2}mv_0^2-\\frac{1}{2}\\cdot2mv^2$",
+          "解得 $\\Delta E=\\frac{mgx^2}{2h}$"
+        ]
+      }
+    }
+  ]
+}

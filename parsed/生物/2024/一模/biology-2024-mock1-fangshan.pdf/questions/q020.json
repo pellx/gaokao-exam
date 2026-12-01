@@ -1,0 +1,179 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|一模|房山|生物|",
+  "id": "q020",
+  "label": "20",
+  "type": "composite",
+  "stem": "为研究番茄体内油菜素内酯（BR）和脱落酸（ABA）应对低温胁迫的机制，科学家进行了相关研究。",
+  "score": 12,
+  "pages": [
+    7,
+    8,
+    9
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "油菜素内酯和脱落酸是植物体产生的，对生命活动起______作用的微量有机物。",
+      "answer": {
+        "source": "question_document",
+        "content": "调节"
+      },
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": [
+        "用适量的BR和ABA分别处理番茄植株，检测叶片电导率（与植物细胞膜受损伤程度呈正相关），结果如图1。",
+        {
+          "asset": "a017",
+          "caption": "图1"
+        }
+      ],
+      "pages": [
+        7,
+        8
+      ],
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "图1结果表明______。",
+          "answer": {
+            "source": "question_document",
+            "content": "BR和ABA有效缓解低温对植物细胞膜的损伤程度"
+          },
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "p2b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": [
+            "已知N酶是催化ABA合成的关键酶。研究表明BR可能通过促进N基因表达，进而促进ABA合成。图2中支持这一结论的证据是，经低温处理后______。",
+            {
+              "asset": "a018",
+              "caption": "图2"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "BR合成缺陷突变体中的N基因表达量和ABA含量均显著低于野生型"
+          },
+          "pages": [
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "composite",
+      "pages": [
+        8
+      ],
+      "parts": [
+        {
+          "id": "p3a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": [
+            "研究发现，BR处理后的番茄植株中BIN蛋白和BZR蛋白含量均有一定改变。BZR是一种转录因子，去磷酸化状态能与相关基因的启动子结合。为研究BIN和BZR的关系，科学家进行了相关实验，结果如图3，表明BIN能______BZR磷酸化，从而______BZR的功能。",
+            {
+              "asset": "a019",
+              "caption": "图3"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "促进",
+              "抑制"
+            ]
+          },
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "p3b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": [
+            "在上述实验基础上，科学家猜测BIN依赖BZR促进ABA的合成，进而提高番茄的耐冷能力，请补充实验验证。",
+            "材料：①野生型植株②BZR缺陷突变体植株③BIN突变体植株",
+            "试剂：④BIN过表达载体⑤BZR过表达载体⑥空载体⑦蒸馏水⑧BR⑨ABA",
+            "指标：⑩BZR含量⑪ABA含量⑫叶片电导率",
+            {
+              "table": {
+                "header": [
+                  "组别",
+                  "材料",
+                  "试剂1",
+                  "试剂2",
+                  "检测指标"
+                ],
+                "rows": [
+                  [
+                    "对照组",
+                    "同下",
+                    "Ⅱ______",
+                    "BR",
+                    "Ⅳ______"
+                  ],
+                  [
+                    "实验组",
+                    "Ⅰ______",
+                    "Ⅲ______",
+                    "同上",
+                    "同上"
+                  ]
+                ]
+              }
+            },
+            "（表格中选填数字序号）"
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "②",
+              "⑥",
+              "④",
+              "⑪"
+            ]
+          },
+          "pages": [
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "fill_blank",
+      "stem": [
+        "依据上述所有研究结果，完善BR与ABA应对低温胁迫的机制，请在（　）中选填“+”、“-”（+表示促进，-表示抑制）。",
+        "低温 →（+）BR →（　）BIN →（　）BZR →（+）N基因表达 →（+）ABA →（　）冻害"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "低温 →（+）BR →（-）BIN →（-）BZR →（+）N基因表达 →（+）ABA →（-）冻害"
+      },
+      "pages": [
+        9
+      ]
+    }
+  ]
+}

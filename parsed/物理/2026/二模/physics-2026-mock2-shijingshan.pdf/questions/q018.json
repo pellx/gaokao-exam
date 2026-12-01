@@ -1,0 +1,71 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|石景山|物理|",
+  "id": "q018",
+  "label": "18.",
+  "type": "composite",
+  "score": 9,
+  "pages": [
+    7
+  ],
+  "stem": [
+    "亥姆霍兹线圈是一对平行的完全相同的同轴圆形线圈。如图所示，两线圈通入方向相同的恒定电流 线圈正对区域内形成平行于中心轴线$O_1O_2$的匀强磁场，$O_1$、$O_2$分别为线圈的圆心，线圈正对区域以外的磁场忽略不计。沿$O_1O_2$建立$x$轴，原点为$O$。粒子源从$x$轴上的原点沿垂直于$x$轴的方向持续发射质量为$m$、电荷量为$+q$，初速度为$v_0$的带电粒子。已知磁感应强度为$B$，磁感线方向沿$x$轴正方向，不计粒子重力和粒子间相互作用，粒子始终在匀强磁场区域内运动。",
+    {
+      "asset": "a_s01_p007_f02"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "score": 3,
+      "stem": "求粒子在匀强磁场中做圆周运动的半径$r$及周期$T$；",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "根据牛顿第二定律 $qv_0B=m\\frac{v_0^2}{r}$，解得 $r=\\frac{mv_0}{qB}$",
+          "周期 $T=\\frac{2\\pi r}{v_0}$，解得 $T=\\frac{2\\pi m}{qB}$"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": "再在线圈正对区域内加匀强电场，电场线方向沿$x$轴正方向，电场强度为$E$。",
+      "parts": [
+        {
+          "id": "p1",
+          "label": "①",
+          "type": "calculation",
+          "score": 3,
+          "stem": "求从$O$点射出的粒子第一次到达$x$轴的坐标$d$，",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "粒子第一次到达$x$轴时，垂直于$x$轴方向在磁场作用下转过一圈。沿$x$方向做匀加速直线运动，位移为$d$",
+              "则 $d=\\frac{1}{2}aT^2$，其中 $Eq=ma$",
+              "解得 $d=\\frac{2\\pi^2mE}{qB^2}$"
+            ]
+          }
+        },
+        {
+          "id": "p2",
+          "label": "②",
+          "type": "calculation",
+          "score": 3,
+          "stem": "为使从$O$点射出的粒子可以正好打在$O_2$点，求$OO_2$的长度$L$。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "为使粒子能正好打在$O_2$点，则需从$O$点到$O_2$点运动的时间刚好是圆周运动周期$T$的整数$n$倍",
+              "则 $L=\\frac{1}{2}a(nT)^2$",
+              "解得 $L=\\frac{2n^2\\pi^2mE}{qB^2}$，其中$n=1,2,3\\cdots\\cdots$"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

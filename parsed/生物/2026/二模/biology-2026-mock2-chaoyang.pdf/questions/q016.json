@@ -1,0 +1,143 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|朝阳|生物|",
+  "id": "q016",
+  "label": "16",
+  "type": "composite",
+  "score": 12,
+  "pages": [
+    5
+  ],
+  "stem": "研究者依据光合作用原理构建人工光合系统。",
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "score": 2,
+      "pages": [
+        5
+      ],
+      "stem": "绿色植物光合作用的光反应阶段，相关酶与光合色素均分布于叶绿体______薄膜上。研究者从菠菜叶绿体中分离出该膜结构，以此构建光驱动能量再生模块（TEM）。",
+      "answer": {
+        "source": "question_document",
+        "content": "类囊体"
+      },
+      "analysis": "扩展答案：基粒"
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "score": 4,
+      "pages": [
+        5
+      ],
+      "stem": [
+        "向TEM中加入基础反应液，测量产能效果，结果如图1。",
+        {
+          "asset": "a008",
+          "caption": "图1"
+        },
+        "图1a表明，NADPH的生成依赖______。图1b中，黑暗条件下TEM仍能产生少量ATP，原因是______。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "光和Fdx",
+          "TEM上的腺苷酸激酶可在黑暗中催化ATP的生成"
+        ],
+        "rubric": [
+          {
+            "content": "写对1个给1分",
+            "score": 2
+          },
+          {
+            "content": "关键词：腺苷酸激酶",
+            "score": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "composite",
+      "pages": [
+        5
+      ],
+      "stem": [
+        "为进一步测试TEM的供能效果，将TEM、基础反应液、乙醛酸、乙醛酸还原酶（Ghr）等封装进液滴，作为实验组，只含NADPH的液滴作为对照组1，含TEM和基础反应液的液滴作为对照组2，检测3组NADPH的浓度，部分结果如图2。",
+        {
+          "asset": "a009",
+          "caption": "图2"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p3a",
+          "label": "①",
+          "type": "fill_blank",
+          "score": 2,
+          "pages": [
+            5
+          ],
+          "stem": "图2b中，对照组1的作用是______。",
+          "answer": {
+            "source": "question_document",
+            "content": "排除NADPH自身分解对实验结果的影响"
+          },
+          "analysis": "扩展答案：排除光照等因素对NADPH含量的影响提供NADPH含量的标准参照"
+        },
+        {
+          "id": "p3b",
+          "label": "②",
+          "type": "drawing",
+          "score": 2,
+          "pages": [
+            5
+          ],
+          "stem": "实验结果表明，TEM可为Ghr催化反应高效供能。请在图2b中补充实验组的结果。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              {
+                "asset": "a010"
+              }
+            ],
+            "rubric": [
+              {
+                "content": "实验组的曲线整体在对照组2之下；实验组黑暗中的下降幅度比对照组2大"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "score": 2,
+      "pages": [
+        5
+      ],
+      "stem": "研究者将TEM结合人工固碳循环，构建了人工光合系统。请从资源利用、环境保护角度，提出该系统可能的应用前景。",
+      "answer": {
+        "source": "question_document",
+        "content": "制造有机物，解决粮食危机；摆脱土地种植限制充分利用CO$_{2}$，缓解温室效应；",
+        "rubric": [
+          {
+            "content": "资源利用1分",
+            "score": 1
+          },
+          {
+            "content": "环境保护1分",
+            "score": 1
+          }
+        ]
+      },
+      "analysis": "扩展答案：资源利用：提供人类可利用的能源（化学能）　环境保护：利于达到碳中和"
+    }
+  ]
+}

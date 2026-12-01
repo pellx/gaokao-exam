@@ -1,0 +1,106 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2025|三模|人大附中|生物|三模",
+  "id": "q019",
+  "label": "19",
+  "type": "composite",
+  "stem": "学习以下材料，回答（1）~（4）题。",
+  "materials": [
+    "m001"
+  ],
+  "score": 10,
+  "pages": [
+    8
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "细胞癌变的根本原因是______突变。癌细胞与正常细胞相比具有的特征有：______（写出2点）。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "原癌基因和抑癌基因",
+          "能够无限增殖；形态结构发生显著变化；细胞膜上的糖蛋白减少，细胞之间的黏着性显著降低，容易在体内分散和转移（写对1点得1分）"
+        ]
+      },
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "multiple_choice",
+      "stem": "下列关于SCLC癌细胞的说法正确的是：______（多选）。",
+      "options": [
+        {
+          "key": "A",
+          "content": "SCLC发展早期，NE细胞类似于神经系统的突触前神经元"
+        },
+        {
+          "key": "B",
+          "content": "NE细胞通过释放乙酰胆碱，可反向激活自身或邻近的NE细胞"
+        },
+        {
+          "key": "C",
+          "content": "NE细胞兴奋后向外释放Ca²⁺激活非NE细胞不同于神经冲动的突触传递"
+        },
+        {
+          "key": "D",
+          "content": "NE细胞主要通过将葡萄糖分解为丙酮酸供能，同时细胞内产生大量乳酸"
+        },
+        {
+          "key": "E",
+          "content": "研发Na⁺通道抑制剂或调控Ca²⁺信号的小分子药物可能有助于治疗SCLC"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B",
+          "C",
+          "E"
+        ]
+      },
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "drawing",
+      "stem": "请根据文中相应内容，使用图例与箭头表征NE细胞的代谢机制，完善答题纸上的图示模型。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          {
+            "asset": "a019"
+          }
+        ]
+      },
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "研究人员认为NE细胞在SCLC发展过程中逐渐“神经元”化，试分析做出该判断的理由（写出一条即可）。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "神经末梢分泌的乙酰胆碱能激活NE细胞产生动作电位，且可以被TTX阻断；",
+          "NE细胞能自主合成神经递质乙酰胆碱；",
+          "β₃-微管蛋白等神经元标志分子的含量也增加；"
+        ]
+      },
+      "pages": [
+        8
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2025|三模|中关村中学|生物|三模",
+  "id": "q021",
+  "label": "21",
+  "type": "composite",
+  "stem": "科研人员对野生型水稻诱变处理，筛选得到籽粒中抗性淀粉（RS）含量较高的纯合品系（B品系）。",
+  "score": 12,
+  "pages": [
+    10
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": [
+        "科研人员将B品系与野生型进行杂交，$F_1$自交获得$F_2$。对野生型、B品系和$F_2$个体的RS进行检测，结果如右图所示。据此判断，S基因对s基因为______（选填“完全”或“不完全”）显性。",
+        {
+          "asset": "a024",
+          "caption": "图1"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "不完全"
+      },
+      "score": 1
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": [
+        "为进一步确认s基因控制高RS性状，科研人员将T-DNA插入野生型个体的S基因中（如图2），得到杂合子。杂合子自交，得到子代个体，利用PCR技术对野生型和子代的部分个体进行基因型检测，结果如图3所示。",
+        {
+          "asset": "a025",
+          "caption": "图2"
+        },
+        {
+          "asset": "a026",
+          "caption": "图3"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "据图2可知，T-DNA插入基因S中导致S基因发生的变异是______。据图3分析，与3号基因型相同的个体在子代中所占比例为______。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "基因突变",
+                "score": 1
+              },
+              {
+                "content": "1/2"
+              }
+            ]
+          }
+        },
+        {
+          "id": "p2b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "如果2、3、4号个体籽粒中RS含量高低的关系是______，则可进一步确认s基因控制高RS性状。",
+          "answer": {
+            "source": "question_document",
+            "content": "4号>3号>2号"
+          }
+        }
+      ],
+      "pages": [
+        10
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "composite",
+      "stem": [
+        "研究发现，水稻非糯性基因（$Wx$）影响淀粉的含量，$Wx$基因包括$Wx^a$和$Wx^b$基因，$Wx$与s位于非同源染色体上。为研究$Wx^a$和$Wx^b$基因对s基因作用的影响，科研人员用B品系（$ssWx^aWx^a$）和另一野生型（$SSWx^bWx^b$）进行杂交，$F_1$自交获得$F_2$。测定不同基因型个体的RS含量，结果如图4。",
+        {
+          "asset": "a027",
+          "caption": "图4"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p3a",
+          "label": "①",
+          "type": "short_answer",
+          "stem": "分析该实验结果，推测$Wx$基因对s基因作用的影响是______，作出推测的依据是______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "s基因提高RS含量依赖于$Wx^a$，$Wx^b$基因没有此作用",
+              "仅有$Wx^b$时，RS含量低，与野生型相近，存在$Wx^a$时RS含量与B品系相近"
+            ]
+          }
+        },
+        {
+          "id": "p3b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "若依据籽粒的RS性状来统计$F_2$个体，性状分离比约为______，则符合上述推测。",
+          "answer": {
+            "source": "question_document",
+            "content": "高RS:中RS:低RS=3:6:7"
+          }
+        }
+      ],
+      "pages": [
+        10
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "fill_blank",
+      "stem": "抗性淀粉（RS）难以在消化道中被酶解，若B品系水稻推广种植并进入百姓餐桌，有助于预防______疾病的发生。",
+      "answer": {
+        "source": "question_document",
+        "content": "糖尿病、肥胖症、肠道疾病等（合理即可得分）"
+      }
+    }
+  ]
+}

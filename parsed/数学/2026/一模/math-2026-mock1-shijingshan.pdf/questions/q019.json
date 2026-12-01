@@ -1,0 +1,94 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|石景山|数学|",
+  "id": "q019",
+  "label": "（19）",
+  "type": "composite",
+  "materials": [
+    "m003"
+  ],
+  "stem": "已知函数 $f(x)=\\mathrm{e}^x-ax^2-x$．",
+  "score": 15,
+  "pages": [
+    4
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（Ⅰ）",
+      "type": "calculation",
+      "stem": "求曲线 $y=f(x)$ 在点 $(0,f(0))$ 处的切线方程；",
+      "answer": {
+        "source": "question_document",
+        "content": "$y=1$"
+      },
+      "analysis": [
+        "$f'(x)=\\mathrm{e}^x-2ax-1$，$f'(0)=\\mathrm{e}^0-2a\\times 0-1=0$，",
+        "$f(0)=\\mathrm{e}^0-2a\\times 0-0=1$，",
+        "所以，所求切线方程为 $y=1$．【4分】"
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（Ⅱ）",
+      "type": "calculation",
+      "stem": "若函数 $f(x)$ 是 $\\mathbf{R}$ 上的单调递增函数，求 $a$ 的值；",
+      "answer": {
+        "source": "question_document",
+        "content": "$a=\\frac{1}{2}$"
+      },
+      "analysis": [
+        "$f'(x)=\\mathrm{e}^x-2ax-1$，令 $g(x)=\\mathrm{e}^x-2ax-1$，$g'(x)=\\mathrm{e}^x-2a$，",
+        "①当 $a\\leqslant 0$ 时，$g'(x)>0$，$g(x)$ 在 $(-\\infty,+\\infty)$ 上单调递增，又 $g(0)=0$，",
+        "所以当 $x\\in(-\\infty,0)$ 时，$g(x)<0$，当 $x\\in(0,+\\infty)$ 时，$g(x)>0$．",
+        "所以 $f(x)$ 的单调增区间为 $(0,+\\infty)$，单调减区间为 $(-\\infty,0)$，不符合题意；",
+        "②当 $a>0$ 时，令 $g'(x)=\\mathrm{e}^x-2a=0$，解得 $x=\\ln 2a$，",
+        "所以，当 $x\\in(-\\infty,\\ln 2a)$ 时，$g'(x)<0$；当 $x\\in(\\ln 2a,+\\infty)$ 时，$g'(x)>0$；",
+        "所以，$g(x)$ 在 $(-\\infty,\\ln 2a)$ 上单调递减，在 $(\\ln 2a,+\\infty)$ 上单调递增．",
+        "所以，当 $x=\\ln 2a$ 时，$g(x)$ 有最小值 $g(\\ln 2a)=2a-2a\\ln 2a-1$，",
+        "所以，当 $f(x)$ 在 $\\mathbf{R}$ 上单调递增时，有 $g(\\ln 2a)=2a-2a\\ln 2a-1\\geqslant 0$，",
+        "令 $h(a)=2a-2a\\ln 2a-1$，$h'(a)=-2\\ln 2a=0$，得 $a=\\frac{1}{2}$．",
+        "所以 $a\\in\\left(0,\\frac{1}{2}\\right)$ 时，$h'(a)>0$；$a\\in\\left(\\frac{1}{2},+\\infty\\right)$ 时，$h'(a)<0$．",
+        "所以 $h(a)$ 在 $\\left(0,\\frac{1}{2}\\right)$ 上单调递增，在 $\\left(\\frac{1}{2},+\\infty\\right)$ 上单调递减．",
+        "所以 $h(a)\\leqslant h\\left(\\frac{1}{2}\\right)=0$，所以 $h(a)=0$，即 $a=\\frac{1}{2}$．",
+        "综上所述 $a$ 的值为 $\\frac{1}{2}$．【9分】"
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（Ⅲ）",
+      "type": "calculation",
+      "stem": "若存在 $x_0>0$，使得 $f(x_0)<1$ 成立，求 $a$ 的取值范围．",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\left(\\frac{1}{2},+\\infty\\right)$"
+      },
+      "analysis": [
+        "法1：由已知可得当 $x\\in(0,+\\infty)$ 时，",
+        "①当 $a\\leqslant\\frac{1}{2}$ 时，由（Ⅱ）知 $g'(x)=\\mathrm{e}^x-2a\\geqslant\\mathrm{e}^x-1>0$；",
+        "所以 $g(x)$ 在 $(0,+\\infty)$ 单调递增，所以 $f'(x)=g(x)>g(0)=0$，",
+        "所以 $f(x)$ 在 $(0,+\\infty)$ 单调递增，",
+        "所以 $\\forall x>0$，$f(x)>f(0)=1$，不合题意；",
+        "②当 $a>\\frac{1}{2}$ 时，$\\ln 2a>0$，",
+        "因为 $g(x)$ 在 $(-\\infty,\\ln 2a)$ 上单调递减，$g(0)=0$",
+        "所以当 $x\\in(0,\\ln 2a)$ 时，$g(x)<0$",
+        "所以 $f(x)$ 在 $(0,\\ln 2a)$ 上单调递减，又 $f(0)=1$",
+        "所以存在 $x_0\\in(0,+\\infty)$，$f(x_0)<1$ 成立．",
+        "综上所述 $a$ 的取值范围是 $\\left(\\frac{1}{2},+\\infty\\right)$．【15分】",
+        "法2：由已知可得当 $x\\in(0,+\\infty)$ 时，",
+        "①当 $a\\leqslant\\frac{1}{2}$ 时，$f'(x)=\\mathrm{e}^x-2ax-1\\geqslant\\mathrm{e}^x-x-1$，",
+        "设 $u(x)=\\mathrm{e}^x-x-1(x>0)$，则 $u'(x)=\\mathrm{e}^x-1>0$，",
+        "所以 $u(x)$ 在 $(0,+\\infty)$ 单调递增．",
+        "$u(x)>u(0)=0$，$f'(x)>0$；",
+        "所以，$f(x)$ 在 $(0,+\\infty)$ 上单调递增，",
+        "所以 $\\forall x>0$，$f(x)>f(0)=1$，不合题意；",
+        "②当 $a>\\frac{1}{2}$ 时，$\\ln 2a>0$，",
+        "因为 $g(x)$ 在 $(-\\infty,\\ln 2a)$ 上单调递减，$g(0)=0$",
+        "所以当 $x\\in(0,\\ln 2a)$ 时，$g(x)<0$",
+        "所以 $f(x)$ 在 $(0,\\ln 2a)$ 上单调递减，又 $f(0)=1$",
+        "所以存在 $x_0\\in(0,+\\infty)$，$f(x_0)<1$ 成立．",
+        "综上所述 $a$ 的取值范围是 $\\left(\\frac{1}{2},+\\infty\\right)$．【15分】"
+      ]
+    }
+  ]
+}

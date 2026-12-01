@@ -1,0 +1,102 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2025|一模|顺义|生物|",
+  "id": "q019",
+  "label": "19",
+  "type": "composite",
+  "stem": "二氢睾酮（5α-DHT）是人体内的强效雄激素，对肌肉力量和功能产生重要影响。为探究其发挥作用的途径，科研人员展开研究。",
+  "score": 12,
+  "pages": [
+    8
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "睾酮的分泌通过下丘脑—垂体—性腺轴来调控，这称为________调节。性腺分泌的睾酮在特定组织内转化为5α-DHT，经________运输至肌肉细胞，与核内受体结合，调控基因转录，30分钟后促进肌肉蛋白合成，该途径属于核受体途径。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "分级",
+          "体液"
+        ]
+      },
+      "score": 4
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": [
+        "近期发现5α-DHT能在5分钟内快速增强肌肉力量，推测其存在另一条作用途径。科研人员开展图1实验，在注射5α-DHT后的30分钟内，检测不同处理下小鼠骨骼肌中cAMP含量（cAMP可通过调节细胞质基质中$\\mathrm{Ca^{2+}}$浓度快速提高肌肉收缩力）。",
+        {
+          "asset": "a011",
+          "caption": "图1"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "①",
+          "type": "short_answer",
+          "stem": "实验选择在“注射5α-DHT后的30分钟内”检测小鼠骨骼肌中cAMP含量的目的是________。",
+          "answer": {
+            "source": "question_document",
+            "content": "排除核受体途径的干扰"
+          },
+          "score": 1
+        },
+        {
+          "id": "p2b",
+          "label": "②",
+          "type": "short_answer",
+          "stem": "进一步检测发现随5α-DHT浓度升高，图1实验小鼠的肌肉收缩力加强，综合图1结果分析，5α-DHT可________。",
+          "answer": {
+            "source": "question_document",
+            "content": "通过cAMP增强肌肉力量，且该途径不依赖核受体"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": [
+        "cAMP通常被认为是膜受体途径中的关键信使。后续研究鉴定GPR为5α-DHT的特异性细胞膜受体，为验证这一结论，科研人员利用野生型和GPR缺失突变体开展图2所示实验，并在注射5α-DHT的30分钟之后测试小鼠握力。请在图2“（________）”处补充第四组处理，并在图中相应位置绘出相应结果。",
+        {
+          "asset": "a012",
+          "caption": "图2"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "图略。第四组处理为GPR缺失突变体＋5α-DHT；所绘结果应高于第三组、低于第二组",
+        "rubric": [
+          {
+            "content": "图略 GPR缺失突变体+5α-DHT",
+            "score": 1
+          },
+          {
+            "content": "（标准：高于第三组，低于第二组）",
+            "score": 2
+          }
+        ]
+      },
+      "score": 3
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "5α-DHT在机体内通过核受体和膜受体两条途径调节肌肉力量和功能，结合两条途径各自的特点，从进化与适应角度分析双重机制存在的意义。",
+      "answer": {
+        "source": "question_document",
+        "content": "既保留了膜受体途径快速反应的优势，又叠加了核受体途径长期的调控，有助于生物体适应多变的选择压力（也增加了生理系统的容错能力）"
+      },
+      "score": 2
+    }
+  ]
+}

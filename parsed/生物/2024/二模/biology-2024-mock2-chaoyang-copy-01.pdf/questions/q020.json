@@ -1,0 +1,111 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|二模|朝阳|生物|",
+  "id": "q020",
+  "label": "20",
+  "type": "composite",
+  "stem": "贾第虫是寄生于人畜肠道内的单细胞动物，能依靠端粒酶维持端粒长度，反复传代呈现“永生化”。",
+  "score": 13,
+  "pages": [
+    9
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "端粒是______两端的DNA-蛋白质复合体，正常情况下会随细胞分裂次数增加而逐渐截短，最终损伤端粒内侧正常基因，使细胞活动趋于异常。贾第虫端粒酶由RNA和逆转录酶组成，能以RNA为______催化合成新的端粒DNA序列，T区是逆转录酶的RNA结合功能域。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "染色体",
+          "模板"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": [
+        "研究者筛选出多种能与T区结合的蛋白，其中蛋白Z为贾第虫特有。通过图1所示实验进行验证（Myc和HA是已知短肽）。",
+        {
+          "asset": "a014",
+          "caption": "图1"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p1",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "为验证各组动物细胞均表达了相应的融合基因，可对______进行电泳后，做抗原-抗体杂交检测。",
+          "answer": {
+            "source": "question_document",
+            "content": "总蛋白"
+          }
+        },
+        {
+          "id": "p2",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "通过比较______两组的______抗体的检测结果证实T区与蛋白Z能够结合。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "乙、丙",
+              "抗Myc"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "composite",
+      "stem": [
+        "研究者根据蛋白Z的基因序列设计核酶基因表达载体转染贾第虫，核酶可特异性结合并剪切Z基因的mRNA。检测贾第虫体内端粒酶活性，结果如图2。",
+        {
+          "asset": "a015",
+          "caption": "图2"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p1",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "端粒酶活性检测的原理是：端粒酶可将重复序列一（TTAGGG）连续加到寡核苷酸序列二（AATCCGTCGAGAGTT）的3′末端合成端粒DNA序列；根据______设计引物对端粒DNA序列进行PCR扩增，电泳检测产物；端粒酶活性越大，电泳条带______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "序列一、二（重复序列和寡核苷酸）",
+              "数目越多"
+            ]
+          }
+        },
+        {
+          "id": "p2",
+          "label": "②",
+          "type": "short_answer",
+          "stem": "检测还发现：随着培养时间的延长，转基因贾第虫的端粒缩短而对照组无明显变化，对照组贾第虫数量显著增加而转基因贾第虫数量无明显变化。结合图2结果，解释贾第虫“永生化”的原因。______",
+          "answer": {
+            "source": "question_document",
+            "content": "Z蛋白可通过结合T区提高端粒酶活性，从而维持染色体端粒的长度，促进贾第虫反复传代"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "基于上述实验，提出一个研发贾第虫病的特异性药物的方向。______",
+      "answer": {
+        "source": "question_document",
+        "content": "研发抑制Z蛋白或T区活性的药物；研发抑制Z蛋白与T区结合的药物"
+      }
+    }
+  ]
+}

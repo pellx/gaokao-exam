@@ -1,0 +1,94 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|三模|北京精华学校|物理|三模",
+  "id": "q020",
+  "label": "20",
+  "type": "composite",
+  "score": 12,
+  "pages": [
+    10
+  ],
+  "stem": [
+    "离子推进技术在太空探索中已有广泛的应用，其装置可简化为如图（a）所示的内、外半径分别为$R_1$和$R_2$的圆筒，图（b）为其侧视图。以圆筒左侧圆心$O$为坐标原点，沿圆筒轴线向右为$x$轴正方向建立坐标。在$x=0$和$x=L$处，垂直于$x$轴放置栅极，在两圆筒间形成方向沿$x$轴正方向、大小为$E$的匀强电场，同时通过电磁铁在两圆筒间加上沿$x$轴正方向、大小为$B$的匀强磁场。内圆筒表面分布着沿径向以一定初速度运动的电子源，待电离的氙原子从左侧栅极飘进两圆筒间（其初速度可视为零），氙原子被电子碰撞，可电离为一价正离子，刚被电离的氙离子的速度可视为零，经电场加速后从栅极射出，推进器获得反冲力。已知单位时间内刚被电离成氙离子的线密度（沿$x$轴方向单位长度的离子数）$\\lambda=\\sqrt{k(L-x)}$，其中$k$为常量，氙离子质量为$M$，电子质量为$m$，电子元电荷量为$e$，不计离子间、电子间相互作用。",
+    {
+      "asset": "a_s01_p010_f01",
+      "caption": "（a）　（b）"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "pages": [
+        10
+      ],
+      "stem": "在$x$处的一个氙原子被电离，经电场加速后从右侧栅极射出，求其射出时的动能；",
+      "answer": {
+        "source": "question_document",
+        "content": "$E_k=Ee(L-x)$"
+      },
+      "analysis": "氙离子从右侧栅极射出，由动能定理可得$E_k=Ee(L-x)$------2分"
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "pages": [
+        10
+      ],
+      "stem": "若电子既没与氙原子碰撞，也没有碰到外筒壁，求电子沿径向圆周运动一个周期内$x$轴方向上的速度变化量$\\Delta v_x$大小；",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\Delta v_x=\\frac{2\\pi E}{B}$"
+      },
+      "analysis": [
+        "电子在筒内垂直于$x$轴方向做匀速圆周运动，由牛顿第二定律可知$eBv=m\\frac{v^2}{R}$，又$T=\\frac{2\\pi R}{v}$，代入数据可得$T=\\frac{2\\pi m}{eB}$------1分",
+        "电子沿$x$轴方向上做匀加速直线运动，由牛顿第二定律可知$a=\\frac{eE}{m}$------1分",
+        "电子一个周期内的速度变化量$\\Delta v_x=aT$，代入数据可得$\\Delta v_x=\\frac{2\\pi E}{B}$------1分"
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "pages": [
+        10
+      ],
+      "stem": "若在$x\\sim x+\\Delta x$的微小区间内被电离的氙离子从右侧栅极射出时所产生的推力大小为$\\Delta F$，求$\\frac{\\Delta F}{\\Delta x}\\sim x$的关系式，并定量画出$\\frac{\\Delta F}{\\Delta x}\\sim x$的图线；",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\frac{\\Delta F}{\\Delta x}=\\sqrt{2kMEe(L-x)}$"
+      },
+      "analysis": [
+        "单位时间内刚被电离成的氙离子个数$\\Delta n=\\lambda\\Delta x=\\sqrt{k(L-x)}\\Delta x$------1分",
+        "由动量定理可知，$\\Delta F\\Delta t=\\Delta n\\Delta tMv$------1分",
+        "这些氙离子从右侧栅极射出时所产生的推力$\\Delta F=\\Delta nMv$，",
+        "又$E_k=\\frac{1}{2}Mv^2$，代入数据可得$\\frac{\\Delta F}{\\Delta x}=\\sqrt{2kMEe(L-x)}$------1分",
+        "图线如图所示：",
+        {
+          "asset": "a_s01_p013_f01"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "calculation",
+      "pages": [
+        10
+      ],
+      "stem": "求推进器所受的推力大小$F$。",
+      "answer": {
+        "source": "question_document",
+        "content": "$F=\\frac{1}{2}\\sqrt{2kMEeL^2}$"
+      },
+      "analysis": [
+        {
+          "asset": "a_s01_p013_f01"
+        },
+        "上图图线与横轴所夹图形面积代表推力，所以推进器所受的推力$F=\\frac{1}{2}\\times\\sqrt{2kMEeL}\\times L=\\frac{1}{2}\\sqrt{2kMEeL^2}$------2分"
+      ]
+    }
+  ]
+}

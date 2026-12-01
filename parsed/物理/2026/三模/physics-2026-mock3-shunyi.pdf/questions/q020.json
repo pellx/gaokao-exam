@@ -1,0 +1,98 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|三模|十一学校顺义学校|物理|三模",
+  "id": "q020",
+  "label": "20",
+  "type": "composite",
+  "stem": [
+    "在半导体芯片加工中常用等离子体对材料进行蚀刻，用于形成半导体芯片上的细微结构。利用电磁场使质量为$m$、电荷量为$e$的电子发生回旋共振是获取高浓度等离子体的一种有效方式。其简化原理如下：如图1所示，匀强磁场方向垂直纸面向里，磁感应强度大小为$B$；旋转电场的方向绕过$O$点的垂直纸面的轴顺时针旋转，电场强度的大小为$E$；旋转电场带动电子加速运动，使其获得较高的能量，利用高能的电子使空间中的中性气体电离，生成等离子体。",
+    {
+      "asset": "a025",
+      "caption": "图1"
+    },
+    "（提示：不涉及求解半径的问题，圆周运动向心加速度的大小可表示为$a_n=\\omega v$）"
+  ],
+  "score": 12,
+  "pages": [
+    7,
+    8
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "若空间只存在匀强磁场，电子只在洛伦兹力作用下做匀速圆周运动，求电子做圆周运动的角速度$\\omega_0$。",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\omega_0=\\frac{eB}{m}$"
+      },
+      "analysis": [
+        "电子在洛伦兹力作用下做圆周运动 $evB=m\\omega_0v$",
+        "得 $\\omega_0=\\frac{eB}{m}$"
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": [
+        "将电子回旋共振简化为二维运动进行研究。施加旋转电场后，电子在图2所示的平面内运动，电子运动的过程中会受到气体的阻力$f$，其方向与速度$v$的方向相反，大小$f=kv$，式中$k$为已知常量。最终电子会以与旋转电场相同的角速度做匀速圆周运动，且电子的线速度与旋转电场力的夹角（小于90°）保持不变。只考虑电子受到的匀强磁场的洛伦兹力、旋转电场的电场力及气体的阻力作用，不考虑电磁波引起的能量变化。",
+        {
+          "asset": "a026",
+          "caption": "图2"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "a.",
+          "type": "calculation",
+          "stem": "若电场旋转的角速度为$\\omega$，求电子最终做匀速圆周运动的线速度大小$v$；",
+          "answer": {
+            "source": "question_document",
+            "content": "$v=\\frac{eE}{\\sqrt{k^2+(m\\omega-eB)^2}}$"
+          },
+          "analysis": [
+            "设电场力与速度方向夹角为$\\theta$，沿圆周的半径方向，根据牛顿第二定律 $eE\\sin\\theta+evB=m\\omega v$ ①",
+            "沿圆周的切线方向 $eE\\cos\\theta=kv$ ②",
+            "联立①②两式，可得 $v=\\frac{eE}{\\sqrt{k^2+(m\\omega-eB)^2}}$"
+          ]
+        },
+        {
+          "id": "p2b",
+          "label": "b.",
+          "type": "calculation",
+          "stem": "电场旋转的角速度不同，电子最终做匀速圆周运动的线速度大小也不同。求电场旋转的角速度$\\omega$多大时，电子最终做匀速圆周运动的线速度最大，并求最大线速度的大小$v_{\\max}$。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$\\omega=\\frac{eB}{m}$",
+              "$v_{\\max}=\\frac{eE}{k}$"
+            ]
+          },
+          "analysis": [
+            "由a问可知，当 $m\\omega-eB=0$ 即 $\\omega=\\frac{eB}{m}$ 时，电子运动的速度最大，电子最终做匀速圆周运动的最大速度 $v_{\\max}=\\frac{eE}{k}$"
+          ]
+        },
+        {
+          "id": "p2c",
+          "label": "c.",
+          "type": "calculation",
+          "stem": "旋转电场对电子做功的功率存在最大值，为使电场力的功率不小于最大功率的一半，电场旋转的角速度应控制在$\\omega_1\\sim\\omega_2$范围内，求$|\\omega_2-\\omega_1|$的数值。",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{2k}{m}$"
+          },
+          "analysis": [
+            "设电场力与速度方向夹角为$\\theta$，旋转电场对电子做功的功率 $P=eE\\cdot v\\cdot\\cos\\theta=kv^2=\\frac{ke^2E^2}{k^2+(m\\omega-eB)^2}$",
+            "当 $m\\omega-eB=0$ 即 $\\omega=\\frac{eB}{m}$ 时，电场对电子做功的功率最大 $P_0=\\frac{e^2E^2}{k}$",
+            "若 $P=\\frac{P_0}{2}$ 可知 $(m\\omega-eB)^2=k^2$",
+            "解得 $\\omega_1=\\frac{eB}{m}-\\frac{k}{m}$，$\\omega_2=\\frac{eB}{m}+\\frac{k}{m}$",
+            "则 $|\\omega_2-\\omega_1|=\\frac{2k}{m}$"
+          ]
+        }
+      ]
+    }
+  ]
+}

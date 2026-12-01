@@ -1,0 +1,51 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|密云|数学|",
+  "id": "q016",
+  "label": "16",
+  "type": "composite",
+  "stem": [
+    "如图，在三棱柱 $ABC-A_1B_1C_1$ 中，$BB_1\\perp$ 平面 $ABC$，$AB\\perp BC$，$AB=BC=BB_1=2$，$M,N$ 分别为 $A_1B_1,AC$ 的中点。",
+    {
+      "asset": "a002"
+    }
+  ],
+  "analysis": [
+    "（1）取 $BC$ 的中点 $E$，连接 $EB_1,EN$，先证四边形 $B_1MNE$ 为平行四边形，则根据线面平行的判定定理证明；（2）因为 $BC,AB,BB_1$ 两两垂直，如图建立空间直角坐标系 $B-xyz$，利用空间向量法求二面角。"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "proof",
+      "stem": "求证：$MN\\parallel$ 平面 $BCC_1B_1$；",
+      "answer": {
+        "source": "question_document",
+        "content": "证明见解析"
+      },
+      "analysis": [
+        "取 $BC$ 的中点 $E$，连接 $EB_1,EN$，因为 $E,N$ 分别为 $BC,AC$ 的中点，所以 $EN\\parallel AB,EN=\\frac{1}{2}AB$，又因为 $B_1M\\parallel AB,B_1M=\\frac{1}{2}AB$，所以 $B_1M=EN,B_1M\\parallel EN$，所以四边形 $B_1MNE$ 为平行四边形。所以 $B_1E\\parallel MN$，因为 $MN\\not\\subset$ 平面 $BCC_1B_1,B_1E\\subset$ 平面 $BCC_1B_1$，所以 $MN\\parallel$ 平面 $BCC_1B_1$。"
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "求二面角 $M-AC-B$ 的余弦值。",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\frac{1}{3}$"
+      },
+      "analysis": [
+        "由题知 $BB_1\\perp$ 平面 $ABC$，所以 $BB_1\\perp AB,BB_1\\perp BC$，又因为 $AB\\perp BC$，所以 $BC,AB,BB_1$ 两两垂直，如图建立空间直角坐标系 $B-xyz$。",
+        {
+          "asset": "a004"
+        },
+        "所以 $B(0,0,0),C(2,0,0),A(0,2,0),M(0,1,2)$，则 $\\overrightarrow{MC}=(2,-1,-2),\\overrightarrow{AC}=(2,-2,0)$。根据题意平面 $ABC$ 的一个法向量是 $\\vec{n}=(0,0,1)$，设平面 $MAC$ 的法向量为 $\\vec{m}=(x,y,z)$，则 $\\begin{cases}\\vec{m}\\cdot\\overrightarrow{MC}=0,\\\\\\vec{m}\\cdot\\overrightarrow{AC}=0,\\end{cases}$ 即 $\\begin{cases}2x-y-2z=0,\\\\2x-2y=0,\\end{cases}$ 令 $x=2$，则 $y=2,z=1$。于是 $\\vec{m}=(2,2,1)$，设二面角 $M-AC-B$ 的平面角为 $\\alpha$，则 $|\\cos\\alpha|=\\frac{|\\vec{m}\\cdot\\vec{n}|}{|\\vec{m}||\\vec{n}|}=\\frac{1}{3}$，由图可知 $\\alpha$ 为锐角，所以 $\\cos\\alpha=\\frac{1}{3}$。"
+      ]
+    }
+  ],
+  "pages": [
+    3
+  ]
+}

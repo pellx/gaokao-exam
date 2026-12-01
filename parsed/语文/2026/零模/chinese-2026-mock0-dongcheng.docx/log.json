@@ -1,0 +1,16 @@
+{
+  "format": "exam-log/v2",
+  "paper": "2026|零模|北京二中|语文|",
+  "extraction": {
+    "status": "verified",
+    "tool": "DOCX XML 文本解析 + Word 导出 PDF 逐页核对 + jsonschema Draft 2020-12 校验",
+    "created_at": "2026-11-11T12:00:00+08:00",
+    "notes": [
+      "原始 DOCX 无图片、无表格；试题与答案同在一份文件，答案位于文末“参考答案”，故 source.answer_files 为空，answer.source 使用 question_document。",
+      "DOCX 用单下划线标出原卷的着重/画线内容，JSON 中以 <u>…</u> 保留。第20题所指“画波浪线句子”在 DOCX 中即为末段下划线句“回头，我看见的是一个北京，再回头，我看见的是另一个北京。”，建议对照纸质原卷确认原线型。",
+      "参考答案对第22—26题仅标注“略”，未给出具体答案，故这五题未填写 answer 字段。",
+      "原文第15、16题前只有“根据要求，回答问题。”，未另印大题标题，按原样保留。",
+      "DOCX 无固定分页，未逐对象填写 pages；page_count 为 Word 排版统计并实际导出的 10 页。"
+    ]
+  }
+}

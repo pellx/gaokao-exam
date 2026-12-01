@@ -1,0 +1,82 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|石景山|数学|",
+  "id": "q021",
+  "label": "（21）",
+  "type": "composite",
+  "materials": [
+    "m003"
+  ],
+  "stem": [
+    "已知集合 $A=\\{a_1,a_2,\\cdots,a_k\\}(k\\geqslant 2)$，其中 $a_i\\in\\mathbf{N}^*(i=1,2,\\cdots,k)$，若对于任意的 $a\\in A$，总有 $\\frac{1}{a}\\notin A$，则称集合 $A$ 具有性质 $P$．由 $A$ 中的元素构成两个相应的集合：",
+    "$S=\\{(a,b)\\mid a\\in A,b\\in A,ab\\in A\\}$，$T=\\{(a,b)\\mid a\\in A,b\\in A,\\frac{a}{b}\\in A\\}$，",
+    "其中 $(a,b)$ 是有序数对，集合 $S$ 和 $T$ 中的元素个数分别为 $m$ 和 $n$．"
+  ],
+  "score": 15,
+  "pages": [
+    5
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（Ⅰ）",
+      "type": "short_answer",
+      "stem": "检验集合 $\\{2,3,6\\}$ 与 $\\{1,2,4\\}$ 是否具有性质 $P$，并对其中具有性质 $P$ 的集合，写出相应的集合 $S$ 和 $T$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\{2,3,6\\}$ 具有性质 $P$，$\\{1,2,4\\}$ 不具有性质 $P$；$S=\\{(2,3),(3,2)\\}$，$T=\\{(6,2),(6,3)\\}$"
+      },
+      "analysis": [
+        "因为 $\\frac{1}{1}\\in\\{1,2,4\\}$，所以 $\\{1,2,4\\}$ 不具有性质 $P$；",
+        "因为 $\\frac{1}{2}\\notin\\{2,3,6\\},\\frac{1}{3}\\notin\\{2,3,6\\},\\frac{1}{6}\\notin\\{2,3,6\\}$，所以 $\\{2,3,6\\}$ 具有性质 $P$．",
+        "$S=\\{(2,3),(3,2)\\}$，$T=\\{(6,2),(6,3)\\}$．【4分】"
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（Ⅱ）",
+      "type": "proof",
+      "stem": "对任何具有性质 $P$ 的集合 $A$，证明：$n\\leqslant\\frac{k(k-1)}{2}$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$n\\leqslant\\frac{k(k-1)}{2}$"
+      },
+      "analysis": [
+        "解法1：因为对于任意的 $a\\in A$，总有 $\\frac{1}{a}\\notin A$，",
+        "所以 $1\\notin A$，从而 $\\{(a_i,a_i)\\}\\notin T(i=1,2,\\cdots,k)$．",
+        "因为 $a\\in A,b\\in A,\\frac{a}{b}\\in A$，",
+        "所以当 $i\\neq j$ 时，$(a_i,a_j)\\in T$ 和 $(a_j,a_i)\\in T(i,j=1,2,\\cdots,k)$ 至多有一个成立．",
+        "所以集合 $T$ 中的元素个数最多为 $\\mathrm{C}_k^2=\\frac{k(k-1)}{2}$，",
+        "即 $n\\leqslant\\frac{k(k-1)}{2}$．【9分】",
+        "法2：首先，由 $A$ 中元素构成的有序数对 $(a_i,a_j)$ 共有 $k^2$ 个．",
+        "因为对于任意的 $a\\in A$，总有 $\\frac{1}{a}\\notin A$，所以 $1\\notin A$．",
+        "所以 $\\{(a_i,a_i)\\}\\notin T(i=1,2,\\cdots,k)$．",
+        "又因为 $a\\in A,b\\in A,\\frac{a}{b}\\in A$，所以当 $(a_i,a_j)\\in T$ 时，$(a_j,a_i)\\notin T(i,j=1,2,\\cdots,k)$．",
+        "所以集合 $T$ 中的元素个数最多为 $\\frac{1}{2}(k^2-k)=\\frac{k(k-1)}{2}$，",
+        "即 $n\\leqslant\\frac{k(k-1)}{2}$．【9分】"
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（Ⅲ）",
+      "type": "proof",
+      "stem": "判断 $m$ 和 $n$ 的大小关系，并证明你的结论．",
+      "answer": {
+        "source": "question_document",
+        "content": "$m=n$"
+      },
+      "analysis": [
+        "$m=n$，证明如下：",
+        "①设 $(a,b)\\in T$，则 $a\\in A,b\\in A,\\frac{a}{b}\\in A$．",
+        "设 $c=\\frac{a}{b}$，则 $a=bc$，故 $b\\in A,c\\in A,bc\\in A$，",
+        "从而 $(b,c)\\in S$，即对 $\\forall(a,b)\\in T$，总 $\\exists c$ 使 $(b,c)\\in S$，",
+        "从而 $n\\leqslant m$．",
+        "②设 $(p,q)\\in S$，则 $p\\in A,q\\in A,pq\\in A$．",
+        "设 $r=pq$，则 $q=\\frac{r}{p}$，故 $r\\in A,p\\in A,\\frac{r}{p}\\in A$，",
+        "从而 $(r,p)\\in T$，即对 $\\forall(p,q)\\in S$，总 $\\exists r$ 使 $(r,p)\\in T$，",
+        "从而 $m\\leqslant n$．",
+        "由①②可知 $m=n$．【15分】"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2025|三模|北京八中|生物|考前热身",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "stem": "CO$_2$是制约水生植物光合作用的重要因素，研究揭示了衣藻浓缩CO$_2$（CCM）的机制。",
+  "score": 12,
+  "pages": [
+    4,
+    5,
+    6
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "水中的HCO$_3^-$（Ci）可以逆浓度梯度通过______的方式进入衣藻细胞。“蛋白核”是真核藻类所特有的结构，其内富含催化CO$_2$固定的酶（Rubisco），推测蛋白核所处的细胞部位是______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "主动运输",
+          "叶绿体基质"
+        ]
+      },
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": [
+        "初步推测衣藻CCM与类囊体的两种电子转运蛋白P和F有关，因此构建了衣藻的P、F基因失活突变体，检测野生型和突变体的$K_{1/2}$Ci（达到1/2最大净光合速率所需Ci的浓度），结果如图1所示。$K_{1/2}$Ci值越大说明衣藻CCM能力越______。实验结果表明______。",
+        {
+          "asset": "a010",
+          "caption": "图1"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "弱",
+          "衣藻CCM过程依赖于P和F，二者具有可替代性"
+        ]
+      },
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "multiple_choice",
+      "stem": [
+        "为进一步研究衣藻CCM的机制，向细胞质基质中注入Ci，检测类囊体腔H$^+$浓度变化和细胞质基质中Ci的浓度变化，结果如图2、图3所示（实线为类囊体腔H$^+$浓度变化，虚线为细胞质基质中Ci的浓度变化。箭头代表在该时刻向细胞质基质注射Ci。阴影表示无光照）。",
+        {
+          "asset": "a011",
+          "caption": "图2"
+        },
+        {
+          "asset": "a012",
+          "caption": "图3"
+        },
+        "根据实验结果推测衣藻CCM的机制，合理的是______。"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "P和F在转运电子的过程中降低了类囊体腔的pH"
+        },
+        {
+          "key": "B",
+          "content": "P和F在转运电子的过程中增加了类囊体腔的pH"
+        },
+        {
+          "key": "C",
+          "content": "细胞质基质中的Ci通过转运蛋白最终进入类囊体腔"
+        },
+        {
+          "key": "D",
+          "content": "细胞质基质中的Ci通过转运蛋白最终进入蛋白核"
+        },
+        {
+          "key": "E",
+          "content": "类囊体腔中Ci与H$^+$反应生成CO$_2$，再进入蛋白核"
+        },
+        {
+          "key": "F",
+          "content": "蛋白核中Ci与H$^+$反应生成CO$_2$，Rubisco催化其固定"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A",
+          "C",
+          "E"
+        ]
+      },
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "举例说明衣藻CCM研究的应用。",
+      "answer": {
+        "source": "question_document",
+        "content": "将衣藻CCM相关成分转移到高等植物中来提高农作物生产力"
+      },
+      "pages": [
+        6
+      ]
+    }
+  ]
+}

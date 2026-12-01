@@ -1,0 +1,131 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|一模|石景山|生物|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "stem": "机体长时间接触病毒或肿瘤抗原时，会导致 CD8$^{+}$T（一种细胞毒性 T 细胞）分化为丧失免疫活性的耗竭状态。",
+  "score": 12,
+  "pages": [
+    7
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "正常状态下，CD8$^{+}$T 能够识别靶细胞，在细胞因子的刺激下，增殖分化为新的细胞毒性 T 细胞和______细胞，进而发挥免疫效应。",
+      "answer": {
+        "source": "question_document",
+        "content": "记忆T细胞"
+      },
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": [
+        "肿瘤细胞表面通过高表达 PD-L1，与 CD8$^{+}$T 表面的 PD-1 结合（见图 1），促进 CD8$^{+}$T 耗竭，从而逃避免疫系统的“追杀”。基于此，可用______来阻断这一信号通路，从而实现癌症的治疗。但长期使用该方法时，治疗效果会减弱。",
+        {
+          "asset": "a012",
+          "caption": "图1"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "PD-1 抗体或 PD-L1 抗体"
+      },
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "composite",
+      "stem": "另有研究发现，在交感神经附近聚集着更多的耗竭 CD8$^{+}$T，故推测交感神经能影响 CD8$^{+}$T 细胞分化为耗竭状态。",
+      "pages": [
+        7
+      ],
+      "parts": [
+        {
+          "id": "p3a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "交感神经和副交感神经共同组成人体的______神经系统。",
+          "answer": {
+            "source": "question_document",
+            "content": "自主"
+          },
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "p3b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": [
+            "研究还发现，交感神经细胞接受病毒或肿瘤抗原信号刺激后，能够释放去甲肾上腺素，且 CD8$^{+}$T 细胞膜上存在去甲肾上腺素受体 R。研究人员向 R 受体过表达的 CD8$^{+}$T 加入相应抗原，处理一段时间后，结果如图 2 所示。综合上述信息可知，在相应抗原刺激下，______。",
+            {
+              "asset": "a013",
+              "caption": "图2"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "去甲肾上腺素与 CD8$^{+}$T 上的 R 受体结合，促进 CD8$^{+}$T 耗竭"
+          },
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "p3c",
+          "label": "③",
+          "type": "single_choice",
+          "stem": "下列事实中，与上述结论相符的是______。",
+          "options": [
+            {
+              "key": "A",
+              "content": "敲除 R 受体的 CD8$^{+}$T 分化为耗竭 CD8$^{+}$T 的比例增加"
+            },
+            {
+              "key": "B",
+              "content": "R 受体激活后 CD8$^{+}$T 的线粒体功能受损、葡萄糖摄取减少"
+            },
+            {
+              "key": "C",
+              "content": "与正常小鼠相比，R 受体过表达小鼠感染 HIV 后能更好地控制病毒"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "B"
+            ]
+          },
+          "pages": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "请结合本研究提出治疗癌症的新思路。",
+      "answer": {
+        "source": "question_document",
+        "content": "使用去甲肾上腺素抑制剂或 R 受体抑制剂"
+      },
+      "pages": [
+        7
+      ]
+    }
+  ]
+}

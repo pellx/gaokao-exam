@@ -1,0 +1,167 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|零模|北师大实验中学|化学|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "score": 12,
+  "pages": [
+    9
+  ],
+  "stem": [
+    "废铅酸电池含有大量的铅膏，从中回收碳酸铅（$\\mathrm{PbCO_3}$）的一种工艺流程如下。",
+    {
+      "asset": "a024"
+    },
+    "已知：",
+    "i. 铅膏成分为 $\\mathrm{PbSO_4}$、$\\mathrm{PbO_2}$、$\\mathrm{PbO}$ 和 $\\mathrm{Pb}$，均难溶于水；",
+    {
+      "table": {
+        "header": [
+          "物质",
+          "$\\mathrm{PbSO_4}$",
+          "$\\mathrm{PbCO_3}$",
+          "$\\mathrm{Pb(OH)_2}$"
+        ],
+        "rows": [
+          [
+            "$K_{\\mathrm{sp}}$",
+            "$1.8\\times10^{-8}$",
+            "$1.5\\times10^{-13}$",
+            "$1.4\\times10^{-20}$"
+          ]
+        ]
+      }
+    },
+    "ii. $\\mathrm{[PbCl_3]^- \\rightleftharpoons Pb^{2+}+3Cl^-}$  $K=5.9\\times10^{-4}$",
+    "I. 硫酸化"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "“铅膏”转化为“硫化渣”过程中，能加快反应速率的操作有____。",
+      "answer": {
+        "source": "question_document",
+        "content": "碾碎、加热"
+      },
+      "score": 2,
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": "硫酸化试剂为硫酸和双氧水。",
+      "parts": [
+        {
+          "id": "p2_1",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "$\\mathrm{H_2O_2}$ 促进 $\\mathrm{PbO_2}$ 转化为 $\\mathrm{PbSO_4}$ 的过程可分为两步：a. ____（填离子方程式）；b. $\\mathrm{Pb^{2+}+SO_4^{2-}=PbSO_4}$。",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\mathrm{H_2O_2+PbO_2+2H^+=Pb^{2+}+O_2\\uparrow+2H_2O}$"
+          },
+          "score": 2,
+          "pages": [
+            9
+          ]
+        },
+        {
+          "id": "p2_2",
+          "label": "②",
+          "type": "short_answer",
+          "stem": [
+            "相同投料、相同时间，硫化渣中 $\\mathrm{PbSO_4}$ 含量与反应温度的关系如图1所示。60℃后，导致 $\\mathrm{PbSO_4}$ 含量下降的主要原因是____（忽略温度对溶解性的影响）。",
+            {
+              "asset": "a025",
+              "caption": "图1"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "60℃后，H2O2受热分解"
+          },
+          "score": 1,
+          "pages": [
+            9
+          ]
+        },
+        {
+          "id": "p2_3",
+          "label": "③",
+          "type": "short_answer",
+          "stem": "相同条件下，在硫酸化试剂中加入少量NaCl固体，所得硫化渣中 $\\mathrm{PbSO_4}$ 含量可接近100%；若不加入NaCl固体，硫化渣中 $\\mathrm{PbSO_4}$ 含量最高仅为88%。从化学反应速率和限度的角度解释加入少量NaCl固体的作用：____。",
+          "answer": {
+            "source": "question_document",
+            "content": "加入NaCl，Pb2+生成[PbCl3]−的速率快于生成PbSO4的速率，阻止了铅膏被PbSO4包裹；但Pb2+生成PbSO4的限度大于生成[PbCl3]−的限度，[PbCl3]−又转化为PbSO4，同时释放Cl−。该过程循环往复，促使PbSO4含量不断升高"
+          },
+          "score": 2,
+          "pages": [
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": [
+        "II. 脱硫浸出",
+        "常温下，向 $\\mathrm{PbSO_4}$ 固体中加入一定量醋酸，用氨水调节pH，溶液中主要含碳粒子的物质的量分数与pH的关系如图2所示（$\\mathrm{Ac^-}$ 表示 $\\mathrm{CH_3COO^-}$）。",
+        {
+          "asset": "a026",
+          "caption": "图2"
+        },
+        "pH在3～5时，随着pH增大，溶液中 $c(\\mathrm{Pb^{2+}})$ 逐渐____（填“增大”或“减小”；忽略溶液体积的变化）。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "减小"
+      },
+      "score": 1,
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "fill_blank",
+      "stem": "若直接用 $\\mathrm{NH_4Ac}$ 溶液（pH≈7）对 $\\mathrm{PbSO_4}$ 进行脱硫浸出，相关离子方程式是____。",
+      "answer": {
+        "source": "question_document",
+        "content": "4Ac− + PbSO4 = [Pb(Ac)4]− + SO4^2−"
+      },
+      "score": 2,
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "p5",
+      "label": "（5）",
+      "type": "short_answer",
+      "stem": [
+        "III. 碳化",
+        "相同物质的量浓度下，优先选择 $\\mathrm{(NH_4)_2CO_3}$ 溶液而非 $\\mathrm{Na_2CO_3}$ 溶液进行碳化，可能的原因是____。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "相同浓度的Na2CO3溶液碱性强于(NH4)2CO3溶液，可能会导致Pb(OH)2产生，影响PbCO3的纯度"
+      },
+      "score": 2,
+      "pages": [
+        9
+      ]
+    }
+  ],
+  "materials": [
+    "m003"
+  ]
+}

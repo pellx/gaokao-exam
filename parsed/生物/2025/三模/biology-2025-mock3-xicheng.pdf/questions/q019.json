@@ -1,0 +1,112 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2025|三模|北京八中|生物|考前热身",
+  "id": "q019",
+  "label": "19",
+  "type": "composite",
+  "materials": [
+    "m001"
+  ],
+  "stem": "学习以下材料，回答（1）~（4）题。",
+  "score": 10,
+  "pages": [
+    6,
+    7,
+    8
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "图1中B1菌的HGT过程与减数分裂中的______过程机制相似，都属于基因重组。",
+      "answer": {
+        "source": "question_document",
+        "content": "非姐妹染色单体交换片段"
+      },
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": "成功捕获K基因的B1菌在含卡那霉素或壮观霉素的平板上的菌落生成情况分别是______。",
+      "answer": {
+        "source": "question_document",
+        "content": "有、无"
+      },
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "multiple_choice",
+      "stem": "对文中CRISPR/Cas系统的理解，正确的是______（多选）",
+      "options": [
+        {
+          "key": "A",
+          "content": "CRISPR序列中的重复序列编码的RNA序列能与噬菌体DNA碱基互补配对"
+        },
+        {
+          "key": "B",
+          "content": "Cas蛋白能独立识别特定DNA序列并断开磷酸二酯键"
+        },
+        {
+          "key": "C",
+          "content": "B菌的不同菌株中CRISPR序列可能是有差异的"
+        },
+        {
+          "key": "D",
+          "content": "利用人工改造后的CRISPR/Cas系统可实现对细胞内基因的编辑"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C",
+          "D"
+        ]
+      },
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "matching",
+      "stem": [
+        "B2菌中重组DNA的设计方案如下图，已知TetR基因的表达产物可抑制P启动子的转录活性。请将选项的序号填入下图相应的方框中。",
+        {
+          "asset": "a016"
+        },
+        "a.持续启动基因表达的强启动子　b.卡那霉素诱导型启动子　c.突变K基因　d.正常K基因　e.壮观霉素抗性基因　f.卡那霉素抗性基因"
+      ],
+      "answer": {
+        "source": "question_document",
+        "pairs": [
+          {
+            "from": "①",
+            "to": "a"
+          },
+          {
+            "from": "②",
+            "to": "f"
+          },
+          {
+            "from": "③",
+            "to": "d"
+          }
+        ]
+      },
+      "pages": [
+        7,
+        8
+      ]
+    }
+  ]
+}

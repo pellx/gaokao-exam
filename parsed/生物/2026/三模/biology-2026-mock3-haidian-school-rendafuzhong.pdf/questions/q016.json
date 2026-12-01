@@ -1,0 +1,75 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|三模|人大附中|生物|三模",
+  "id": "q016",
+  "label": "16",
+  "type": "composite",
+  "stem": "近期一项研究发现，在免疫调节中发挥作用的 B 细胞，还可能参与机体代谢及运动能力的调控。",
+  "score": 12,
+  "pages": [
+    5
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "B 细胞释放的细胞因子 TGF 可通过________传送，作用于肝细胞等靶细胞。",
+      "answer": {
+        "source": "question_document",
+        "content": "体液"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": "先天缺乏 B 细胞的小鼠（M）运动耐力显著低于野生型小鼠（WT）。研究者检测了两种小鼠血清和骨骼肌细胞中多种代谢产物，发现 M 中谷氨酸含量均显著低于 WT。进一步实验证明，B 细胞通过影响谷氨酸代谢调控小鼠运动能力，支持此结论的结果应为________。",
+      "answer": {
+        "source": "question_document",
+        "content": "M 鼠补充谷氨酸组运动耐力高于未补充组"
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": [
+        "电镜观察结果如下图，结果显示与 WT 鼠相比，M 鼠骨骼肌细胞中________，据此推测 M 鼠运动耐力下降的原因是________。",
+        {
+          "asset": "a005"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "线粒体数量少，结构异常（嵴结构不完整）",
+          "骨骼肌供能不足"
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "进一步研究发现，与 WT 鼠相比，M 鼠肝细胞中与谷氨酸合成相关的酶 G 基因以及与谷氨酸释放相关的蛋白 L 基因表达均显著下调。综上所述，推测 B 细胞调控运动能力的机制。",
+      "answer": {
+        "source": "question_document",
+        "content": "B 细胞分泌 TGF→肝细胞中酶 G 基因和蛋白 L 基因的表达上调，谷氨酸的合成及释放增加→骨骼肌细胞线粒体数量、结构和功能稳定，供能充足→维持运动耐力"
+      }
+    },
+    {
+      "id": "p5",
+      "label": "（5）",
+      "type": "short_answer",
+      "stem": "临床上，某些 B 细胞功能缺陷症患者常出现“易疲劳、运动能力差”，根据本研究的发现，请提出两种可能的干预策略。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "适量补充谷氨酸",
+          "注射细胞因子 TGF"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|东城|物理|",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "score": 9,
+  "pages": [
+    8
+  ],
+  "stem": [
+    "如图所示，把一个质量 $m_1=0.2\\ \\mathrm{kg}$ 的小球放在高度 $h=5.0\\ \\mathrm{m}$ 的直杆的顶端。一颗质量 $m_2=0.01\\ \\mathrm{kg}$ 的子弹以 $v_0=500\\ \\mathrm{m/s}$ 的速度沿水平方向击中小球，并穿过球心，小球落地处离杆的水平距离 $x=20\\ \\mathrm{m}$。$g$ 取 $10\\ \\mathrm{m/s^2}$，求：",
+    {
+      "asset": "a029"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "pages": [
+        8
+      ],
+      "stem": "子弹穿出小球瞬间小球的速度 $v_1$；",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "子弹穿出小球后，小球做平抛运动",
+          "竖直方向 $h=\\frac{1}{2}gt^2$",
+          "水平方向 $x=v_1t$",
+          "解得 $v_1=20\\ \\mathrm{m/s}$"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "pages": [
+        8
+      ],
+      "stem": "子弹穿出小球瞬间子弹的速度 $v_2$；",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "子弹与小球相互作用过程中满足动量守恒",
+          "$m_2v_0=m_1v_1+m_1v_1$",
+          "解得 $v_2=100\\ \\mathrm{m/s}$"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "pages": [
+        8
+      ],
+      "stem": "子弹和小球相互作用过程中系统损失的机械能 $\\Delta E$。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "根据能量守恒",
+          "$\\Delta E=\\frac{1}{2}m_2v_0^2-(\\frac{1}{2}m_1v_1^2+\\frac{1}{2}m_2v_2^2)$",
+          "解得 $\\Delta E=1160\\ \\mathrm{J}$"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|二模|海淀|生物|查漏补缺",
+  "id": "q128",
+  "label": "10",
+  "type": "composite",
+  "stem": "裸鼹鼠几乎不得癌症，其寿命可超过30年，同样大小的家鼠最长寿命为4年。为探究其原因，科研人员做了以下研究。",
+  "materials": [
+    "m009"
+  ],
+  "parts": [
+    {
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "将裸鼹鼠皮肤成纤维细胞置于______培养箱进行体外培养，经检测发现其分泌大量粘稠的透明质酸（HA），可抑制细胞过度增殖。",
+      "answer": {
+        "source": "question_document",
+        "content": "CO$_2$"
+      },
+      "id": "p1"
+    },
+    {
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": [
+        {
+          "asset": "a111",
+          "caption": "图1"
+        },
+        "研究者检测不同来源成纤维细胞中HA合成酶（HAS）的含量，结果如图1。另外，发现裸鼹鼠组织的HA降解酶（HAase）的活性远低于人和小鼠。结合图文信息，分析裸鼹鼠皮肤成纤维细胞分泌大量高分子量HA的原因是______。结果显示，裸鼹鼠胚胎期HA合成酶低表达，推测其意义是______。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "裸鼹鼠体内HA合成酶2表达量（含量）高，促进HA合成；而HA降解酶活性低，减少分解",
+          "避免对胚胎期细胞分裂的抑制作用，保障正常生长发育"
+        ]
+      },
+      "id": "p2"
+    },
+    {
+      "label": "（3）",
+      "type": "composite",
+      "stem": "为进一步研究高分子量HA能否提高小鼠的寿命，研究人员进行了下列实验（图2）。",
+      "parts": [
+        {
+          "label": "①",
+          "type": "fill_blank",
+          "stem": [
+            {
+              "asset": "a112",
+              "caption": "图2"
+            },
+            "注：Neo$^R$：新霉素抗性基因；nmrHas2：裸鼠HA合成酶2基因；CE：Cre重组酶-雌激素受体融合基因；启动子仅启动相邻基因的表达。",
+            "通过转基因技术获得转基因小鼠A：为了将目的基因插入小鼠6号染色体的特定位点，需在其两端设计与6号染色体同源序列，实现______同源序列之间的重组。由此获得的转基因小鼠A暂时无法表达HA合成酶2，原因是______。"
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "同源",
+              "启动子未直接与HA合成酶2的基因相连"
+            ]
+          },
+          "id": "p1"
+        },
+        {
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "B鼠为导入CE的纯合子，CE也插入6号染色体的相同位点。外源雌激素可诱导Cre重组酶活化，活化的Cre重组酶能识别并切除loxP位点间的序列。A、B鼠交配获得C、D鼠，请画出C鼠的基因组成情况。",
+          "answer": {
+            "source": "question_document",
+            "content": "启动子—Neo$^R$—nmrHas2—loxP—loxP—CE（原卷答案以基因结构图表示）"
+          },
+          "id": "p2"
+        },
+        {
+          "label": "③",
+          "type": "fill_blank",
+          "stem": "利用C、D鼠进行实验，测得实验组小鼠HA含量升高，癌症概率降低、炎症反应减少，寿命也得到了延长。请写出对照组的选材______（“C”或“D”）及实验处理______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "D鼠",
+              "注射外源雌激素"
+            ]
+          },
+          "id": "p3"
+        }
+      ],
+      "pages": [
+        59
+      ],
+      "id": "p3"
+    },
+    {
+      "label": "（4）",
+      "type": "fill_blank",
+      "stem": "请简述本研究的应用前景。",
+      "answer": {
+        "source": "question_document",
+        "content": "高分子透明质酸未来可以应用于改善人类健康状况，治疗癌症和提升人类寿命等"
+      },
+      "id": "p4"
+    }
+  ],
+  "pages": [
+    59,
+    60
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|三模|北京精华学校|生物|三模",
+  "id": "q019",
+  "label": "19",
+  "type": "composite",
+  "stem": "由于基因家族成员的功能冗余，生长素（IAA）生物合成基因家族中的基因突变可能不会影响IAA含量或表型，这使得使用遗传学方法分析生长素的功能变得困难。一些科学家认为可以利用生长素生物合成抑制剂，抑制拟南芥生长素生物合成。",
+  "score": 11,
+  "pages": [
+    8
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "生长素在调节植物______中起核心作用。",
+      "answer": {
+        "source": "question_document",
+        "content": "生长发育"
+      },
+      "score": 1
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "short_answer",
+      "stem": [
+        "IPyA（吲哚-3-丙酮酸）依赖性途径是拟南芥IAA生物合成的主要途径，YUC（一种单加氧酶）催化从IPyA转化为IAA的最后一步反应。研究人员利用YUC过表达转基因拟南芥从大约600种化合物中筛选YUC抑制剂，实验结果见图1。",
+        {
+          "asset": "a010",
+          "caption": "图1"
+        },
+        "研究人员选择BBo和PPBo作为候选YUC抑制剂的原因是______。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "两者可以恢复YUC过表达植株的根系生长（部分解除生长素对YUC过表达植株根系生长的抑制作用）"
+      },
+      "score": 2
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "composite",
+      "stem": "为了进一步确认BBo和PPBo是否在YUC将IPyA催化为IAA的过程中发挥作用，应检测：",
+      "parts": [
+        {
+          "id": "p1",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "经适当浓度BBo和PPBo溶液处理后的野生型拟南芥植株的______；",
+          "answer": {
+            "source": "question_document",
+            "content": "内源IAA和IPyA水平（浓度）"
+          },
+          "score": 2
+        },
+        {
+          "id": "p2",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "______处理后，拟南芥植株的生长恢复情况；",
+          "answer": {
+            "source": "question_document",
+            "content": "外源IAA"
+          },
+          "score": 2
+        },
+        {
+          "id": "p3",
+          "label": "③",
+          "type": "fill_blank",
+          "stem": "若检测结果为______，说明BBo和PPBo是YUC抑制剂；",
+          "answer": {
+            "source": "question_document",
+            "content": "内源IAA含量降低、IPyA浓度升高、外源IAA处理后拟南芥植株的生长恢复"
+          },
+          "score": 2
+        },
+        {
+          "id": "p4",
+          "label": "④",
+          "type": "other",
+          "stem": "体外实验证明用30 μM BBo和PPBo处理，可显著抑制重组YUC的活性。"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": [
+        "研究人员检测了BBo和PPBo对重组TAA1酶活性的影响，实验结果见图2。",
+        {
+          "asset": "a011",
+          "caption": "图2"
+        },
+        "注：Kyn是TAA1酶的抑制剂",
+        "该实验的目的是______。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "探究两种抑制剂对YUC酶的作用是否具有特异性"
+      },
+      "score": 2
+    }
+  ]
+}

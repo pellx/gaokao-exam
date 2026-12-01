@@ -1,0 +1,56 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|西城|物理|",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "score": 9,
+  "pages": [
+    7
+  ],
+  "stem": "体育课上，质量 $m=0.3\\ \\mathrm{kg}$ 的排球飞向某同学，该同学在距离地面高 $h=1.8\\ \\mathrm{m}$ 处击打排球。排球被击打前速度的大小 $v_1=6\\ \\mathrm{m/s}$，方向水平；被击打后反向水平飞回，速度的大小 $v_2=8\\ \\mathrm{m/s}$。排球在空中运动一段距离后落地，忽略空气阻力，取重力加速度 $g=10\\ \\mathrm{m/s^2}$。求：",
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "score": 3,
+      "stem": "排球被击打后在水平方向飞行的距离 $x$；",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "排球被击打后做平抛运动，有 $x=v_2t$，$h=\\frac{1}{2}gt^2$",
+          "解得 $x=4.8\\ \\mathrm{m}$"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "score": 3,
+      "stem": "排球落地时的速度大小 $v$；",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "排球在空中运动的过程机械能守恒，有 $mgh+\\frac{1}{2}mv_2^2=\\frac{1}{2}mv^2$",
+          "解得 $v=10\\ \\mathrm{m/s}$"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "score": 3,
+      "stem": "排球被击打过程中所受冲量的大小 $I$。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "排球被击打过程，以排球被击打后的速度方向为正方向，根据动量定理有 $I=mv_2-(-mv_1)$",
+          "解得 $I=4.2\\ \\mathrm{N\\cdot s}$"
+        ]
+      }
+    }
+  ]
+}

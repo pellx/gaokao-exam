@@ -1,0 +1,153 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|丰台|生物|",
+  "id": "q020",
+  "label": "20",
+  "type": "composite",
+  "stem": "水稻 His 基因控制合成的酶参与除草剂的代谢解毒过程。科研人员利用基因编辑工具 Cre-LoxP 系统和 CRISPR/Cas9 系统提高 His 基因表达水平。",
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": [
+        "Cre-LoxP 系统包含三种载体，载体 1、载体 2 携带 Lox 序列，载体 3 携带 Cre 酶基因。三种载体通过______法导入水稻细胞后，载体 1、2 的 Lox 序列会分别插入目的基因左侧、右侧，载体 3 表达的 Cre 酶可特异性识别 Lox 序列，催化如图 1 所示的剪切过程，实现一对 lox 序列间的基因敲除。",
+        {
+          "asset": "a_s01_p009_f02",
+          "caption": "图 1"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "农杆菌转化"
+      },
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": [
+        "His 基因所在的染色体部分片段如图 2，其附近的 RPL 基因带有强启动子。RPL 基因表达水平变化不会对水稻植株的生命活动造成影响。",
+        {
+          "asset": "a_s01_p009_f01",
+          "caption": "图 2"
+        },
+        "科研人员优化了 Cre-LoxP 系统，使其能引起 315kb 片段位置颠倒，导致______，提高 His 基因的表达。请根据图 3 中 Cre 酶切割位点，在下表中选出可行的 Lox 序列组合______，使该系统在 Cre 酶切割及细胞内 DNA 连接酶修复后，能实现上述实验目的。",
+        {
+          "asset": "a_s01_p009_f03",
+          "caption": "图 3"
+        },
+        {
+          "table": {
+            "rows": [
+              [
+                "一",
+                "AGCATA",
+                "TATGCT"
+              ],
+              [
+                "二",
+                "AGCATA",
+                "AGCATA"
+              ],
+              [
+                "三",
+                "TATGCT",
+                "TATGCT"
+              ],
+              [
+                "四",
+                "TATGCT",
+                "AGCATA"
+              ]
+            ],
+            "header": [
+              "组合",
+              "左侧 Lox 5′—3′",
+              "右侧 Lox 5′—3′"
+            ]
+          }
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "RPL 基因的强启动子与 His 基因的弱启动子交换",
+          "一、四"
+        ]
+      },
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": [
+        "科研人员利用 CRISPR/Cas9 基因编辑技术去除 Cre-LoxP 操作后残留的 Lox 序列（“痕迹”）。为了检验 CRISPR/Cas9 去除痕迹的情况，建立荧光报告系统：将载体 A、载体 B 和 CRISPR/Cas9 共同导入水稻原生质体中。若 Lox 序列被去除，则原生质体可检测到绿色荧光。",
+        {
+          "table": {
+            "rows": [
+              [
+                [
+                  {
+                    "asset": "a_s01_p010_f02"
+                  }
+                ],
+                "无绿色荧光"
+              ],
+              [
+                [
+                  {
+                    "asset": "a_s01_p010_f03"
+                  }
+                ],
+                "无绿色荧光"
+              ],
+              [
+                [
+                  {
+                    "asset": "a_s01_p010_f04"
+                  }
+                ],
+                "有绿色荧光"
+              ]
+            ]
+          }
+        },
+        "注：GFP-1、GFP-2 和 GFP-3 片段可以通过同源重组的方式拼接成完整的 GFP（绿色荧光蛋白基因）",
+        "请根据表中信息解释此系统的检验原理：______。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "若成功删除 Lox 序列，则载体 A 与载体 B 发生同源重组，GFP 基因能拼接完整并表达，可检测到绿色荧光；若未成功删除，GFP 基因无法拼接完整，检测不到绿色荧光。"
+      },
+      "pages": [
+        9,
+        10
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "通过上述技术的优化，科研人员成功制备出抗除草剂的水稻。请分析此工程的优势。",
+      "answer": {
+        "source": "question_document",
+        "content": "能提高 His 基因表达水平；同时，因强启动子来自水稻自身基因且去除残留 Lox，避免引入外源基因的干扰，提高了产品安全性。"
+      },
+      "pages": [
+        10
+      ]
+    }
+  ],
+  "score": 12,
+  "pages": [
+    9,
+    10
+  ]
+}

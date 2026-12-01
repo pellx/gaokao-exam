@@ -1,0 +1,75 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|西城|物理|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "materials": [
+    "m002"
+  ],
+  "stem": [
+    "新一代航母阻拦系统采用电磁阻拦技术，实现舰载机的安全拦停。电磁阻拦系统的原理可简化为如图所示的情境，飞机着舰时钩住阻拦索并立即关闭动力系统，然后飞机通过阻拦索拖着一根金属棒 $ab$ 在匀强磁场中沿着平行导轨滑行减速，阻拦索与金属棒间绝缘。",
+    "已知，磁场的磁感应强度为 $B$，金属棒质量为 $m$，长度为 $L$，电路的总电阻为 $R$；飞机质量为 $M$，着舰速度为 $v_0$，减速过程中受的平均阻力为 $f$（包括甲板摩擦和空气阻力）。忽略阻拦索的质量和金属棒与导轨之间的摩擦阻力。假设飞机钩住阻拦索后，飞机与金属棒在极短时间内达到相同的速度。",
+    {
+      "asset": "a_s01_p007_f01"
+    }
+  ],
+  "score": 9,
+  "pages": [
+    7
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "composite",
+      "stem": "求飞机钩住阻拦索瞬间",
+      "parts": [
+        {
+          "id": "p1a",
+          "label": "a.",
+          "type": "calculation",
+          "stem": "飞机与金属棒的共同速度大小 $v$；",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "飞机钩住阻拦索后，根据动量守恒定律，有 $Mv_0=(M+m)v$",
+              "解得 $v=\\frac{Mv_0}{M+m}$"
+            ]
+          },
+          "score": 3
+        },
+        {
+          "id": "p1b",
+          "label": "b.",
+          "type": "calculation",
+          "stem": "电路中的电流大小 $I$。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "金属棒切割磁感线产生电动势 $E=BLv$",
+              "电路中的电流 $I=\\frac{E}{R}$",
+              "解得 $I=\\frac{BLMv_0}{R(M+m)}$"
+            ]
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "若飞机拖着金属棒通过位移 $x$ 后速度减为 0，求此过程中电路获得的总电能 $E_{\\mathrm{电}}$。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "飞机拖着金属棒减速到0的过程中，根据能量守恒定律，有",
+          "$E_{\\mathrm{电}}=\\frac{1}{2}(M+m)v^2-fx$",
+          "解得 $E_{\\mathrm{电}}=\\frac{M^2v_0^2}{2(M+m)}-fx$"
+        ]
+      },
+      "score": 3
+    }
+  ]
+}

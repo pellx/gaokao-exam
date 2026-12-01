@@ -1,0 +1,89 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|一模|西城|生物|",
+  "id": "q019",
+  "label": "19",
+  "type": "composite",
+  "score": 12,
+  "pages": [
+    8
+  ],
+  "stem": "BAT（褐色脂肪组织）细胞含有大量线粒体，具有分解脂肪和产热的功能，其数量及代谢异常与肥胖、衰老等现象相关。",
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": [
+        "图1示有氧呼吸第三阶段，$H^+$通过复合体I、III、IV运至线粒体膜间隙，并顺浓度梯度通过______（细胞结构）上的ATP合酶，生成大量ATP。",
+        {
+          "asset": "a014",
+          "caption": "图1"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "线粒体内膜"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": [
+        "图2为BAT细胞在寒冷刺激下增加产热的机制：产热复合体提高线粒体中$Ca^{2+}$浓度→促进有氧呼吸第二阶段（三羧酸循环）→提高$H^+$跨膜浓度梯度→______→______、产热增加。",
+        {
+          "asset": "a015",
+          "caption": "图2"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "UCP1将$H^+$运至线粒体基质，减小了膜两侧$H^+$的跨膜浓度梯度",
+          "ATP合成比例减少"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": [
+        "产热复合体包含E、M和UCP1三种蛋白质。为研究三者的互作情况，构建了三种质粒，分别表达UCP1-HA融合蛋白、E-FLAG融合蛋白、M-FLAG融合蛋白，并获得了转入不同质粒组合的细胞。先利用抗HA抗体偶联磁珠对各组总蛋白进行收集，将收集的蛋白电泳，再分别用抗FLAG抗体与抗HA抗体进行检测，结果如图3。分析图2产热复合体中的A、B分别为______蛋白。",
+        {
+          "asset": "a016",
+          "caption": "图3"
+        },
+        {
+          "asset": "a015",
+          "caption": "图2"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "M、E（顺序不能错）"
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "BAT细胞在凋亡过程中会释放肌苷，与相关细胞膜上受体结合发挥作用。用肌苷处理健康BAT和WAT（白色脂肪细胞，主要储存脂肪），发现二者UCP1基因的表达量均显著提高。阐释BAT凋亡时释放肌苷的意义。",
+      "answer": {
+        "source": "question_document",
+        "content": "BAT细胞凋亡时释放肌苷，可促进健康的BAT和WAT细胞UCP1基因表达而增加产热（1分），从而维持机体的体温平衡。（1分）"
+      }
+    },
+    {
+      "id": "p5",
+      "label": "（5）",
+      "type": "short_answer",
+      "stem": "ENT1是肌苷转运蛋白，在BAT细胞高表达。研究表明，抑制ENT1可以增加胞外肌苷水平，增强细胞产热能力。有人提出可通过抑制ENT1治疗肥胖，从稳态与平衡的角度评价该方案并说明理由。",
+      "answer": {
+        "source": "question_document",
+        "content": "有一定的合理性。抑制ENT1可提高胞外肌苷水平，促进BAT和WAT细胞有机物分解，增加产热，达到减重的效果（1分）。然而ENT1通过调节胞外肌苷水平，维持体温相对稳定，抑制ENT1可能破坏机体体温平衡的稳态（1分）。（合理给分）"
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|三模|一六一中|物理|保温",
+  "id": "q016",
+  "label": "16",
+  "type": "composite",
+  "score": 10,
+  "pages": [
+    5
+  ],
+  "stem": "【2025朝阳一模T16】某实验小组利用打点计时器做“验证机械能守恒定律”的实验。",
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "single_choice",
+      "stem": "以下三种测量速度的方案中，合理的是______。",
+      "options": [
+        {
+          "key": "A",
+          "content": "测量下落高度$h$，通过$v^2=2gh$算出瞬时速度$v$"
+        },
+        {
+          "key": "B",
+          "content": "测量下落时间$t$，通过$v=gt$算出瞬时速度$v$"
+        },
+        {
+          "key": "C",
+          "content": "根据纸带上某点的相邻两点间的平均速度，得到该点瞬时速度$v$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 2
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": [
+        "按照正确的操作得到图1所示的一条纸带，在纸带上选取三个连续打出的点$A$、$B$、$C$，测得它们到起始点$O$的距离分别为$h_A$、$h_B$、$h_C$，已知重物的质量为$m$，当地重力加速度为$g$，打点计时器打点周期为$T$。从打$O$点到打$B$点的过程中，重物重力势能的减少量为______，动能的增加量为______。",
+        {
+          "asset": "a_s01_p005_f02",
+          "caption": "图1"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$mgh_B$",
+          "$\\frac{m(h_C-h_A)^2}{8T^2}$"
+        ]
+      },
+      "score": 4
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": [
+        "完成上述实验后，某同学采用传感器设计了新的实验方案验证机械能守恒，装置如图2所示。他将宽度均为$d$的挡光片依次固定在圆弧轨道上，并测出挡光片距离最低点的高度$h$，摆锤上内置了光电传感器，可测出摆锤经过挡光片的时间$\\Delta t$。某次实验中记录数据并绘制图像，以$h$为横坐标，若要得到线性图像，应以______为纵坐标，并分析说明如何通过该图像验证机械能守恒。",
+        {
+          "asset": "a_s01_p005_f01",
+          "caption": "图2"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "rubric": [
+          {
+            "content": "$\\left(\\frac{1}{\\Delta t}\\right)^2$或$\\left(\\frac{d}{\\Delta t}\\right)^2$",
+            "score": 1
+          },
+          {
+            "content": "设摆锤释放时高度为$h_0$，若机械能守恒则有$mgh_0=mgh+\\frac{1}{2}m\\left(\\frac{d}{\\Delta t}\\right)^2$ 整理得$\\left(\\frac{1}{\\Delta t}\\right)^2=-\\frac{2g}{d^2}h+\\frac{2gh_0}{d^2}$，图线若为不过原点的一条直线，斜率大小为$\\frac{2g}{d^2}$（或$2g$），可验证机械能守恒。",
+            "score": 3
+          }
+        ]
+      }
+    }
+  ]
+}

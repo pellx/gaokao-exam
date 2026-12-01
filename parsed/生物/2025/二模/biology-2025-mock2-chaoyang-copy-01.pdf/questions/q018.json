@@ -1,0 +1,128 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2025|二模|朝阳|生物|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "stem": "我国科研工作者对胚胎干细胞分化为血管平滑肌细胞的机制进行了研究。",
+  "score": 12,
+  "pages": [
+    7
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "T基因是血管平滑肌细胞的标志基因。细胞分化过程中，由于基因的______，导致细胞的形态、结构和生理功能发生稳定性变化。",
+      "answer": {
+        "source": "question_document",
+        "content": "选择性表达"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": [
+        "B蛋白是一种转录因子，促进血管平滑肌细胞的分化形成。为检测B蛋白在DNA上的结合位点，先对正在向血管平滑肌细胞分化的胚胎干细胞进行处理，使抗体能够进入，之后依次加入抗体M和偶联两组转座酶的抗M抗体。转座酶上携带了接头DNA序列，该酶可以切开它所靠近的染色体DNA，并将接头DNA序列添加在切开的DNA片段上（图1）。",
+        {
+          "asset": "a014",
+          "caption": "图1"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "抗体M的作用是与______结合，使转座酶到达目标位点。",
+          "answer": {
+            "source": "question_document",
+            "content": "B蛋白和偶联转座酶的抗M抗体"
+          }
+        },
+        {
+          "id": "p2b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "检测B蛋白结合位点的步骤为：“提取细胞基因组DNA→用与______特异性结合的引物进行PCR扩增→回收扩增产物→测序。”结果表明B蛋白的结合位点是T基因的启动子区域。",
+          "answer": {
+            "source": "question_document",
+            "content": "接头DNA"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "composite",
+      "stem": [
+        "血管平滑肌细胞分化形成过程中，T基因启动子附近的组蛋白甲基化水平升高。R酶是一种组蛋白甲基化酶，B蛋白可与R酶结合。制备B基因敲除的胚胎干细胞（BKO），检测其与正常胚胎干细胞（WT）中R酶表达量（图2）和第6天T基因启动子结合的R酶量（图3）。",
+        {
+          "asset": "a015",
+          "caption": "图2"
+        },
+        {
+          "asset": "a016",
+          "caption": "图3"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p3a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "图2所示实验的实验目的是______。",
+          "answer": {
+            "source": "question_document",
+            "content": "探究血管平滑肌细胞分化形成过程中不同时间B蛋白对R酶表达的影响"
+          }
+        },
+        {
+          "id": "p3b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "综合以上信息及图2、3结果推测，B蛋白通过______影响T基因启动子附近的组蛋白甲基化水平。",
+          "answer": {
+            "source": "question_document",
+            "content": "将R酶招募至T基因启动子区域。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "multiple_choice",
+      "stem": "推测R酶催化T基因启动子附近的组蛋白甲基化，从而促进T基因的转录。欲为此推测提供证据，合理的方案包括______，并检测T基因启动子附近的组蛋白甲基化水平和T基因mRNA水平。",
+      "options": [
+        {
+          "key": "A",
+          "content": "制备WT细胞、B基因过表达细胞和BKO细胞"
+        },
+        {
+          "key": "B",
+          "content": "使用组蛋白甲基化抑制剂处理B基因过表达细胞"
+        },
+        {
+          "key": "C",
+          "content": "在BKO细胞中过表达T基因"
+        },
+        {
+          "key": "D",
+          "content": "使用干扰R酶基因表达的siRNA处理B基因过表达细胞"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A",
+          "B",
+          "D"
+        ]
+      }
+    }
+  ]
+}

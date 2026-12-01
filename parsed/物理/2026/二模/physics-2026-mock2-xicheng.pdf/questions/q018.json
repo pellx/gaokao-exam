@@ -1,0 +1,81 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|西城|物理|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "score": 9,
+  "pages": [
+    7
+  ],
+  "stem": [
+    "如图 1 所示，$abcd$ 是一个边长为 $l$ 的正方形导体框，其电阻为 $R$，在位置 1 时具有大小为 $v$ 的速度。在某一恒定拉力作用下，导体框向右匀速进入匀强磁场区域。磁场区域的宽度为 $3l$，磁感应强度大小为 $B$。",
+    {
+      "asset": "a_s01_p007_f02",
+      "caption": "图1"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "composite",
+      "stem": "在导体框进入磁场的过程中（由位置 1 到位置 2），求：",
+      "parts": [
+        {
+          "id": "p1a",
+          "label": "a.",
+          "type": "calculation",
+          "score": 3,
+          "stem": "导体框内的感应电流大小 $I$；",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "导体框进入磁场，$ab$ 边切割磁感线，产生电动势 $E=Blv$",
+              "导体框内的感应电流 $I=\\frac{E}{R}$",
+              "解得 $I=\\frac{Blv}{R}$"
+            ]
+          }
+        },
+        {
+          "id": "p1b",
+          "label": "b.",
+          "type": "calculation",
+          "score": 3,
+          "stem": "拉力做的功 $W$。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "导体框进入磁场的过程中，受拉力 $F=BIl$",
+              "进入过程拉力做功 $W=Fl$",
+              "解得 $W=\\frac{B^2l^3v}{R}$"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "drawing",
+      "score": 3,
+      "stem": [
+        "若换用更大的恒定拉力作用在导体框上，导体框在位置 1 的速度大小仍为 $v$，请写出导体框由位置 1 到位置 3 的过程中做什么运动，并在图 2 坐标系中定性画出此过程导体框运动的 $v-t$ 图像。",
+        {
+          "asset": "a_s01_p007_f01",
+          "caption": "图2"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "导体框先做加速度逐渐减小的加速直线运动，然后做匀加速直线运动。$v-t$ 图像见答图 1。",
+          {
+            "asset": "a_s01_p011_f02",
+            "caption": "答图1"
+          }
+        ]
+      }
+    }
+  ]
+}

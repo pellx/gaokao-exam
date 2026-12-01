@@ -1,0 +1,46 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|昌平|数学|",
+  "id": "q019",
+  "label": "（19）",
+  "type": "composite",
+  "stem": "已知椭圆 $C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的焦点是长轴的四等分点，点 $A(-2,0)$ 和点 $P(m,n)(n\\ne0)$ 都在椭圆 $C$ 上，直线 $AP$ 与 $y$ 轴交于点 $M$.",
+  "score": 15,
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（Ⅰ）",
+      "type": "calculation",
+      "stem": "求椭圆 $C$ 的方程；",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\frac{x^2}{4}+\\frac{y^2}{3}=1$"
+      },
+      "analysis": "由题意得 $\\begin{cases}a=2,\\\\a=2c,\\\\a^2=b^2+c^2,\\end{cases}$ 解得 $\\begin{cases}c=1,\\\\b=\\sqrt{3}.\\end{cases}$ 所以椭圆 $C$ 的方程为 $\\frac{x^2}{4}+\\frac{y^2}{3}=1$."
+    },
+    {
+      "id": "p2",
+      "label": "（Ⅱ）",
+      "type": "short_answer",
+      "stem": "设 $O$ 为原点，点 $Q$ 与点 $P$ 关于 $y$ 轴对称，直线 $AQ$ 与 $y$ 轴交于点 $N$. 在 $x$ 轴上是否存在点 $B$，使得 $\\angle OBM=\\angle ONB$？若存在，求点 $B$ 的坐标；若不存在，说明理由.",
+      "answer": {
+        "source": "question_document",
+        "content": "$B(-\\sqrt{3},0)$ 或 $B(\\sqrt{3},0)$"
+      },
+      "analysis": [
+        "因为点 $P(m,n)(n\\ne0)$ 在椭圆 $C$ 上，所以 $\\frac{m^2}{4}+\\frac{n^2}{3}=1$（$-2<m<2$）.",
+        "因为直线 $AP$ 的方程为 $y=\\frac{n}{m+2}(x+2)$，所以 $y_M=\\frac{2n}{m+2}$，即 $M(0,\\frac{2n}{m+2})$.",
+        "因为点 $Q$ 与点 $P$ 关于 $y$ 轴对称，所以 $Q(-m,n)$. 因为直线 $AQ$ 的方程为 $y=\\frac{n}{-m+2}(x+2)$，所以 $y_N=\\frac{2n}{-m+2}$，即 $N(0,\\frac{2n}{-m+2})$.",
+        "“在 $x$ 轴上存在点 $B$，使得 $\\angle OBM=\\angle ONB$”等价于“存在点 $B(x_B,0)$，使得 $\\frac{|OM|}{|OB|}=\\frac{|OB|}{|ON|}$”，即 $x_B$ 满足 $x_B^2=|y_M||y_N|$.",
+        "因为 $y_M=\\frac{2n}{m+2}$，$y_N=\\frac{2n}{-m+2}$，所以 $x_B^2=\\left|\\frac{2n}{m+2}\\right|\\left|\\frac{2n}{-m+2}\\right|=\\frac{4n^2}{4-m^2}=\\frac{12-3m^2}{4-m^2}=3$. 所以 $x_B=\\pm\\sqrt{3}$.",
+        "所以在 $x$ 轴上存在点 $B(-\\sqrt{3},0)$ 或 $B(\\sqrt{3},0)$，使得 $\\angle OBM=\\angle ONB$.",
+        {
+          "asset": "a004"
+        }
+      ]
+    }
+  ],
+  "pages": [
+    4
+  ]
+}

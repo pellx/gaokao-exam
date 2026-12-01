@@ -1,0 +1,132 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|二模|西城|生物|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "score": 11,
+  "pages": [
+    7
+  ],
+  "stem": "免疫细胞能识别肿瘤，并浸润其中发挥重要作用。科学家利用免疫细胞这种“归巢性”，实现巨噬细胞“搭便车”的设计，将药物输入到肿瘤内部。",
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "机体识别并清除肿瘤细胞，体现了免疫系统______的功能。TAM 是存在于肿瘤中的巨噬细胞，具有极强的“归巢”肿瘤的能力。",
+      "answer": {
+        "source": "question_document",
+        "content": "免疫监视"
+      },
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": [
+        "金纳米棒（AuNR）是一种光热材料，常用于局部肿瘤治疗，在 808 nm 的激光照射下，产生光热效应，使肿瘤细胞快速死亡。科研人员将 AuNR 与肿瘤细胞进行孵育，再用紫外光照射，获得了装载 AuNR 的肿瘤细胞凋亡小体（AuNR/ABs）。"
+      ],
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": [
+            "研究者对 AuNR/ABs 的光热性能进行考察，结果如图1。该实验的对照组为______。",
+            {
+              "asset": "a015",
+              "caption": "图1"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "缓冲液和 AuNR（写对一个得 1 分）"
+          },
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "p2b",
+          "label": "②",
+          "type": "short_answer",
+          "stem": [
+            "荧光标记 AuNR 和 AuNR/ABs，分别与 TAM 进行孵育，检测 TAM 细胞内的荧光强度，结果如图2。结合图1和图2实验结果，分析凋亡小体作为 AuNR 载体的优点是______。",
+            {
+              "asset": "a016",
+              "caption": "图2"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "与 AuNR 相比，ABs 包裹的 AuNR 光热性能未发生改变",
+                "score": 1
+              },
+              {
+                "content": "但增强了吞噬细胞对其的吞噬作用",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            7
+          ]
+        }
+      ],
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": [
+        "为研究利用 AuNR/ABs 搭乘 TAM 靶向到肿瘤部位进行治疗的效果。科研人员在小鼠的右下肢皮下接种第一个肿瘤（R），一段时间后在左下肢皮下接种第二个肿瘤（L）模拟肿瘤转移。尾静脉注射相应药物。对右侧肿瘤 R 进行三次光疗，最后记录两个肿瘤的重量（图3）。结合免疫学原理阐释左侧肿瘤 L 第 4 组重量显著减小的主要原因。",
+        {
+          "asset": "a017",
+          "caption": "图3"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "rubric": [
+          {
+            "content": "TAM 能将 AuNR/ABs 靶向带到 R 瘤中，光疗导致 R 瘤温度上升使肿瘤细胞裂解",
+            "score": 1
+          },
+          {
+            "content": "在 CpG 的参与下，肿瘤细胞裂解释放的抗原有效激活机体细胞免疫",
+            "score": 1
+          },
+          {
+            "content": "产生的活化细胞毒性 T 细胞经循环系统到达 L 瘤，对其杀伤。",
+            "score": 1
+          }
+        ]
+      },
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "利用上述实验材料研究本免疫疗法对肿瘤复发的抑制效果，请完善实验组设计思路。",
+      "answer": {
+        "source": "question_document",
+        "content": "进行三次光疗→相同部位接种第二个肿瘤→记录第二个肿瘤的体积/重量"
+      },
+      "pages": [
+        7
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|东城|数学|",
+  "id": "q017",
+  "label": "（17）",
+  "type": "composite",
+  "stem": [
+    "如图，在四棱锥 $P-ABCD$ 中，$AD\\parallel BC$，$AD=2BC=2\\sqrt{3}$，$AD\\perp BD$，$\\angle BAD=30^\\circ$，$E$ 为 $AD$ 的中点，$PE=\\sqrt{3}$．",
+    {
+      "asset": "a001"
+    }
+  ],
+  "score": 14,
+  "pages": [
+    4
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（Ⅰ）",
+      "type": "proof",
+      "stem": "设平面 $PAD\\cap$ 平面 $PBC=l$，求证：$BC\\parallel l$；",
+      "score": 5,
+      "analysis": [
+        "因为 $AD\\parallel BC$，$AD\\subset$ 平面 $PAD$，$BC\\not\\subset$ 平面 $PAD$，",
+        "所以 $BC\\parallel$ 平面 $PAD$．",
+        "又因为 $BC\\subset$ 平面 $PBC$，平面 $PAD\\cap$ 平面 $PBC=l$，",
+        "所以 $BC\\parallel l$．"
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（Ⅱ）",
+      "type": "calculation",
+      "stem": "若 $PE\\perp$ 平面 $ABCD$，求平面 $PAB$ 与平面 $PBC$ 夹角的余弦值．",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\frac{\\sqrt{35}}{7}$"
+      },
+      "analysis": [
+        "取 $AB$ 的中点 $F$，连接 $EF$，",
+        "因为 $E$ 为 $AD$ 中点，所以 $EF\\parallel BD$．",
+        "因为 $AD\\perp BD$，所以 $EF\\perp AD$．",
+        "又因为 $PE\\perp$ 平面 $ABCD$，$ED,EF\\subset$ 平面 $ABCD$，",
+        "所以 $PE\\perp ED$，$PE\\perp EF$．",
+        "如图建立空间直角坐标系 $E-xyz$，",
+        {
+          "asset": "a002"
+        },
+        "则 $A(0,-\\sqrt{3},0)$，$B(2,\\sqrt{3},0)$，$C(2,2\\sqrt{3},0)$，$D(0,\\sqrt{3},0)$，$P(0,0,\\sqrt{3})$．",
+        "因此 $\\overrightarrow{AP}=(0,\\sqrt{3},\\sqrt{3})$，$\\overrightarrow{AB}=(2,2\\sqrt{3},0)$，$\\overrightarrow{BP}=(-2,-\\sqrt{3},\\sqrt{3})$，$\\overrightarrow{BC}=(0,\\sqrt{3},0)$．",
+        "设平面 $PAB$ 的法向量为 $\\mathbf{m}=(x_1,y_1,z_1)$，则 $\\begin{cases}\\mathbf{m}\\cdot\\overrightarrow{AP}=0,\\\\\\mathbf{m}\\cdot\\overrightarrow{AB}=0,\\end{cases}$ 即 $\\begin{cases}\\sqrt{3}y_1+\\sqrt{3}z_1=0,\\\\2x_1+2\\sqrt{3}y_1=0.\\end{cases}$",
+        "令 $x_1=\\sqrt{3}$，则 $y_1=-1$，$z_1=1$．于是 $\\mathbf{m}=(\\sqrt{3},-1,1)$．",
+        "设平面 $PBC$ 的法向量为 $\\mathbf{n}=(x_2,y_2,z_2)$，则 $\\begin{cases}\\mathbf{n}\\cdot\\overrightarrow{BC}=0,\\\\\\mathbf{n}\\cdot\\overrightarrow{BP}=0,\\end{cases}$ 即 $\\begin{cases}\\sqrt{3}y_2=0,\\\\-2x_2-\\sqrt{3}y_2+\\sqrt{3}z_2=0.\\end{cases}$",
+        "令 $x_2=\\sqrt{3}$，则 $y_2=0$，$z_2=2$．于是 $\\mathbf{n}=(\\sqrt{3},0,2)$．",
+        "设平面 $PAB$ 与平面 $PBC$ 的夹角为 $\\theta$，则 $\\cos\\theta=|\\cos\\langle\\mathbf{m},\\mathbf{n}\\rangle|=\\frac{|\\mathbf{m}\\cdot\\mathbf{n}|}{|\\mathbf{m}||\\mathbf{n}|}=\\frac{\\sqrt{35}}{7}$．",
+        "所以平面 $PAB$ 与平面 $PBC$ 夹角的余弦值为 $\\frac{\\sqrt{35}}{7}$．"
+      ]
+    }
+  ],
+  "materials": [
+    "m001",
+    "m004"
+  ]
+}

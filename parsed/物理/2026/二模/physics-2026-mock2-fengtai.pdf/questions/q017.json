@@ -1,0 +1,71 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|丰台|物理|",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "materials": [
+    "m002"
+  ],
+  "score": 9,
+  "pages": [
+    6
+  ],
+  "stem": "一个质量m=400 g的足球静止在地面上，运动员将其踢出后，足球上升的最大高度h=5 m，在最高点的速度 $v_0$=20 m/s。不考虑空气阻力，g取10 m/s²。求：",
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "足球从最高点到落地点之间的水平距离x；",
+      "answer": {
+        "source": "question_document",
+        "content": "$x=20\\ \\mathrm{m}$"
+      },
+      "analysis": [
+        "足球从最高点到落地点的过程中做平抛运动，设运动时间为t，由平抛运动规律",
+        "竖直方向位移 $h=\\frac{1}{2}gt^2$，水平方向位移 $x=v_0t$，代入数据解得 $x=20\\ \\mathrm{m}$"
+      ],
+      "score": 3,
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "足球在落地前瞬间速度的大小v；",
+      "answer": {
+        "source": "question_document",
+        "content": "$v=10\\sqrt{5}\\ \\mathrm{m/s}$"
+      },
+      "analysis": [
+        "足球从最高点到落地点的过程中做平抛运动，由平抛运动规律",
+        "竖直方向速度 $v_y=gt$，$v=\\sqrt{v_0^2+v_y^2}$，代入数据解得 $v=10\\sqrt{5}\\ \\mathrm{m/s}$"
+      ],
+      "score": 3,
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "stem": "运动员踢球时对足球做的功W。",
+      "answer": {
+        "source": "question_document",
+        "content": "$W=100\\ \\mathrm{J}$"
+      },
+      "analysis": [
+        "从足球被踢出前到落地前瞬间的过程中，对足球根据动能定理",
+        "$W=\\frac{1}{2}mv^2-0$，代入数据得 $W=100\\ \\mathrm{J}$"
+      ],
+      "score": 3,
+      "pages": [
+        6
+      ]
+    }
+  ]
+}

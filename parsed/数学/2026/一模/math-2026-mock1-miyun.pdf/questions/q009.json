@@ -1,0 +1,40 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|密云|数学|",
+  "id": "q009",
+  "label": "9",
+  "type": "single_choice",
+  "stem": [
+    "任取一个正整数，若它是奇数，就将该数乘 $3$ 再加 $1$；若它是偶数，就将该数除以 $2$。反复进行上述两种运算，经过有限次步骤后，必进入循环圈 $1\\to4\\to2\\to1$。这就是数学史上著名的“冰雹猜想”。如取正整数 $6$ 时，根据上述运算法则得出 $6\\to3\\to10\\to5\\to16\\to8\\to4\\to2\\to1$，共需经过 $8$ 个步骤变成 $1$（简称 $8$ 步“雹程”）。现给出“冰雹猜想”的递推关系如下：已知数列 $\\{a_n\\}$ 满足：$a_1=m\\left(m\\in\\mathbf{N}^*\\right)$，",
+    "$$a_{n+1}=\\begin{cases}\\dfrac{a_n}{2},&\\text{当 }a_n\\text{ 为偶数时},\\\\[6pt]3a_n+1,&\\text{当 }a_n\\text{ 为奇数时}.\\end{cases}$$",
+    "若 $a_8=1$，则 $m$ 的所有可能取值的总个数为（    ）"
+  ],
+  "options": [
+    {
+      "key": "A",
+      "content": "5"
+    },
+    {
+      "key": "B",
+      "content": "6"
+    },
+    {
+      "key": "C",
+      "content": "7"
+    },
+    {
+      "key": "D",
+      "content": "8"
+    }
+  ],
+  "answer": {
+    "source": "question_document",
+    "choices": [
+      "B"
+    ]
+  },
+  "score": 4,
+  "pages": [
+    2
+  ]
+}

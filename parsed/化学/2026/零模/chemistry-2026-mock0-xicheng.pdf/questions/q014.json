@@ -1,0 +1,53 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|零模|北师大实验中学|化学|",
+  "id": "q014",
+  "label": "14",
+  "type": "single_choice",
+  "score": 3,
+  "pages": [
+    5
+  ],
+  "stem": [
+    "利用平衡移动原理，分析一定温度下 $\\mathrm{Mg^{2+}}$ 在不同pH的 $\\mathrm{Na_2CO_3}$ 体系中的可能产物。",
+    "已知：① 图1中曲线表示 $\\mathrm{Na_2CO_3}$ 体系中各含碳粒子的物质的量分数与pH的关系。",
+    "② 图2中曲线I的离子浓度关系符合 $c(\\mathrm{Mg^{2+}})\\cdot c^2(\\mathrm{OH^-})=K_{\\mathrm{sp}}[\\mathrm{Mg(OH)_2}]$；曲线II的离子浓度关系符合 $c(\\mathrm{Mg^{2+}})\\cdot c(\\mathrm{CO_3^{2-}})=K_{\\mathrm{sp}}(\\mathrm{MgCO_3})$。",
+    "[注：起始 $c(\\mathrm{Na_2CO_3})=0.1\\ \\mathrm{mol\\cdot L^{-1}}$，不同pH下 $c(\\mathrm{CO_3^{2-}})$ 由图1得到。]",
+    {
+      "asset": "a015",
+      "caption": "图1"
+    },
+    {
+      "asset": "a016",
+      "caption": "图2"
+    },
+    "下列说法正确的是"
+  ],
+  "options": [
+    {
+      "key": "A",
+      "content": "由图1，pH=10.25，$c(\\mathrm{H_2CO_3})=c(\\mathrm{CO_3^{2-}})$"
+    },
+    {
+      "key": "B",
+      "content": "由图2，初始状态pH=11、$\\lg[c(\\mathrm{Mg^{2+}})]=-6$，有白色沉淀生成"
+    },
+    {
+      "key": "C",
+      "content": "由图2，初始状态pH=9、$\\lg[c(\\mathrm{Mg^{2+}})]=-2$，平衡后溶液中存在 $c(\\mathrm{H_2CO_3})+c(\\mathrm{HCO_3^-})+c(\\mathrm{CO_3^{2-}})=0.1\\ \\mathrm{mol\\cdot L^{-1}}$"
+    },
+    {
+      "key": "D",
+      "content": "由图1和图2，初始状态pH=8、$\\lg[c(\\mathrm{Mg^{2+}})]=-1$，发生反应：$\\mathrm{Mg^{2+}+2HCO_3^-=MgCO_3\\downarrow+CO_2\\uparrow+H_2O}$"
+    }
+  ],
+  "answer": {
+    "source": "question_document",
+    "choices": [
+      "D"
+    ]
+  },
+  "materials": [
+    "m002"
+  ]
+}

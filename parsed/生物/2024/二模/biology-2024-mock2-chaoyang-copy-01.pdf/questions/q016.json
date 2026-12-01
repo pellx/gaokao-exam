@@ -1,0 +1,86 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|二模|朝阳|生物|",
+  "id": "q016",
+  "label": "16",
+  "type": "composite",
+  "stem": "昆虫取食可诱导植物激素茉莉酸（JA）迅速积累，进而激活植物防御反应。",
+  "score": 10,
+  "pages": [
+    5
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "在植物防御反应中，JA作为______分子，通过诱导防御蛋白的表达来抑制昆虫的生长。",
+      "answer": {
+        "source": "question_document",
+        "content": "信号"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": "植物在响应虫害过程中乙烯含量也快速增加。为探究乙烯在JA合成中的作用，研究者进行实验。",
+      "parts": [
+        {
+          "id": "p1",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "与野生型植株相比，昆虫取食后的乙烯不敏感突变体中JA积累量减少、JA合成基因表达下调，说明乙烯______JA的合成。",
+          "answer": {
+            "source": "question_document",
+            "content": "促进"
+          }
+        },
+        {
+          "id": "p2",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": [
+            "ERF蛋白具有转录激活活性，乙烯可促进该蛋白表达。研究者推测在JA合成基因的启动子中存在ERF的结合序列，并进行实验验证，结果如下图。",
+            {
+              "asset": "a008"
+            },
+            "注：依据JA合成基因启动子序列制备双链DNA做探针",
+            "由于第1、3、4组的阻滞带出现情况依次为______（填“有”或“无”），从而证实上述推测。"
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "无",
+              "无",
+              "有"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": "将ERF启动子与荧光素酶（能够催化荧光素氧化发光的酶）基因拼接后构建表达载体，与ERF基因表达载体共同导入烟草原生质体中。检测发现，导入ERF基因的细胞荧光强度显著高于对照组。该实验的目的是______。由此可知，昆虫取食后，ERF表达量通过______调节实现快速增加，进而诱导JA的迅速积累。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "探究ERF能否激活启动子来调控自身的表达",
+          "反馈"
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "fill_blank",
+      "stem": "昆虫取食还激活了脱落酸信号通路，进而促进重要防御性蛋白基因的表达。综上所述，多种植物激素并不是孤立地起作用，而是______调控植物的防御反应。",
+      "answer": {
+        "source": "question_document",
+        "content": "共同"
+      }
+    }
+  ]
+}

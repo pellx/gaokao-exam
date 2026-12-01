@@ -1,0 +1,145 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2025|一模|丰台|生物|",
+  "id": "q019",
+  "label": "19",
+  "type": "composite",
+  "stem": "高粱是重要的粮食和经济作物。为加速其遗传改良进程，科研人员对载体系统的构建进行了系列研究。",
+  "score": 12,
+  "pages": [
+    8
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "目的基因进入受体细胞，并在受体细胞内维持稳定和______的过程称为转化。已有研究发现，过表达植物发育调节因子（WUS、BBM、GRF、GIF等）可有效提高转化效率。",
+      "answer": {
+        "source": "question_document",
+        "content": "表达"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": [
+        "科研人员欲利用上述四种调节因子加速高粱的遗传改良，构建了图1所示的三种载体，其中LB和RB分别是T-DNA的左右边界，DsRed和NPTⅡ作为______用于筛选转化成功的受体细胞，每个插入单位均需含有______。GIF是GRF的辅助因子，从蛋白质结构和功能角度推测GRF-GIF以融合基因的形式插入的原因是______。",
+        {
+          "asset": "a012",
+          "caption": "图1"
+        },
+        "注：DsRed是红色荧光基因，NPTⅡ是新霉素抗性基因",
+        "将三种载体分别导入高粱胚中，统计结果如下表。",
+        {
+          "table": {
+            "header": [
+              "组别",
+              "载体",
+              "胚",
+              "愈伤组织",
+              "存活率（%）",
+              "带芽的愈伤组织",
+              "再生率（%）",
+              "转化效率（%）"
+            ],
+            "rows": [
+              [
+                "1",
+                "对照载体",
+                "121",
+                "56",
+                "46.28",
+                "8",
+                "14.29",
+                "6.61"
+              ],
+              [
+                "2",
+                "WUS+BBM",
+                "98",
+                "55",
+                "56.12",
+                "21",
+                "38.18",
+                "21.43"
+              ],
+              [
+                "3",
+                "GRF-GIF",
+                "96",
+                "46",
+                "47.92",
+                "25",
+                "54.35",
+                "26.04"
+              ]
+            ]
+          }
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "标记基因",
+          "启动子和终止子",
+          "融合基因表达产物是GIF-GRF融合蛋白，GIF更易与GRF结合，更好发挥作用。"
+        ]
+      },
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "转化效率的计算公式为______。",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{带芽的愈伤组织}{胚} \\times 100\\%$"
+          }
+        },
+        {
+          "id": "p2b",
+          "label": "②",
+          "type": "short_answer",
+          "stem": "结果显示WUS+BBM的存活率高而转化效率低，GRF-GIF则相反。对此合理的解释是______。",
+          "answer": {
+            "source": "question_document",
+            "content": "WUS+BBM促进脱分化，GRF-GIF促进愈伤组织再分化"
+          }
+        },
+        {
+          "id": "p2c",
+          "label": "③",
+          "type": "short_answer",
+          "stem": "观察3月龄植物生长状况，发现WUS+BBM会造成叶片扭曲、生育能力降低等生长缺陷，而GRF-GIF与对照组相比没有明显差异，说明______。",
+          "answer": {
+            "source": "question_document",
+            "content": "GRF-GIF比WUS+BBM能更好地加速高粱的遗传改良"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "drawing",
+      "stem": [
+        "科研人员欲将CRISPR-Cas9引入上述载体系统，建立一个高效的基因编辑工具。请在图2中补充相关元件。（CRISPR-Cas9基因编辑技术是通过人工设计的sgRNA来识别目的基因序列，并引导Cas9蛋白有效切割DNA双链，切割后DNA修复会造成基因敲除或敲入等，实现对目标基因的编辑。）",
+        {
+          "asset": "a013",
+          "caption": "图2"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          {
+            "asset": "a014",
+            "caption": "参考答案给出的元件补充结果"
+          }
+        ]
+      }
+    }
+  ]
+}

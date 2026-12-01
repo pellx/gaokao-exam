@@ -1,0 +1,135 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2025|一模|房山|生物|",
+  "id": "q020",
+  "label": "20",
+  "type": "composite",
+  "stem": "肿瘤细胞表面的PD-L1 蛋白与T 细胞表面的受体蛋白PD-1 结合，抑制T 细胞的活化和增殖，使得肿瘤细胞开启免疫逃逸。为了达到更好的癌症治疗效果，科研人员对此开展系列研究。",
+  "score": 12,
+  "pages": [
+    8,
+    9
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "机体能通过______免疫杀伤癌细胞，该过程体现了免疫系统的______功能。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "细胞免疫",
+          "免疫监视"
+        ]
+      },
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": "科研人员欲通过基因编辑技术(CRISPR-Cas9)敲除T 细胞表面的受体蛋白 PD-1 基因，以达到治疗癌症的目的。",
+      "pages": [
+        8
+      ],
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "基因编辑CRISPR-Cas9 技术系统主要由人工设计的gRNA 和Cas9 蛋白组成,gRNA 可与靶序列特异性结合，Cas9 蛋白对靶序列所在 DNA 进行剪切，gRNA 和Cas9 蛋白复合体的功能类似于______酶。",
+          "answer": {
+            "source": "question_document",
+            "content": "限制酶/限制性核酸内切酶"
+          },
+          "score": 1
+        },
+        {
+          "id": "p2b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": [
+            "科研人员设计的gRNA 能靶向识别PD-1 蛋白基因，与携带Cas9 基因的 PX330 质粒构建gRNA 重组质粒。其中 PX330 质粒部分碱基序列及 Bbs1 限制酶识别序列如图1 所示。",
+            {
+              "asset": "a021",
+              "caption": "图1"
+            },
+            "据图1 分析，限制酶Bbs1 切割后质粒b 处黏性末端序列 (5’→3’ )为______。"
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "G-T-T-T-"
+          },
+          "score": 1
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": [
+        "研究人员以不同的方式处理黑色素肿瘤小鼠(如图2)。",
+        {
+          "asset": "a022",
+          "caption": "图2"
+        },
+        "其中注射物Ⅰ为______，组6 的作用为______。图2 结果说明______。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "PX330 或空质粒",
+          "作为对照，检测基因编辑治疗癌症的效果",
+          "淋巴结注射gRNA 重组质粒可显著治疗癌症，效果好于肌肉注射和抗体治疗。"
+        ],
+        "rubric": [
+          {
+            "content": "PX330 或空质粒",
+            "score": 1
+          },
+          {
+            "content": "作为对照，检测基因编辑治疗癌症的效果",
+            "score": 1
+          },
+          {
+            "content": "淋巴结注射gRNA 重组质粒可显著治疗癌症，效果好于肌肉注射和抗体治疗。",
+            "score": 2
+          }
+        ]
+      },
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "CRISPR-Cas9 编辑T 细胞为肿瘤治疗提供了新思路，有人说“科学技术是一把双刃剑，应当审慎地使用基因编辑技术。”请你辩证分析基因编辑技术可能带来的影响。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "有利方面：疾病治疗、作物改良、酶的结构改造等…",
+          "潜在风险：脱靶(误切割)带来的新的未知基因突变或癌变；安全和伦理问题。"
+        ],
+        "rubric": [
+          {
+            "content": "有利方面：疾病治疗、作物改良、酶的结构改造等…",
+            "score": 1
+          },
+          {
+            "content": "潜在风险：脱靶(误切割)带来的新的未知基因突变或癌变；安全和伦理问题。",
+            "score": 1
+          }
+        ]
+      },
+      "pages": [
+        9
+      ]
+    }
+  ]
+}

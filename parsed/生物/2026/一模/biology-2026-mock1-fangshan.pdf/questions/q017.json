@@ -1,0 +1,112 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|房山|生物|",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "stem": "学习以下材料，回答（1）～（4）题。",
+  "materials": [
+    "m001"
+  ],
+  "score": 10,
+  "pages": [
+    5,
+    6
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "中枢神经系统包括______，其发出的神经为周围神经系统，在痛觉感受神经参与下，B细胞在GC处受到抗原刺激后，增殖分化为______细胞，前者能分泌特异性抗体发挥免疫保护作用。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "脑和脊髓",
+          "浆细胞和记忆B细胞"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "multiple_choice",
+      "stem": "根据文中揭示的神经-免疫调控机制，下列推断合理的是______（多选）。",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\mathrm{PGE}_{2}$是机体受抗原刺激后激活痛觉神经的信号分子"
+        },
+        {
+          "key": "B",
+          "content": "敲除B细胞的CA-RA基因会导致痛觉神经无法释放CGRP"
+        },
+        {
+          "key": "C",
+          "content": "腺苷酸环化酶激活剂可以部分恢复CA-RA缺失小鼠GC的反应"
+        },
+        {
+          "key": "D",
+          "content": "辣椒素能直接作用于B细胞促进体液免疫"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A",
+          "C"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": "据图分析CGRP与B细胞CA-RA特异性结合，使细胞内产生第二信使cAMP的生物学意义______。",
+      "answer": {
+        "source": "question_document",
+        "content": "CGRP与B细胞CA-RA特异性结合，激活腺苷酸环化酶，酶具有高效性，产生大量cAMP，实现信号放大，促进B细胞参与GC的反应"
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "multiple_choice",
+      "stem": "为验证“CGRP是否以CA-RA为受体激活cAMP信号通路”，实验组所用材料、处理及检测指标应为______。",
+      "options": [
+        {
+          "key": "A",
+          "content": "野生型小鼠"
+        },
+        {
+          "key": "B",
+          "content": "敲除CA-RA基因的突变小鼠"
+        },
+        {
+          "key": "C",
+          "content": "喂食辣椒素"
+        },
+        {
+          "key": "D",
+          "content": "喂食乙酰胆碱"
+        },
+        {
+          "key": "E",
+          "content": "检测$\\mathrm{PGE}_{2}$的含量"
+        },
+        {
+          "key": "F",
+          "content": "检测cAMP的含量"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B",
+          "C",
+          "F"
+        ]
+      }
+    }
+  ]
+}

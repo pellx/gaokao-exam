@@ -1,0 +1,103 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2025|一模|石景山|生物|",
+  "id": "q019",
+  "label": "19",
+  "type": "composite",
+  "stem": "学习以下材料，回答（1）～（4）题。",
+  "materials": [
+    "m001"
+  ],
+  "score": 12,
+  "pages": [
+    7,
+    8
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "脂肪细胞中的线粒体将有氧呼吸第一阶段产生的______进一步氧化分解，产生______，同时释放能量。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "丙酮酸",
+          "$\\mathrm{CO_2}$ 和 $\\mathrm{H_2O}$"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": "饲喂高脂饮食的 $\\mathrm{RalA^{KO}}$ 小鼠和野生鼠的实验中，研究者还检测了其他指标。与野生鼠相比，$\\mathrm{RalA^{KO}}$ 小鼠的耗氧率______，线粒体中控制有氧呼吸相关酶的基因表达量______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "增加",
+          "增加"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": [
+        "研究人员构建了蛋白磷酸化酶 PP2Aa 高表达（$\\mathrm{Drp1^{SD}}$）和不表达的（$\\mathrm{Drp1^{SA}}$）的脂肪细胞，测得 $\\mathrm{Drp1^{SD}}$ 细胞的线粒体明显更长；同时还测定细胞的有机物氧化分解速率，结果如右图。此实验的目的是______。",
+        {
+          "asset": "a015"
+        },
+        "注：$\\mathrm{Drp1^{WT}}$ 表示未处理的脂肪细胞"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "探究 Drp1 Ser637 磷酸化水平对线粒体形态及功能的影响"
+      },
+      "score": 2,
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "multiple_choice",
+      "stem": "根据文中信息，下列说法正确的是______。",
+      "options": [
+        {
+          "key": "A",
+          "content": "脂肪细胞中的线粒体功能正常可防止能源物质过度堆积和肥胖"
+        },
+        {
+          "key": "B",
+          "content": "与未分裂的细胞相比，进行分裂的细胞中蛋白磷酸化酶 PP2Aa 活性升高"
+        },
+        {
+          "key": "C",
+          "content": "可开发 RalA 酶抑制剂作为保护线粒体的药物，解决肥胖症患者代谢问题"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A",
+          "C"
+        ]
+      },
+      "score": 2,
+      "pages": [
+        8
+      ]
+    }
+  ]
+}

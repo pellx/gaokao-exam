@@ -1,0 +1,157 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|石景山|物理|",
+  "id": "q016",
+  "label": "16.",
+  "type": "composite",
+  "score": 10,
+  "pages": [
+    5,
+    6
+  ],
+  "stem": "某同学借助实验室器材做“用单摆测量重力加速度的大小”的实验。",
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "multiple_choice",
+      "score": 2,
+      "stem": "实验时除用到秒表、刻度尺外，还应该用到下列器材中的________",
+      "options": [
+        {
+          "key": "A",
+          "content": "长约1m的细线"
+        },
+        {
+          "key": "B",
+          "content": "长约1m的橡皮绳"
+        },
+        {
+          "key": "C",
+          "content": "直径约2cm的匀质铁球"
+        },
+        {
+          "key": "D",
+          "content": "直径约10cm的匀质木球"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A",
+          "C"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "score": 2,
+      "stem": "该同学在摆球的平衡位置处安装光电门，利用光电门测量单摆的周期。从小球第1次遮光到第$n$次遮光，所用时间为$t$，则单摆的周期$T=$________",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\frac{2t}{n-1}$"
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "score": 2,
+      "stem": [
+        "该同学用游标卡尺测量小球的直径，如图所示，则小球直径为________cm",
+        {
+          "asset": "a_s01_p006_f01"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "2.235"
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "single_choice",
+      "score": 2,
+      "stem": "该同学利用一次测量数据计算得出的重力加速度数值大于当地的重力加速度的实际值，造成这一情况的原因可能是________",
+      "options": [
+        {
+          "key": "A",
+          "content": "摆动的振幅较小"
+        },
+        {
+          "key": "B",
+          "content": "摆球在摆动过程中未能保证始终在同一竖直面内，形成圆锥摆"
+        },
+        {
+          "key": "C",
+          "content": "开始计时时，过早按下秒表"
+        },
+        {
+          "key": "D",
+          "content": "摆球在摆动过程中悬点松动导致悬线变长"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      }
+    },
+    {
+      "id": "p5",
+      "label": "（5）",
+      "type": "single_choice",
+      "score": 2,
+      "stem": [
+        "由于实验室提供的刻度尺能测量的最大长度明显小于悬线长度，该同学设计了如图所示的装置。悬线（长度一定）穿过薄木板上的小孔，一端悬于$O$点，另一端系着小球。将薄木板水平固定，保持悬线竖直，实验时测得$O$点到小孔的距离$d$，对应小球摆动的周期$T$，改变板的高度重复实验。根据测量的多组数据，作出$T^2$-$d$图像，得到图像应为________",
+        {
+          "asset": "a_s01_p006_f03"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": [
+            {
+              "asset": "a_s01_p006_oa"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "content": [
+            {
+              "asset": "a_s01_p006_ob"
+            }
+          ]
+        },
+        {
+          "key": "C",
+          "content": [
+            {
+              "asset": "a_s01_p006_oc"
+            }
+          ]
+        },
+        {
+          "key": "D",
+          "content": [
+            {
+              "asset": "a_s01_p006_od"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      }
+    }
+  ]
+}

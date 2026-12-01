@@ -1,0 +1,119 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|昌平|生物|",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "stem": "肾素由肾脏球旁颗粒细胞（JG细胞）合成并分泌，在调控血压稳态的肾素-血管紧张素-醛固酮系统（RAAS）中可促进血管紧张素Ⅱ（AngⅡ）的生成，AngⅡ可引起血管收缩导致血压上升，也可促进醛固酮分泌导致血压上升。PIEZO2是机械敏感阳离子通道蛋白，为探究PIEZO2如何调控肾素分泌并影响血压，科研人员开展如下研究。",
+  "score": 12,
+  "pages": [
+    6
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "PIEZO2存在于肾脏JG细胞、外周血管壁细胞中，而皮质及髓质等部位的细胞中不存在，其原因是______。",
+      "answer": {
+        "source": "question_document",
+        "content": "基因的选择性表达"
+      },
+      "score": 2
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": [
+        "科研人员构建PIEZO2缺失小鼠，检测RAAS系统的相关指标，结果如下表。",
+        {
+          "table": {
+            "header": [
+              "组别",
+              "肾素（ng/ml）",
+              "AngⅡ（pg/ml）",
+              "醛固酮（pg/ml）",
+              "全身血压mmHg"
+            ],
+            "rows": [
+              [
+                "对照组",
+                "+",
+                "+",
+                "+",
+                "+"
+              ],
+              [
+                "实验组",
+                "++",
+                "+",
+                "+",
+                "++"
+              ]
+            ]
+          }
+        },
+        "注：“+”数量多少代表数值大小",
+        "实验结果表明______。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "PIEZO2对肾素分泌起负调控作用，PIEZO2缺失可不依赖RAAS升高全身血压"
+      },
+      "score": 2
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": [
+        "为进一步明确PIEZO2调节血压的机制，科研人员继续进行实验，结果如下图。",
+        {
+          "asset": "a010"
+        },
+        "已知ACE2酶可将AngⅡ转化为Ang（1-7），后者可激活入球小动脉上的特异性受体（MAS），从而调控肾小球滤过率（GFR）；钙离子浓度变化与肾素分泌有关；高GFR可触发全身外周血管代偿性轻度收缩，使外周阻力升高，最终导致血压轻度上升。请构建缺失PIEZO2引起血压升高的调节通路：______（用关键词、箭头、“+”和“-”等符号表示）。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          {
+            "asset": "a011",
+            "caption": "参考答案（4分）"
+          }
+        ]
+      },
+      "score": 4
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "composite",
+      "stem": "已知交感神经通路和致密斑前列腺素通路是刺激肾素合成与分泌的两大通路。",
+      "parts": [
+        {
+          "id": "p4a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "单独或联合阻断交感神经通路、致密斑前列腺素通路，均无法逆转或纠正PIEZO2缺失所引发的肾素升高等异常，证明PIEZO2对肾素的调控通路具有______性。",
+          "answer": {
+            "source": "question_document",
+            "content": "独立"
+          },
+          "score": 2
+        },
+        {
+          "id": "p4b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "综上所述，血压稳态是______调节的结果。",
+          "answer": {
+            "source": "question_document",
+            "content": "神经—体液"
+          },
+          "score": 2
+        }
+      ]
+    }
+  ]
+}

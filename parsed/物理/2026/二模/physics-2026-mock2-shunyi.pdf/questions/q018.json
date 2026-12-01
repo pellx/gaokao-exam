@@ -1,0 +1,68 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|顺义|物理|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "score": 9,
+  "pages": [
+    6
+  ],
+  "stem": [
+    "如图所示，M为粒子加速器；N为速度选择器，两平行导体板之间有相互垂直的匀强电场和匀强磁场，电场强度的大小为 $E$，方向竖直向下。从S点释放初速度为0、电荷量为 $q$、质量为 $m$ 的带正电粒子，经M加速后恰好以速度 $v$ 沿直线（图中平行于导体板的虚线）通过N。不计粒子重力。",
+    {
+      "asset": "a020"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "pages": [
+        6
+      ],
+      "stem": "求粒子加速器M的加速电压 $U$；",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$Uq=\\frac{1}{2}mv^2$",
+          "$U=\\frac{mv^2}{2q}$"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "pages": [
+        6
+      ],
+      "stem": "求速度选择器N两板间的磁感应强度 $B$ 的大小，并判断其方向；",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$Eq=Bqv$",
+          "$B=\\frac{E}{v}$",
+          "磁场方向垂直于纸面向里"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "pages": [
+        6
+      ],
+      "stem": "仍从S点释放另一初速度为0、电荷量为 $q$、质量为 $3m$ 的带正电粒子，粒子离开N时偏离图中虚线的距离为 $d$，求该粒子离开N时的动能 $E_k$。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$Uq+Eqd=E_k$",
+          "$E_k=\\frac{1}{2}mv^2+Eqd$"
+        ]
+      }
+    }
+  ]
+}

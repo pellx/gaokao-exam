@@ -1,0 +1,108 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2025|二模|朝阳|生物|",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "stem": "哺乳动物的脂肪组织包含白色脂肪组织（WAT）和棕色脂肪组织（BAT）。研究者研究了BAT对癌细胞的影响。",
+  "score": 12,
+  "pages": [
+    6
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "糖酵解是癌细胞获得能量的重要途径。糖酵解是有氧呼吸的第一阶段，该途径将葡萄糖分解为______，同时产生$\\mathrm{H}^+$，$\\mathrm{H}^+$被转运到胞外，引起细胞外酸化。",
+      "answer": {
+        "source": "question_document",
+        "content": "丙酮酸、[H]"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": [
+        "细胞外酸化速率（ECAR）反映细胞糖酵解能力。检测体外培养的乳腺癌细胞的ECAR，结果如图1。",
+        {
+          "asset": "a011",
+          "caption": "图1"
+        },
+        "注：寡霉素可抑制线粒体中ATP合成酶的功能；2-脱氧葡萄糖可与葡萄糖竞争糖酵解关键酶。"
+      ],
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "加入寡霉素后，ECAR继续上升的原因是细胞有氧呼吸受抑制，______，糖酵解加快。",
+          "answer": {
+            "source": "question_document",
+            "content": "细胞依赖无氧呼吸产生ATP以保证能量供应"
+          }
+        },
+        {
+          "id": "p2b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "加入葡萄糖和寡霉素后，ECAR值的变化均来源于糖酵解的速率变化而非其它产$\\mathrm{H}^+$途径的变化，证据是______。",
+          "answer": {
+            "source": "question_document",
+            "content": "加入2-脱氧葡萄糖后，ECAR值降至初始水平"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "composite",
+      "stem": [
+        "BAT在成年动物体内量很少。研究者向WAT中导入特定基因表达载体，使其转化为BAT，利用图2所示装置共培养BAT和乳腺癌细胞3天后，分离癌细胞，测定其数量和糖酵解能力。",
+        {
+          "asset": "a012",
+          "caption": "图2"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p3a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "与直接将两种细胞混合培养相比，图2装置可排除BAT细胞通过______影响癌细胞的可能。",
+          "answer": {
+            "source": "question_document",
+            "content": "直接接触"
+          }
+        },
+        {
+          "id": "p3b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "该实验设两组对照，对照组1为癌细胞单独培养，对照组2为______。",
+          "answer": {
+            "source": "question_document",
+            "content": "癌细胞与导入空载体的WAT用图2装置共培养"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "drawing",
+      "stem": "实验结果显示，两个对照组间无显著差异，而实验组与对照组差异显著，表明BAT对癌细胞的增殖和糖酵解能力有抑制作用。请在ECAR检测结果图中补充绘制实验组曲线。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          {
+            "asset": "a013",
+            "caption": "参考答案曲线图"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|零模|北师大实验中学|化学|",
+  "id": "q019",
+  "label": "19",
+  "type": "composite",
+  "score": 13,
+  "pages": [
+    10
+  ],
+  "stem": [
+    "实验小组探究溶液酸碱性对锰化合物和 $\\mathrm{Na_2S_2O_3}$ 氧化还原反应的影响。",
+    "资料：",
+    "i. $\\mathrm{MnO_4^{2-}}$ 呈绿色，$\\mathrm{MnO_2}$ 为棕黑色沉淀，$\\mathrm{Mn^{2+}}$ 几乎无色。",
+    "ii. $\\mathrm{MnO_4^{2-}}$ 在强碱性溶液中能稳定存在，在酸性、中性或弱碱性溶液中易转化为 $\\mathrm{MnO_4^-}$ 和 $\\mathrm{MnO_2}$。",
+    "iii. $\\mathrm{BaS_2O_3}$ 为微溶物。",
+    {
+      "table": {
+        "header": [
+          "实验",
+          "序号",
+          "试剂",
+          "现象"
+        ],
+        "rows": [
+          [
+            [
+              {
+                "asset": "a027"
+              }
+            ],
+            "I",
+            "a：10滴3 mol·L−1 H2SO4溶液\nb：20滴0.002 mol·L−1 Na2S2O3溶液",
+            "溶液紫色变浅至接近无色，静置一段时间后出现乳白色浑浊。"
+          ],
+          [
+            [
+              {
+                "asset": "a027"
+              }
+            ],
+            "II",
+            "a：10滴蒸馏水\nb：20滴0.002 mol·L−1 Na2S2O3溶液",
+            "紫色溶液逐渐褪色，产生棕黑色沉淀。"
+          ],
+          [
+            [
+              {
+                "asset": "a027"
+              }
+            ],
+            "III",
+            "a：10滴6 mol·L−1 NaOH溶液\nb：2滴0.002 mol·L−1 Na2S2O3溶液和18滴蒸馏水",
+            "溶液变为绿色，无沉淀生成，静置5 min，未见明显变化。"
+          ],
+          [
+            [
+              {
+                "asset": "a027"
+              }
+            ],
+            "IV",
+            "a：10滴6 mol·L−1 NaOH溶液\nb：20滴0.002 mol·L−1 Na2S2O3溶液",
+            "溶液变为绿色，无沉淀生成；静置5 min，绿色变浅，有棕黑色沉淀生成。"
+          ]
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "用离子方程式解释实验I中出现乳白色浑浊的原因____。",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\mathrm{2H^++S_2O_3^{2-}=S\\downarrow+SO_2\\uparrow+H_2O}$"
+      },
+      "score": 1,
+      "pages": [
+        10
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": "已知，实验I、II、III中 $\\mathrm{S_2O_3^{2-}}$ 均被氧化为 $\\mathrm{SO_4^{2-}}$。针对实验I、II、III进行分析：",
+      "parts": [
+        {
+          "id": "p2_1",
+          "label": "①",
+          "type": "short_answer",
+          "stem": "对于 $\\mathrm{KMnO_4}$ 氧化性的认识是____。",
+          "answer": {
+            "source": "question_document",
+            "content": "均可体现氧化性；在酸性溶液中被还原为Mn2+，在中性溶液中被还原为MnO2，在碱性溶液中被还原为MnO4^2−。"
+          },
+          "score": 2,
+          "pages": [
+            10
+          ]
+        },
+        {
+          "id": "p2_2",
+          "label": "②",
+          "type": "short_answer",
+          "stem": "实验II所得溶液中 $\\mathrm{SO_4^{2-}}$ 的检验方法为____。",
+          "answer": {
+            "source": "question_document",
+            "content": "加入足量盐酸，振荡，充分反应后过滤，向滤液中滴加BaCl2溶液，产生白色沉淀。"
+          },
+          "score": 2,
+          "pages": [
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "composite",
+      "parts": [
+        {
+          "id": "p3_1",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "实验III中“溶液变为绿色”相应反应的离子方程式为____。",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\mathrm{8MnO_4^-+S_2O_3^{2-}+10OH^-=8MnO_4^{2-}+2SO_4^{2-}+5H_2O}$"
+          },
+          "score": 2,
+          "pages": [
+            10
+          ]
+        },
+        {
+          "id": "p3_2",
+          "label": "②",
+          "type": "short_answer",
+          "stem": "实验IV中“静置5 min，有棕黑色沉淀生成”的可能原因：____（写出2点）。",
+          "answer": {
+            "source": "question_document",
+            "content": "MnO4^2−被过量的S2O3^2−还原产生MnO2；随着MnO4−与S2O3^2−反应过程中消耗OH−，溶液碱性减弱，MnO4^2−转化为MnO2。"
+          },
+          "score": 2,
+          "pages": [
+            10
+          ]
+        }
+      ],
+      "stem": "针对实验III、IV进行分析："
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": [
+        "针对实验III、IV继续探究：",
+        "① 实验V：向实验III的试管中继续滴加足量 $\\mathrm{H_2SO_4}$，振荡，溶液立即变为紫红色，产生棕黑色沉淀。",
+        "② 实验VI：向实验IV的试管中继续滴加足量 $\\mathrm{H_2SO_4}$，振荡，绿色溶液迅速变为无色，棕黑色沉淀逐渐减少直至消失。静置一段时间后出现乳白色浑浊。",
+        "对比实验V、VI，结合方程式分析实验VI滴加 $\\mathrm{H_2SO_4}$ 后溶液未见紫红色的可能原因____。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "酸性条件下，可发生反应：2MnO4^2−+S2O3^2−+6H+=2Mn2++2SO4^2−+3H2O；或酸性条件下，可发生反应3MnO4^2−+4H+=2MnO4−+MnO2+2H2O（反应i）、8MnO4−+5S2O3^2−+14H+=8Mn2++10SO4^2−+7H2O（反应ii），反应ii速率快于反应i。（其他答案合理给分）"
+      },
+      "score": 2,
+      "pages": [
+        10
+      ]
+    },
+    {
+      "id": "p5",
+      "label": "（5）",
+      "type": "drawing",
+      "stem": [
+        "综合上述实验，在下图中用连线的方式补充完善实验I~VI已证实的锰化合物转化关系。",
+        {
+          "asset": "a028"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          {
+            "asset": "a033"
+          }
+        ]
+      },
+      "score": 2,
+      "pages": [
+        10
+      ]
+    }
+  ],
+  "materials": [
+    "m003"
+  ]
+}

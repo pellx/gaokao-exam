@@ -1,0 +1,137 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|门头沟|生物|",
+  "id": "q016",
+  "label": "16",
+  "type": "composite",
+  "stem": "椎间盘衰老和退变的核心病理过程是线粒体异常引发的髓核细胞凋亡，科研人员对其机制进行研究。",
+  "score": 12,
+  "pages": [
+    5
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "线粒体是细胞进行______的主要场所，髓核细胞的线粒体功能障碍会导致______合成减少，细胞能量供应不足，最终引发细胞凋亡。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "有氧呼吸",
+          "ATP（腺苷三磷酸）"
+        ]
+      },
+      "score": 3
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": [
+        "研究人员建立髓核细胞退变模型（模型组，模拟细胞凋亡过程），检测髓核细胞中促进线粒体分裂和融合相关蛋白的表达量（图1、图2）。结果表明，退变的髓核细胞中线粒体______。",
+        {
+          "asset": "a008",
+          "caption": "图1"
+        },
+        {
+          "asset": "a009",
+          "caption": "图2"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "分裂增强、融合减少"
+      },
+      "score": 2,
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "composite",
+      "stem": "已有研究发现，线粒体中的去乙酰化酶3（Sirt3）在线粒体执行正常功能过程中起着重要作用。研究者在模型组细胞中过表达Sirt3基因（实验组）开展相关研究。",
+      "parts": [
+        {
+          "id": "p3a",
+          "label": "①",
+          "type": "drawing",
+          "stem": [
+            "实验证明Sirt3可缓解退变髓核细胞中的线粒体功能障碍，请在图3中补充绘出能证明上述结论的结果。（注：活性氧水平高低和线粒体损伤程度成正相关）",
+            {
+              "asset": "a010",
+              "caption": "图3"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": [
+              {
+                "asset": "a011"
+              }
+            ]
+          },
+          "score": 2,
+          "pages": [
+            5,
+            12
+          ]
+        },
+        {
+          "id": "p3b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": [
+            "蛋白激酶（AMPK）可通过影响线粒体动力相关蛋白（Drp1）的活性维持线粒体分裂和融合的动态平衡。研究人员进一步检测各组细胞中相关蛋白含量（图4）。据此说明，Sirt3通过______保证线粒体正常分裂和融合。",
+            {
+              "asset": "a012",
+              "caption": "图4"
+            },
+            "注：p-为磷酸化，磷酸化蛋白才有活性"
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "激活AMPK并抑制Drp1的活性"
+          },
+          "score": 2,
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "p3c",
+          "label": "③",
+          "type": "short_answer",
+          "stem": "研究者进一步在实验组细胞中加入AMPK特异性抑制剂，检测发现细胞活性氧相对含量与模型组基本相同。该实验的目的是______。",
+          "answer": {
+            "source": "question_document",
+            "content": "验证Sirt3是否依赖AMPK发挥功能"
+          },
+          "score": 2,
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "结合本研究，提出一个延缓椎间盘退变的潜在治疗思路。",
+      "answer": {
+        "source": "question_document",
+        "content": "开发能激活Sirt3的药物（能激活AMPK/Drp1信号通路的药物）"
+      },
+      "score": 1,
+      "pages": [
+        5
+      ]
+    }
+  ]
+}

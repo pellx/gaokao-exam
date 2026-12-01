@@ -1,0 +1,181 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|朝阳|化学|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "materials": [
+    "m001",
+    "m003"
+  ],
+  "stem": [
+    "白云石的主要化学成分为 $\\mathrm{CaMg(CO_3)_2}$（不考虑其他杂质）。利用白云石制备高纯氧化镁的流程示意图如下。",
+    {
+      "asset": "a019"
+    },
+    "已知：",
+    {
+      "table": {
+        "header": [
+          "物质",
+          "$\\mathrm{Ca(OH)_2}$",
+          "$\\mathrm{Mg(OH)_2}$",
+          "$\\mathrm{CaCO_3}$",
+          "$\\mathrm{MgCO_3}$",
+          "$\\mathrm{CaC_2O_4}$",
+          "$\\mathrm{MgC_2O_4}$"
+        ],
+        "rows": [
+          [
+            "$K_{sp}$",
+            "$5.5\\times10^{-6}$",
+            "$5.6\\times10^{-12}$",
+            "$3.4\\times10^{-9}$",
+            "$6.8\\times10^{-6}$",
+            "$2.3\\times10^{-9}$",
+            "$4.8\\times10^{-6}$"
+          ]
+        ]
+      }
+    },
+    {
+      "table": {
+        "header": [
+          "物质",
+          "$\\mathrm{H_2CO_3}$ $K_{a1}$",
+          "$\\mathrm{H_2CO_3}$ $K_{a2}$",
+          "$\\mathrm{H_2C_2O_4}$ $K_{a1}$",
+          "$\\mathrm{H_2C_2O_4}$ $K_{a2}$"
+        ],
+        "rows": [
+          [
+            "$K_a$",
+            "$4.5\\times10^{-7}$",
+            "$4.7\\times10^{-11}$",
+            "$5.5\\times10^{-2}$",
+            "$1.5\\times10^{-4}$"
+          ]
+        ]
+      }
+    }
+  ],
+  "score": 11,
+  "pages": [
+    9
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "白云石煅烧前需粉碎，其作用是______。",
+      "answer": {
+        "source": "question_document",
+        "content": "增大矿石的受热面积，提高反应速率，使反应更充分（2分）"
+      },
+      "score": 2
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": "“煅烧粉”中 $n(\\mathrm{CaO})=n(\\mathrm{MgO})$，“消化”所得的上清液中 $c(\\mathrm{Ca^{2+}})$______$c(\\mathrm{Mg^{2+}})$（填“>”“=”或“<”）。",
+      "answer": {
+        "source": "question_document",
+        "content": ">（1分）"
+      },
+      "score": 1
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "composite",
+      "stem": [
+        "在不同的“碳化”终点pH下，固体A中的主要物质如下表。",
+        {
+          "table": {
+            "header": [
+              "终点pH",
+              "固体A中的主要物质"
+            ],
+            "rows": [
+              [
+                "12",
+                "$\\mathrm{CaCO_3}$、$\\mathrm{Mg(OH)_2}$、$\\mathrm{Ca(OH)_2}$"
+              ],
+              [
+                "11",
+                "$\\mathrm{CaCO_3}$、$\\mathrm{Mg(OH)_2}$"
+              ],
+              [
+                "9",
+                "$\\mathrm{CaCO_3}$、$\\mathrm{Mg(OH)_2}$（量均比pH=11少）"
+              ],
+              [
+                "8",
+                "$\\mathrm{CaCO_3}$（量比pH=9少）"
+              ]
+            ]
+          }
+        },
+        "根据固体A组成的变化，确定pH=8为“碳化”终点。"
+      ],
+      "parts": [
+        {
+          "id": "r1",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": [
+            "“碳化”至pH=8的过程中，固体A的组成发生的原因是：",
+            "$\\mathrm{Ca(OH)_2}+\\mathrm{CO_2}=\\mathrm{CaCO_3}\\downarrow+\\mathrm{H_2O}$、______（填化学方程式）。"
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "$\\mathrm{Mg(OH)_2}+2\\mathrm{CO_2}=\\mathrm{Mg(HCO_3)_2}$、$\\mathrm{CaCO_3}+\\mathrm{CO_2}+\\mathrm{H_2O}=\\mathrm{Ca(HCO_3)_2}$（2分）"
+          },
+          "score": 2
+        },
+        {
+          "id": "r2",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "若“碳化”至pH=9时加入适量 $\\mathrm{(NH_4)_2C_2O_4}$ 可提高产品中MgO的纯度，原因是______。",
+          "answer": {
+            "source": "question_document",
+            "content": "将 $\\mathrm{Ca^{2+}}$ 转化为不溶于 $\\mathrm{CO_2}$ 的 $\\mathrm{CaC_2O_4}$，降低滤液A中 $c(\\mathrm{Ca^{2+}})$（2分）"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "fill_blank",
+      "stem": "写出“热解”过程的离子方程式：______。",
+      "answer": {
+        "source": "question_document",
+        "content": "$5\\mathrm{Mg^{2+}}+10\\mathrm{HCO_3^-}\\xrightarrow{\\Delta}\\mathrm{Mg_5(OH)_2(CO_3)_4\\cdot 4H_2O}+6\\mathrm{CO_2}\\uparrow$（2分）"
+      },
+      "score": 2
+    },
+    {
+      "id": "p5",
+      "label": "（5）",
+      "type": "fill_blank",
+      "stem": [
+        "煅烧 $\\mathrm{Mg_5(OH)_2(CO_3)_4\\cdot 4H_2O}$，剩余固体质量随温度变化如下。",
+        {
+          "asset": "a020"
+        },
+        "已知相对分子质量：$\\mathrm{Mg_5(OH)_2(CO_3)_4\\cdot 4H_2O}$ 466；MgO 40",
+        "写出M→N的过程中发生反应的化学方程式：______。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "$\\mathrm{Mg_5(OH)_2(CO_3)_4}\\xrightarrow{260-500\\ ^\\circ\\mathrm{C}}5\\mathrm{MgO}+4\\mathrm{CO_2}\\uparrow+\\mathrm{H_2O}$（2分）"
+      },
+      "score": 2
+    }
+  ]
+}

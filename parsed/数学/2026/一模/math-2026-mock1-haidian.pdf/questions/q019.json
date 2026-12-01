@@ -1,0 +1,50 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|海淀|数学|",
+  "id": "q019",
+  "label": "（19）",
+  "type": "composite",
+  "stem": "已知椭圆 $E:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的离心率为 $\\frac{\\sqrt3}{2}$，其左、右焦点和上顶点构成的三角形面积为 $3\\sqrt3$.",
+  "score": 15,
+  "pages": [
+    4
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（Ⅰ）",
+      "type": "calculation",
+      "stem": "求椭圆 $E$ 的方程；",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\frac{x^2}{12}+\\frac{y^2}{3}=1$"
+      },
+      "analysis": [
+        "由题意得 $\\begin{cases}\\frac ca=\\frac{\\sqrt3}{2},\\\\ \\frac12\\cdot2c\\cdot b=3\\sqrt3,\\\\ a^2=b^2+c^2\\end{cases}$ 解得 $a=2\\sqrt3$，$b=\\sqrt3$，$c=3$.",
+        "所以椭圆 $E$ 的方程为 $\\frac{x^2}{12}+\\frac{y^2}{3}=1$."
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（Ⅱ）",
+      "type": "calculation",
+      "stem": "设 $O$ 为坐标原点，$M(x_0,y_0)$ 为第一象限内 $E$ 上的动点，点 $N$ 在直线 $y=-2$ 上，且 $OM\\perp ON$. 过 $A(0,3)$ 作 $MN$ 的垂线交直线 $OM$ 于 $B$，求 $|AB|$ 的值.",
+      "answer": {
+        "source": "question_document",
+        "content": "$2\\sqrt3$"
+      },
+      "analysis": [
+        "设 $N(t,-2)$. 因为 $OM\\perp ON$，所以 $tx_0-2y_0=0$.",
+        "当 $t=x_0$ 时，$\\begin{cases}tx_0-2y_0=0,\\\\ x_0^2+4y_0^2=12,\\end{cases}$ 解得 $y_0=\\frac32$，$x_0=\\sqrt3$.",
+        "直线 $OM$ 为 $y=\\frac{\\sqrt3}{2}x$，又直线 $AB$ 为 $y=3$，所以 $B(2\\sqrt3,3)$，$|AB|=2\\sqrt3$.",
+        "法一：当 $t\\ne x_0$ 时，$k_{MN}=\\frac{y_0+2}{x_0-t}=\\frac{y_0+2}{x_0-\\frac{2y_0}{x_0}}=-\\frac{x_0}{2(2y_0-3)}$，所以 $k_{AB}=\\frac{2(2y_0-3)}{x_0}$，直线 $AB$ 的方程为 $y=\\frac{2(2y_0-3)}{x_0}x+3$，又 $OM$ 为 $y=\\frac{y_0}{x_0}x$，联立得 $x_B=\\frac{x_0}{2-y_0}$，所以 $y_B=\\frac{y_0}{2-y_0}$.",
+        "所以 $|AB|=\\sqrt{(\\frac{x_0}{2-y_0})^2+(\\frac{y_0}{2-y_0}-3)^2}=\\sqrt{\\frac{x_0^2+16y_0^2-48y_0+36}{4-4y_0+y_0^2}}=2\\sqrt3$.",
+        "法二：当 $t\\ne x_0$ 时，$k_{MN}=\\frac{y_0+2}{x_0-t}$，所以 $k_{AB}=-\\frac{x_0-t}{y_0+2}$，$AB$ 方程为 $y=-\\frac{x_0-t}{y_0+2}x+3$，又 $OM$ 为 $y=\\frac{y_0}{x_0}x$，联立得 $(\\frac{y_0}{x_0}+\\frac{x_0-t}{y_0+2})x=3$，$\\frac{y_0^2+2y_0+x_0^2-tx_0}{x_0(y_0+2)}x=3$，$\\frac{y_0^2+x_0^2}{x_0(y_0+2)}x=3$，$\\frac{12-3y_0^2}{x_0(y_0+2)}x=3$，$x_B=\\frac{x_0}{2-y_0}$，所以 $y_B=\\frac{y_0}{2-y_0}$.",
+        "所以 $|AB|=\\sqrt{(\\frac{x_0}{2-y_0})^2+(\\frac{y_0}{2-y_0}-3)^2}=\\sqrt{\\frac{x_0^2+16y_0^2-48y_0+36}{4-4y_0+y_0^2}}=2\\sqrt3$."
+      ]
+    }
+  ],
+  "materials": [
+    "m003"
+  ]
+}

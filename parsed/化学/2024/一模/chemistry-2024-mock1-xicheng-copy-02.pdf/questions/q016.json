@@ -1,0 +1,222 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|一模|西城|化学|",
+  "id": "q016",
+  "label": "16",
+  "type": "composite",
+  "stem": [
+    "以方铅矿（主要含 PbS、FeS）和废铅膏（主要含 $\\mathrm{PbO_2}$、PbO）为原料联合提铅的一种流程示意图如下。",
+    {
+      "asset": "a017"
+    },
+    "已知：ⅰ. $\\mathrm{PbCl_2(s) + 2Cl^-(aq) \\rightleftharpoons [PbCl_4]^{2-}(aq)}$　$\\Delta H>0$",
+    "ⅱ.",
+    {
+      "table": {
+        "header": [
+          "物质",
+          "$\\mathrm{PbCl_2}$",
+          "$\\mathrm{PbCO_3}$",
+          "$\\mathrm{Pb(OH)_2}$"
+        ],
+        "rows": [
+          [
+            "$K_{sp}$",
+            "$1.6\\times10^{-5}$",
+            "$1.2\\times10^{-14}$",
+            "$1.6\\times10^{-15}$"
+          ]
+        ]
+      }
+    }
+  ],
+  "score": 13,
+  "pages": [
+    7
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "composite",
+      "stem": [
+        "浸出",
+        "90 ℃ 时，加入过量的盐酸和 $\\mathrm{MgCl_2}$ 溶液的混合液将铅元素全部以 $\\mathrm{[PbCl_4]^{2-}}$ 形式浸出。"
+      ],
+      "parts": [
+        {
+          "id": "p1_1",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": [
+            "“浸出”过程中，发生的主要反应有：",
+            "Ⅰ. $\\mathrm{FeS + 2H^+ \\xrightarrow{\\Delta} Fe^{2+} + H_2S\\uparrow}$",
+            "Ⅱ. $\\mathrm{PbO_2 + PbS + 4H^+ + 8Cl^- \\xrightarrow{\\Delta} 2[PbCl_4]^{2-} + S + 2H_2O}$",
+            "Ⅲ. ______（浸出 PbO 的离子方程式）"
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "$\\mathrm{PbO + 2H^+ + 4Cl^- \\xrightarrow{\\Delta} [PbCl_4]^{2-} + H_2O}$"
+          },
+          "score": 2,
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "p1_2",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": [
+            "Ⅰ 生成的 $\\mathrm{Fe^{2+}}$ 作 Ⅱ 的催化剂使浸出速率增大，其催化过程可表示为：",
+            "ⅰ. $\\mathrm{2Fe^{2+} + PbO_2 + 4H^+ + 4Cl^- \\xrightarrow{\\Delta} 2Fe^{3+} + [PbCl_4]^{2-} + 2H_2O}$",
+            "ⅱ. ______（离子方程式）"
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "$\\mathrm{2Fe^{3+} + PbS + 4Cl^- \\rightleftharpoons 2Fe^{2+} + [PbCl_4]^{2-} + S}$"
+          },
+          "score": 2,
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "p1_3",
+          "label": "③",
+          "type": "fill_blank",
+          "stem": "充分浸出后，分离出含 $\\mathrm{[PbCl_4]^{2-}}$ 溶液的方法是______。",
+          "answer": {
+            "source": "question_document",
+            "content": "趁热过滤"
+          },
+          "score": 1,
+          "pages": [
+            7
+          ]
+        }
+      ],
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": [
+        "结晶",
+        "向含 $\\mathrm{[PbCl_4]^{2-}}$ 的溶液中加入适量的冷水结晶获得 $\\mathrm{PbCl_2}$，结合浓度商（$Q$）与平衡常数（$K$）的影响因素及大小关系，解释加入冷水的作用：______。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "$\\mathrm{PbCl_2(s) + 2Cl^-(aq) \\rightleftharpoons [PbCl_4]^{2-}(aq)}$ 的 $\\Delta H>0$，加入冷水，温度降低，$K$ 减小，溶液被稀释，$Q$ 增大，$Q>K$，平衡逆向移动，析出 $\\mathrm{PbCl_2}$ 晶体"
+      },
+      "score": 2,
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "composite",
+      "stem": [
+        "脱氯碳化",
+        "室温时，向 $\\mathrm{NH_4HCO_3}$ 溶液中加入少量浓氨水调至 pH=10，然后加入 $\\mathrm{PbCl_2}$ 固体进行脱氯碳化。"
+      ],
+      "parts": [
+        {
+          "id": "p3_1",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "随着脱氯碳化反应进行，溶液的 pH______（填“增大”“减小”或“不变”）。",
+          "answer": {
+            "source": "question_document",
+            "content": "减小"
+          },
+          "score": 1,
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "p3_2",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "脱氯碳化过程中，检测到 $\\mathrm{Pb(OH)_2}$。$\\mathrm{PbCl_2}$ 浊液转化为 $\\mathrm{Pb(OH)_2}$ 的最低 pH=______。（$\\sqrt[3]{4}\\approx1.6$）",
+          "answer": {
+            "source": "question_document",
+            "content": "7.5"
+          },
+          "score": 1,
+          "pages": [
+            7
+          ]
+        }
+      ],
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "composite",
+      "stem": [
+        "还原",
+        "将 PbO 溶于 NaOH 溶液可制备 $\\mathrm{NaHPbO_2}$，反应：$\\mathrm{PbO + OH^- = HPbO_2^-}$。制备高纯铅的原电池原理示意图如右图所示。",
+        {
+          "asset": "a018"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p4_1",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "获得高纯铅的电极是______（填“正极”或“负极”）。",
+          "answer": {
+            "source": "question_document",
+            "content": "正极"
+          },
+          "score": 1,
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "p4_2",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "电池的总反应的离子方程式是______。",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\mathrm{HPbO_2^- + H_2 = Pb + OH^- + H_2O}$"
+          },
+          "score": 1,
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "p4_3",
+          "label": "③",
+          "type": "fill_blank",
+          "stem": "从物质和能量利用的角度说明该工艺的优点：______。",
+          "answer": {
+            "source": "question_document",
+            "content": "NaOH 可循环使用，制备高纯铅的过程中获得电能"
+          },
+          "score": 2,
+          "pages": [
+            7
+          ]
+        }
+      ],
+      "pages": [
+        7
+      ]
+    }
+  ]
+}

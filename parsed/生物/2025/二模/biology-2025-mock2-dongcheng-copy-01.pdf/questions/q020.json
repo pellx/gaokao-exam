@@ -1,0 +1,117 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2025|二模|东城|生物|",
+  "id": "q020",
+  "label": "20",
+  "type": "composite",
+  "stem": "我国科研人员培育出复粒水稻（CL），与普通单粒水稻（NCL）相比，具有多粒簇生的特点。",
+  "score": 12,
+  "pages": [
+    9
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "油菜素内酯（BR）是一种植物激素，是参与调节水稻籽粒生长发育的有机物，作用具有______的特点。",
+      "answer": {
+        "source": "question_document",
+        "content": "微量、高效"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": [
+        "如图1所示，幼穗中分生组织将发育形成不同部位。研究人员检测了CL和NCL幼穗不同部位中BRD3（BR降解酶）的表达量。结果显示：与NCL相比，CL中______。",
+        {
+          "asset": "a017",
+          "caption": "图1"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "BRD3基因表达量在P中高，在S中无显著差异"
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": [
+        "研究人员利用图2质粒转录得到两种RNA探针，通过RNA杂交技术检测幼穗组织相关基因转录情况，具体步骤如下表，请将实验材料补充完整（填选项）。",
+        {
+          "asset": "a018",
+          "caption": "图2"
+        },
+        {
+          "table": {
+            "header": [
+              "步骤",
+              "实验组（探针序列与BRD3的mRNA互补）",
+              "对照组（探针序列与BRD3的mRNA相同）"
+            ],
+            "rows": [
+              [
+                "使用限制酶将图2质粒切成线形",
+                "①______",
+                "②______"
+              ],
+              [
+                "使用RNA聚合酶转录得到RNA，制备带标记的探针",
+                "③______",
+                "④______"
+              ],
+              [
+                "取NCL和CL幼穗的组织，制作成临时装片"
+              ],
+              [
+                "将探针加入处理好的装片中，结合探针的部位会产生显色反应"
+              ]
+            ]
+          }
+        },
+        "a. NcoⅠ　b. SalⅠ　c. T7RNA聚合酶　d. SP6RNA聚合酶",
+        "观察2种水稻幼穗组织显色情况，在答题卡的图中标出预期结果。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "①a　②b　③d　④c",
+          {
+            "asset": "a019",
+            "caption": "参考答案图示"
+          }
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "fill_blank",
+      "stem": [
+        "蛋白GSK和MADS均为BR信号通路中的调控因子，在体外进行实验的处理和结果如图3，结果说明______。经过一系列的研究，科研人员阐明了水稻通过BR-GSK-MADS通路调控复粒性状。",
+        {
+          "asset": "a020",
+          "caption": "图3"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "GSK蛋白促进MADS磷酸化"
+      }
+    },
+    {
+      "id": "p5",
+      "label": "（5）",
+      "type": "short_answer",
+      "stem": "已有研究表明，BR缺陷水稻的籽粒通常会变小。请从基因选择性表达的角度解释“CL同时具有多粒簇生和籽粒不变小特点”的原因。",
+      "answer": {
+        "source": "question_document",
+        "content": "CL的BRD3基因在花梗分生组织中表达量高，BR含量低，通过BR-GSK-MADS通路促进复粒性状形成；在小穗分生组织中表达量低，BR含量高，保证籽粒不变小。"
+      }
+    }
+  ]
+}

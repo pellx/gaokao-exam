@@ -1,0 +1,64 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|昌平|数学|",
+  "id": "q017",
+  "label": "（17）",
+  "type": "composite",
+  "stem": [
+    "如图，在直三棱柱 $ABC-A_1B_1C_1$ 中，$AB\\perp AC$，$AA_1=AC=2$，$AB=1$.",
+    {
+      "asset": "a003"
+    }
+  ],
+  "score": 13,
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（Ⅰ）",
+      "type": "proof",
+      "stem": "求证：$A_1C\\perp BC_1$；",
+      "analysis": [
+        "法一：在直三棱柱 $ABC-A_1B_1C_1$ 中，连接 $AC_1$.",
+        "因为 $A_1A\\perp$ 平面 $ABC$，所以 $A_1A\\perp AC$，$A_1A\\perp AB$，$A_1A=AC=2$，所以四边形 $A_1ACC_1$ 是正方形. 所以 $A_1C\\perp AC_1$.",
+        "因为 $AB\\perp AC$，$AB\\perp AA_1$，$AC\\cap AA_1=A$，所以 $AB\\perp$ 平面 $A_1ACC_1$. 所以 $AB\\perp A_1C$.",
+        "因为 $AB\\cap AC_1=A$，所以 $A_1C\\perp$ 平面 $ABC_1$. 因为 $BC_1\\subset$ 平面 $ABC_1$，所以 $A_1C\\perp BC_1$.",
+        "法二：因为 $AA_1\\perp AB$，$AA_1\\perp AC$，$AB\\perp AC$，如图建立空间直角坐标系 $A-xyz$. 则 $A(0,0,0),B(1,0,0),C(0,2,0),A_1(0,0,2),C_1(0,2,2)$.",
+        "所以 $\\overrightarrow{A_1C}=(0,2,-2)$，$\\overrightarrow{BC_1}=(-1,2,2)$. 因为 $\\overrightarrow{A_1C}\\cdot\\overrightarrow{BC_1}=(0,2,-2)\\cdot(-1,2,2)=4-4=0$，所以 $A_1C\\perp BC_1$."
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（Ⅱ）",
+      "type": "calculation",
+      "stem": "求直线 $BC_1$ 与平面 $A_1BC$ 所成角的正弦值；",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\frac{\\sqrt{6}}{9}$"
+      },
+      "analysis": [
+        "$\\overrightarrow{BA_1}=(-1,0,2),\\overrightarrow{BC}=(-1,2,0),\\overrightarrow{BC_1}=(-1,2,2)$. 设平面 $A_1BC$ 的法向量为 $\\mathbf{n}=(x,y,z)$，则 $\\begin{cases}\\mathbf{n}\\cdot\\overrightarrow{BA_1}=0,\\\\\\mathbf{n}\\cdot\\overrightarrow{BC}=0,\\end{cases}$ 即 $\\begin{cases}-x+2z=0,\\\\-x+2y=0.\\end{cases}$ 令 $x=2$，则 $y=z=1$. 所以 $\\mathbf{n}=(2,1,1)$.",
+        "设直线 $BC_1$ 与平面 $A_1BC$ 所成角为 $\\theta$，则 $\\sin\\theta=|\\cos\\langle\\mathbf{n},\\overrightarrow{BC_1}\\rangle|=\\frac{|\\mathbf{n}\\cdot\\overrightarrow{BC_1}|}{|\\mathbf{n}||\\overrightarrow{BC_1}|}=\\frac{|2\\times(-1)+1\\times2+1\\times2|}{\\sqrt{6}\\times\\sqrt{9}}=\\frac{2}{3\\sqrt{6}}=\\frac{\\sqrt{6}}{9}$."
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（Ⅲ）",
+      "type": "short_answer",
+      "stem": "在线段 $BC_1$ 上是否存在点 $D$，使 $A_1B\\perp$ 平面 $ACD$？若存在，求出 $\\frac{BD}{BC_1}$ 的值；若不存在，请说明理由.",
+      "answer": {
+        "source": "question_document",
+        "content": "存在，$\\frac{BD}{BC_1}=\\frac{1}{5}$"
+      },
+      "analysis": [
+        "因为 $CA\\perp AB$，$CA\\perp AA_1$，$AB\\cap AA_1=A$，所以 $CA\\perp$ 平面 $ABB_1A_1$. 所以 $CA\\perp A_1B$.",
+        "所以要在线段 $BC_1$ 上存在点 $D$，使得 $A_1B\\perp$ 平面 $ACD$，只需 $A_1B\\perp AD$.",
+        "设 $\\overrightarrow{BD}=\\lambda\\overrightarrow{BC_1}(0\\le\\lambda\\le1)$. 则 $\\overrightarrow{BD}=\\lambda\\overrightarrow{BC_1}=\\lambda(-1,2,2)=(-\\lambda,2\\lambda,2\\lambda)$. 所以 $\\overrightarrow{AD}=\\overrightarrow{AB}+\\overrightarrow{BD}=(1-\\lambda,2\\lambda,2\\lambda)$.",
+        "因为 $\\overrightarrow{A_1B}=(1,0,-2)$，当 $\\overrightarrow{A_1B}\\cdot\\overrightarrow{AD}=0$，即 $1-\\lambda-4\\lambda=0$ 时，$\\lambda=\\frac{1}{5}$.",
+        "所以在线段 $BC_1$ 上存在点 $D$，当 $\\frac{BD}{BC_1}=\\frac{1}{5}$ 时，使得 $A_1B\\perp$ 平面 $ACD$."
+      ]
+    }
+  ],
+  "pages": [
+    3
+  ]
+}

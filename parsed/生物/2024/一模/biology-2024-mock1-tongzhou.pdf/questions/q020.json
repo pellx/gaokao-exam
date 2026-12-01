@@ -1,0 +1,109 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|一模|通州|生物|",
+  "id": "q020",
+  "label": "20",
+  "type": "composite",
+  "materials": [
+    "m001"
+  ],
+  "stem": "学习下面材料，回答（1）~（5）题。",
+  "score": 12,
+  "pages": [
+    6,
+    7
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "细菌将外源DNA整合到CRISPR序列中，是对可遗传变异类型中的______的扩展。",
+      "answer": {
+        "source": "question_document",
+        "content": "基因重组"
+      },
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": "结合图1分析，有害的外源DNA被细菌整合并插入到CRISPR序列中，成为______序列，CRISPR序列中______序列的转录产物存在核酸酶的识别位点，因此Pre-crRNA被剪切形成crRNA。结合图2分析，tracrRNA和crRNA有______（选填“相同”“互补”）序列，可相互结合，进而与Cas蛋白形成效应复合物。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "间隔",
+          "重复",
+          "互补"
+        ]
+      },
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": "结合文章分析图2中RNA①是______（选填“crRNA”“tracrRNA”），起到对外源DNA的识别作用，进而将复合物精准定位。",
+      "answer": {
+        "source": "question_document",
+        "content": "crRNA"
+      },
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "multiple_choice",
+      "stem": "下列说法正确的有______（多选）。",
+      "options": [
+        {
+          "key": "A",
+          "content": "细菌体内的Cas是具有类似解旋酶和限制酶作用的双功能蛋白"
+        },
+        {
+          "key": "B",
+          "content": "Cas剪切外源DNA片段的精准性与RNA①的长度呈正相关"
+        },
+        {
+          "key": "C",
+          "content": "可通过CRISPR-Cas技术靶向治疗21-三体综合征患者"
+        },
+        {
+          "key": "D",
+          "content": "细菌CRISPR序列中重复序列的种间差异小于间隔序列"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A",
+          "B",
+          "D"
+        ]
+      },
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "p5",
+      "label": "（5）",
+      "type": "short_answer",
+      "stem": "从进化观分析，转入有益基因时，细菌CRISPR基因功能缺失的积极意义是______。",
+      "answer": {
+        "source": "question_document",
+        "content": "获取有益基因，获得新性状，更好的适应环境"
+      },
+      "pages": [
+        7
+      ]
+    }
+  ]
+}

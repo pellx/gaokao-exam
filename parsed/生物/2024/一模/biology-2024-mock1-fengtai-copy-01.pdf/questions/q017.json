@@ -1,0 +1,128 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|一模|丰台|生物|",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "stem": "研究人员利用水稻突变体对相关基因进行研究。",
+  "score": 12,
+  "pages": [
+    7
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "multiple_choice",
+      "stem": "将水稻“中花 11”的叶片愈伤组织与农杆菌共培养，外源 T-DNA（含 bar 标记基因）会整合到水稻基因组，获得水稻突变体库。该突变体库中包含株高、叶色、叶型、育性、分蘖数等明显性状改变，构建该突变体库的过程中，引起性状改变的原因可能有（多选）",
+      "options": [
+        {
+          "key": "A",
+          "content": "实验操作中其它微生物的污染"
+        },
+        {
+          "key": "B",
+          "content": "实验过程中偶然接触紫外线或化学药品"
+        },
+        {
+          "key": "C",
+          "content": "DNA 复制过程中的 DNA 序列变化"
+        },
+        {
+          "key": "D",
+          "content": "外源 T-DNA 的插入导致 DNA 序列变化"
+        },
+        {
+          "key": "E",
+          "content": "组织培养过程中染色体的互换"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": "对突变体库进行自交和表型筛选获得纯合的早衰突变体。为研究早衰突变与 T-DNA 整合之间的关系，将纯合的早衰突变体与“中花 11”回交之后，分析 $F_2$ 的性状分离情况和对 bar 基因的 PCR 检测结果：",
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "若 $F_2$ 的正常植株∶早衰植株=3∶1，则突变体的早衰性状是由______控制的；",
+          "answer": {
+            "source": "question_document",
+            "content": "隐性单基因"
+          }
+        },
+        {
+          "id": "p2b",
+          "label": "②",
+          "type": "other",
+          "stem": "若 $F_2$ 的所有植株中含 bar 基因与不含 bar 基因之比为 3∶1，则 T-DNA 是单个插入；"
+        },
+        {
+          "id": "p2c",
+          "label": "③",
+          "type": "fill_blank",
+          "stem": [
+            "若 $F_2$ 的______，则该突变为 T-DNA 插入引起。",
+            "经检验，实验结果与预期相符。请在下图中标出 bar 基因（用▨表示）可能的位置。",
+            {
+              "asset": "a011",
+              "caption": "图"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "早衰突变体全部具有 bar 基因",
+              {
+                "asset": "a012",
+                "caption": "评分参考中的标注示意"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": [
+        "为获得该衰老相关基因，研究人员设计了外源接头介导的 PCR 进行扩增，主要过程见下图。外源接头包括长单链接头和短单链接头，二者部分互补。以长单链接头的部分序列为引物 a 和 b，根据 T-DNA 已知序列设计引物 c、d、e、f。",
+        "实验的主要流程为：用限制酶切割基因组 DNA 产生多种片段→分别连接上外源接头→以 d 为引物合成一条子链，再以______为引物合成互补链，得到 PCR 产物 1→为减少非特异性扩增，以______为引物进行 PCR 得到产物 3（同理得到产物 2 和产物 4）→对产物 3 和产物 4 进行序列分析和功能鉴定。",
+        {
+          "asset": "a013",
+          "caption": "图"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "a",
+          "bc"
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "fill_blank",
+      "stem": "引起衰老的主要因素有环境因素、植物激素的调节和______等。该研究为延缓水稻衰老、提高水稻产量提供了理论依据。",
+      "answer": {
+        "source": "question_document",
+        "content": "基因的表达"
+      }
+    }
+  ]
+}

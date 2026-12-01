@@ -1,0 +1,99 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|二模|丰台|生物|",
+  "id": "q020",
+  "label": "20",
+  "type": "composite",
+  "stem": "学习以下材料，回答（1）~（4）题。",
+  "materials": [
+    "m001"
+  ],
+  "score": 10,
+  "pages": [
+    8,
+    9
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "自噬体具有双层膜结构，白背飞虱中具有双层膜的结构还有______。自噬体与溶酶体融合的过程体现了细胞膜具有______的结构特点。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "线粒体、细胞核",
+          "流动性"
+        ]
+      },
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "short_answer",
+      "stem": "写出SDV在白背飞虱细胞内遗传信息的传递过程：______（用文字和箭头表示）。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          {
+            "asset": "a022",
+            "caption": "参考答案"
+          }
+        ]
+      },
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "multiple_choice",
+      "stem": "依据文中信息，下列叙述正确的是（多选）",
+      "options": [
+        {
+          "key": "A",
+          "content": "SDV与ITGB3结合后以胞吐的方式进入细胞"
+        },
+        {
+          "key": "B",
+          "content": "自噬体膜为病毒蛋白P10的大量聚集提供了场所"
+        },
+        {
+          "key": "C",
+          "content": "Atg8Ⅱ基因表达有助于SDV病毒量的下降"
+        },
+        {
+          "key": "D",
+          "content": "介体昆虫细胞自噬有利于SDV的增殖和传播"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B",
+          "D"
+        ]
+      },
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "综合文中信息，概括病毒在特定的介体昆虫中存活并高效持久传播的适应性对策。",
+      "answer": {
+        "source": "question_document",
+        "content": "病毒利用未与溶酶体融合的自噬体进行组装和大量积累；病毒通过阻断自噬体与溶酶体融合，使病毒避免被介体昆虫自噬降解（包含两方面）"
+      },
+      "pages": [
+        9
+      ]
+    }
+  ]
+}

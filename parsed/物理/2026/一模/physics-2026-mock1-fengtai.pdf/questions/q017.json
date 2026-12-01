@@ -1,0 +1,75 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|丰台|物理|",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "stem": [
+    "（9分）",
+    "在水平桌面上用硬练习本做成一个斜面，质量为 $m$ 的钢球从距桌面高度 $h$ 处由 $A$ 点静止释放，沿桌面飞出后做平抛运动。测得桌面边缘距地面高度为 $H$，小球落地点距桌面边缘正下方的水平距离为 $x$，重力加速度为 $g$，求：",
+    {
+      "asset": "a023"
+    }
+  ],
+  "score": 9,
+  "pages": [
+    6
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "小球从离开桌面到落地过程的时间 $t$；",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "小球离开桌面后做平抛运动，竖直方向分运动为自由落体运动，有",
+          "$$H=\\frac{1}{2}gt^2$$",
+          "得 $$t=\\sqrt{\\frac{2H}{g}}$$"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "小球从桌面飞出时的速度大小 $v_0$；",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "小球水平方向分运动为匀速直线运动，则",
+          "$$x=v_0t$$",
+          "得 $$v_0=x\\sqrt{\\frac{g}{2H}}$$"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "stem": "从释放到运动至桌面边缘的过程中，小球损失的机械能 $\\Delta E$。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "选取桌面为零势能面，小球在A处的机械能 $E_1=mgh+0$",
+          "小球在桌面边缘的机械能 $E_2=0+\\frac{1}{2}mv_0^2$",
+          "由能量守恒可得，小球损失的机械能 $\\Delta E=E_1-E_2$",
+          "得 $$\\Delta E=mg\\left(h-\\frac{x^2}{4H}\\right)$$"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        6
+      ]
+    }
+  ]
+}

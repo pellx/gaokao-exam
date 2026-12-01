@@ -1,0 +1,59 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|顺义|物理|",
+  "id": "q019",
+  "label": "19",
+  "type": "composite",
+  "score": 10,
+  "pages": [
+    9
+  ],
+  "stem": "某行星绕恒星做匀速圆周运动，该恒星和行星均可视为质量分布均匀的球体，恒星球心到行星球心的距离为r。已知恒星质量为 $M_1$，行星的质量为 $M_2$，行星的半径为R，引力常量为G，忽略行星的自转。",
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "求行星绕恒星做匀速圆周运动的向心加速度大小a；",
+      "answer": {
+        "source": "question_document",
+        "content": "$G\\frac{M_1M_2}{r^2}=M_2a$，得 $a=G\\frac{M_1}{r^2}$"
+      },
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "假设在行星表面距恒星最近处有一质量为m的物体，求恒星和行星对该物体万有引力的差值 $\\Delta F$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\Delta F=G\\frac{M_1m}{(r-R)^2}-G\\frac{M_2m}{R^2}$"
+      },
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "stem": "由于某种因素的影响，行星缓慢向恒星靠近，行星绕恒星的运动仍可近似看成匀速圆周运动。当行星与恒星球心之间的距离小于某个值d（$d\\gg R$）时，行星表面物体就会被恒星吸走，进而导致行星可能被“撕裂”（行星表面物体脱离行星表面，不再随行星同步运动），推导d的表达式。【提示：当 $|x|\\ll 1$ 时，$(1+x)^a\\approx 1+nx$】",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$G\\frac{M_1m}{(d-R)^2}-G\\frac{M_2m}{R^2}=ma_1$ $G\\frac{M_1M_2}{d^2}=M_2a_2$",
+          "若 $a_1>a_2$，物体将被恒星吸走（行星将被撕裂）",
+          "$a_1=a_2$ 时，$G\\frac{M_1}{(d-R)^2}-G\\frac{M_2}{R^2}=G\\frac{M_1}{d^2}$ $\\frac{M_1}{d^2}\\left[(1-\\frac{R}{d})^{-2}-1\\right]=\\frac{M_2}{R^2}$",
+          "$d\\gg R$ 时，所以 $\\frac{R}{d}$ 很小，$(1-\\frac{R}{d})^{-2}\\approx 1+\\frac{2R}{d}$ $\\frac{M_1}{d^2}\\cdot\\frac{2R}{d}=\\frac{M_2}{R^2}$",
+          "$d=R\\sqrt[3]{\\frac{2M_1}{M_2}}$"
+        ]
+      },
+      "pages": [
+        9
+      ]
+    }
+  ]
+}

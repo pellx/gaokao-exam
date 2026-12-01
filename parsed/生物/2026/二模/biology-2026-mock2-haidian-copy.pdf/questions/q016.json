@@ -1,0 +1,70 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|海淀|生物|",
+  "id": "q016",
+  "label": "16",
+  "type": "composite",
+  "stem": "研究者以乳腺癌细胞M和线粒体DNA完全缺失的乳腺癌细胞M$_0$为材料，探究线粒体DNA与肿瘤生长的关系。",
+  "score": 10,
+  "pages": [
+    5
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "M$_0$无法合成线粒体中的部分蛋白，但其ATP合成速率与M无显著差异，推测乳腺癌细胞主要依靠______呼吸供能。",
+      "answer": {
+        "source": "question_document",
+        "content": "无氧"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": [
+        "将小鼠均分为两组，分别接种等量M或M$_0$至相同部位，一段时间后测定肿瘤体积，结果如下图。",
+        {
+          "asset": "a007"
+        },
+        "结果表明，M$_0$的______能力低于M。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "增殖（或分裂）"
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": "线粒体中酶D是催化嘧啶合成的关键酶，而M$_0$中酶D无法被激活。研究者在相同条件下单独培养M和M$_0$，检测处于细胞周期不同阶段——依次为G$_1$期、S期（DNA复制）、G$_2$期和M期（分裂期）的细胞数量，结果显示M$_0$大多被阻滞在______。",
+      "answer": {
+        "source": "question_document",
+        "content": "S期"
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "fill_blank",
+      "stem": "肿瘤微环境还存在间充质干细胞（MSC）。研究者将被绿色荧光标记的M$_0$与线粒体被红色荧光标记的MSC混合，移植至小鼠皮下，3天后观察到绿色荧光细胞内出现红色荧光，说明______。",
+      "answer": {
+        "source": "question_document",
+        "content": "MSC可将线粒体转移给M$_0$细胞"
+      }
+    },
+    {
+      "id": "p5",
+      "label": "（5）",
+      "type": "short_answer",
+      "stem": "综合上述信息，M$_0$肿瘤体积后期恢复增长的原因是：______。",
+      "answer": {
+        "source": "question_document",
+        "content": "肿瘤微环境中的MSC为M$_0$细胞提供线粒体，使其获得线粒体DNA或线粒体功能后激活酶D，解除对细胞周期的阻滞而恢复增殖能力"
+      }
+    }
+  ]
+}

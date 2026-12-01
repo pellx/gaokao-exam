@@ -1,0 +1,119 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|海淀|生物|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "stem": [
+    "研究者以幼嫩的豌豆果实及与果实相连的枝条为材料（如下图），研究生长素（IAA）在果实发育中的作用。",
+    {
+      "asset": "a010"
+    }
+  ],
+  "score": 12,
+  "pages": [
+    7
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "IAA的作用因______、器官种类和植物细胞的成熟情况不同而有较大的差异。实验所用豌豆转入了DR5-GUS基因，DR5是IAA______启动子，能驱动下游GUS酶基因表达，使细胞内GUS酶活性可以灵敏地反映IAA的活性。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "浓度",
+          "诱导型（或响应型）"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": [
+        "研究者对实验材料进行了四组不同处理，处理及结果如下表。",
+        {
+          "table": {
+            "header": [
+              "组别",
+              "处理",
+              "IAA含量（ng/g）",
+              "GUS酶活性相对值"
+            ],
+            "rows": [
+              [
+                "1",
+                "仅羊毛脂处理",
+                "12.5",
+                "100"
+              ],
+              [
+                "2",
+                "用含NPA的羊毛脂处理",
+                "16.2",
+                "210"
+              ],
+              [
+                "3",
+                "打开果皮、保留种子，用羊毛脂处理",
+                "13.1",
+                "105"
+              ],
+              [
+                "4",
+                "打开果皮、去除种子，用羊毛脂处理",
+                "1.5",
+                "48"
+              ]
+            ]
+          }
+        },
+        "注：NPA为IAA运输阻断剂。"
+      ],
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "结果显示，与1组相比，2组______。",
+          "answer": {
+            "source": "question_document",
+            "content": "IAA含量升高，GUS酶活性显著增强"
+          }
+        },
+        {
+          "id": "p2b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "通过分析1～4组实验结果，可以初步判断发育中的种子______。",
+          "answer": {
+            "source": "question_document",
+            "content": "能合成IAA并运输至果实而促进其发育"
+          }
+        },
+        {
+          "id": "p2c",
+          "label": "③",
+          "type": "fill_blank",
+          "stem": "在上述实验的基础上，研究者打开果皮、去除种子，用含NPA的羊毛脂处理，发现检测点IAA含量和GUS酶活性与第4组无明显差异，且经过48 h后也没有明显变化，推测______。",
+          "answer": {
+            "source": "question_document",
+            "content": "果皮中的IAA主要来自种子的极性运输"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": "进一步研究发现，与第3组相比，第4组果皮中合成乙烯的前体物质含量更低，乙烯释放量更高。请提出一个假设，解释IAA促进果实发育的机制。",
+      "answer": {
+        "source": "question_document",
+        "content": "IAA通过抑制乙烯的合成（或促进乙烯前体合成、抑制乙烯释放）促进果实发育"
+      }
+    }
+  ]
+}

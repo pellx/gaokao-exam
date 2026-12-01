@@ -1,0 +1,102 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|三模|十一学校|物理|三模",
+  "id": "q015",
+  "label": "15",
+  "type": "composite",
+  "score": 6,
+  "pages": [
+    6
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "composite",
+      "stem": "某同学利用双缝干涉实验装置测定红光的波长，已知双缝间距$d=0.20\\mathrm{mm}$，双缝到屏的距离$L=700\\mathrm{mm}$。",
+      "parts": [
+        {
+          "id": "p1a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": [
+            "将测量头的分划板中心刻线与某一亮条纹的中心对齐，并将该条纹记为第一亮条纹，其示数如图12所示，此时的示数为______$\\mathrm{mm}$。",
+            {
+              "asset": "a016",
+              "caption": "图12"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "6.725 （6.723-6.728）"
+          }
+        },
+        {
+          "id": "p1b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "再转动测量头，使分划板中心刻线与第五亮条纹的中心对齐，测出第五亮条纹与第一亮条纹的中心线间距离为$9.240\\mathrm{mm}$。由以上数据可求得该红光的波长为______$\\mathrm{m}$（保留两位有效数字）。",
+          "answer": {
+            "source": "question_document",
+            "content": "$6.6\\times10^{-7}\\mathrm{m}$（没写科学计数法也算对）"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "single_choice",
+      "stem": [
+        "某同学按如图13所示的电路图连接元件后，闭合开关S，发现A、B两个灯泡都不亮，断开开关S后，该同学用多用电表的欧姆挡检查电路的故障，检查结果如下表所示。由此判断电路故障的可能原因是______（选填选项前的字母）。",
+        {
+          "asset": "a017",
+          "caption": "图13"
+        },
+        {
+          "table": {
+            "header": [
+              "检测点",
+              "$a$、$d$",
+              "$a$、$c$",
+              "$a$、$b$"
+            ],
+            "rows": [
+              [
+                "欧姆表示数",
+                "无穷大",
+                "无穷大",
+                "$10\\Omega$"
+              ]
+            ]
+          }
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "滑动变阻器断路"
+        },
+        {
+          "key": "B",
+          "content": "滑动变阻器短路"
+        },
+        {
+          "key": "C",
+          "content": "A灯断路"
+        },
+        {
+          "key": "D",
+          "content": "B灯断路"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ],
+        "content": "（部分同学多选D）"
+      }
+    }
+  ]
+}

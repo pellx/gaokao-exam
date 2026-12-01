@@ -1,0 +1,20 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|密云|数学|",
+  "id": "q014",
+  "label": "14",
+  "type": "fill_blank",
+  "stem": "设 $a,b\\in\\mathbf{R}$，$c\\in[0,2\\pi)$，若对任意实数 $x$，都有 $a\\sin(bx+c)=2\\sin\\left(3x-\\frac{\\pi}{4}\\right)$，则满足条件的一组实数 $a,b,c$ 的值依次为______。",
+  "answer": {
+    "source": "question_document",
+    "content": "$2$，$3$，$\\frac{7\\pi}{4}$（答案不唯一）"
+  },
+  "analysis": [
+    "利用诱导公式，结合 $a,b,c$ 的取值范围和等式恒成立可得 $a,b,c$ 的一组值。",
+    "因为 $2\\sin\\left(3x-\\frac{\\pi}{4}\\right)=2\\sin\\left(3x-\\frac{\\pi}{4}+2\\pi\\right)=2\\sin\\left(3x+\\frac{7\\pi}{4}\\right)$，且当 $a,b\\in\\mathbf{R},c\\in[0,2\\pi)$ 时，等式 $a\\sin(bx+c)=2\\sin\\left(3x-\\frac{\\pi}{4}\\right)$ 对任意实数 $x$ 都成立，所以 $a=2$，$b=3$，$c=\\frac{7\\pi}{4}$ 满足条件需求。故满足条件的一组实数 $a,b,c$ 的值依次为：$2,3,\\frac{7\\pi}{4}$（答案不唯一）。"
+  ],
+  "score": 5,
+  "pages": [
+    2
+  ]
+}

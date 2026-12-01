@@ -1,0 +1,107 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|门头沟|生物|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "stem": "学习以下材料，回答（1）～（4）题。",
+  "materials": [
+    "m001"
+  ],
+  "score": 10,
+  "pages": [
+    7,
+    8
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "SL和ABA是两种植物激素，对植物生命活动起______作用。与动物激素类似，植物激素的作用也具有______的特点。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "调节",
+          "微量高效"
+        ]
+      },
+      "score": 3
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": "科研人员构建OsPSY2基因敲除突变体并开展相关实验的目的是______。",
+      "answer": {
+        "source": "question_document",
+        "content": "探究OsPSY2基因在通气组织和铁膜形成中的功能"
+      },
+      "score": 2,
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "single_choice",
+      "stem": "根据文中信息，“通气组织是形成铁膜的前提”这一观点是否正确？______（填“正确”或“不正确”）。以下实验结果中最能直接证明这一判断的是______。（单选）",
+      "options": [
+        {
+          "key": "A",
+          "content": "突变体a既不能形成通气组织，也不能形成铁膜"
+        },
+        {
+          "key": "B",
+          "content": "OsPSY2敲除突变体根系中类胡萝卜素、SL和ABA的水平均显著降低"
+        },
+        {
+          "key": "C",
+          "content": "OsPSY2敲除突变体施加SL后，通气组织形成得到恢复，但铁膜沉积仍缺失"
+        },
+        {
+          "key": "D",
+          "content": "OsPSY2敲除突变体施加ABA后，铁膜沉积得到恢复，但通气组织形成仍缺失"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ],
+        "content": "不正确"
+      },
+      "score": 3,
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "drawing",
+      "stem": [
+        "研究人员拟通过上调OsPSY2基因的表达来提高水稻产量。结合材料信息及所学知识，在下图中完善这一增产策略的生物学原理。",
+        {
+          "asset": "a015"
+        },
+        "注：“+”表示促进"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          {
+            "asset": "a016"
+          }
+        ]
+      },
+      "score": 2,
+      "pages": [
+        7,
+        8,
+        12
+      ]
+    }
+  ]
+}

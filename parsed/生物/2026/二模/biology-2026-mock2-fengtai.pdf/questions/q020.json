@@ -1,0 +1,81 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|丰台|生物|",
+  "id": "q020",
+  "label": "20",
+  "type": "composite",
+  "score": 12,
+  "pages": [
+    9
+  ],
+  "stem": "溶瘤病毒（OV）能促进肿瘤细胞裂解，科学家开展实验探究其抗肿瘤效果。",
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "在小鼠背部接种肿瘤细胞，待肿瘤体积长到一定大小后，每隔 3 天对小鼠注射一次 OV。OV 进入小鼠体内后，会被小鼠的______免疫过程清除，因此需要多次注射。",
+      "answer": {
+        "source": "question_document",
+        "content": "特异性（细胞免疫和体液免疫）"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "short_answer",
+      "stem": [
+        "研究发现，该肿瘤小鼠用 OV 治疗后，肿瘤组织微环境中 IL-6 水平异常升高。为探究 IL-6 对治疗效果的影响，使用 IL-6 抗体联合 OV 治疗肿瘤小鼠后，统计生存率结果如图 1，结果说明 IL-6 的作用是：______。",
+        {
+          "asset": "a017",
+          "caption": "图 1"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "IL-6 会减弱溶瘤病毒的抗肿瘤效果"
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": [
+        "为解决 IL-6 水平异常升高导致的问题，科学家构建了如图 2 所示的基因表达载体，导入 OV 基因组中，获得新型 OV。新型 OV 侵染肿瘤细胞后，肿瘤细胞会释放出 F 蛋白和 C 蛋白（由 C-L 亚基和 C-H 亚基聚合而成），二者可共同刺激树突状细胞成熟。试分析图 2 中间隔序列的功能是：______。",
+        {
+          "asset": "a018",
+          "caption": "图 2"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "可分割不同编码基因，避免转录翻译干扰，保障各基因独立表达，形成单独的肽段。"
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "pages": [
+        9,
+        14
+      ],
+      "stem": [
+        "后续实验结果表明新型 OV 抗肿瘤效果优于普通 OV，请用文字将图 3 补充完整。",
+        {
+          "asset": "a019",
+          "caption": "图 3"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          {
+            "asset": "a020",
+            "caption": "评分参考中补充完整的图 3"
+          }
+        ]
+      }
+    }
+  ]
+}

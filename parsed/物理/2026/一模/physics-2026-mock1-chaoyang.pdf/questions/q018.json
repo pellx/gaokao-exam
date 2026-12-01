@@ -1,0 +1,85 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|朝阳|物理|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "materials": [
+    "m002",
+    "m003"
+  ],
+  "score": 9,
+  "pages": [
+    7,
+    11
+  ],
+  "stem": [
+    "如图为早期设计的质谱仪原理简图。电荷量为$q$的粒子，从容器A下方的小孔飘入电势差为$U$的加速电场，其初速度可视为0，之后从小孔S沿垂直于磁场的方向进入磁感应强度大小为$B$的匀强磁场中，旋转半周后打到照相底片D上的$M_1$刻线处。不计粒子重力。",
+    {
+      "asset": "a029",
+      "inline": true
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "求该粒子进入磁场时的动能$E_k$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$E_k=qU$"
+      },
+      "analysis": [
+        "根据动能定理，有",
+        "$$qU=E_k-0$$"
+      ],
+      "score": 2,
+      "pages": [
+        7,
+        11
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "若测得$M_1$与小孔S的间距为$L$，求该粒子的质量$m$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$m=\\frac{qL^2B^2}{8U}$"
+      },
+      "analysis": [
+        "粒子在磁场中运动时，洛伦兹力提供向心力，根据牛顿运动定律有",
+        "$$qvB=m\\frac{v^2}{R}$$",
+        "其中",
+        "$$R=\\frac{L}{2}$$",
+        "结合（1）问的结果",
+        "$$E_k=\\frac{1}{2}mv^2=qU$$"
+      ],
+      "score": 4,
+      "pages": [
+        7,
+        11
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "stem": "若底片的右半部损坏，为使该粒子能打在左半部的刻线$M_2$处，可以仅调节加速电压来实现。已知$M_2$与小孔S的间距为$nL$。求调节后的加速电压大小$U'$；并说明还可以通过什么方法使该粒子能打在$M_2$处。",
+      "answer": {
+        "source": "question_document",
+        "content": "$U'=n^2U$；还可以仅改变磁感应强度的大小，使其变为原来的$\\frac{1}{n}$即可。"
+      },
+      "analysis": [
+        "由（2）问结果可得$U\\propto L^2$，因此"
+      ],
+      "score": 3,
+      "pages": [
+        7,
+        11
+      ]
+    }
+  ]
+}

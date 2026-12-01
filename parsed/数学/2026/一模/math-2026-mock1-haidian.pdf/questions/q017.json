@@ -1,0 +1,63 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|海淀|数学|",
+  "id": "q017",
+  "label": "（17）",
+  "type": "composite",
+  "stem": [
+    "如图，在直四棱柱 $ABCD-A_1B_1C_1D_1$ 中，$AB\\parallel CD$，$AB=2$，$AD=CD=1$，$\\angle DAB=60^{\\circ}$，$E,F$ 分别为 $AB,CC_1$ 的中点.",
+    {
+      "asset": "a102"
+    }
+  ],
+  "score": 14,
+  "pages": [
+    3
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（Ⅰ）",
+      "type": "proof",
+      "stem": "求证：$EF\\parallel$ 平面 $ADD_1A_1$；",
+      "analysis": [
+        "法一：取 $DD_1$ 中点 $M$，连接 $MF,MA$，因为直四棱柱 $ABCD-A_1B_1C_1D_1$，所以四边形 $DCC_1D_1$ 为平行四边形.",
+        "因为 $M,F$ 分别是 $D_1D,C_1C$ 的中点，所以 $MF\\parallel CD$，$MF=CD$，又 $AB\\parallel CD$，点 $E$ 是 $AB$ 的中点，所以 $MF\\parallel AE$，$MF=AE$.",
+        "所以四边形 $MAEF$ 为平行四边形. 所以 $MA\\parallel EF$.",
+        "因为 $MA\\subset$ 平面 $ADD_1A_1$，$EF\\not\\subset$ 平面 $ADD_1A_1$，所以 $EF\\parallel$ 平面 $ADD_1A_1$.",
+        "法二：在直四棱柱 $ABCD-A_1B_1C_1D_1$ 中，连接 $CE$，因为 $CD=1$，$AB=2$，$E$ 为 $AB$ 中点，所以 $AE=DC$，又因为 $AB\\parallel DC$，即 $AE\\parallel DC$，所以四边形 $AECD$ 为平行四边形，所以 $AD\\parallel EC$.",
+        "又因为 $FC\\parallel D_1D$，$AD\\cap D_1D=D$，$EC\\cap FC=C$，且 $AD,D_1D\\subset$ 平面 $ADD_1A_1$，$EC,FC\\subset$ 平面 $EFC$，所以平面 $ADD_1A_1\\parallel$ 平面 $EFC$，又 $EF\\subset$ 平面 $EFC$，所以 $EF\\parallel$ 平面 $ADD_1A_1$."
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（Ⅱ）",
+      "type": "calculation",
+      "stem": [
+        "从下列条件①，条件②，条件③中选择一个作为已知条件，使得直四棱柱 $ABCD-A_1B_1C_1D_1$ 存在且唯一，求平面 $D_1EF$ 与平面 $ADD_1A_1$ 夹角的余弦值.",
+        "条件①：$A_1D\\perp BD$；",
+        "条件②：$EF=\\sqrt2$；",
+        "条件③：$EF$ 与平面 $ABCD$ 所成角为 $45^{\\circ}$.",
+        "注：如果选择的条件不符合要求，第（Ⅱ）问得0分；如果选择多个符合要求的条件分别解答，按第一个解答计分．"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "选②：$\\cos\\theta=\\frac{\\sqrt{15}}{5}$",
+          "选③：后续解法同②"
+        ]
+      },
+      "analysis": [
+        "连接 $BD$。因为 $AD=1$，$AB=2$，$\\angle DAB=60^{\\circ}$，所以 $BD=\\sqrt3$，由 $AD^2+BD^2=AB^2$，所以 $AD\\perp BD$，又因为 $D_1D\\perp$ 平面 $ABCD$，所以 $D_1D\\perp AD$，$D_1D\\perp BD$，所以 $AD,BD,D_1D$ 两两垂直，如图，以 $D$ 为坐标原点，建立空间直角坐标系 $D-xyz$.",
+        {
+          "asset": "a103"
+        },
+        "选②：连接 $CE$，在 $\\mathrm{Rt}\\triangle ECF$ 中，因为 $EF=\\sqrt2$，$CE=AD=1$，所以 $CF=1$，所以 $CC_1=2$，所以 $D_1(0,0,2)$，$E(\\frac12,\\frac{\\sqrt3}{2},0)$，$F(-\\frac12,\\frac{\\sqrt3}{2},1)$，$\\overrightarrow{EF}=(-1,0,1)$，$\\overrightarrow{ED_1}=(-\\frac12,-\\frac{\\sqrt3}{2},2)$，设平面 $D_1EF$ 的法向量为 $\\mathbf{n}=(x,y,z)$，则 $\\begin{cases}\\overrightarrow{EF}\\cdot\\mathbf{n}=0,\\\\ \\overrightarrow{ED_1}\\cdot\\mathbf{n}=0,\\end{cases}$ 即 $\\begin{cases}-x+z=0,\\\\ -\\frac{x}{2}-\\frac{\\sqrt3}{2}y+2z=0.\\end{cases}$ 令 $x=1$，则 $y=\\sqrt3,z=1$，所以 $\\mathbf{n}=(1,\\sqrt3,1)$，又平面 $ADD_1A_1$ 的法向量 $\\mathbf{m}=(0,1,0)$，设平面 $D_1EF$ 与平面 $ADD_1A_1$ 的夹角为 $\\theta$，所以 $\\cos\\theta=|\\cos\\langle\\mathbf{m},\\mathbf{n}\\rangle|=\\frac{|\\mathbf{m}\\cdot\\mathbf{n}|}{|\\mathbf{m}||\\mathbf{n}|}=\\frac{\\sqrt3}{\\sqrt5}=\\frac{\\sqrt{15}}{5}$。",
+        "选③：因为 $FC\\perp$ 平面 $ABCD$，所以 $EC$ 为 $EF$ 在平面 $ABCD$ 上的射影，所以 $\\angle FEC$ 为 $EF$ 与平面 $ABCD$ 所成的角。因为 $EF$ 与平面 $ABCD$ 所成角为 $45^{\\circ}$，所以 $\\angle FEC=45^{\\circ}$。在 $\\mathrm{Rt}\\triangle FEC$ 中，$CF=CE=AD=1$，所以 $CC_1=2$，后续解法同②。"
+      ]
+    }
+  ],
+  "materials": [
+    "m003"
+  ]
+}

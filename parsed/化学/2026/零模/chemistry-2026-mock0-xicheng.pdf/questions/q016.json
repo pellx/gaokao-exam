@@ -1,0 +1,149 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|零模|北师大实验中学|化学|",
+  "id": "q016",
+  "label": "16",
+  "type": "composite",
+  "score": 11,
+  "pages": [
+    7
+  ],
+  "stem": [
+    "$\\mathrm{(NH_4)_2S_2O_8}$ 电化学循环氧化法可用于废水中苯酚的降解，示意图如下。",
+    {
+      "asset": "a019"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "composite",
+      "stem": [
+        "$\\mathrm{(NH_4)_2S_2O_8}$的电解法制备",
+        "已知：电解效率 $\\eta$ 的定义为 $\\eta(B)=\\dfrac{n(生成B所用的电子)}{n(通过电极的电子)}\\times100\\%$"
+      ],
+      "parts": [
+        {
+          "id": "p1_1",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "电极b是____极。",
+          "answer": {
+            "source": "question_document",
+            "content": "阳"
+          },
+          "score": 1,
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "p1_2",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "生成 $\\mathrm{S_2O_8^{2-}}$ 的电极反应式是____",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\mathrm{2SO_4^{2-}-2e^-=S_2O_8^{2-}}$"
+          },
+          "score": 2,
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "p1_3",
+          "label": "③",
+          "type": "fill_blank",
+          "stem": "向阳极室和阴极室各加入100 mL溶液。制备 $\\mathrm{S_2O_8^{2-}}$ 的同时，还在电极b表面收集到 $2.5\\times10^{-4}\\ \\mathrm{mol}$ 气体，气体是____。经测定 $\\eta(\\mathrm{S_2O_8^{2-}})$ 为80%，不考虑其他副反应，则制备的 $\\mathrm{(NH_4)_2S_2O_8}$ 的物质的量浓度为____ $\\mathrm{mol/L}$。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$\\mathrm{O_2}$",
+              "0.02"
+            ]
+          },
+          "score": 2,
+          "pages": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": [
+        "苯酚的降解",
+        "已知：$\\mathrm{SO_4^{-\\cdot}}$ 具有强氧化性，$\\mathrm{Fe^{2+}}$ 浓度较高时会导致 $\\mathrm{SO_4^{-\\cdot}}$ 猝灭。",
+        "$\\mathrm{S_2O_8^{2-}}$ 可将苯酚氧化为 $\\mathrm{CO_2}$，但反应速率较慢。加入 $\\mathrm{Fe^{2+}}$ 可加快反应，过程为：",
+        "i. $\\mathrm{S_2O_8^{2-}+Fe^{2+}=SO_4^{2-}+SO_4^{-\\cdot}+Fe^{3+}}$",
+        "ii. $\\mathrm{SO_4^{-\\cdot}}$ 将苯酚氧化"
+      ],
+      "parts": [
+        {
+          "id": "p2_1",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "$\\mathrm{SO_4^{-\\cdot}}$ 氧化苯酚的离子方程式是____。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$\\mathrm{C_6H_5OH+28SO_4^{-\\cdot}+11H_2O=6CO_2\\uparrow+28SO_4^{2-}+28H^+}$",
+              {
+                "asset": "a030"
+              }
+            ]
+          },
+          "score": 2,
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "p2_2",
+          "label": "②",
+          "type": "short_answer",
+          "stem": [
+            "将电解得到的含 $\\mathrm{S_2O_8^{2-}}$ 溶液稀释后加入苯酚处理器，调节溶液总体积为1 L，pH=1，测得在相同时间内，不同条件下苯酚的降解率如图。",
+            {
+              "asset": "a020"
+            },
+            "用等物质的量的铁粉代替 $\\mathrm{FeSO_4}$，可明显提高苯酚的降解率，主要原因是____。"
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "Fe缓慢释放Fe2+，使c(Fe2+)较低，减弱了Fe2+对SO4−·的猝灭作用；且Fe可以和产生的Fe3+反应，继续补充Fe2+"
+          },
+          "score": 2,
+          "pages": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": [
+        "苯酚残留量的测定",
+        "已知：电解中转移1 mol电子所消耗的电量为F库仑",
+        "取处理后的水样100 mL，酸化后加入KBr溶液，通电。电解产生的 $\\mathrm{Br_2}$ 全部与苯酚反应，当苯酚完全反应时，消耗的电量为 $a$ 库仑，则样品中苯酚的含量为____ $\\mathrm{g/L}$。（苯酚的摩尔质量：94 g/mol）"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "$\\dfrac{940a}{6F}$"
+      },
+      "score": 2,
+      "pages": [
+        7
+      ]
+    }
+  ],
+  "materials": [
+    "m003"
+  ]
+}

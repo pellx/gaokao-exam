@@ -1,0 +1,67 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|海淀|物理|",
+  "id": "q017",
+  "label": "17.",
+  "type": "composite",
+  "score": 9,
+  "pages": [
+    6
+  ],
+  "stem": [
+    "如图1所示，将轻弹簧竖直固定在水平地面上。质量为m的小球由弹簧的正上方h处自由下落，与弹簧接触后压缩弹簧，当弹簧的压缩量为x时，小球下落到最低点。弹簧始终处于弹性限度内，不计空气阻力，已知重力加速度g。",
+    {
+      "asset": "a021",
+      "caption": "图1"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "求小球刚接触弹簧时速度的大小 $v_0$。",
+      "answer": {
+        "source": "question_document",
+        "content": "$v_0=\\sqrt{2gh}$"
+      },
+      "analysis": "小球接触弹簧前做自由落体运动，由 $v_0^2=2gh$ 得 $v_0=\\sqrt{2gh}$"
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "求压缩过程中弹簧弹性势能的最大值 $E_{pm}$。",
+      "answer": {
+        "source": "question_document",
+        "content": "$E_{pm}=mg(h+x)$"
+      },
+      "analysis": "小球下落至最低点时，弹簧弹性势能最大、小球的动能为0，根据机械能守恒定律，得 $E_{pm}=mg(h+x)$"
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "drawing",
+      "stem": [
+        "以竖直向下为正方向，从小球接触弹簧开始计时，在图2中定性画出小球从接触弹簧到下落至最低点过程中速度v随时间t变化的图线。",
+        {
+          "asset": "a022",
+          "caption": "图2"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          {
+            "asset": "a026",
+            "caption": "答图1"
+          }
+        ]
+      }
+    }
+  ],
+  "materials": [
+    "m001",
+    "m003"
+  ]
+}

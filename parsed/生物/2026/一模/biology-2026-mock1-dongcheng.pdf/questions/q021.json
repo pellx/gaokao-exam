@@ -1,0 +1,91 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|东城|生物|",
+  "id": "q021",
+  "label": "21",
+  "type": "composite",
+  "materials": [
+    "m001"
+  ],
+  "stem": "学习以下材料，回答（1）~（5）题。",
+  "score": 12,
+  "pages": [
+    10,
+    11
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "工程菌进入癌细胞的方式是______。",
+      "answer": {
+        "source": "question_document",
+        "content": "胞吞"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "ordering",
+      "stem": [
+        "请根据学习材料，对下列选项进行排序，说明使用工程菌实现癌症靶向治疗的过程：工程菌进入癌细胞→______→子代SVA侵染癌细胞。",
+        "a．SVA的RNA释放至癌细胞的细胞质",
+        "b．形成病毒衣壳蛋白、RNA复制酶等",
+        "c．合成SVA的RNA",
+        "d．合成SVA的多聚蛋白",
+        "e．子代SVA组装并释放",
+        "f．表达E1、E2蛋白和T7RNA聚合酶等"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "fcadb(c)e"
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": "将少量工程菌与癌细胞共培养，工程菌进入癌细胞后，释放的SVA能继续增殖，扩大传播，随时间推移可观察到荧光的变化是______。",
+      "answer": {
+        "source": "question_document",
+        "content": "绿色荧光的强度增加，范围扩大"
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "fill_blank",
+      "stem": [
+        "为证明工程菌可以避免血液中SVA抗体的影响，进而发挥抗肿瘤作用，应选择免疫功能______（填“正常”或“缺陷”）的小鼠进行实验。实验组在第0天、第7天和第14天的处理应依次为______，一段时间后，检测肿瘤体积和小鼠生存率。",
+        "A．注射肿瘤细胞",
+        "B．注射工程菌",
+        "C．注射SVA",
+        "D．注射S菌"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "正常",
+          "CAB"
+        ]
+      }
+    },
+    {
+      "id": "p5",
+      "label": "（5）",
+      "type": "short_answer",
+      "stem": [
+        "对工程菌进行改进，增添下图中元件4，并将图2元件3中蛋白酶P的识别位点相应编码序列替换为蛋白酶T的。请解释与原工程菌相比，改进后工程菌的优点。",
+        {
+          "asset": "a021",
+          "caption": "元件4"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "改进后只被子代SVA感染的癌细胞不含蛋白酶T，不能产生下一代SVA，SVA的传播受到一定限制，避免了全身性病毒扩散，提高了工程菌的安全性。"
+      }
+    }
+  ]
+}

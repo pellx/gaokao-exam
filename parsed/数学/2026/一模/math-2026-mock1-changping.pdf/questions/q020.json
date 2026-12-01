@@ -1,0 +1,53 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|昌平|数学|",
+  "id": "q020",
+  "label": "（20）",
+  "type": "composite",
+  "stem": "已知函数 $f(x)=(x+1)\\mathrm{e}^x-a$.",
+  "score": 15,
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（Ⅰ）",
+      "type": "calculation",
+      "stem": "当 $a=0$ 时，若曲线 $y=f(x)$ 在点 $P$ 处的切线与 $x$ 轴平行，求点 $P$ 的坐标；",
+      "answer": {
+        "source": "question_document",
+        "content": "$P(-2,-\\mathrm{e}^{-2})$"
+      },
+      "analysis": [
+        "当 $a=0$ 时，$f(x)=(x+1)\\mathrm{e}^x$. 设 $P(x_0,y_0)$，$f'(x)=\\mathrm{e}^x+(x+1)\\mathrm{e}^x=(x+2)\\mathrm{e}^x$. 因为曲线 $y=f(x)$ 在点 $P$ 处的切线与 $x$ 轴平行，所以 $f'(x_0)=0$，即 $(x_0+2)\\mathrm{e}^{x_0}=0$. 所以 $x_0=-2$.",
+        "所以 $f(-2)=(-2+1)\\mathrm{e}^{-2}=-\\mathrm{e}^{-2}$. 因为 $-\\mathrm{e}^{-2}\\ne0$，所以 $P(-2,-\\mathrm{e}^{-2})$."
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（Ⅱ）",
+      "type": "proof",
+      "stem": "求证：对于任意的 $x_1,x_2\\in(0,+\\infty)$，且 $x_1<x_2$，都有 $\\frac{f(x_2)-f(x_1)}{x_2-x_1}>\\frac{1}{\\mathrm{e}}$；",
+      "analysis": [
+        "要证对于任意的 $x_1,x_2\\in(0,+\\infty)$，且 $x_1<x_2$，都有 $\\frac{f(x_2)-f(x_1)}{x_2-x_1}>\\frac{1}{\\mathrm{e}}$，即证 $f(x_2)-f(x_1)>\\frac{1}{\\mathrm{e}}(x_2-x_1)$，即证 $f(x_2)-\\frac{1}{\\mathrm{e}}x_2>f(x_1)-\\frac{1}{\\mathrm{e}}x_1$.",
+        "设 $g(x)=f(x)-\\frac{1}{\\mathrm{e}}x=(x+1)\\mathrm{e}^x-a-\\frac{1}{\\mathrm{e}}x\\ (x\\in(0,+\\infty))$. 只需证 $g(x)$ 在 $(0,+\\infty)$ 上单调递增.",
+        "因为 $g'(x)=(x+2)\\mathrm{e}^x-\\frac{1}{\\mathrm{e}}$，当 $x\\in(0,+\\infty)$ 时，$(x+2)\\mathrm{e}^x>2>\\frac{1}{\\mathrm{e}}$，所以当 $x\\in(0,+\\infty)$ 时，$g'(x)>0$. 所以 $g(x)$ 在 $(0,+\\infty)$ 上单调递增.",
+        "因为 $x_1<x_2$，$x_1,x_2\\in(0,+\\infty)$，所以 $g(x_2)>g(x_1)$. 所以对于任意的 $x_1,x_2\\in(0,+\\infty)$，且 $x_1<x_2$，都有 $\\frac{f(x_2)-f(x_1)}{x_2-x_1}>\\frac{1}{\\mathrm{e}}$."
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（Ⅲ）",
+      "type": "proof",
+      "stem": "当 $a>\\mathrm{e}^3$ 时，求证：$f(x)$ 有且只有一个零点 $x_0$，且 $x_0<-1+\\ln a$.",
+      "analysis": [
+        "因为 $a>\\mathrm{e}^3$，所以当 $x<-1$ 时，$f(x)<0$，所以 $f(x)$ 在 $(-\\infty,-1)$ 上无零点.",
+        "因为 $f'(x)=(x+2)\\mathrm{e}^x$，所以当 $x\\ge-1$ 时，$f'(x)>0$；所以 $f(x)$ 在 $(-1,+\\infty)$ 上单调递增.",
+        "因为 $f(-1)=-a<0$，$f(-1+\\ln a)=(-1+\\ln a+1)\\mathrm{e}^{-1+\\ln a}-a=\\frac{1}{\\mathrm{e}}a\\ln a-a=a(\\frac{\\ln a}{\\mathrm{e}}-1)$，当 $a>\\mathrm{e}^3$ 时，$a(\\frac{\\ln a}{\\mathrm{e}}-1)>a(\\frac{\\ln\\mathrm{e}^3}{\\mathrm{e}}-1)=a(\\frac{3}{\\mathrm{e}}-1)>0$ 成立，即 $f(-1+\\ln a)>0$.",
+        "所以 $f(x)$ 在 $(-1,+\\infty)$ 上有唯一的零点 $x_0$，且 $x_0<-1+\\ln a$.",
+        "综上，当 $a>\\mathrm{e}^3$ 时，$f(x)$ 有且只有一个零点 $x_0$，且 $x_0<-1+\\ln a$."
+      ]
+    }
+  ],
+  "pages": [
+    5
+  ]
+}

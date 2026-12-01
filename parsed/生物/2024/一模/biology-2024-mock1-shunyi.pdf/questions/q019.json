@@ -1,0 +1,81 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|一模|顺义|生物|",
+  "id": "q019",
+  "label": "19",
+  "type": "composite",
+  "stem": "人在衰老过程中某些性状会发生改变，为寻找衰老的原因，科研人员对染色质开展了相关研究。",
+  "score": 12,
+  "pages": [
+    8
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": [
+        "由图 1 可知，导致个体衰老的原因包括某些染色质区域________，某些 DNA________。",
+        {
+          "asset": "a018",
+          "caption": "图1"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "松散、紧密连接蛋白减少",
+          "DNA低甲基化"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": "DNA 甲基化会抑制转录并引发更紧密的染色质结构的形成，推测衰老染色质结构松散会________（促进/抑制）基因表达。",
+      "answer": {
+        "source": "question_document",
+        "content": "促进"
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": [
+        "科研人员推测：核内 DNA 断裂后的修复会导致表观遗传信息紊乱或丢失，加速细胞衰老。为验证该推测，科研人员基于图 2 原理，利用以下实验材料构建 ICE 模型鼠。",
+        {
+          "asset": "a019",
+          "caption": "图2"
+        },
+        "① Cre 酶基因：源自噬菌体，其编码的酶进入细胞核后作用于 DNA 上的 Lx 序列，导致两个 Lx 间的 DNA 片段丢失；",
+        "② I-E 核酸酶基因：编码的 I-E 核酸酶位于细胞核，与诱导剂 T、Cre 酶形成复合物，切割 DNA；",
+        "③ 口服诱导剂 T：小分子化合物，可诱导 Cre 酶进细胞核。",
+        "请完善技术路线：",
+        {
+          "asset": "a020"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "①Cre 酶",
+          "②I-E 核酸酶和绿色荧光蛋白基因",
+          "③Lx",
+          "④饲喂诱导剂 T"
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "fill_blank",
+      "stem": "染色质上的修复蛋白因子可修复受损 DNA，通过对 ICE 小鼠的检测，发现已修复的 DNA 未发生碱基序列的改变。通过检测________，可知获得的 ICE 鼠表观遗传信息紊乱；检测细胞的形态结构，可知细胞衰老。",
+      "answer": {
+        "source": "question_document",
+        "content": "DNA 甲基化水平（DNA 低甲基化）"
+      }
+    }
+  ]
+}

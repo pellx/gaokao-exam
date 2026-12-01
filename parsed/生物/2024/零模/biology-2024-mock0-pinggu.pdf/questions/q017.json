@@ -1,0 +1,95 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|零模|平谷|生物|",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "stem": "分泌型短肽C是一种新型植物激素，研究者进行一系列实验，探究C对叶片衰老的影响和机制。",
+  "score": 11,
+  "pages": [
+    6,
+    7
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "C是植物特定部位产生的，对植物生长发育有显著调节作用的________有机物。",
+      "answer": {
+        "source": "question_document",
+        "content": "微量"
+      },
+      "score": 2
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "short_answer",
+      "stem": [
+        "研究者检测拟南芥叶片不同发育阶段的C基因表达量，如图1所示，结果说明，分泌型短肽C参与调控叶片衰老，依据是________。",
+        {
+          "asset": "a009",
+          "caption": "图1"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "随着叶片衰老加剧，C的表达量逐渐提高"
+      },
+      "score": 2
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": [
+        "已发现转录因子J参与调控衰老。研究者分别用外源C处理野生型拟南芥(WT)和J缺失突变体(J$^{-}$)6天，检测叶绿素含量-叶片衰老标志，如图2所示，结果说明C和J均能够________叶片衰老，且________通过________发挥作用。",
+        {
+          "asset": "a010",
+          "caption": "图2"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "抑制/延缓",
+          "C",
+          "J"
+        ],
+        "rubric": [
+          {
+            "content": "“C”“J”2个全对给2分，有错误给0分",
+            "score": 2
+          }
+        ]
+      },
+      "score": 4
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": [
+        "过氧化氢的积累会促进细胞衰老，CAT蛋白能清除过氧化氢，抑制衰老。研究者进行实验，结果如图3，请结合(3)信息，阐述C调控拟南芥叶片衰老的机制。",
+        {
+          "asset": "a011",
+          "caption": "图3"
+        },
+        "注：分别用外源C处理WT和J$^{-}$，检测过氧化氢含量",
+        "注：双突变体为C高表达、J低表达的拟南芥"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "衰老叶片中C基因的表达量显著升高，通过转录因子J，促进CAT基因的表达，CAT蛋白合成增加，清除更多的过氧化氢，延缓衰老。",
+        "rubric": [
+          {
+            "content": "3分，分要点给分，每个要点1分",
+            "score": 3
+          }
+        ]
+      },
+      "score": 3
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|密云|数学|",
+  "id": "q021",
+  "label": "21",
+  "type": "composite",
+  "stem": [
+    "已知集合 $S_n=\\{X\\mid X=(x_1,x_2,\\cdots,x_n),x_i\\in\\{0,1\\},i=1,2,\\cdots,n\\}(n\\ge2)$。对于 $A=(a_1,a_2,\\cdots,a_n),B=(b_1,b_2,\\cdots,b_n)\\in S_n$，定义 $A$ 与 $B$ 的差为 $A-B=(|a_1-b_1|,|a_2-b_2|,\\cdots,|a_n-b_n|)$；定义 $A$ 与 $B$ 之间的距离为 $d(A,B)=\\sum\\limits_{i=1}^{n}|a_i-b_i|$。"
+  ],
+  "analysis": [
+    "（1）根据距离的定义，找出满足 $d(A,B)=1$ 的 $B$ 即可；（2）先根据 $d(M,A)=d(M,B)=5$，分析 $A,B$ 元素所满足的条件，再求 $d(A,B)$ 的最大值；（3）首先讨论三个差 $|a_i-b_i|,|a_i-c_i|,|b_i-c_i|$ 的和的奇偶性，再利用反证法，结论得证。"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "short_answer",
+      "stem": "若 $A=(1,1,1,1)\\in S_4$，写出所有的 $B\\in S_4$，使得 $d(A,B)=1$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$(0,1,1,1),(1,0,1,1),(1,1,0,1),(1,1,1,0)$"
+      },
+      "analysis": [
+        "$d(A,B)=1$，说明 $B$ 与 $A$ 只有1个位置元素不同，$A$ 全为1，因此 $B$ 恰有1个位置为0，其余为1，则所有满足条件的 $B$ 为：$(0,1,1,1),(1,0,1,1),(1,1,0,1),(1,1,1,0)$；"
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "short_answer",
+      "stem": "已知 $M=(1,1,\\cdots,1)\\in S_n$，若 $A,B\\in S_n$，并且 $d(M,A)=d(M,B)=5\\le n$，求 $d(A,B)$ 的最大值；",
+      "answer": {
+        "source": "question_document",
+        "content": "$d(A,B)$ 的最大值为 $\\begin{cases}2n-10,&5\\le n\\le10,\\\\10,&n\\ge10.\\end{cases}$"
+      },
+      "analysis": [
+        "已知 $M=(1,1,\\cdots,1)\\in S_n$，$A=(a_1,a_2,\\cdots,a_n),B=(b_1,b_2,\\cdots,b_n)\\in S_n$，$d(M,A)=\\sum\\limits_{i=1}^{n}|1-a_i|=5$，$d(M,B)=\\sum\\limits_{i=1}^{n}|1-b_i|=5$，即 $A$ 和 $B$ 中恰好各有5个分量为0（其余为1）。设 $A$ 的0的位置集合为 $P$，$B$ 的0的位置集合为 $Q$，则 $|P|=|Q|=5$，则 $d(A,B)=10-2|P\\cap Q|$，而 $|P\\cap Q|$ 的最小值为 $\\max\\{0,10-n\\}$，因此 $d(A,B)$ 的最大值为 $10-2\\max\\{0,10-n\\}=\\begin{cases}2n-10,&5\\le n\\le10,\\\\10,&n\\ge10.\\end{cases}$"
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "proof",
+      "stem": "证明：$\\forall A,B,C\\in S_n$，$d(A,B),d(A,C),d(B,C)$ 三个数中至少有一个是偶数。",
+      "answer": {
+        "source": "question_document",
+        "content": "证明过程见解析"
+      },
+      "analysis": [
+        "证明：对任意位置 $i$，讨论三个差 $|a_i-b_i|,|a_i-c_i|,|b_i-c_i|$ 的和的奇偶性：若 $a_i,b_i,c_i$ 全相同：三个差都为0，和为偶数；若两个相同一个不同：不妨设 $a_i=b_i\\ne c_i$，则三个差为 $0,1,1$，和为2，仍是偶数；所有位置求和得：$d(A,B)+d(A,C)+d(B,C)$ 是偶数；若三个数全为奇数，总和为奇数，与上述结论矛盾，因此三个数中至少有一个是偶数，得证。"
+      ]
+    }
+  ],
+  "pages": [
+    4
+  ]
+}

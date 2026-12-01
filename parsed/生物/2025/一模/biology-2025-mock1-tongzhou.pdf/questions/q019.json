@@ -1,0 +1,136 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2025|一模|通州|生物|",
+  "id": "q019",
+  "label": "19",
+  "type": "composite",
+  "stem": "细胞体积不能无限增大，研究人员对细胞体积和分裂的关系展开研究。",
+  "score": 12,
+  "pages": [
+    7
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": [
+        "图1是细胞周期示意图，其中 $\\mathrm{G_1+S+G_2}$ 称为______期，细胞一分为二发生在节点______（填“A”或“B”或“C”）。",
+        {
+          "asset": "a013",
+          "caption": "图1"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "分裂间",
+          "A"
+        ]
+      },
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": [
+        "细胞体积增大主要发生于 $\\mathrm{G_1}$ 期，研究证实视网膜母细胞瘤家族蛋白（Rb）是该时期的重要调控因子，但细胞中的 Rb 总量在 $\\mathrm{G_1}$ 期维持稳定，据此预测图2中的______（填字母）是合理的 Rb 调控模型。",
+        {
+          "asset": "a014",
+          "caption": "图2"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "b"
+      },
+      "pages": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "composite",
+      "stem": "基于以上预测模型，研究人员构建 Rb 基因敲除鼠从而改变细胞内 Rb 的浓度，研究步骤如下：",
+      "pages": [
+        8
+      ],
+      "parts": [
+        {
+          "id": "p3a",
+          "label": "①",
+          "type": "other",
+          "stem": "对野生的 Rb 纯合鼠（甲组）进行基因敲除，获得 Rb 单基因敲除鼠（乙组）；",
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "p3b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "乙组小鼠互相交配，筛选获得______（丙组）；",
+          "answer": {
+            "source": "question_document",
+            "content": "Rb 双基因敲除"
+          },
+          "score": 1,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "p3c",
+          "label": "③",
+          "type": "fill_blank",
+          "stem": "提取甲组和丙组小鼠的肝细胞并测算其平均体积，比较结果为______，证明低浓度的 Rb 抑制细胞增大。",
+          "answer": {
+            "source": "question_document",
+            "content": "甲组>丙组"
+          },
+          "pages": [
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": [
+        "为明确 Rb 在细胞周期中调控的时间节点，科研人员证实了 $\\mathrm{G_1/S}$ 转换速率（$\\mathrm{G_1}$ 期终止并进入 S 期的速率）和 Rb 浓度的相关性（如图3）。综合以上研究，推测细胞体积不能无限增大的调控机制是：随着细胞体积增大______。",
+        {
+          "asset": "a015",
+          "caption": "图3"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "Rb 浓度降低，诱发细胞从 $\\mathrm{G_1}$ 期快速进入 S 期，停止细胞的增大"
+      },
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "p5",
+      "label": "（5）",
+      "type": "short_answer",
+      "stem": "单个性状往往受到多基因的影响。以上研究聚焦于单个调控因子，最近开发的人工智能（AI）模型可以预测正常人体细胞中数百万个基因的表达模式。请阐述 AI 模型在细胞分裂调控方面的应用前景。",
+      "answer": {
+        "source": "question_document",
+        "content": "预测（或设计）细胞体积（分裂次数）等"
+      },
+      "score": 1,
+      "pages": [
+        8
+      ]
+    }
+  ]
+}

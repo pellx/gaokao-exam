@@ -1,0 +1,77 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|房山|物理|",
+  "id": "q020",
+  "label": "20",
+  "type": "composite",
+  "materials": [
+    "m002"
+  ],
+  "stem": [
+    "如图所示，某自动称米机阀门距秤盘的高度h=0.2 m，当阀门打开时大米从静止开始下落，大米与秤盘的碰撞时间极短且不反弹（碰撞过程重力可忽略）。当称米机的示数为1 kg时，阀门在电机控制下立即关闭。已知大米的流量（单位时间内流出的质量）Q=0.1 kg/s，重力加速度g取10 m/s²，忽略空气阻力及大米在秤盘堆积的高度，求：",
+    {
+      "asset": "a_s01_p008_f02"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "大米落到秤盘前瞬间速度的大小v和阀门关闭瞬间空中大米的质量m。",
+      "answer": {
+        "source": "question_document",
+        "content": "\\(v=2\\mathrm{m/s}\\)，\\(m=0.02\\mathrm{kg}\\)"
+      },
+      "analysis": [
+        "设每粒大米质量为\\(m_0\\)，由机械能守恒\\(m_0gh=\\frac{1}{2}m_0v^2\\)",
+        "解得大米落入秤盘时的速度大小\\(v=2\\mathrm{m/s}\\)",
+        "阀门关闭，米在空中近似做自由落体运动，则有\\(h=\\frac{1}{2}gt^2\\)",
+        "解得\\(t=0.2\\mathrm{s}\\)",
+        "空中大米的质量\\(m=Qt=0.02\\mathrm{kg}\\)。"
+      ],
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "大米与秤盘碰撞时对秤盘冲击力的大小F。",
+      "answer": {
+        "source": "question_document",
+        "content": "\\(F=0.2\\mathrm{N}\\)"
+      },
+      "analysis": [
+        "\\(\\Delta t\\)时间内，从阀门处下落的大米质量\\(\\Delta m=Q\\Delta t\\)",
+        "令其落到秤上时受到的冲击力为F，根据动量定理有\\(-F\\Delta t=0-\\Delta mv\\)",
+        "解得\\(F=0.2\\mathrm{N}\\)",
+        "根据牛顿第三定律可知，大米与秤盘碰撞时对秤盘冲击力\\(F'=F=0.2\\mathrm{N}\\)"
+      ],
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "stem": "稳定后（空中的大米全部落入秤盘），称米机的示数M。",
+      "answer": {
+        "source": "question_document",
+        "content": "\\(M=1\\mathrm{kg}\\)"
+      },
+      "analysis": [
+        "关闭阀门时，秤示数为1kg，此时，结合上述可知，秤上大米质量为\\(m'=1\\mathrm{kg}-\\frac{F}{g}=0.98\\mathrm{kg}\\)",
+        "则当空中大米全部落入盘中后，大米的总质量\\(M=m+m'=1\\mathrm{kg}\\)。"
+      ],
+      "pages": [
+        8
+      ]
+    }
+  ],
+  "pages": [
+    8
+  ]
+}

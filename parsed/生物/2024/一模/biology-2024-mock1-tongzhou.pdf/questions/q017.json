@@ -1,0 +1,141 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|一模|通州|生物|",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "stem": "为研究夜间白光暴露（光暴露）对小鼠血糖调节的机制，科研人员开展了以下研究。",
+  "score": 12,
+  "pages": [
+    4,
+    5
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "正常情况下，小鼠血糖升高，胰岛素促进组织细胞______，使血糖浓度降低。",
+      "answer": {
+        "source": "question_document",
+        "content": "摄取、利用和储存葡萄糖"
+      },
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": [
+        "研究者把小鼠置于黑暗和光暴露环境中进行血糖代谢测定，方法如下：将小鼠原始血糖值和实验测定的血糖值做差值，再通过计算每个时间点的相对血糖值绘制曲线，计算曲线与横纵坐标包围的面积数值（AUC），量化小鼠的血糖代谢能力，如下图。",
+        {
+          "asset": "a009",
+          "caption": "图 AUC 量化图和不同条件下AUC相对值"
+        }
+      ],
+      "pages": [
+        4
+      ],
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "综上分析，AUC数值越大，小鼠血糖代谢能力______。",
+          "answer": {
+            "source": "question_document",
+            "content": "越差"
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "p2b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "依据上图的柱状图分析，说明______。",
+          "answer": {
+            "source": "question_document",
+            "content": "光暴露抑制小鼠的血糖代谢能力"
+          },
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "composite",
+      "pages": [
+        4,
+        5
+      ],
+      "parts": [
+        {
+          "id": "p3a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": [
+            "小鼠视网膜上存在三种感光细胞，分别为Cones，Rods和ipRGCS，为探究是哪种感光细胞介导上述过程，研究者获得了不同细胞功能异常的小鼠进行AUC检测，结果如下表所示，推测小鼠视网膜上感受光暴露刺激的是______。",
+            {
+              "table": {
+                "caption": "表 功能异常小鼠AUC检测",
+                "header": [
+                  "组别处理",
+                  "黑暗AUC",
+                  "光暴露AUC"
+                ],
+                "rows": [
+                  [
+                    "ipRGCS功能异常小鼠",
+                    "35",
+                    "32"
+                  ],
+                  [
+                    "Cones，Rods功能异常小鼠",
+                    "33",
+                    "57"
+                  ],
+                  [
+                    "Cones，Rods，ipRGCS功能异常小鼠",
+                    "70",
+                    "69"
+                  ]
+                ]
+              }
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "ipRGCS细胞"
+          },
+          "pages": [
+            4,
+            5
+          ]
+        },
+        {
+          "id": "p3b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "已知小体内棕色脂肪细胞可利用血糖进行产热。根据上述结果，补充该研究中光暴露对血糖的调节通路：光暴露→______→传入神经→激活下丘脑SON区→传出神经→______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "ipRGCS细胞兴奋",
+              "棕色脂肪细胞利用葡萄糖减少"
+            ]
+          },
+          "pages": [
+            5
+          ]
+        }
+      ]
+    }
+  ]
+}

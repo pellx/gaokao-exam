@@ -1,0 +1,99 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|一模|顺义|生物|",
+  "id": "q020",
+  "label": "20",
+  "type": "composite",
+  "stem": "学习以下材料，回答(1)~(5)题。",
+  "materials": [
+    "m001"
+  ],
+  "score": 10,
+  "pages": [
+    9
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "short_answer",
+      "stem": "基于文中信息，解释当氧气浓度高时，烟草光合速率低的原因。",
+      "answer": {
+        "source": "question_document",
+        "content": "氧气浓度高时，R 酶催化 $\\mathrm{C_5}$ 氧化产生 $\\mathrm{CO_2}$ 释放，$\\mathrm{C_5}$ 合成有机物减少。"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": [
+        "请结合文中信息，完善羧基体中的反应式，写出酶①和酶②的名称。",
+        "$\\mathrm{H_2CO_3}$ →（酶①） $\\mathrm{CO_2}$ →（酶②） $\\mathrm{C_3}$"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "①CA",
+          "②R 酶"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "single_choice",
+      "stem": "结合文中信息，分析图 1 结果，下列推测错误的是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "转基因烟草叶绿体中 rl 基因全部被表达载体上的基因替换"
+        },
+        {
+          "key": "B",
+          "content": "导入含羧基体基因的表达载体可导致叶绿体中 RS 蛋白含量减少"
+        },
+        {
+          "key": "C",
+          "content": "RL 和 CL 蛋白大小相同，可使用特异性抗体区分"
+        },
+        {
+          "key": "D",
+          "content": "转基因烟草羧基体中 R 酶的大小亚基分别是 CL 和 CS"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "fill_blank",
+      "stem": "CA 还可催化 $\\mathrm{CO_2}$ 和水形成 $\\mathrm{H_2CO_3}$，产生 $\\mathrm{H^+}$ 和 $\\mathrm{HCO_3^-}$。科研人员进行羧基体 CA 活性的测定实验：在反应体系中加入缓冲液（pH=8）并通入 $\\mathrm{CO_2}$，两组实验分别加入羧基体、CA，并设置空白对照，测定 pH 值，计算各组 pH 值变化速率。实验结果是________，证明羧基体中 CA 活性不是限制转基因烟草光合速率的原因。",
+      "answer": {
+        "source": "question_document",
+        "content": "羧基体组的 PH 下降速率与 CA 组接近，快于空白组。（“PH 变化速率”降档）"
+      }
+    },
+    {
+      "id": "p5",
+      "label": "（5）",
+      "type": "short_answer",
+      "stem": [
+        "二氧化碳不易通过扩散作用穿过羧基体蛋白外壳。对图 2 中转基因烟草的叶绿体进行改造，实现提升羧基体中 $\\mathrm{CO_2}$ 浓度的目的。请写出改造方案________。",
+        {
+          "asset": "a021",
+          "caption": "图2"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "去除叶绿体基质中的 CA；增加叶绿体膜上的 $\\mathrm{HCO_3^-}$ 转运载体数量（增强转运能力）"
+      }
+    }
+  ]
+}

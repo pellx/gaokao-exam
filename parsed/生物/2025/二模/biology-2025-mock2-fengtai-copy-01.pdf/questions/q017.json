@@ -1,0 +1,109 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2025|二模|丰台|生物|",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "stem": "M 蛋白是一种 RNA 结合蛋白，在肿瘤组织的发展中发挥着重要作用。",
+  "score": 12,
+  "pages": [
+    6
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "细胞增殖过程中，______发出星射线形成纺锤体，牵引染色体运动，最终染色体平均分配到两个子细胞中，从而保持了亲代和子代细胞之间______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "中心粒",
+          "遗传的稳定性"
+        ]
+      },
+      "score": 2,
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": [
+        "检测 M-mRNA 在多种人类肿瘤组织与正常组织中的表达情况及细胞增殖率，结果如图 1，表明 M 蛋白在肿瘤组织中高表达，且______。",
+        {
+          "asset": "a008",
+          "caption": "图1"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "促进细胞增殖"
+      },
+      "score": 2,
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": [
+        "C 蛋白是纺锤体组装的关键调节因子。为探究 M 基因与 C 基因的关系，研究者以结直肠癌细胞为材料进行相关实验，结果如图 2。由此推测______，进而促进癌细胞增殖。为进一步验证上述推测，实验思路是______。",
+        {
+          "asset": "a009",
+          "caption": "图2"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "rubric": [
+          {
+            "content": "M 基因促进 C 基因的表达（可多答“影响纺锤体的组装”）",
+            "score": 2
+          },
+          {
+            "content": "向敲低 M 基因和敲低 C 基因的癌细胞中分别导入 C 基因、M 基因（或答：向敲低 M 基因的癌细胞中导入 C 基因，向敲低 C 基因的癌细胞中导入 M 基因），检测两组癌细胞中 M 蛋白、C 蛋白的含量及癌细胞的增殖情况",
+            "score": 2
+          }
+        ]
+      },
+      "score": 4,
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "fill_blank",
+      "stem": [
+        "进一步研究表明，M 蛋白发挥作用与其对前体 RNA 的选择性剪接有关。如图 3 所示，敲除 M 基因后，______，使成熟 mRNA 中含有序列 A，导致______，合成的肽链长度变短，蛋白质失去功能。",
+        {
+          "asset": "a010",
+          "caption": "图3"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "rubric": [
+          {
+            "content": "序列 A 不被剪接",
+            "score": 2
+          },
+          {
+            "content": "终止密码子提前出现",
+            "score": 2
+          }
+        ]
+      },
+      "score": 4,
+      "pages": [
+        6
+      ]
+    }
+  ]
+}

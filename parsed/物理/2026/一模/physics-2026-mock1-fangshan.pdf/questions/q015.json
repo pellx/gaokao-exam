@@ -1,0 +1,99 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|房山|物理|",
+  "id": "q015",
+  "label": "15",
+  "type": "composite",
+  "materials": [
+    "m002"
+  ],
+  "score": 8,
+  "pages": [
+    5
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "multiple_choice",
+      "stem": "关于用油膜法测分子直径的实验，下列说法正确的是________。",
+      "options": [
+        {
+          "key": "A",
+          "content": "单分子油膜的厚度可以看成油酸分子的直径"
+        },
+        {
+          "key": "B",
+          "content": "计算油膜面积时，将所有不完整的方格都作为一格处理"
+        },
+        {
+          "key": "C",
+          "content": "待测油酸薄膜扩散后又会收缩，要在油酸薄膜的形状稳定后再描轮廓"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A",
+          "C"
+        ]
+      },
+      "score": 2,
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": [
+        "某同学在“用单摆测重力加速度”实验中，多次改变摆长$L$进行实验，并测出相应的周期$T$，根据$L$和对应的$T$的数值，作出$T^2-L$图像是一条直线。若该同学实验时忘记测小球的直径，以摆线的长作为摆长，得到的图像应是图13中的________（选填“①”“②”或“③”）。",
+        {
+          "asset": "a_s01_p005_f01",
+          "caption": "图13"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "①；"
+      },
+      "score": 2,
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": [
+        "某同学将传感器连接在图14甲所示电路中，通过计算机显示屏可观察到电容器所带电荷量$q$随时间$t$变化的图像。改变电路中元件的参数对同一电容器进行两次充电，对应的$q-t$图像如图14乙中①、②所示。由图可知，两次充电，第________（选填“①”或“②”）次充电快。两条曲线不同是改变________（选填“$E$”或“$R$”）造成的。",
+        {
+          "asset": "a_s01_p005_f02"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "②",
+          "R"
+        ],
+        "rubric": [
+          {
+            "content": "②",
+            "score": 2
+          },
+          {
+            "content": "R",
+            "score": 2
+          }
+        ]
+      },
+      "score": 4,
+      "pages": [
+        5
+      ]
+    }
+  ]
+}

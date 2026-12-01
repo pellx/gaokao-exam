@@ -1,0 +1,86 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|顺义|物理|",
+  "id": "q020",
+  "label": "20",
+  "type": "composite",
+  "score": 12,
+  "pages": [
+    10
+  ],
+  "stem": [
+    "某精密仪器的减振装置如图1所示，减振装置由轻质弹簧、线圈和磁铁组成，轻质弹簧一端固定在板M上，另一端通过绝缘轻杆与线圈连接，磁铁固定在板N上，板M、N均固定且为非磁性材料，不会与磁铁发生相互作用，线圈的中心轴线与磁铁的中心轴线重合且为竖直方向，磁铁产生辐向磁场，如图2所示",
+    "初始时刻，线圈处于静止状态（记作初始位置），受外界微小扰动，线圈在磁场中沿竖直方向振动。已知弹簧的劲度系数为k，当弹簧形变量为 $\\Delta x$ 时，其弹性势能为 $\\frac{1}{2}k(\\Delta x)^2$；线圈的质量为m，半径为r、匝数为n、电阻为R，线圈所在处磁感应强度大小均为B 在振动过程中，线圈所受安培力大小可表示为 $F_{\\text{安}}=cv$，其中c为常数，不计空气阻力，重力加速度为g.",
+    {
+      "asset": "a_s01_p010_f01"
+    },
+    {
+      "asset": "a_s01_p010_f02"
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "求线圈静止时弹簧的伸长量 $\\Delta x_0$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$mg=k\\Delta x_0$ $\\Delta x_0=\\frac{mg}{k}$"
+      },
+      "pages": [
+        10
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "用物理量n、B、r、R表示常数c；",
+      "answer": {
+        "source": "question_document",
+        "content": "$F_{\\text{安}}=nBIL$ $I=\\frac{nBLv}{R}$ $L=2\\pi r$ $F_{\\text{安}}=\\frac{4\\pi^2n^2B^2r^2v}{R}=cv$ $c=\\frac{4\\pi^2n^2B^2r^2}{R}$"
+      },
+      "pages": [
+        10
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "composite",
+      "stem": "在 $\\Delta t$ 时间内，线圈从最低点运动到最高点（仅经过一次初始位置），最低点距初始位置距离为 $A_1$，最高点距初始位置距离为 $A_2$。求 $\\Delta t$ 时间内",
+      "parts": [
+        {
+          "id": "p1",
+          "label": "a.",
+          "type": "calculation",
+          "stem": "线圈中产生的焦耳热Q；",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{1}{2}k(A_1+\\Delta x_0)^2-\\frac{1}{2}k(A_2-\\Delta x_0)^2=mg(A_1+A_2)+Q$ $Q=\\frac{1}{2}kA_1^2-\\frac{1}{2}kA_2^2$"
+          },
+          "pages": [
+            10
+          ]
+        },
+        {
+          "id": "p2",
+          "label": "b.",
+          "type": "calculation",
+          "stem": "弹簧弹力的冲量I。",
+          "answer": {
+            "source": "question_document",
+            "content": "$mg\\Delta t+\\overline{F_{\\text{安}}}\\Delta t-I=0$ $\\overline{F_{\\text{安}}}=\\frac{B^2(2\\pi rn)^2\\bar v}{R}$ $I=mg\\Delta t+\\frac{4\\pi^2B^2r^2n^2(A_1+A_2)}{R}$ 方向竖直向上."
+          },
+          "pages": [
+            10
+          ]
+        }
+      ],
+      "pages": [
+        10
+      ]
+    }
+  ]
+}

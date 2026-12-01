@@ -1,0 +1,55 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|三模|十一学校|物理|三模",
+  "id": "q019",
+  "label": "19",
+  "type": "composite",
+  "stem": "2025年5月29日我国成功发射的火箭搭载了天问二号探测器，计划对小行星2016HO3开展伴飞探测、采样并返回地球。已知小行星2016HO3绕太阳做半径为$r$的圆周运动，它的质量为$m$、半径为$R$，引力常量为$G$，太阳质量为$M$，真空中光速为$c$。",
+  "score": 10,
+  "pages": [
+    9
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "已知质量为$m_1$和$m_2$、距离为$r_0$的两个质点间的引力势能表达式为$E_p=-\\frac{Gm_1m_2}{r_0}$，求小行星2016HO3在轨道上运行时的机械能$E$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$E=-\\frac{GMm}{2r}$"
+      },
+      "analysis": "a.设小行星在轨道上运行时的速率为$v$，有$G\\frac{Mm}{r^2}=m\\frac{v^2}{r}$，$v=\\sqrt{\\frac{GM}{r}}$ 动能$E_k=\\frac{1}{2}mv^2=\\frac{GMm}{2r}$，机械能$E=E_p+E_k=-\\frac{GMm}{2r}$（区分$r$、$R$）"
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": "在实际运行过程中，小行星2016HO3源源不断吸收太阳辐射，由于它的尺寸很小、自转较快，向阳面与背阳面存在温度差，使得其表面的红外辐射不对称。",
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "a.",
+          "type": "calculation",
+          "stem": "已知太阳辐射功率为$P_0$，小行星2016HO3的红外辐射效率为$\\eta$（$\\eta=\\frac{\\text{辐射功率}}{\\text{吸收功率}}\\times100\\%$）。红外辐射不对称将使小行星2016HO3受到微小的切向净推力，该净推力可视为由沿公转速度反方向射出的辐射光子产生。假设沿公转速度反方向射出光子总能量占总红外辐射能量的10%，且光子的频率均相同，已知光子动量与能量的关系为$p=\\frac{\\varepsilon}{c}$，求此时微小切向净推力$F$的大小；",
+          "answer": {
+            "source": "question_document",
+            "content": "$F=\\frac{\\eta R^2P_0}{40cr^2}$"
+          },
+          "analysis": "吸收功率为$P_1=\\frac{\\pi R^2}{4\\pi r^2}P_0=\\frac{R^2}{4r^2}P_0$ 所以辐射光子的总功率为$P=\\eta P_1=\\eta\\frac{R^2}{4r^2}P_0$。光子动量与能量的关系为$p=\\frac{h\\nu}{c}$，设小行星对光子的作用力为$F'$，对时间$t$内发出的光子有动量定理$0.1Pt/c=F't$，$F'=\\frac{0.1P}{c}=\\frac{\\eta R^2P_0}{40cr^2}$，由牛顿第三定律，$F=F'=\\frac{\\eta R^2P_0}{40cr^2}$（主要看结果和牛三，结果不对的情况下，辐射光子的总功率算对有一分）"
+        },
+        {
+          "id": "p2b",
+          "label": "b.",
+          "type": "calculation",
+          "stem": "微小切向净推力$F$会导致轨道半径缓慢变化，但小行星每圈仍可近似视为圆周运动。请估算小行星的轨道半径对时间变化率$\\Delta r/\\Delta t$。（结果中的微小切向净推力用$F$表示，无需代入（2）a的结果）",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{\\Delta r}{\\Delta t}=\\frac{2Fr^{3/2}}{\\sqrt{GM}m}$"
+          },
+          "analysis": "$\\Delta t$时间内，$Fv\\Delta t=-\\frac{GMm}{2(r+\\Delta r)}-(-\\frac{GMm}{2r})$，解得$\\frac{\\Delta r}{\\Delta t}=\\frac{2Fr^{3/2}}{\\sqrt{GM}m}$（或利用一个周期内$F\\cdot2\\pi r=-\\frac{GMm}{2(r+\\Delta r_0)}-(-\\frac{GMm}{2r})$ 解得$\\Delta r_0=\\frac{4\\pi Fr^3}{GMm}$ 一个周期$T=\\frac{2\\pi r}{v}=2\\pi r\\sqrt{\\frac{r}{GM}}$，轨道半径对时间变化率 $\\frac{\\Delta r}{\\Delta t}=\\frac{\\Delta r_0}{T}=\\frac{4\\pi Fr^3}{GMm}/2\\pi r\\sqrt{\\frac{r}{GM}}=\\frac{2Fr^{3/2}}{\\sqrt{GM}m}$）（很多人用动量定理算，不得分）"
+        }
+      ]
+    }
+  ]
+}

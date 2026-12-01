@@ -1,0 +1,151 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|零模|平谷|生物|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "stem": "非酒精性脂肪肝肝炎(NASH)是由脂肪过度积累引起的代谢疾病，实验人员进行了一系列实验，探究T细胞对NASH肝损伤的影响。",
+  "score": 11,
+  "pages": [
+    7,
+    8
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "NASH病情发展可导致肝癌发生，肝癌的发生与免疫________功能失调有关。",
+      "answer": {
+        "source": "question_document",
+        "content": "监视"
+      },
+      "score": 2
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "short_answer",
+      "stem": [
+        "Tcr是T细胞受体，与T细胞的识别、免疫应答功能有关。研究人员在野生型小鼠(WT)体内敲除Tcr基因，构建Tcr$^{-/-}$小鼠，分别用高脂饮食(HFD)饲喂WT和Tcr$^{-/-}$小鼠6个月后，肝组织染色切片结果如图1，实验说明：高脂饮食诱导NASH小鼠模型成功，且NASH的发生与T细胞有关，依据是________。",
+        {
+          "asset": "a012",
+          "caption": "图1"
+        },
+        "注：ND饲喂正常饮食6个月；HFD饲喂高脂饮食6个月；WT是野生型小鼠；Tcr$^{-/-}$是T细胞受体缺失小鼠"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "与WT+ND组比较，WT+HFD组的脂肪滴明显多/大；与WT+HFD组相比，Tcr$^{-/-}$+HFD的脂肪滴明显减少/小。",
+        "rubric": [
+          {
+            "content": "2分，分要点给分，每个要点1分",
+            "score": 2
+          }
+        ]
+      },
+      "score": 2
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": [
+        "炎症反应会导致细胞因子IL分泌增多。CD122是T细胞表面的受体分子，能与IL结合，向胞内传递信号。研究发现NASH患者和NASH模型小鼠肝脏内高表达CX蛋白的T细胞(CX$^{+}$T细胞)显著增多，据图2阐述该现象的原因。",
+        {
+          "asset": "a013",
+          "caption": "图2"
+        },
+        "注：Foxo1是T细胞内转录因子，可调控基因表达；“+”表示进行处理，“-”表示未进行处理"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "NASH患者和NASH模型小鼠肝脏炎症，细胞因子IL分泌增多，细胞因子IL与CD122结合后，向胞内传递信号，抑制T细胞内Foxo1的表达，进而解除了Foxo1对CX的抑制，促进T细胞内CX高表达。",
+        "rubric": [
+          {
+            "content": "2分，分要点给分，每个要点1分",
+            "score": 2
+          }
+        ]
+      },
+      "score": 2
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "composite",
+      "stem": [
+        "NASH小鼠的脂肪肝代谢会产生高浓度的乙酸分子，研究人员推测乙酸能诱导CX$^{+}$T细胞攻击肝脏组织，引起NASH小鼠的肝损伤。为验证该假设，进行了实验，实验主要流程见下图，统计肝细胞死亡数量。",
+        {
+          "asset": "a014",
+          "caption": "图3"
+        },
+        "注：CX$^{-}$T细胞为不表达CX蛋白的T细胞"
+      ],
+      "parts": [
+        {
+          "id": "p4a",
+          "label": "①",
+          "type": "short_answer",
+          "stem": "Ⅰ-Ⅱ处理所需的实验材料应分别选用________。(填选项前字母)",
+          "options": [
+            {
+              "key": "A",
+              "content": "IL"
+            },
+            {
+              "key": "B",
+              "content": "生理盐水"
+            },
+            {
+              "key": "C",
+              "content": "乙酸"
+            },
+            {
+              "key": "D",
+              "content": "CX蛋白"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "A",
+              "C"
+            ],
+            "rubric": [
+              {
+                "content": "A（1分）",
+                "score": 1
+              },
+              {
+                "content": "C（1分）",
+                "score": 1
+              }
+            ]
+          },
+          "score": 2
+        },
+        {
+          "id": "p4b",
+          "label": "②",
+          "type": "short_answer",
+          "stem": "若________，则证明假设是正确的。",
+          "answer": {
+            "source": "question_document",
+            "content": "乙酸分子处理CX$^{+}$T细胞后，肝细胞死亡数量显著增加；而乙酸分子处理CX$^{-}$T细胞后的肝细胞死亡数量少；无乙酸处理后的两种细胞肝细胞死亡数量少。",
+            "rubric": [
+              {
+                "content": "3分，分要点给分，两个自变量“乙酸”和“CX高表达的T细胞”，能正确描述出一个自变量的对比结果给2分，两个自变量的描述都正确，给3分",
+                "score": 3
+              }
+            ]
+          },
+          "score": 3
+        }
+      ],
+      "pages": [
+        8
+      ]
+    }
+  ]
+}

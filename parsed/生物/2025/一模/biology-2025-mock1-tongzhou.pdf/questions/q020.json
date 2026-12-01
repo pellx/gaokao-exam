@@ -1,0 +1,83 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2025|一模|通州|生物|",
+  "id": "q020",
+  "label": "20",
+  "type": "composite",
+  "stem": "学习下面材料，回答（1）～（4）题。",
+  "materials": [
+    "m001"
+  ],
+  "score": 12,
+  "pages": [
+    8,
+    9
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "小鼠经过训练后，在测试中听到 CS+即容易发生身体僵直说明建立了______反射。",
+      "answer": {
+        "source": "question_document",
+        "content": "条件"
+      },
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "short_answer",
+      "stem": "在上文图示实验中，对照组的操作为______，其余与实验组相同。支持 RS 处理使小鼠对足底电刺激出现了恐惧泛化的实验证据是______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "不进行 RS 处理",
+          "对照组中 CS+组身体僵直时间比例明显高于 CS-组，而 RS 组中两组无显著差异"
+        ]
+      },
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "drawing",
+      "stem": [
+        "研究人员通过激活和抑制 PV+神经元，得出“CORT 通过抑制 PV+神经元活动，来促进恐惧记忆泛化”的结论，请补充以下柱状图。",
+        {
+          "asset": "a016"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          {
+            "asset": "a017",
+            "caption": "参考答案"
+          }
+        ]
+      },
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "虽然过度的恐惧泛化对身心健康不利，但一定程度的恐惧泛化具有积极意义，请从进化角度阐述理由。",
+      "answer": {
+        "source": "question_document",
+        "content": "帮助动物规避相似的、潜在的危险，提高其生存能力，使群体更加适应环境"
+      },
+      "pages": [
+        9
+      ]
+    }
+  ]
+}

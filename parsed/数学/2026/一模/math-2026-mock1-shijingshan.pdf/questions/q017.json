@@ -1,0 +1,73 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|石景山|数学|",
+  "id": "q017",
+  "label": "（17）",
+  "type": "composite",
+  "materials": [
+    "m003"
+  ],
+  "stem": [
+    "如图，在三棱锥 $A-BCD$ 中，$\\triangle ABD$ 为等边三角形，$G,E,F$ 分别是 $BD,AC,AD$ 的中点．$AB=2,CD=1,BC=\\sqrt{5}$，$BC$ 与平面 $GEF$ 交于点 $H$．",
+    {
+      "asset": "a005"
+    }
+  ],
+  "score": 14,
+  "pages": [
+    3
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（Ⅰ）",
+      "type": "proof",
+      "stem": "求证：$H$ 是 $BC$ 的中点；",
+      "answer": {
+        "source": "question_document",
+        "content": "$H$ 是 $BC$ 的中点"
+      },
+      "analysis": [
+        "在三棱锥 $A-BCD$ 中，因为 $E,F$ 分别是 $AC,AD$ 中点，所以 $EF\\parallel CD$．",
+        "因为 $CD\\not\\subset$ 平面 $GEF$，且 $EF\\subset$ 平面 $GEF$，所以 $CD\\parallel$ 平面 $GEF$．",
+        "因为平面 $GEF\\cap$ 平面 $BCD=HG$，所以 $CD\\parallel HG$．",
+        "因为 $G$ 是 $BD$ 中点，所以 $H$ 是 $BC$ 中点．【6分】"
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（Ⅱ）",
+      "type": "calculation",
+      "stem": [
+        "再从条件①、条件②这两个条件中选择一个作为已知，求直线 $AC$ 与平面 $GEF$ 所成角的正弦值．",
+        "条件①：平面 $ABD\\perp$ 平面 $BCD$；",
+        "条件②：$AC=\\sqrt{5}$．",
+        "注：如果选择条件①和条件②分别解答，按第一个解答计分．"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "$\\frac{\\sqrt{15}}{5}$"
+      },
+      "analysis": [
+        "选条件①：平面 $ABD\\perp$ 平面 $BCD$．",
+        "连结 $AG$，因为 $\\triangle ABD$ 为等边三角形，$G$ 是 $BD$ 中点，所以 $AG\\perp BD$．",
+        "因为平面 $ABD\\perp$ 平面 $BCD$，平面 $ABD\\cap$ 平面 $BCD=BD$，又 $AG\\subset$ 平面 $ABD$，所以 $AG\\perp$ 平面 $BCD$．",
+        "因为 $HG\\subset$ 平面 $BCD$，所以 $AG\\perp HG$．",
+        "因为 $BD^2+CD^2=BC^2$，所以 $CD\\perp BD$．所以 $HG\\perp BD$．",
+        "如图建立空间直角坐标系 $G-xyz$，则 $G(0,0,0),A(0,0,\\sqrt{3}),C(1,1,0),D(0,1,0),F\\left(0,\\frac{1}{2},\\frac{\\sqrt{3}}{2}\\right),H\\left(\\frac{1}{2},0,0\\right)$．",
+        "所以 $\\overrightarrow{AC}=(1,1,-\\sqrt{3})$，$\\overrightarrow{GF}=\\left(0,\\frac{1}{2},\\frac{\\sqrt{3}}{2}\\right)$，$\\overrightarrow{GH}=\\left(\\frac{1}{2},0,0\\right)$．",
+        "设平面 $GEF$ 的法向量为 $\\boldsymbol{m}=(x,y,z)$，则 $\\begin{cases}\\boldsymbol{m}\\cdot\\overrightarrow{GF}=0,\\\\\\boldsymbol{m}\\cdot\\overrightarrow{GH}=0,\\end{cases}$ 即 $\\begin{cases}\\frac{1}{2}y+\\frac{\\sqrt{3}}{2}z=0,\\\\\\frac{1}{2}x=0.\\end{cases}$",
+        "令 $y=\\sqrt{3}$，则 $z=-1$．于是 $\\boldsymbol{m}=(0,\\sqrt{3},-1)$．",
+        "设直线 $AC$ 与平面 $GEF$ 所成角为 $\\alpha$，则 $\\sin\\alpha=|\\cos\\langle\\boldsymbol{m},\\overrightarrow{AC}\\rangle|=\\frac{|\\boldsymbol{m}\\cdot\\overrightarrow{AC}|}{|\\boldsymbol{m}||\\overrightarrow{AC}|}=\\frac{\\sqrt{15}}{5}$．【14分】",
+        "选条件②：$AC=\\sqrt{5}$．",
+        "因为 $AC^2=CD^2+AD^2$，所以 $CD\\perp AD$．",
+        "因为 $BD^2+CD^2=BC^2$，所以 $CD\\perp BD$．",
+        "又因为 $AD\\cap BD=D$，所以 $CD\\perp$ 平面 $ABD$．",
+        "因为 $AG\\subset$ 平面 $ABD$，所以 $CD\\perp AG$．",
+        "因为 $CD\\parallel HG$，所以 $AG\\perp HG$，$HG\\perp BD$．",
+        "因为 $\\triangle ABD$ 为等边三角形，$G$ 是 $BD$ 中点，所以 $AG\\perp BD$，",
+        "以下同条件①如图建立空间直角坐标系 $G-xyz$．"
+      ]
+    }
+  ]
+}

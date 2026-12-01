@@ -1,0 +1,53 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|三模|十一学校|物理|三模",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "stem": [
+    "电磁弹射是航空母舰上舰载机的一种起飞方式，是航空母舰的核心技术之一。某学习小组设计了一个简易的电容式电磁弹射装置，如图甲所示，在竖直向下的匀强磁场中，两根相距为$L$平行金属导轨水平放置，左端接电容为$C$的电容器，一导体棒$MN$放置在导轨右侧，与导轨垂直且接触良好。单刀双掷开关S先接1，经过足够长的时间后，再把开关S接到2，导体棒向右离开导轨后水平射出。已知匀强磁场的磁感应强度大小为$B$，导体棒的质量为$m$，接入电路部分的电阻为$R$，电源的电动势为$E$。不计导轨电阻及导体棒与导轨间的摩擦。",
+    {
+      "asset": "a022",
+      "caption": "图18"
+    }
+  ],
+  "score": 9,
+  "pages": [
+    8
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "将开关S接1给电容器充电，经过足够长的时间后，求电容器某极板所带的电荷量$Q$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$Q=CE$"
+      },
+      "analysis": "根据电容的定义 $C=\\frac{Q}{U}$ 得 $Q=CE$"
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "求开关S接2的瞬间导体棒的加速度大小$a$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$a=\\frac{BEL}{mR}$"
+      },
+      "analysis": "开关S接2的瞬间，金属棒中电流 $I=\\frac{E}{R}$ 安培力大小 $F_A=BIL$ 加速度大小 $a=\\frac{F_A}{m}=\\frac{BEL}{mR}$"
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "stem": "若某次试验导体棒弹射出去后电容器两端的电压减为初始值的$\\frac{1}{4}$，求导体棒离开导轨时的速度大小$v$。",
+      "answer": {
+        "source": "question_document",
+        "content": "$v=\\frac{3BLCE}{4m}$"
+      },
+      "analysis": "根据动量定理 $BL\\overline{I}\\Delta t=mv-0$ 电容器两端的电压减为初始值的$\\frac{1}{4}$过程中，通过导体棒的电荷量 $\\Delta Q=C\\Delta U=\\frac{3}{4}CE$ 所以 $\\frac{3}{4}BLCE=mv-0$ 得 $v=\\frac{3BLCE}{4m}$（很多人用能量解，但发热未知，本题无法用能量计算）"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2025|一模|丰台|生物|",
+  "id": "q021",
+  "label": "21",
+  "type": "composite",
+  "stem": "甘蓝型油菜是我国重要的油料作物之一。黑籽油菜具有耐寒、耐旱、耐盐碱等多种优良性状，黄籽油菜种子含油量（SOC）更高，木质纤维素含量（SLC）更低，二者均可用于甘蓝型油菜的育种。",
+  "score": 12,
+  "pages": [
+    10
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "甘蓝型油菜是油菜（AA，2n=18）和甘蓝（CC，2n=20）杂交得到的异源四倍体，可通过______形成含有两个______的配子。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "减数分裂",
+          "染色体组"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": "目前已克隆的黄籽基因多为隐性基因，限制了甘蓝型油菜黄籽品种的培育。科研人员新发现一株种皮颜色（SCC）为黄色的甘蓝型油菜N，通过杂交实验确认其黄色SCC基因为显性基因，极大加快了甘蓝型油菜黄籽品种的培育进程。",
+      "parts": [
+        {
+          "id": "p2a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": [
+            "从植株N中克隆出基因D。推测D对SCC、SOC和SLC三种性状都有改善作用，为验证此推测，进行如下实验。",
+            "实验组1：构建D基因表达载体，导入黑籽油菜中；",
+            "实验组2：构建能敲除D基因的表达载体，导入______中；",
+            "对照组：______。"
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "N",
+              "将空质粒分别导入黑籽油菜和N中"
+            ]
+          }
+        },
+        {
+          "id": "p2b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": [
+            "与对照组相比，实验组2的预期结果为______。",
+            "a.SCC变黄　b.SOC升高　c.SLC升高",
+            "d.SCC变黑　e.SOC降低　f.SLC降低"
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "cde"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": [
+        "甘蓝型油菜种子含油量的部分调控机制如图1，D基因在种皮中特异性表达，______苯丙烷、类黄酮生物合成途径，______原花青素和木质纤维素含量，使种皮发生相应变化。",
+        {
+          "asset": "a016",
+          "caption": "图1"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "抑制",
+          "减少"
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "为培育出油量高、且能保持黑籽油菜品系（K）多种优良性状的油菜新品种，请写出杂交育种流程。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          {
+            "asset": "a017",
+            "caption": "参考答案给出的杂交育种流程"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|二模|昌平|生物|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "score": 10,
+  "pages": [
+    7
+  ],
+  "materials": [
+    "m001"
+  ],
+  "stem": "阅读以下材料，回答（1）～（4）题。",
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "score": 2,
+      "stem": "甜瓜果实成熟的调控是由______和环境因素调节共同完成。",
+      "answer": {
+        "source": "question_document",
+        "content": "基因表达调控、激素调节"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "score": 4,
+      "stem": [
+        "综合文中信息，完善下面的东方甜瓜果实成熟调控的流程图。",
+        {
+          "asset": "a011"
+        },
+        "注：方框内填物质名称，括号内填“＋”或“—”，“＋”代表促进，“—”代表抑制"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          {
+            "asset": "a012",
+            "caption": "参考答案流程图"
+          }
+        ],
+        "rubric": [
+          {
+            "content": "每个括号及其后面的基因都答对得1分",
+            "score": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "score": 2,
+      "stem": "图中LW果实的乙烯产量未出现明显峰值，其根本原因是______，导致对（2）途径的调节______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "乙烯合成关键基因的表达量低",
+          "较弱"
+        ],
+        "rubric": [
+          {
+            "content": "乙烯合成关键基因的表达量低",
+            "score": 1
+          },
+          {
+            "content": "较弱",
+            "score": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "fill_blank",
+      "score": 2,
+      "stem": "基于上述研究，请提出可提高LW果实蔗糖积累量的简易方法：______。",
+      "answer": {
+        "source": "question_document",
+        "content": "施加适宜浓度的乙烯"
+      }
+    }
+  ]
+}

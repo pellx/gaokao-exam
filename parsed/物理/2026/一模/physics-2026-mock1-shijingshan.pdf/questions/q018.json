@@ -1,0 +1,82 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|石景山|物理|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "materials": [
+    "m001",
+    "m003"
+  ],
+  "stem": [
+    "光滑水平面内存在一有界匀强磁场，如图甲所示。磁场两边界平行，宽度为$L$，磁感应强度大小为$B$，方向垂直于纸面向里。均匀导线制成的单匝正方形线框$abcd$置于该水平面内，某时刻起，该线框以垂直磁场边界的初速度$v_0$进入磁场，一段时间后从磁场全部穿出。已知导线框的边长为$L$，电阻为$R$。求：",
+    {
+      "asset": "a025"
+    },
+    {
+      "asset": "a026"
+    }
+  ],
+  "score": 9,
+  "pages": [
+    7
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "$cd$边刚进入磁场时，$a$、$b$两点间的电势差$U_{ab}$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$U_{ab}=\\frac{1}{4}BLv_0$"
+      },
+      "analysis": [
+        "$cd$边刚进入磁场时，电动势$E=BLv_0$。",
+        "$ab$边电势差$U_{ab}=\\frac{1}{4}E=\\frac{1}{4}BLv_0$。"
+      ],
+      "score": 3,
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "线框所受最大安培力$F_m$的大小和方向；",
+      "answer": {
+        "source": "question_document",
+        "content": "$F_m=\\frac{B^2L^2v_0}{R}$，方向与运动方向相反"
+      },
+      "analysis": [
+        "安培力大小为$F=BIL$，其中$I=\\frac{BLv}{R}$，则$F=\\frac{B^2L^2v}{R}$。",
+        "刚进入磁场时速度最大，安培力最大，即$F_m=\\frac{B^2L^2v_0}{R}$，方向与运动方向相反。"
+      ],
+      "score": 3,
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "drawing",
+      "stem": "在图乙中定性画出线框穿过磁场的全过程中，速度随时间变化的图线。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "如答图所示",
+          {
+            "asset": "a030"
+          }
+        ]
+      },
+      "score": 3,
+      "pages": [
+        7,
+        11
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|房山|物理|",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "materials": [
+    "m002"
+  ],
+  "stem": [
+    "如图17所示，半径为$R$的光滑半圆轨道处于竖直平面内，轨道与水平地面相切于半圆轨道的端点$A$。一质量为$m$的小球从$A$点冲上半圆轨道，沿轨道运动到$B$点飞出，最后落在水平地面上，重力加速度为$g$。若恰好能实现上述运动，求：",
+    {
+      "asset": "a_s01_p006_f01",
+      "caption": "图17"
+    }
+  ],
+  "score": 9,
+  "pages": [
+    6
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "小球运动到$B$点时的速度大小$v_B$。",
+      "answer": {
+        "source": "question_document",
+        "content": "小球恰好经过$B$点时，根据牛顿第二定律有$mg=m\\frac{v^2}{R}$，得$v_B=\\sqrt{gR}$"
+      },
+      "score": 3,
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "小球的落地点与$A$点间的距离$x$。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "小球从$B$点飞出后做平抛运动，竖直方向有$2R=\\frac{1}{2}gt^2$得$t=2\\sqrt{\\frac{R}{g}}$",
+          "小球落地点与$A$点的距离$x=v_Bt$得$x=2R$"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "stem": "小球在圆弧轨道$A$点时，轨道对小球的支持力大小$F_A$。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "设小球在$A$的的速度为$v_A$，小球从$A$点运动到$B$点的过程中根据动能定理有$-mg\\cdot 2R=\\frac{1}{2}mv_B^2-\\frac{1}{2}mv_A^2$，得$v_A=\\sqrt{5gR}$",
+          "小球刚进入圆弧轨道有$F_A-mg=m\\frac{v_A^2}{R}$，得$F_A=6mg$"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        6
+      ]
+    }
+  ]
+}

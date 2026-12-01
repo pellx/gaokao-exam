@@ -1,0 +1,141 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|二模|丰台|生物|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "stem": "研究者在秦岭地区发现了棕色大熊猫。",
+  "score": 12,
+  "pages": [
+    7
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": [
+        "研究者研究了三个大熊猫家系，如图1所示（Qizai and Dandan为棕色），据此推测大熊猫棕色的遗传方式最可能是由______（常/X）染色体上的______基因控制。",
+        {
+          "asset": "a014",
+          "caption": "图1"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "常",
+          "隐性"
+        ]
+      },
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": [
+        "为进一步研究熊猫毛色的差异，对黑色和棕色毛发进行了显微观察，结果如图2。据图分析，大熊猫毛色差异的原因是______。",
+        {
+          "asset": "a015",
+          "caption": "图2"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "细胞中黑色素体的数量和大小不同"
+      },
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": [
+        "研究者发现B基因的外显子1发生的25个碱基对的缺失可能与毛色变异有关。B基因相应的mRNA序列见图3。",
+        {
+          "asset": "a016",
+          "caption": "图3"
+        },
+        "注：AUG为起始密码子；UAA、UGA、UAG为终止密码子",
+        "据图分析，25个碱基对的缺失导致毛色变异的可能原因是______。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "终止密码子提前出现，无法合成具有特定空间结构的蛋白质，无法执行相应功能"
+      },
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "composite",
+      "stem": [
+        "黑色素主要沉积在淀粉样蛋白上，B蛋白的作用可能与PMEL水解生成淀粉样蛋白有关，图4显示淀粉样蛋白的生成过程。为进一步研究B基因影响熊猫毛色的机理，研究者设计了下列实验：",
+        {
+          "asset": "a017",
+          "caption": "图4"
+        }
+      ],
+      "pages": [
+        7
+      ],
+      "parts": [
+        {
+          "id": "p1",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "向黑色素瘤细胞中导入一小段RNA，干扰B基因的______过程导致细胞内B蛋白含量仅为正常细胞的25%。",
+          "answer": {
+            "source": "question_document",
+            "content": "翻译"
+          },
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "p2",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": [
+            "通过蛋白质电泳与抗原—抗体杂交技术检测PMEL切割后的片段，部分结果如图5。B蛋白在PMEL上的作用位点是______（a/b/c/d），做出此判断的依据是______。",
+            {
+              "asset": "a018",
+              "caption": "图5"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "d",
+              "B基因表达下降导致Mβ含量明显上升，而CTF含量明显下降"
+            ]
+          },
+          "pages": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "label": "（5）",
+      "type": "short_answer",
+      "stem": "综合以上研究概述B基因突变影响熊猫毛色的机理。",
+      "answer": {
+        "source": "question_document",
+        "content": "B基因突变无法合成具有活性的B蛋白，无法对PMEL进行剪切，使得淀粉样蛋白含量下降，影响黑色素的沉积减少了黑色素体的形成，进而影响了毛色"
+      },
+      "pages": [
+        7
+      ]
+    }
+  ]
+}

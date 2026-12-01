@@ -1,0 +1,71 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2025|二模|昌平|生物|",
+  "id": "q019",
+  "label": "19",
+  "type": "composite",
+  "stem": "学习以下材料，回答（1）～（4）题。",
+  "materials": [
+    "m001"
+  ],
+  "score": 13,
+  "pages": [
+    8
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "启动子的基本组成单位是______，可被______识别并结合。根据转录模式划分，$P_{\\mathrm{T7}}$启动子属于______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "脱氧核苷酸",
+          "RNA聚合酶",
+          "诱导型启动子"
+        ]
+      },
+      "score": 3
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": "在光控化改造的植物体内诱导合成1,3-丙二醇时，需要进行的调控是用______（黑暗/蓝光）处理。",
+      "answer": {
+        "source": "question_document",
+        "content": "黑暗"
+      },
+      "score": 2
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": [
+        "为验证光控化改造的调控效果，研究者用光控化改造的大肠杆菌、未光控化改造的大肠杆菌（IPTG可诱导1,3-丙二醇基因表达）进行验证实验。结果表明，光控化改造的大肠杆菌在合成1,3-丙二醇上具有明显优势。请完成图3中实验处理，在（ ）内填“＋”“－”分别表示处理和不处理。",
+        {
+          "asset": "a016",
+          "caption": "图3"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "从左到右依次为：+、-、+、-"
+      },
+      "score": 4
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "综合上述信息，与IPTG诱导剂相比，光控元件调控基因表达的优点是______。（写出1点）",
+      "answer": {
+        "source": "question_document",
+        "content": "可以精准控制基因表达的时空特异性（或避免化学诱导剂可能带来的污染等，合理即可）"
+      },
+      "score": 2
+    }
+  ]
+}

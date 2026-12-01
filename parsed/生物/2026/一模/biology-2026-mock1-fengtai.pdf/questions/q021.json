@@ -1,0 +1,108 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|丰台|生物|",
+  "id": "q021",
+  "label": "21",
+  "type": "composite",
+  "stem": "学习下列材料，回答（1）～（4）题。",
+  "materials": [
+    "m001"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "RNA 聚合酶能识别并结合启动子、驱动基因______。该过程所需的原料是______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "转录",
+          "四种游离的核糖核苷酸"
+        ]
+      },
+      "pages": [
+        11
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": [
+        "根据图 1 分析 LacI 和 CpxR 的作用效果，将选项填入表格中。",
+        {
+          "table": {
+            "rows": [
+              [
+                "弱启动子",
+                "①______",
+                "②______"
+              ],
+              [
+                "强启动子",
+                "③______",
+                "④______"
+              ]
+            ],
+            "header": [
+              "TF类型／启动子类型",
+              "LacI",
+              "CpxR"
+            ]
+          }
+        },
+        "a. 激活作用强　　b. 激活作用弱　　c. 抑制作用强　　d. 抑制作用弱"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "①d　②a　③c　④b"
+      },
+      "pages": [
+        11
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "fill_blank",
+      "stem": "由 FC 计算公式推知，当 β > 1 时，随 TF 浓度增加 FC 的变化趋势是______，可能与 RNA 聚合酶和启动子的结合情况有关。",
+      "answer": {
+        "source": "question_document",
+        "content": "逐渐降低"
+      },
+      "pages": [
+        11
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "drawing",
+      "stem": [
+        "另发现一种促进型转录因子 D，其 β < 1。现有两种不同强度的组成型启动子（X 和 Y）控制同一基因表达，无 D 时表达量如图所示。请运用文中信息与模型，预测并绘制 D 调控下的转录量结果（不考虑转录量频率）。",
+        {
+          "asset": "a_s01_p011_f01",
+          "caption": "无 D 时表达量"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          {
+            "asset": "a_s01_p013_f02",
+            "caption": "（4）参考答案"
+          }
+        ]
+      },
+      "pages": [
+        11
+      ]
+    }
+  ],
+  "score": 10,
+  "pages": [
+    10,
+    11
+  ]
+}

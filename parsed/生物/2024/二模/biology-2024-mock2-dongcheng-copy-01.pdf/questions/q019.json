@@ -1,0 +1,91 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2024|二模|东城|生物|",
+  "id": "q019",
+  "label": "19",
+  "type": "composite",
+  "stem": "学习以下材料，回答（1）～（5）题。",
+  "materials": [
+    "m001"
+  ],
+  "score": 12,
+  "pages": [
+    8
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "干细胞是动物或人体内保留的少数具有______能力的细胞。成熟黑色素细胞由 McSC 转变而来，请从分子或细胞水平提出可以区分这两种细胞的检测思路______（答出 2 条）。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "分裂和分化",
+          "观察细胞的形态结构；检测某些特定基因表达的情况；检测细胞中黑色素的含量等（任意 2 点即可）"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": "文中提到对 McSC 的认知“有别于以往对成体干细胞的认知”，是指 McSC 可来源于______。",
+      "answer": {
+        "source": "question_document",
+        "content": "TA 细胞的去分化"
+      }
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "drawing",
+      "stem": "综合文中内容，完善 McSC 在毛发生长周期中的生命历程。（在实线框中以文字和箭头的形式做答）",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          {
+            "asset": "a016"
+          }
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "multiple_choice",
+      "stem": "根据文中信息，下列与 WNT 有关的推测合理的是______（多选）。",
+      "options": [
+        {
+          "key": "A",
+          "content": "毛基质区 WNT 基因表达量在生长期高于休止期"
+        },
+        {
+          "key": "B",
+          "content": "隆起区 WNT 基因表达在生长期中后期被上调"
+        },
+        {
+          "key": "C",
+          "content": "持续激活隆起区 WNT 信号，会促进 McSC 分化"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A",
+          "C"
+        ]
+      }
+    },
+    {
+      "id": "p5",
+      "label": "（5）",
+      "type": "short_answer",
+      "stem": "根据文中研究成果提出有望使反复拔毛小鼠毛色扭转的思路。",
+      "answer": {
+        "source": "question_document",
+        "content": "促使隆起区的 McSC 重新恢复移动能力，回到毛基质区，分化为成熟的黑色素细胞。（合理即可）"
+      }
+    }
+  ]
+}

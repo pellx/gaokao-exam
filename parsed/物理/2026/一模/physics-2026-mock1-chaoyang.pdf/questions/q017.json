@@ -1,0 +1,83 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|朝阳|物理|",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "materials": [
+    "m002",
+    "m003"
+  ],
+  "score": 9,
+  "pages": [
+    6,
+    10
+  ],
+  "stem": [
+    "如图所示，光滑水平面与竖直面内的粗糙半圆形导轨在$B$点相切，导轨半径为$R=0.4\\mathrm{m}$。一质量为$m=1\\mathrm{kg}$的物体（可视为质点）将弹簧压缩至$A$点后由静止释放，在弹力作用下物体获得某一速度后脱离弹簧，之后沿半圆形导轨恰好运动至最高点$C$，该过程损失的机械能为$\\Delta E=8\\mathrm{J}$，重力加速度取$g=10\\mathrm{m/s^2}$。不计空气阻力影响。求：",
+    {
+      "asset": "a028",
+      "inline": true
+    }
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "物体在$C$点的速度大小$v_C$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$v_c=2\\,\\mathrm{m/s}$"
+      },
+      "analysis": [
+        "物体运动至$C$点时，轨道对其支持力为零，根据牛顿第二定律有",
+        "$$mg=m\\frac{v_c^2}{R}$$"
+      ],
+      "score": 3,
+      "pages": [
+        6,
+        10
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "弹簧最初压缩时储存的弹性势能$E_p$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$E_p=18\\,\\mathrm{J}$"
+      },
+      "analysis": [
+        "根据能量守恒定律有",
+        "$$E_p=\\frac{1}{2}mv_c^2+2mgR+\\Delta E$$"
+      ],
+      "score": 3,
+      "pages": [
+        6,
+        10
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "stem": "物体离开$C$点后落地点距离$C$点的水平位移大小$x$。",
+      "answer": {
+        "source": "question_document",
+        "content": "$x=0.8\\,\\mathrm{m}$"
+      },
+      "analysis": [
+        "物体离开$C$点后做平抛运动，设运动时间为$t$，则",
+        "竖直方向 $$2R=\\frac{1}{2}gt^2$$",
+        "水平方向 $$x=v_ct$$"
+      ],
+      "score": 3,
+      "pages": [
+        6,
+        10
+      ]
+    }
+  ]
+}

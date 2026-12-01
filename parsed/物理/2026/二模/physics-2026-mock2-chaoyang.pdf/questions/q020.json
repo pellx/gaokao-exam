@@ -1,0 +1,99 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|朝阳|物理|",
+  "id": "q020",
+  "label": "20.",
+  "type": "composite",
+  "stem": "氢原子结构模型是衔接经典物理与量子物理的桥梁，也是探索未知现象的基础。已知电子电荷量为 $e$，质量为 $m$，静电力常量为 $k$，普朗克常量为 $h$，不考虑相对论效应。",
+  "score": 12,
+  "pages": [
+    10
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "composite",
+      "stem": [
+        "假定氢原子核静止，核外电子绕核沿图甲所示方向做半径为 $r$ 的匀速圆周运动。",
+        {
+          "asset": "a025"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p1",
+          "label": "a.",
+          "type": "calculation",
+          "stem": "若电子仅受静电力作用，求其做圆周运动的角速度大小 $\\omega_1$；",
+          "answer": {
+            "source": "question_document",
+            "content": "静电力提供向心力，根据牛顿运动定律有 $\\frac{ke^2}{r^2}=mr\\omega_1^2$ 得 $\\omega_1=\\frac{e}{r}\\sqrt{\\frac{k}{mr}}$"
+          },
+          "score": 3
+        },
+        {
+          "id": "p2",
+          "label": "b.",
+          "type": "calculation",
+          "stem": "若氢原子处在匀强磁场中，磁场方向垂直于电子圆周运动的平面向下。已知电子的轨道半径仍为 $r$，角速度大小为 $\\omega_2$，求该匀强磁场的磁感应强度大小 $B_0$。",
+          "answer": {
+            "source": "question_document",
+            "content": "静电力与洛伦兹力的合力提供向心力，根据牛顿运动定律有 $\\frac{ke^2}{r^2}+eB_0r\\omega_2=mr\\omega_2^2$ 得 $B_0=\\frac{m\\omega_2}{e}-\\frac{ke}{\\omega_2r^3}$"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": [
+        "2024 年 1 月，我国发射的首颗大视场 X 射线天文卫星，用于观测太空中 X 射线辐射源以揭示天体演化的奥秘。某次观测得到 X 射线辐射的光子数与光子能量的图谱如图乙所示，发现这些光子能量主要取 E、2E、3E…一系列差值相等的分立值。其中 E 为已知量。",
+        {
+          "asset": "a026"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p1",
+          "label": "a.",
+          "type": "short_answer",
+          "stem": "电子在不同能级之间的跃迁是产生分立光谱的常见机理。请简要分析能否类比氢原子能级模型解释上述 X 射线图谱的特点。已知氢原子的能级为 $E_n=\\frac{1}{n^2}E_1(n=1,2,3\\cdots)$，其中 $n$ 为量子数，$E_1$ 为基态能量。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "层级一：能。因为从图谱可以看出光子的能量与氢原子的能级一样，具有分立的特点。",
+                "score": 1
+              },
+              {
+                "content": "层级二：不能。因为从图谱可以看出光子的能量差相等，表明电子相邻的能级差相等，而氢原子相邻的能级差不相等。",
+                "score": 2
+              }
+            ]
+          },
+          "score": 2
+        },
+        {
+          "id": "p2",
+          "label": "b.",
+          "type": "calculation",
+          "stem": "科学家推测该 X 射线源表面存在极强磁场，电子仅在磁场力作用下运动，并呈现轨道量子化现象，进而发生能级跃迁。请据此估算该 X 射线源表面的磁感应强度大小 $B$。已知电子运行轨道量子化条件为 $2\\pi r_n=n\\lambda_n(n=1,2,3\\cdots)$，其中 $\\lambda_n=\\frac{h}{p_n}$，式中 $r_n$、$\\lambda_n$、$p_n$ 分别是 $E_n$ 能级对应的轨道半径、电子波长和动量。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "在原子尺度下该磁场可视为匀强磁场，电子所受洛伦兹力提供向心力，根据牛顿运动定律有 $eBv_n=\\frac{mv_n^2}{r_n}$",
+              "电子在 $E_n$ 能级的能量为 $E_n=\\frac{1}{2}mv_n^2$ 电子在 $E_n$ 能级的动量为 $p_n=mv_n$",
+              "结合轨道量子化条件 $2\\pi r_n=n\\lambda_n$ 与 $\\lambda_n=\\frac{h}{p_n}$ 得 $E_n=\\frac{nhBe}{4\\pi m}$",
+              "相邻的能级差 $\\Delta E=\\frac{hBe}{4\\pi m}$ 可见，能级差为定值，符合该图谱的特点。",
+              "由于 $\\Delta E=E$ 得 $B=\\frac{4\\pi mE}{he}$"
+            ]
+          },
+          "score": 4
+        }
+      ]
+    }
+  ]
+}

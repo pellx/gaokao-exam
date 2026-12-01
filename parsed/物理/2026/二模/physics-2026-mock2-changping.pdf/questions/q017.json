@@ -1,0 +1,61 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|昌平|物理|",
+  "id": "q017",
+  "label": "17",
+  "type": "composite",
+  "stem": [
+    "如图所示，用两根不可伸长的等长轻绳将两个相同的匀质小球 A、B 悬挂于等高的 O 点和 $O'$ 点，两点间距等于小球的直径。将小球 A 向左拉起至细线与竖直方向夹角为 $\\theta$ 的位置由静止释放，小球 A 在最低点与静止的小球 B 发生正碰。碰后两球粘在一起运动。已知轻绳的长度为 $L$，小球的质量均为 $m$，重力加速度为 $g$，忽略小球半径和空气阻力，求：",
+    {
+      "asset": "a021"
+    }
+  ],
+  "score": 9,
+  "pages": [
+    6
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "calculation",
+      "stem": "A 球运动至最低点时的速度大小 $v$；",
+      "answer": {
+        "source": "question_document",
+        "content": "根据机械能守恒定律\n$$mgL(1-\\cos\\theta)=\\frac{1}{2}mv^2$$\n解得\n$$v=\\sqrt{2gL(1-\\cos\\theta)}$$"
+      },
+      "score": 3,
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "calculation",
+      "stem": "碰后两球能够上升的最大高度 $h$；",
+      "answer": {
+        "source": "question_document",
+        "content": "设碰后瞬间两球速度为 $v'$\n根据动量守恒定律\n$$mv=2mv'$$\n根据机械能守恒定律\n$$\\frac{1}{2}(2m)v'^2=2mgh$$\n解得\n$$h=\\frac{1}{4}L(1-\\cos\\theta)$$"
+      },
+      "score": 3,
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "calculation",
+      "stem": "碰撞过程中损失的机械能 $\\Delta E$。",
+      "answer": {
+        "source": "question_document",
+        "content": "碰撞过程中损失的机械能\n$$\\Delta E=\\frac{1}{2}mv^2-\\frac{1}{2}(2m)v'^2$$\n解得\n$$\\Delta E=\\frac{1}{2}mgL(1-\\cos\\theta)$$"
+      },
+      "score": 3,
+      "pages": [
+        6
+      ]
+    }
+  ]
+}

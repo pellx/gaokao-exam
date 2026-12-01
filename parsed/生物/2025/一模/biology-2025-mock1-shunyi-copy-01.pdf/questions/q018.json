@@ -1,0 +1,65 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2025|一模|顺义|生物|",
+  "id": "q018",
+  "label": "18",
+  "type": "composite",
+  "stem": "学习以下材料，回答（1）～（4）题。",
+  "materials": [
+    "m001"
+  ],
+  "score": 11,
+  "pages": [
+    7
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "以含Cas9基因的重组质粒为模板，通过________技术扩增得到含Cas9基因的线性DNA片段，在体外转录出Cas9 mRNA。",
+      "answer": {
+        "source": "question_document",
+        "content": "PCR"
+      },
+      "score": 2
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": "由文中信息可知，N-2001输入到患者体内后，在无外源模板的情况下，其发挥作用的过程是：脂质体进入肝细胞后降解并释放Cas9 mRNA→________→________→T基因被Cas9剪切发生________→T蛋白含量降低。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "合成Cas9蛋白",
+          "gRNA引导Cas9定位到T基因",
+          "突变"
+        ]
+      },
+      "score": 4
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": "切割DNA双链时，nCas9比Cas9脱靶概率低的原因是________。",
+      "answer": {
+        "source": "question_document",
+        "content": "nCas9切割双链产生邻近切口，需两种gRNA分别识别目标基因两条链的两段序列"
+      },
+      "score": 2
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "short_answer",
+      "stem": "DNMT是一种作用于基因启动子区域的DNA甲基化酶，通过研究确定了编码DNMT催化结构域的基因序列。请在N-2001基础上，设计一种基因编辑疗法的产品，实现对肝细胞内T基因表达的抑制。",
+      "answer": {
+        "source": "question_document",
+        "content": "靶向T基因启动子的gRNA+编码dCas9-DNMT融合蛋白的mRNA+亲肝性脂质体"
+      },
+      "score": 3
+    }
+  ]
+}

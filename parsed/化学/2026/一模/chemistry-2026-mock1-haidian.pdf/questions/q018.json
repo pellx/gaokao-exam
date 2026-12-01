@@ -1,0 +1,143 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|海淀|化学|",
+  "id": "q018",
+  "label": "18.",
+  "type": "composite",
+  "stem": [
+    "镁法脱硫是一种经济环保的 $\\mathrm{SO_2}$ 减排技术，具有广阔应用前景，科研团队研发高效吸收 $\\mathrm{SO_2}$ 的镁法脱硫工艺流程。",
+    "已知：25 ℃时，$K_{sp}[\\mathrm{MgSO_3}] = 3.2\\times10^{-3}$。",
+    "I. $\\mathrm{MgSO_3}$ 浆液吸收 $\\mathrm{SO_2}$"
+  ],
+  "materials": [
+    "m002"
+  ],
+  "score": 11,
+  "pages": [
+    9
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "composite",
+      "stem": [
+        "室温下，向 $\\mathrm{MgSO_3}$ 浆液中通 $\\mathrm{SO_2}$，测定溶液里 S、Mg 的物质的量之比 [$n(\\mathrm{S})/n(\\mathrm{Mg})$] 及溶液 pH 如下表。",
+        {
+          "table": {
+            "header": [
+              "$n(\\mathrm{S})/n(\\mathrm{Mg})$",
+              "1",
+              "1.8",
+              "2",
+              "2.2"
+            ],
+            "rows": [
+              [
+                "pH",
+                "8.99",
+                "6.00",
+                "4.55",
+                "3.00"
+              ]
+            ]
+          }
+        }
+      ],
+      "parts": [
+        {
+          "id": "p1a",
+          "label": "①",
+          "type": "fill_blank",
+          "stem": "pH=4.55 时，溶液中溶质主要为____（填化学式）。",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\mathrm{Mg(HSO_3)_2}$"
+          },
+          "pages": [
+            9
+          ]
+        },
+        {
+          "id": "p1b",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "pH 小于 4.55 后，溶液 pH 随着 $\\mathrm{SO_2}$ 的吸收继续下降，此时反应的化学方程式为____。",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\mathrm{SO_2 + H_2O = H_2SO_3}$"
+          },
+          "pages": [
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "short_answer",
+      "stem": "单独使用 $\\mathrm{MgSO_3}$ 浆液吸收 $\\mathrm{SO_2}$ 的速率较慢，在 $\\mathrm{MgSO_3}$ 浆液中添加适量 $\\mathrm{Na_2SO_3}$ 能加快吸收 $\\mathrm{SO_2}$ 的速率，原因是____。",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\mathrm{Na_2SO_3}$ 易溶于水，添加 $\\mathrm{Na_2SO_3}$ 后溶液中 $c(\\mathrm{SO_3^{2-}})$ 升高，$\\mathrm{SO_2 + SO_3^{2-} + H_2O = 2HSO_3^-}$ 反应速率加快"
+      },
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "short_answer",
+      "stem": [
+        "相同温度下，控制溶液的总钠浓度为 3 mol·L$^{-1}$ 及 pH=9.0，分别用 $\\mathrm{MgSO_3}$-$\\mathrm{Na_2SO_3}$ 浆液和 $\\mathrm{MgSO_3}$-$\\mathrm{Na_2SO_3}$ 清液吸收 $\\mathrm{SO_2}$。计算平衡时浆液、清液中溶解的 $\\mathrm{Mg^{2+}}$ 的 $\\lg c(\\mathrm{Mg^{2+}})$ 及浆液、清液的 $\\mathrm{SO_2}$ 吸收量差值（用 $\\Delta S_T$ 表示）随吸收后溶液 pH 的变化如右图。pH>8 时，$\\Delta S_T$ 几乎为 0；pH<8 时，$\\Delta S_T$ 随 pH 减小明显增大，原因是____。",
+        {
+          "asset": "a031"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "浆液中存在 $\\mathrm{MgSO_3(s) \\rightleftharpoons Mg^{2+}(aq) + SO_3^{2-}(aq)}$，pH>8，吸收 $\\mathrm{SO_2}$ 总量少，$\\mathrm{SO_2}$ 主要与 $\\mathrm{Na_2SO_3}$ 反应，平衡移动不明显，$\\Delta S_T$ 几乎为 0；",
+          "pH<8 时，吸收 $\\mathrm{SO_2}$ 总量多，$\\mathrm{SO_2}$ 与 $\\mathrm{SO_3^{2-}}$ 反应使 $c(\\mathrm{SO_3^{2-}})$ 降低，平衡正向移动，$\\Delta S_T$ 明显增大"
+        ]
+      },
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "p4",
+      "label": "（4）",
+      "type": "fill_blank",
+      "stem": "溶液 1 转化为再生液时，发生的主要反应的离子方程式为____（已知溶液 1 中的含硫微粒主要是 $\\mathrm{HSO_3^-}$）。",
+      "materials": [
+        "m003"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "$\\mathrm{MgO + 2HSO_3^- = MgSO_3 + SO_3^{2-} + H_2O}$"
+      },
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "p5",
+      "label": "（5）",
+      "type": "short_answer",
+      "stem": "分析上述工艺是如何实现既能持续吸收 $\\mathrm{SO_2}$ 又能防止管路堵塞的：____。",
+      "materials": [
+        "m003"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "清液中的 $\\mathrm{Na_2SO_3}$ 循环利用保证了对 $\\mathrm{SO_2}$ 的吸收能力；通过再生装置及时过滤出难溶 $\\mathrm{MgSO_3}$，能够防止管道堵塞"
+      },
+      "pages": [
+        9
+      ]
+    }
+  ]
+}

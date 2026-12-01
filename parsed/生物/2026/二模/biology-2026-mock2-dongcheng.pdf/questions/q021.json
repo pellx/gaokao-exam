@@ -1,0 +1,100 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|二模|东城|生物|",
+  "id": "q021",
+  "label": "21",
+  "type": "composite",
+  "stem": "体液免疫反应会因反复接触抗原而增强 对 B 细胞的成熟和分化进行研究。",
+  "score": 11,
+  "pages": [
+    10
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": "B 细胞在______中发育和成熟后，进入血液和淋巴循环，此时 B 细胞尚未接触外界抗原，称为初始 B 细胞。",
+      "answer": {
+        "source": "question_document",
+        "content": "骨髓"
+      }
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "composite",
+      "stem": [
+        "初始 B 细胞在淋巴结中接触抗原后的成熟过程如图 1。",
+        {
+          "asset": "a017",
+          "caption": "图1"
+        }
+      ],
+      "parts": [
+        {
+          "id": "p1",
+          "label": "①",
+          "type": "short_answer",
+          "stem": "亲和力代表抗体或 B 细胞结合抗原的能力。短寿浆细胞分泌低亲和力抗体，仅存活 3~5 天；长寿浆细胞分泌高亲和力抗体，可存活数月。阶段 1 产生的短寿浆细胞对机体抵抗感染的意义是______。",
+          "answer": {
+            "source": "question_document",
+            "content": "短时间内迅速产生抗体，控制早期感染"
+          }
+        },
+        {
+          "id": "p2",
+          "label": "②",
+          "type": "fill_blank",
+          "stem": "阶段 2 中，GC B 细胞大量增殖形成生发中心(GC)，此过程中会因突变得到亲和力不同的多种 B 细胞，2 次筛选依次保留______的 B 细胞。",
+          "answer": {
+            "source": "question_document",
+            "content": "与抗原结合亲和力高、与辅助性 T 细胞结合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "composite",
+      "stem": "机体初次接触抗原形成的 GC 称为初级 GC，30 天后退化消失。再次接触相同抗原时新形成的 GC 称为次级 GC。对次级 GC 中 B 细胞的来源进行研究。",
+      "parts": [
+        {
+          "id": "p1",
+          "label": "①",
+          "type": "short_answer",
+          "stem": "给小鼠注射抗原诱发初级 GC，荧光标记 GC 记忆 B 细胞。30 天后再次注射相同抗原，检测到次级 GC 中______，说明 GC 记忆 B 细胞几乎不参与次级 GC 的形成。分析二次免疫时，GC 记忆 B 细胞的主要作用是______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "荧光标记的 B 细胞数量极少",
+              "快速增殖分化为浆细胞，产生大量抗体"
+            ]
+          }
+        },
+        {
+          "id": "p2",
+          "label": "②",
+          "type": "drawing",
+          "stem": [
+            "继续研究次级 GC 中无荧光标记的 B 细胞来源。进行如图 2 小鼠异体共生实验，缝合后的两只小鼠共享血液循环系统。",
+            {
+              "asset": "a018",
+              "caption": "图2"
+            },
+            "结果说明次级 GC 中的 B 细胞只来自初始 B 细胞，而非早期记忆 B 细胞。请在答题卡中画出符合结论的实验结果。"
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": [
+              {
+                "asset": "a019"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

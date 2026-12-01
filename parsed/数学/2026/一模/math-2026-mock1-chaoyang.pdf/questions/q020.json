@@ -1,0 +1,101 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|朝阳|数学|",
+  "id": "q020",
+  "label": "（20）",
+  "type": "composite",
+  "score": 15,
+  "pages": [
+    5
+  ],
+  "stem": "已知函数 $f(x)=x-x\\ln x-k$，$g(x)=x\\mathrm{e}^{1-x}-k$，其中 $k\\in\\mathbf{R}$．",
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（Ⅰ）",
+      "type": "calculation",
+      "stem": "求 $f(x)$ 的最大值；",
+      "answer": {
+        "source": "question_document",
+        "content": "$1-k$"
+      },
+      "score": 5,
+      "analysis": [
+        "解：$f(x)$ 的定义域为 $(0,+\\infty)$，",
+        "$f'(x)=-\\ln x$，令 $f'(x)=0$，得 $x=1$．",
+        "$f(x)$ 与 $f'(x)$ 在区间 $(0,+\\infty)$ 上的变化情况如下：",
+        {
+          "table": {
+            "header": [
+              "$x$",
+              "$(0,1)$",
+              "$1$",
+              "$(1,+\\infty)$"
+            ],
+            "rows": [
+              [
+                "$f'(x)$",
+                "$+$",
+                "$0$",
+                "$-$"
+              ],
+              [
+                "$f(x)$",
+                "$\\nearrow$",
+                "$1-k$",
+                "$\\searrow$"
+              ]
+            ]
+          }
+        },
+        "所以当 $x=1$ 时，$f(x)$ 取得最大值 $1-k$．"
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（Ⅱ）",
+      "type": "proof",
+      "stem": "若 $g(x)$ 在区间 $(0,1)$ 上有且只有一个零点 $m$，证明：$f(x)$ 在区间 $(1,+\\infty)$ 上有且只有一个零点 $n$，且 $n\\mathrm{e}^{m-1}=1$；",
+      "answer": {
+        "source": "question_document",
+        "content": "$f(x)$ 在区间 $(1,+\\infty)$ 上有且只有一个零点 $n$，且 $n\\mathrm{e}^{m-1}=1$"
+      },
+      "analysis": [
+        "（Ⅱ）由题设知 $g'(x)=\\mathrm{e}^{1-x}(1-x)$．",
+        "当 $x\\in(0,1)$ 时，$g'(x)>0$，所以 $g(x)$ 在区间 $(0,1)$ 上单调递增．",
+        "因为 $g(x)$ 在区间 $(0,1)$ 上有且只有一个零点 $m$，所以 $\\begin{cases}g(0)<0,\\\\ g(1)>0,\\end{cases}$ 即 $\\begin{cases}-k<0,\\\\ 1-k>0.\\end{cases}$",
+        "所以 $0<k<1$．",
+        "由（Ⅰ）可知 $f(x)$ 在区间 $(1,+\\infty)$ 上单调递减，",
+        "又 $f(1)=1-k>0,f(\\mathrm{e})=-k<0$，",
+        "所以 $f(x)$ 在区间 $(1,+\\infty)$ 上有且只有一个零点 $n$．",
+        "因为 $f(\\mathrm{e}^{1-m})=\\mathrm{e}^{1-m}(1-\\ln\\mathrm{e}^{1-m})-k=m\\mathrm{e}^{1-m}-k=g(m)=0$，又 $f(n)=0$，",
+        "所以 $f(n)=f(\\mathrm{e}^{1-m})$．",
+        "又 $n>1,\\mathrm{e}^{1-m}>1$，$f(x)$ 在区间 $(1,+\\infty)$ 上单调递减，",
+        "所以 $n=\\mathrm{e}^{1-m}$，即 $n\\mathrm{e}^{m-1}=1$．"
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（Ⅲ）",
+      "type": "proof",
+      "stem": "对于（Ⅱ）中的 $n$，证明：$g(n)>0$．",
+      "answer": {
+        "source": "question_document",
+        "content": "$g(n)>0$"
+      },
+      "analysis": [
+        "（Ⅲ）因为 $g(x)-f(x)=x(\\mathrm{e}^{1-x}-1+\\ln x)(x>1)$，",
+        "设 $h(x)=\\mathrm{e}^{1-x}-1+\\ln x(x>1)$，",
+        "则 $h'(x)=-\\mathrm{e}^{1-x}+\\frac{1}{x}=\\frac{1-x\\mathrm{e}^{1-x}}{x}$．",
+        "设 $\\varphi(x)=1-x\\mathrm{e}^{1-x}(x>1)$，则 $\\varphi'(x)=\\mathrm{e}^{1-x}(x-1)>0$，",
+        "所以 $\\varphi(x)$ 在 $(1,+\\infty)$ 上单调递增．",
+        "故 $\\varphi(x)>\\varphi(1)=0$，即 $h'(x)>0$，",
+        "所以 $h(x)$ 在 $(1,+\\infty)$ 上单调递增．",
+        "故 $h(x)>h(1)=0$．",
+        "所以当 $x>1$ 时，$g(x)-f(x)>0$，即 $g(x)>f(x)$．",
+        "又 $n>1$，所以 $g(n)>f(n)=0$．",
+        "即 $g(n)>0$．"
+      ]
+    }
+  ]
+}

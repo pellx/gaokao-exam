@@ -1,0 +1,22 @@
+{
+  "format": "exam-log/v2",
+  "paper": "2026|一模|丰台|物理|",
+  "extraction": {
+    "status": "verified",
+    "tool": "local-hybrid-v1；PP-OCRv5/DocLayout-YOLO 本地输出 + 逐页原图核对",
+    "notes": [
+      "原卷共12页：第1—8页为试题，第9—11页为参考答案，第12页为平台介绍广告，未提取为题目。",
+      "答案均来自同一PDF第9—11页，故 answer.source 记为 question_document。",
+      "第14题A选项分式的分母在原卷扫描中仅见短横，无法辨认；按可见形式保留空分母并标记 needs_review，未猜测补全。",
+      "逐页核对题号、选项、答案和配图；本卷未另设共享材料。"
+    ]
+  },
+  "nodes": {
+    "q014": {
+      "needs_review": true,
+      "notes": [
+        "A选项分式分母在原卷扫描中仅见短横，无法辨认；按可见形式保留空分母，未猜测补全。"
+      ]
+    }
+  }
+}

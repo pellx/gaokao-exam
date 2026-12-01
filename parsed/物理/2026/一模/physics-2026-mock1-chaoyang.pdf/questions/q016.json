@@ -1,0 +1,141 @@
+{
+  "format": "exam-question/v2",
+  "paper": "2026|一模|朝阳|物理|",
+  "id": "q016",
+  "label": "16",
+  "type": "composite",
+  "materials": [
+    "m002",
+    "m003"
+  ],
+  "stem": "某小组测量一段金属丝的电阻率。",
+  "score": 10,
+  "pages": [
+    6,
+    10
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "fill_blank",
+      "stem": [
+        "先用多用电表“×1”挡粗测某金属丝的电阻，表针位置如图1所示，可知金属丝的电阻$R_x=$________$\\Omega$。",
+        {
+          "asset": "a025",
+          "caption": "图1"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "5"
+      },
+      "score": 2,
+      "pages": [
+        6,
+        10
+      ]
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "fill_blank",
+      "stem": [
+        "再用伏安法测金属丝的电阻$R_x$。实验所用器材除电池组（电动势3V，内阻约$1\\Omega$）、滑动变阻器（$0\\sim20\\Omega$，额定电流2A）、开关及导线若干外，下列器材中电流表应选用________，电压表应选用________。（填写选项前的字母）"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "电流表（$0\\sim0.6\\mathrm{A}$，内阻约$10\\Omega$）"
+        },
+        {
+          "key": "B",
+          "content": "电流表（$0\\sim1\\mathrm{mA}$，内阻约$20\\Omega$）"
+        },
+        {
+          "key": "C",
+          "content": "电压表（$0\\sim3\\mathrm{V}$，内阻约$3\\mathrm{k}\\Omega$）"
+        },
+        {
+          "key": "D",
+          "content": "电压表（$0\\sim15\\mathrm{V}$，内阻约$15\\mathrm{k}\\Omega$）"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "A",
+          "C"
+        ]
+      },
+      "score": 2,
+      "pages": [
+        6,
+        10
+      ]
+    },
+    {
+      "id": "p3",
+      "label": "（3）",
+      "type": "composite",
+      "stem": [
+        "该小组完成上述实验后，对一种导电硅胶条的电阻率感兴趣，他们取两条材质完全相同的导电胶条，规格如下：",
+        "导电胶条A：长350mm、宽10mm、厚4mm",
+        "导电胶条B：长350mm、宽40mm、厚4mm"
+      ],
+      "parts": [
+        {
+          "id": "p3a",
+          "label": "a.",
+          "type": "drawing",
+          "stem": [
+            "该小组首先用多用电表粗测两胶条电阻，阻值均为几千欧左右。选用（2）中合适的器材，为尽可能准确测量导电胶条的电阻率，请在图2中用笔代替导线完成电路器材连接。",
+            {
+              "asset": "a026",
+              "caption": "图2"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "如图所示",
+              {
+                "asset": "a036"
+              }
+            ]
+          },
+          "score": 2,
+          "pages": [
+            6,
+            10
+          ]
+        },
+        {
+          "id": "p3b",
+          "label": "b.",
+          "type": "short_answer",
+          "stem": [
+            "该小组在导电胶条两端安装小圆柱电极并接入电路，如图3所示。测量两电极间的距离作为有效长度$L$，测量胶条宽度和厚度以二者乘积作为横截面积$S$。通过计算发现，胶条B的电阻率测量值$\\rho_B$比胶条A的电阻率测量值$\\rho_A$要大些，多次测量结果均如此。请从恒定电场与静电场的相似性出发，建构合适的模型解释其原因。",
+            {
+              "asset": "a027",
+              "caption": "图3"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "因圆柱电极较小、胶条有一定宽度，两极间的恒定电场类似等量异种电荷间的静电场，两极间的电流流过的实际长度比胶条的长度大，实际横截面积比胶条的横截面积小，致使实验的测量值$L$均偏小、$S$均偏大，由$\\rho=\\frac{R_xS}{L}$可得测量值$\\rho$均偏大。因胶条B比胶条A宽度大，影响更大，所以$\\rho_B>\\rho_A$。"
+          },
+          "score": 4,
+          "pages": [
+            6,
+            10
+          ]
+        }
+      ],
+      "pages": [
+        6,
+        10
+      ]
+    }
+  ]
+}
