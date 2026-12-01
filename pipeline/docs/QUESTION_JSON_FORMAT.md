@@ -1,8 +1,14 @@
-# 试卷题目 JSON 规范 v1
+# 试卷题目 JSON 规范 v2
 
 ## 1. 目标与适用范围
 
-本格式用于把一份 PDF 或 Word 试卷转换为**可检索、可追溯、可按最小题目单元使用**的 JSON 和图片。格式标识为 `exam-questions/v1`，机器校验规则见 [question-json-v1.schema.json](question-json-v1.schema.json)。
+本格式用于把一份 PDF 或 Word 试卷转换为**可检索、可追溯、可按最小题目单元使用**的 JSON 和图片。一份试卷是一个目录：试卷级数据、每道顶层题目、处理记录分别存放在不同文件中。机器校验规则见 [question-json-v2.schema.json](question-json-v2.schema.json)。
+
+| 文件 | 格式标识 | 内容 |
+|---|---|---|
+| `paper.json` | `exam-questions/v2` | 试卷元数据、原卷来源、资源表、共享材料、共用选项，以及按原卷顺序排列的题目 ID 列表 |
+| `questions/<题目ID>.json` | `exam-question/v2` | 一道顶层题目（含其全部小问），只有题目内容 |
+| `log.json` | `exam-log/v2` | 全部处理信息：提取状态、工具、时间、全卷备注、节点级 `needs_review` / `notes`、管线的逐题复核记录 |
 
 设计原则：
 
@@ -10,32 +16,40 @@
 - 长文章、共用题干、共用选项和图片只保存一次，通过引用复用。
 - 保留原题号、大小问层级、原始答案和解析，不以最大连续题号猜测题目数量。
 - 每道最小题目都能通过引用解析得到完整上下文；默认不另外保存展开后的重复文本。
+- **题目内容与处理信息分离**：题目文件中不出现状态、工具、备注或 `needs_review`，这些只写在 `log.json`。
 - 原始文件不修改，结构化结果写入单独的 `parsed/` 目录。
 
-## 2. 推荐目录与路径
+## 2. 目录与路径
 
 ```text
-parsed/2026/零模/东城/北京二中/语文/
+parsed/<学科>/<年份>/<批次>/<原卷文件名>/
 ├── paper.json
+├── questions/
+│   ├── q001.json
+│   └── q002.json
+├── log.json
 └── assets/
     ├── a001.png
     └── a002.jpg
 ```
 
-每份试卷一个 `paper.json`，图片等资源放在同目录的 `assets/` 中。JSON 使用 UTF-8、无 BOM；路径统一使用 `/`，不使用 Windows 绝对路径、URL 或 Base64 图片。
+JSON 使用 UTF-8、无 BOM；路径统一使用 `/`，不使用 Windows 绝对路径、URL 或 Base64 图片。
 
+- `paper.json` 的 `questions` 列出的每个 ID 都对应 `questions/<ID>.json`，`questions/` 中不得有未列出的文件；题目文件的 `id` 与文件名一致，`paper` 等于 `paper.json` 的 `paper.id`。
 - `assets[*].path` 必须相对于 `paper.json`，且位于其同级 `assets/` 目录，例如 `assets/a001.png`。
 - `source.file`、`source.answer_files[*].file` 也相对于 `paper.json`，可用 `../` 指向 `raw/` 中的原文件。
-- 路径由程序根据实际位置计算，不能手工猜测。
+- 路径和 SHA-256 由程序根据实际位置计算，不能手工猜测。
 - 同一试卷内部去重，不建立跨试卷的隐式文本依赖，以保证单份试卷目录可以独立移动。
 
 ## 3. 完整示例
 
 下面仅演示结构，不是实际试卷提取结果。
 
+`paper.json`：
+
 ```json
 {
-  "format": "exam-questions/v1",
+  "format": "exam-questions/v2",
   "paper": {
     "id": "demo|英语|阅读|",
     "title": "英语阅读与表达结构示例",
@@ -55,10 +69,6 @@ parsed/2026/零模/东城/北京二中/语文/
         "sha256": "1111111111111111111111111111111111111111111111111111111111111111"
       }
     ]
-  },
-  "extraction": {
-    "status": "draft",
-    "tool": "结构示例，非真实提取"
   },
   "assets": {
     "a001": {
@@ -82,83 +92,130 @@ parsed/2026/零模/东城/北京二中/语文/
       "pages": [1]
     }
   },
-  "questions": [
-    {
-      "id": "q021",
-      "label": "21",
-      "type": "single_choice",
-      "materials": ["m001"],
-      "stem": "What is the main idea of the passage?",
-      "options": [
-        {"key": "A", "content": "Option A"},
-        {"key": "B", "content": "Option B"},
-        {"key": "C", "content": "Option C"},
-        {"key": "D", "content": "Option D"}
-      ],
-      "answer": {
-        "source": "question_document",
-        "choices": ["B"]
-      },
-      "analysis": "The original explanation is stored here, without repeating the answer label.",
-      "score": 2,
-      "pages": [1]
-    },
-    {
-      "id": "q022",
-      "label": "第二节",
-      "type": "composite",
-      "materials": ["m001"],
-      "stem": "Answer the following questions according to the passage.",
-      "parts": [
-        {
-          "id": "p1",
-          "label": "（1）",
-          "type": "short_answer",
-          "stem": "What happened first?",
-          "answer": {
-            "source": "answer_document",
-            "content": "The original answer."
-          },
-          "score": 2
-        },
-        {
-          "id": "p2",
-          "label": "（2）",
-          "type": "short_answer",
-          "stem": "Why did it happen?",
-          "answer": {
-            "source": "answer_document",
-            "content": "The original reason."
-          },
-          "score": 3
-        }
-      ],
-      "pages": [2]
-    }
-  ]
+  "questions": ["q021", "q022"]
 }
 ```
 
-## 4. 顶层字段
+`questions/q021.json`：
+
+```json
+{
+  "format": "exam-question/v2",
+  "paper": "demo|英语|阅读|",
+  "id": "q021",
+  "label": "21",
+  "type": "single_choice",
+  "materials": ["m001"],
+  "stem": "What is the main idea of the passage?",
+  "options": [
+    {"key": "A", "content": "Option A"},
+    {"key": "B", "content": "Option B"},
+    {"key": "C", "content": "Option C"},
+    {"key": "D", "content": "Option D"}
+  ],
+  "answer": {
+    "source": "question_document",
+    "choices": ["B"]
+  },
+  "analysis": "The original explanation is stored here, without repeating the answer label.",
+  "score": 2,
+  "pages": [1]
+}
+```
+
+`questions/q022.json`：
+
+```json
+{
+  "format": "exam-question/v2",
+  "paper": "demo|英语|阅读|",
+  "id": "q022",
+  "label": "第二节",
+  "type": "composite",
+  "materials": ["m001"],
+  "stem": "Answer the following questions according to the passage.",
+  "parts": [
+    {
+      "id": "p1",
+      "label": "（1）",
+      "type": "short_answer",
+      "stem": "What happened first?",
+      "answer": {"source": "answer_document", "content": "The original answer."},
+      "score": 2
+    },
+    {
+      "id": "p2",
+      "label": "（2）",
+      "type": "short_answer",
+      "stem": "Why did it happen?",
+      "answer": {"source": "answer_document", "content": "The original reason."},
+      "score": 3
+    }
+  ],
+  "pages": [2]
+}
+```
+
+`log.json`：
+
+```json
+{
+  "format": "exam-log/v2",
+  "paper": "demo|英语|阅读|",
+  "extraction": {
+    "status": "needs_review",
+    "tool": "结构示例，非真实提取",
+    "created_at": "2026-12-01T08:00:00+00:00",
+    "notes": ["第 2 页右下角污损，q022/p2 的答案需人工核对。"]
+  },
+  "nodes": {
+    "q022/p2": {"needs_review": true, "notes": ["答案末尾两个词看不清。"]}
+  },
+  "units": {
+    "q021": {"kind": "question", "label": "21", "status": "passed", "tier": "low", "risk": 0.1, "rounds": 0},
+    "q022": {"kind": "question", "label": "第二节", "status": "human_queue", "tier": "high", "risk": 0.9,
+             "review_model": "strong-model", "rounds": 2, "issues": ["p2 答案无法辨认"]}
+  }
+}
+```
+
+## 4. 各文件字段
+
+`paper.json`：
 
 | 字段 | 必需 | 用途 |
 |---|---|---|
-| `format` | 是 | 固定为 `exam-questions/v1`。 |
+| `format` | 是 | 固定为 `exam-questions/v2`。 |
 | `paper` | 是 | 试卷级元数据，只保存一次。`paper.id` 在本项目中使用现有 `entry_key`。 |
 | `source` | 是 | 原卷路径、SHA-256、页数；可另列答案文件。 |
-| `extraction` | 是 | 提取状态、工具及全局备注。 |
 | `assets` | 否 | 图片、音频或附件资源表，键为资源 ID。 |
 | `materials` | 否 | 长文章、共享材料、共用说明等，键为材料 ID。 |
 | `option_sets` | 否 | 多题共用的选项组，键为选项组 ID。 |
-| `questions` | 是 | 按原卷顺序排列的顶层题目数组。 |
+| `questions` | 是 | 按原卷顺序排列的顶层题目 ID 数组。 |
 
 `paper` 至少包含 `id`、`title`、`year`、`kind`、`subject`，可增加 `district`、`school`、`variant`、`academic_year` 和原卷明确印出的 `exam_date`。不要把索引中的题数统计、来源网页、下载状态重复写入每道题。
+
+`questions/<ID>.json`：`format` 固定为 `exam-question/v2`，`paper` 为所属试卷的 `paper.id`，其余字段就是一个顶层题目节点（见第 6—8 节），小问 `parts` 留在节点内部。题目文件的任何层级都不得出现 `needs_review` 或 `notes`。
+
+`log.json`：
+
+| 字段 | 必需 | 用途 |
+|---|---|---|
+| `format` | 是 | 固定为 `exam-log/v2`。 |
+| `paper` | 是 | 所属试卷的 `paper.id`。 |
+| `extraction` | 是 | `status`、`tool`、`created_at` 和全卷备注 `notes`。 |
+| `nodes` | 否 | 以节点路径为键（`q016/p2`、材料 `m001`），值为该节点的 `needs_review`、`notes`。 |
+| `units` | 否 | 管线逐个提取单元（顶层题、材料、共用选项）的记录：`status`（`passed` / `human_queue` / `extraction_failed`）、复核档位 `tier`、风险分 `risk` 及其原因、复核模型、返修轮数 `rounds`、是否抽检 `audit`（`pass` / `miss`）和未解决的问题 `issues`。 |
 
 `extraction.status` 的含义：
 
 - `draft`：机器初稿，尚未逐页复核。
 - `needs_review`：存在无法辨认、映射不确定或文件异常，必须有相应 `notes`。
-- `verified`：已逐题核对文本、层级、答案和配图；仅通过 Schema 校验不能标为 `verified`。
+- `verified`：已逐题核对文本、层级、答案和配图；仅通过 Schema 校验不能标为 `verified`。只有管线程序写入 `verified`。
+
+### 内存表示
+
+读取时由 `pipeline/paper_io.py` 的 `load()` 把一个 v2 目录重组为一个与 v1 同形的字典（`questions` 为节点数组，`extraction` 回到顶层，`nodes` 中的 `needs_review` / `notes` 放回对应节点）。校验、回归评测和风险评分都只处理这一种表示；`split()` 是它的逆操作。
 
 ## 5. 内容表示：减少每个文本块的外壳
 
@@ -215,10 +272,10 @@ q016（父题：共同条件、材料、总题干）
 
 ### 6.3 引用继承与最小题目单元
 
-- 子节点继承所有祖先的 `materials` 和 `option_set`，自己的 `materials` 是追加引用，不是替换。
+- 子节点继承所有祖先的 `materials` 和 `option_set`，自己的 `materials` 是追加引用，不是替换。`materials`、`option_sets` 存在 `paper.json` 中，题目文件只写 ID。
 - 父级 `stem` 是子题的共同上下文；读取最小单元时按“根到叶”的顺序提供父级题干和叶子题干。
 - 子节点自己的 `options` 优先于继承的 `option_set`；同一节点不能同时有 `options` 和 `option_set`。
-- 节点路径为顶层 ID 与各层 part ID 的组合，例如 `paper.id#q016/p2`。ID 只需在同级节点中唯一，数组顺序表达原卷顺序。
+- 节点路径为顶层 ID 与各层 part ID 的组合，例如 `paper.id#q016/p2`；`log.json` 用不带 `paper.id#` 的路径（`q016/p2`，材料为 `m001`）登记处理记录。ID 只需在同级节点中唯一，数组顺序表达原卷顺序。
 - 对独立题目，完整单元为“试卷元数据＋引用材料＋本题内容”。对子题，还要加入祖先链上的共同题干和引用。
 
 **引用展开是使用时的内存操作。** 默认不要再生成一份把所有文章复制进每题的 JSON，否则会失去去重的意义。
@@ -300,20 +357,33 @@ q016（父题：共同条件、材料、总题干）
 ## 10. 缺省、质量记录与扩展
 
 - 可选字段没有值就省略；不要写 `null`、空数组、空对象或无意义默认值。
-- 无法确认的字符、跨页题干归属、答案对应关系等，在具体对象上设置 `needs_review: true` 和 `notes`，不能编造一个看似合理的值。
+- 无法确认的字符、跨页题干归属、答案对应关系等，在 `log.json` 的 `nodes` 中以节点路径登记 `needs_review: true` 和 `notes`，不能编造一个看似合理的值；题目文件和材料本身不写这两个字段。
 - 自定义扩展放入 `extensions`，核心字段不得另起同义字段。Schema 对核心对象禁止未定义字段。
 - 路径使用小写扩展名；资源 ID 推荐 `a001`，材料 ID 推荐 `m001`，共享选项组推荐 `o001`，题 ID 推荐 `q001` 和 `p1`。
 - 默认保留缩进以便复核；传输或存储时可另行压缩、Gzip，不必通过缩短字段名或省略必要文本来节省空间。
 
 ## 11. 交付前必须通过的检查
 
-JSON Schema 负责结构校验，以下语义规则还需程序或 Agent 另行检查：
+JSON Schema 负责结构校验（`paper.json` 对应 `$defs/paperIndex`，题目文件对应 `$defs/questionFile`，`log.json` 对应 `$defs/logFile`），以下语义规则由 `pipeline/validate_exam_paper.py` 或管线另行检查：
 
-1. `format`、试卷元数据、源文件 SHA-256 正确，JSON 可解析且通过 Schema。
-2. 同级题 ID 唯一，所有 `materials`、`option_set`、`asset` 引用都有对应定义。
-3. 所有资源路径都是相对路径，文件实际存在且可读；图片已打开检查，路径以 `paper.json` 为基准解析。
-4. 每道题都能沿祖先链解析出完整上下文，没有孤立的文章、无法对应的答案或丢失的小问。
-5. 逐页核对题目覆盖范围，题号不连续、跨页题、材料与配图归属均按原卷处理。
-6. 长文章全文只存一次；没有为了展开单题而重复存储，也没有为省空间删去正文。
-7. 未将 Agent 推理解答冒充原答案，未把 OCR 猜测写成确定文本。
-8. 仅在完成上述内容和图片复核后，才把 `extraction.status` 设为 `verified`。
+1. `format`、试卷元数据、源文件 SHA-256 正确，各文件可解析且通过 Schema。
+2. `paper.json` 列出的题目与 `questions/` 中的文件一一对应，文件名、`id`、`paper` 一致；题目文件和材料中没有 `needs_review` / `notes`；`log.json` 登记的节点路径都存在。
+3. 同级题 ID 唯一，所有 `materials`、`option_set`、`asset` 引用都有对应定义。
+4. 所有资源路径都是相对路径，文件实际存在且可读；图片已打开检查，路径以 `paper.json` 为基准解析。
+5. 每道题都能沿祖先链解析出完整上下文，没有孤立的文章、无法对应的答案或丢失的小问。
+6. 逐页核对题目覆盖范围，题号不连续、跨页题、材料与配图归属均按原卷处理。
+7. 长文章全文只存一次；没有为了展开单题而重复存储，也没有为省空间删去正文。
+8. 未将 Agent 推理解答冒充原答案，未把 OCR 猜测写成确定文本。
+9. 仅在完成上述内容和图片复核后，才把 `log.json` 的 `extraction.status` 设为 `verified`。
+
+## 12. 与 v1 的关系
+
+v1（`exam-questions/v1`）把以上内容放在单个 `paper.json` 中：`extraction` 在顶层，`questions` 是节点数组，节点和材料上可以直接写 `needs_review` / `notes`。v1 的 Schema 保留为 [question-json-v1.schema.json](question-json-v1.schema.json)，校验器和读取函数同时接受两种版本。
+
+`pipeline/convert_v1_to_v2.py` 把 v1 无损转换为 v2：写入前先把拆分结果重组并与原文件逐项比较，写入后再从磁盘读回比较；对已转换目录重复运行不做任何修改；不读写 `assets/`。
+
+```bash
+python -I -X utf8 pipeline/convert_v1_to_v2.py --all parsed/ --check     # 只校验往返，不写文件
+python -I -X utf8 pipeline/convert_v1_to_v2.py --all parsed/ --dry-run   # 列出将要转换的试卷
+python -I -X utf8 pipeline/convert_v1_to_v2.py --all parsed/             # 转换
+```

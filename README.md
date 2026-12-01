@@ -10,76 +10,16 @@ python -I pipeline/build_index.py
 python -I pipeline/build_index.py --check
 ```
 
-## 默认识别方案：local-hybrid-v1
+## 处理管线 pipeline-v2
 
-新提取和返修默认使用 **`local-hybrid-v1`**：OCR、版面检测和裁剪由本地 Python 完成；语义切题、跨页关系、答案归属和复核由控制器**直接调用模型 API** 完成，不经过 OpenCode 等 Agent 外壳，提示词里只有控制器自己写的内容。模型没有任何工具，只返回 JSON；路径、SHA-256、`source`、`assets` 表、裁图和写文件全部由控制器确定性完成。数据契约仍为 `exam-questions/v1`，独立复核、Schema/路径/SHA-256 校验保持不变。
+新提取由 `pipeline/run.py` 完成，以**题目**为处理单位：本地解析（文本层或 PP-OCRv5、版面检测、裁图）→ 每卷一次结构大纲（模型只用行号回答）→ 每题一次提取，全部并行 → 程序组装与自动检查 → 按风险分档复核（低风险不调模型，中风险快模型轻复核，高风险强模型复核，并按比例抽检低风险题）→ 只返修出问题的那道题 → 仍不通过的进入人工队列。路径、SHA-256、`source`、资源表等全部由程序计算，只有程序能写 `verified`。
 
-```text
-原卷哈希校验
-  └─ PDF：210 dpi 原页渲染
-       ├─ 可靠文本层：直接读取（有效字母数字 ≥ 80，异常字形比例 ≤ 2%）
-       ├─ 其他页面：PP-OCRv5 server detection + recognition（轻量 ONNX）
-       ├─ 配图：文本层页优先合适内嵌图框，其余使用 DocLayout-YOLO
-       ├─ 表格：DocLayout-YOLO 只提供候选表框，单元格仍须读取和复核
-       └─ 从原页裁剪候选图，记录页码、PDF 坐标、q_hint 和 SHA-256
-            └─ 控制器把 OCR 文本、页图、候选图发给模型 → 模型返回题目 JSON → 控制器组装 paper.json
-                 └─ 校验 → 独立 API 调用分段逐页/逐图复核 → 必要的定点返修 → verified
-  └─ DOCX 主文件：没有页图可供核对，直接标为 blocked，需人工处理
+```bash
+python -I -X utf8 pipeline/run.py run --year 2026 --parallel 8
+python -I -X utf8 pipeline/run.py status
 ```
 
-`q_hint` 只是自动题号提示，不是最终配图归属；旋转页停用该提示。候选图也可能包含广告、二维码或装饰，模型必须对照原页图和候选图确认后才引用。本地 OCR 或模型校验失败会记录 `prepare.log` 并停止该卷。
-
-### 实测依据
-
-[小样本 Benchmark](../backup/benchmark/BENCHMARK.md) 覆盖 4 份试卷的 12 页：文本层优先、其余 PP-OCRv5 的正文字符正确率为 **98.10%**，扫描页为 **97.05%**，12 页合计 **39.25 秒**。Xiaomi-OCR-0 和 DocLayout-YOLO + PaddleOCR-VL-1.6 分别为 **94.43% / 759.01 秒**、**94.43% / 738.14 秒**，因此不作为默认整页识别器。内嵌图与 DocLayout-YOLO 的配图组合在样本中为 **9/9 找图并挂对题号**。
-
-这些是抽样页结果，不是 284 卷端到端验收成绩。复杂公式、表格单元格、跨页题、答案和配图归属仍必须对照原卷复核；不能因为表框或行列形状正确就视为表格内容正确。
-
-### 安装与启动
-
-在 Windows 项目根目录安装固定版本依赖：
-
-```powershell
-python -m pip install -r pipeline/requirements-ocr.txt
-```
-
-准备固定 revision 的模型数据；脚本只下载 ONNX/字典，不下载或执行模型仓库 Python。已有文件会逐项校验大小和哈希，无需重复下载：
-
-```powershell
-python -I pipeline/fetch_ocr_models.py
-```
-
-也可从已验证的本地模型目录复制：
-
-```powershell
-python -I pipeline/fetch_ocr_models.py --copy-from <已验证模型目录>
-```
-
-模型位于 `pipeline/models/question_ocr/`，包括 PP-OCRv5 检测、识别、字典和 DocLayout-YOLO。文字 OCR 与版面检测在本机运行；语义提取和独立复核通过 [CONTROLLER.md](pipeline/CONTROLLER.md) 中说明的 `GAOKAO_API_*` 环境变量直接调用模型 API。
-
-启动默认控制器：
-
-```powershell
-python -I -X utf8 -u pipeline/run_2026_all.py --parallel 3
-```
-
-默认并发为 **3**。`--parallel` 是同时处理的卷数（主要在等 API 响应），可以按配额调高；本地 OCR 的 CPU 占用由独立的 **OCR 槽位**限制：每卷 4 线程，同时最多 `逻辑 CPU 数 // 4` 卷（12 逻辑 CPU 即 3 卷），其余排队，可用环境变量 `GAOKAO_OCR_SLOTS` 或 `--ocr-slots` 覆盖。并行约定见 [CONTROLLER.md](pipeline/CONTROLLER.md#并行)。当前清单共 284 卷，其中 2 个 DOCX 主文件不走本管线。不要仅为了测试新管线直接覆盖已验收结果或启动整批处理。
-
-### 运行产物、缓存与安全边界
-
-每卷的本地准备结果放在与运行无关的 `pipeline/local_cache/<序号>/`，控制器重启或返修时直接复用，不再重跑 OCR：
-
-- `agent_bundle.json`：精简文本、页图路径和候选资源，便于人工查看；不包含逐行框及内部主副本路径。
-- `source_bundle.json`：完整审计数据，包括路由、逐行结果、原卷/页图/候选哈希和统计。
-- `pages/`：210 dpi 原页 PNG；`candidates/`：候选裁剪主副本。
-
-本次运行的 `prepare.log`（本地阶段日志）、`prune_report.json`（资源清理结果）以及每次模型调用的记录仍在 `pipeline/runs/<运行时间>/<序号>/`：`<阶段>.jsonl` 是发出的消息（图片只记哈希）和返回内容，`<阶段>_result.json` 含 token 用量。
-
-最终 `paper.json` 只引用输出目录 `assets/` 中确有需要的资源。来源哈希和管线版本匹配时可复用 OCR 缓存，并重新校验页图与候选主副本。已有同名但内容不同的最终资源不会被覆盖或误用；候选会改用带内容哈希的路径。
-
-自动清理只删除**本阶段创建、未被 `paper.json` 引用且内容未改变**的候选资源；已有资源和被修改过的资源保留。已有 verified 结果不会因代码更新自动重写，已有草稿仍优先进入复核。只有控制器能把卷子标为 verified。原始附件始终只读。
-
-控制器参数、断点续跑和故障策略见 [CONTROLLER.md](CONTROLLER.md)。
+结果格式为 `exam-questions/v2`：每卷目录下 `paper.json`（试卷级数据与题目列表）、`questions/<题目ID>.json`（每道顶层题一个文件）、`log.json`（全部处理信息与状态），见 [格式规范](pipeline/docs/QUESTION_JSON_FORMAT.md)。已有 v1 结果可用 `pipeline/convert_v1_to_v2.py` 无损转换。配置、风险分档、缓存续跑、限速和回归评测见 [pipeline/README.md](pipeline/README.md)。
 
 ## 试卷目录规则
 
@@ -98,12 +38,14 @@ raw/
 
 例如：`raw/数学/2026/一模/math-2026-mock1-dongcheng.pdf`。
 
-已处理的结果采用相同的“学科 → 年份 → 考试类型”顺序，并以标准化原卷完整文件名（含原扩展名）作为结果包目录名；目录内保留 `paper.json` 和关联的 `assets/`：
+已处理的结果采用相同的“学科 → 年份 → 考试类型”顺序，并以标准化原卷完整文件名（含原扩展名）作为结果包目录名；目录内保留 `paper.json`、`questions/`、`log.json`（v2；尚未转换的 v1 结果只有 `paper.json`）和关联的 `assets/`：
 
 ```text
 parsed/
 └── 数学/2026/一模/math-2026-mock1-dongcheng.pdf/
     ├── paper.json
+    ├── questions/
+    ├── log.json
     └── assets/
 ```
 

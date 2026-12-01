@@ -1,11 +1,14 @@
 """Build or verify the root Index.json for raw and processed exam files.
 
 Read-only with respect to raw/, parsed/ and pipeline/state/. Run with Python -I.
+Papers may be v1 (one paper.json) or v2 directories; both are read through paper_io.load.
 """
 import argparse
 import collections
 import hashlib
+import importlib.util
 import json
+import sqlite3
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -13,6 +16,10 @@ ROOT = Path(__file__).resolve().parents[1]
 DESTINATION = ROOT / 'Index.json'
 CATALOG = ROOT / 'pipeline/manifests/papers_catalog.json'
 SOURCE_PAGES = ROOT / 'pipeline/manifests/source_pages.json'
+STATE_DB = ROOT / 'pipeline/state/pipeline.db'
+_spec = importlib.util.spec_from_file_location('gaokao_paper_io', ROOT / 'pipeline/paper_io.py')
+paper_io = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(paper_io)
 
 
 def relative(path):
@@ -27,6 +34,17 @@ def sha256(path):
 def file_record(path, category):
     return {'path': relative(path), 'category': category,
             'bytes': path.stat().st_size, 'sha256': sha256(path)}
+
+
+def category(path):
+    """paper.json, v2 question files and log.json are results; everything else is an asset."""
+    if path.name == 'paper.json':
+        return 'paper_json'
+    if path.suffix == '.json' and (path.parent / 'paper.json').is_file() and path.name == 'log.json':
+        return 'log_json'
+    if path.suffix == '.json' and path.parent.name == 'questions' and (path.parent.parent / 'paper.json').is_file():
+        return 'question_json'
+    return 'processed_asset'
 
 
 def leaf_count(nodes):
@@ -57,21 +75,18 @@ def build():
     parsed_files = sorted((path for path in (ROOT / 'parsed').rglob('*') if path.is_file()),
                           key=lambda path: relative(path))
     files = [file_record(path, 'raw') for path in raw_files]
-    files.extend(file_record(path, 'paper_json' if path.name == 'paper.json' else 'processed_asset')
-                 for path in parsed_files)
+    files.extend(file_record(path, category(path)) for path in parsed_files)
 
     queue_status = {}
-    state_path = ROOT / 'pipeline/state/status.json'
-    if state_path.is_file():
-        state = json.loads(state_path.read_text(encoding='utf-8-sig'))
-        queue_status = {task['entry_key']: task.get('status', 'unknown')
-                        for task in state.get('full_batch', {}).get('tasks', [])}
+    if STATE_DB.is_file():
+        with sqlite3.connect(f'file:{STATE_DB.as_posix()}?mode=ro', uri=True) as connection:
+            queue_status = dict(connection.execute('SELECT entry_key, status FROM papers').fetchall())
 
     papers, errors = [], []
     referenced_sources = set()
     for paper_path in sorted((ROOT / 'parsed').rglob('paper.json'), key=lambda path: relative(path)):
         try:
-            data = json.loads(paper_path.read_text(encoding='utf-8-sig'))
+            data = paper_io.load(paper_path)
         except (OSError, ValueError) as error:
             errors.append({'path': relative(paper_path), 'error': str(error)})
             papers.append({
@@ -111,7 +126,7 @@ def build():
             'school': metadata.get('school'), 'variant': metadata.get('variant'),
             'paper_json': relative(paper_path), 'paper_sha256': sha256(paper_path),
             'source_files': sources, 'extraction_status': data.get('extraction', {}).get('status', 'unknown'),
-            'queue_status': queue_status.get(metadata.get('id'), 'not_in_2026_queue'),
+            'queue_status': queue_status.get(metadata.get('id'), 'not_in_queue'),
             'top_level_questions': len(data.get('questions', [])),
             'leaf_questions': leaf_count(data.get('questions', [])),
             'assets': len(data.get('assets', {})),
@@ -124,7 +139,7 @@ def build():
         'directories': {'raw': 'raw/', 'processed': 'parsed/', 'pipeline': 'pipeline/', 'archive': 'backup/'},
         'pipeline': {
             'version': 'local-hybrid-v1', 'readme': 'pipeline/README.md',
-            'entrypoint': 'pipeline/run_2026_all.py',
+            'entrypoint': 'pipeline/run.py',
             'schema': 'pipeline/docs/question-json-v1.schema.json',
             'catalog': 'pipeline/manifests/papers_catalog.json',
             'source_pages': 'pipeline/manifests/source_pages.json',
@@ -133,7 +148,7 @@ def build():
         'summary': {
             'raw_files': len(raw_files), 'processed_papers': len(papers),
             'valid_processed_papers': sum(paper['extraction_status'] != 'invalid_json' for paper in papers),
-            'processed_assets': sum(path.name != 'paper.json' for path in parsed_files),
+            'processed_assets': sum(category(path) == 'processed_asset' for path in parsed_files),
             'indexed_files': len(files), 'unprocessed_raw_files': len(unprocessed),
             'extraction_status': dict(collections.Counter(paper['extraction_status'] for paper in papers)),
             'queue_status': dict(collections.Counter(queue_status.values())),

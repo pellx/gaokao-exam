@@ -1,14 +1,11 @@
-# 原始资料、模型和当前运行产物（保留在本地，不入库）
+# 原始资料、模型和运行产物（保留在本地，不入库）
 /raw/
 /pipeline/models/
-/pipeline/runs/
-/pipeline/paper_locks/
+/pipeline/state/
 /pipeline/local_cache/
 /pipeline/ocr_slots/
-/pipeline/*.jsonl
+/pipeline/review_queue/
 /pipeline/*.log
-/pipeline/*.lock
-/pipeline/status_before_full_*.json
 
 # 历史档案全部仅保留本地，不入库
 /backup/

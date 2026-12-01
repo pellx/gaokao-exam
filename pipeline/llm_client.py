@@ -10,6 +10,8 @@ in the repository:
   GAOKAO_API_EXTRA   JSON object merged into every request body (optional,
                      e.g. {"reasoning_effort": "high"})
   GAOKAO_MAX_TOKENS  per-response output cap (optional)
+
+RateLimiter is the one limiter shared by every thread of a run.
 """
 import hashlib
 import json
@@ -33,6 +35,8 @@ class ApiError(RuntimeError):
 
 class TransientError(ApiError):
     """Timeout, connection failure, rate limit or server error."""
+    status = None
+    retry_after = None
 
 
 class QuotaError(ApiError):
@@ -49,9 +53,12 @@ class Config:
     timeout: int = 900
 
 
-def load_config(environment=None, timeout=900):
+def load_config(environment=None, timeout=900, model_variable='GAOKAO_MODEL'):
+    """model_variable selects the tier: GAOKAO_MODEL (fast) or GAOKAO_MODEL_STRONG."""
     environment = os.environ if environment is None else environment
-    missing = [name for name in ('GAOKAO_API_BASE', 'GAOKAO_API_KEY', 'GAOKAO_MODEL') if not environment.get(name)]
+    if model_variable != 'GAOKAO_MODEL' and not environment.get(model_variable):
+        model_variable = 'GAOKAO_MODEL'
+    missing = [name for name in ('GAOKAO_API_BASE', 'GAOKAO_API_KEY', model_variable) if not environment.get(name)]
     if missing:
         raise RuntimeError('Missing API configuration: ' + ', '.join(missing))
     try:
@@ -61,7 +68,7 @@ def load_config(environment=None, timeout=900):
     if not isinstance(extra, dict):
         raise RuntimeError('GAOKAO_API_EXTRA must be a JSON object')
     return Config(base=environment['GAOKAO_API_BASE'].rstrip('/'), key=environment['GAOKAO_API_KEY'],
-                  model=environment['GAOKAO_MODEL'], extra=extra,
+                  model=environment[model_variable], extra=extra,
                   max_tokens=int(environment.get('GAOKAO_MAX_TOKENS') or 0), timeout=timeout)
 
 
@@ -80,6 +87,7 @@ def post(config, body):
             raise QuotaError(message) from error
         if error.code in (408, 409, 425, 429) or error.code >= 500:
             failure = TransientError(message)
+            failure.status = error.code
             try:
                 failure.retry_after = float(error.headers.get('Retry-After', ''))
             except (TypeError, ValueError):
@@ -121,35 +129,104 @@ def add_usage(total, usage):
         total[name] = total.get(name, 0) + int(value or 0)
 
 
-def chat(config, messages, log_path=None, stop=None, poster=post):
+class RateLimiter:
+    """Token bucket on requests/min and tokens/min, shared by all threads.
+
+    A 429 halves the allowed rate and holds every caller until the server's
+    Retry-After has passed; each success then recovers the rate by 10%.
+    rpm/tpm of 0 means no fixed limit, but 429 handling still applies.
+    """
+
+    def __init__(self, rpm=0, tpm=0, clock=time.monotonic):
+        self.rpm, self.tpm, self.clock = rpm, tpm, clock
+        self.factor = 1.0
+        self.requests, self.tokens = float(rpm), float(tpm)
+        self.updated = clock()
+        self.paused_until = 0.0
+        self.throttles = 0
+        self.lock = threading.Lock()
+
+    def _delay(self, tokens):
+        now = self.clock()
+        elapsed, self.updated = now - self.updated, now
+        if self.rpm:
+            self.requests = min(self.rpm, self.requests + elapsed * self.rpm * self.factor / 60)
+        if self.tpm:
+            self.tokens = min(self.tpm, self.tokens + elapsed * self.tpm * self.factor / 60)
+            tokens = min(tokens, self.tpm)
+        if now < self.paused_until:
+            return self.paused_until - now
+        waits = [0.0]
+        if self.rpm and self.requests < 1:
+            waits.append((1 - self.requests) * 60 / (self.rpm * self.factor))
+        if self.tpm and self.tokens < tokens:
+            waits.append((tokens - self.tokens) * 60 / (self.tpm * self.factor))
+        if max(waits) == 0:
+            self.requests -= 1 if self.rpm else 0
+            self.tokens -= tokens if self.tpm else 0
+        return max(waits)
+
+    def acquire(self, tokens=0, stop=None):
+        stop = stop or threading.Event()
+        while True:
+            with self.lock:
+                wait = self._delay(tokens)
+            if not wait:
+                return
+            if stop.wait(wait):
+                raise TransientError('Batch paused')
+
+    def throttled(self, retry_after=None):
+        with self.lock:
+            self.throttles += 1
+            self.factor = max(.05, self.factor / 2)
+            self.paused_until = max(self.paused_until, self.clock() + (retry_after or 10))
+
+    def succeeded(self):
+        with self.lock:
+            self.factor = min(1.0, self.factor * 1.1)
+
+
+def chat(config, messages, log_path=None, stop=None, poster=post, response_format=None, limiter=None, estimate=0):
     """Send one conversation and return its complete text.
 
     Transient failures are retried here with backoff, so a blip costs seconds
-    rather than the whole paper. A response cut off by the output limit is
+    rather than the whole paper. A 429 is handed to the shared limiter, which
+    slows every thread down. A response cut off by the output limit is
     continued in the same conversation until it finishes.
     """
     stop = stop or threading.Event()
     messages = list(messages)
     text, usage, identifiers, requests = '', {}, [], 0
-    for _ in range(MAX_CONTINUATIONS + 1):
+    for continuation in range(MAX_CONTINUATIONS + 1):
         body = {'model': config.model, 'messages': messages, **config.extra}
         if config.max_tokens:
             body['max_tokens'] = config.max_tokens
+        # A schema-constrained continuation would have to be valid JSON on its own.
+        if response_format and not continuation:
+            body['response_format'] = response_format
         attempt = 0
         while True:
             if stop.is_set():
                 raise TransientError('Batch paused')
+            if limiter:
+                limiter.acquire(estimate, stop)
             requests += 1
             try:
                 response = poster(config, body)
+                if limiter:
+                    limiter.succeeded()
                 break
             except QuotaError:
                 raise
             except TransientError as error:
                 if attempt >= len(RETRY_DELAYS):
                     raise
-                delay = getattr(error, 'retry_after', None) or RETRY_DELAYS[attempt]
                 attempt += 1
+                if limiter and error.status == 429:
+                    limiter.throttled(error.retry_after)
+                    continue
+                delay = error.retry_after or RETRY_DELAYS[attempt - 1]
                 if stop.wait(delay * (1 + random.random() / 4)):
                     raise TransientError('Batch paused') from error
         try:
