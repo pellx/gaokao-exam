@@ -12,7 +12,7 @@ python -I pipeline/build_index.py --check
 
 ## 默认识别方案：local-hybrid-v1
 
-新提取和返修默认使用 **`local-hybrid-v1`**：重复的 OCR、版面检测和裁剪由本地 Python 在模型会话外完成，Agent 只负责语义切题、跨页关系、答案归属和 JSON 组装。数据契约仍为 `exam-questions/v1`，独立只读复核、Schema/路径/SHA-256 校验及实际读图证据要求保持不变。
+新提取和返修默认使用 **`local-hybrid-v1`**：OCR、版面检测和裁剪由本地 Python 完成；语义切题、跨页关系、答案归属和复核由控制器**直接调用模型 API** 完成，不经过 OpenCode 等 Agent 外壳，提示词里只有控制器自己写的内容。模型没有任何工具，只返回 JSON；路径、SHA-256、`source`、`assets` 表、裁图和写文件全部由控制器确定性完成。数据契约仍为 `exam-questions/v1`，独立复核、Schema/路径/SHA-256 校验保持不变。
 
 ```text
 原卷哈希校验
@@ -22,12 +22,12 @@ python -I pipeline/build_index.py --check
        ├─ 配图：文本层页优先合适内嵌图框，其余使用 DocLayout-YOLO
        ├─ 表格：DocLayout-YOLO 只提供候选表框，单元格仍须读取和复核
        └─ 从原页裁剪候选图，记录页码、PDF 坐标、q_hint 和 SHA-256
-            └─ 精简 agent_bundle.json → Agent 组装 paper.json
-                 └─ 校验 → 独立会话逐页/逐图复核 → 必要返修 → verified
-  └─ DOCX 主文件：agent_only，不伪称走过本地 OCR
+            └─ 控制器把 OCR 文本、页图、候选图发给模型 → 模型返回题目 JSON → 控制器组装 paper.json
+                 └─ 校验 → 独立 API 调用分段逐页/逐图复核 → 必要的定点返修 → verified
+  └─ DOCX 主文件：没有页图可供核对，直接标为 blocked，需人工处理
 ```
 
-`q_hint` 只是自动题号提示，不是最终配图归属；旋转页停用该提示。候选图也可能包含广告、二维码或装饰，Agent 必须打开原页和候选图核对后决定是否引用。本地 OCR 或模型校验失败会记录 `local/prepare.log` 并停止该卷，**不会静默退回高 token 的整卷 Agent OCR**。
+`q_hint` 只是自动题号提示，不是最终配图归属；旋转页停用该提示。候选图也可能包含广告、二维码或装饰，模型必须对照原页图和候选图确认后才引用。本地 OCR 或模型校验失败会记录 `prepare.log` 并停止该卷。
 
 ### 实测依据
 
@@ -55,7 +55,7 @@ python -I pipeline/fetch_ocr_models.py
 python -I pipeline/fetch_ocr_models.py --copy-from <已验证模型目录>
 ```
 
-模型位于 `pipeline/models/question_ocr/`，包括 PP-OCRv5 检测、识别、字典和 DocLayout-YOLO。文字 OCR 与版面检测在本机运行；语义提取和独立复核仍使用 [CONTROLLER.md](CONTROLLER.md) 中固定的 OpenCode 配置。
+模型位于 `pipeline/models/question_ocr/`，包括 PP-OCRv5 检测、识别、字典和 DocLayout-YOLO。文字 OCR 与版面检测在本机运行；语义提取和独立复核通过 [CONTROLLER.md](pipeline/CONTROLLER.md) 中说明的 `GAOKAO_API_*` 环境变量直接调用模型 API。
 
 启动默认控制器：
 
@@ -63,21 +63,21 @@ python -I pipeline/fetch_ocr_models.py --copy-from <已验证模型目录>
 python -I -X utf8 -u pipeline/run_2026_all.py --parallel 3
 ```
 
-默认并发为 **3**。`--parallel` 只表示同时在跑的 Agent 会话数（网络等待为主），可以按配额调高；本地 OCR 的 CPU 占用由独立的 **OCR 槽位**限制：每卷 4 线程，同时最多 `逻辑 CPU 数 // 4` 卷（12 逻辑 CPU 即 3 卷），其余排队，可用环境变量 `GAOKAO_OCR_SLOTS` 或 `--ocr-slots` 覆盖。多路并行的其他约定见 [CONTROLLER.md](pipeline/CONTROLLER.md#多-agent-并行)。当前清单共 284 卷：**282 个 PDF 主文件走 `pdf_local`，2 个 DOCX 主文件走 `agent_only`**。不要仅为了测试新管线直接覆盖已验收结果或启动整批处理。
+默认并发为 **3**。`--parallel` 是同时处理的卷数（主要在等 API 响应），可以按配额调高；本地 OCR 的 CPU 占用由独立的 **OCR 槽位**限制：每卷 4 线程，同时最多 `逻辑 CPU 数 // 4` 卷（12 逻辑 CPU 即 3 卷），其余排队，可用环境变量 `GAOKAO_OCR_SLOTS` 或 `--ocr-slots` 覆盖。并行约定见 [CONTROLLER.md](pipeline/CONTROLLER.md#并行)。当前清单共 284 卷，其中 2 个 DOCX 主文件不走本管线。不要仅为了测试新管线直接覆盖已验收结果或启动整批处理。
 
 ### 运行产物、缓存与安全边界
 
 每卷的本地准备结果放在与运行无关的 `pipeline/local_cache/<序号>/`，控制器重启或返修时直接复用，不再重跑 OCR：
 
-- `agent_bundle.json`：给 Agent 的精简文本、页图路径、候选资源和复核提示；不包含逐行框及内部主副本路径。
+- `agent_bundle.json`：精简文本、页图路径和候选资源，便于人工查看；不包含逐行框及内部主副本路径。
 - `source_bundle.json`：完整审计数据，包括路由、逐行结果、原卷/页图/候选哈希和统计。
 - `pages/`：210 dpi 原页 PNG；`candidates/`：候选裁剪主副本。
 
-本次运行的 `prepare.log`（本地阶段日志）和 `prune_report.json`（提取后资源清理结果）仍在 `pipeline/runs/<运行时间>/<序号>/`。每个 Agent 的中间文件只能写入 `pipeline/scratch/<序号>/extract|review/`，全部验收后可整体删除该目录。
+本次运行的 `prepare.log`（本地阶段日志）、`prune_report.json`（资源清理结果）以及每次模型调用的记录仍在 `pipeline/runs/<运行时间>/<序号>/`：`<阶段>.jsonl` 是发出的消息（图片只记哈希）和返回内容，`<阶段>_result.json` 含 token 用量。
 
 最终 `paper.json` 只引用输出目录 `assets/` 中确有需要的资源。来源哈希和管线版本匹配时可复用 OCR 缓存，并重新校验页图与候选主副本。已有同名但内容不同的最终资源不会被覆盖或误用；候选会改用带内容哈希的路径。
 
-自动清理只删除**本阶段创建、未被 `paper.json` 引用且内容未改变**的候选资源；已有资源和 Agent 修改过的资源保留。已有 verified 结果不会因代码更新自动重写，已有草稿仍优先进入复核。提取 Agent 不能自标 verified，独立复核也不能修改结果。原始附件始终只读。
+自动清理只删除**本阶段创建、未被 `paper.json` 引用且内容未改变**的候选资源；已有资源和被修改过的资源保留。已有 verified 结果不会因代码更新自动重写，已有草稿仍优先进入复核。只有控制器能把卷子标为 verified。原始附件始终只读。
 
 控制器参数、断点续跑和故障策略见 [CONTROLLER.md](CONTROLLER.md)。
 

@@ -94,25 +94,6 @@ class LocalExtractionTests(unittest.TestCase):
             self.assertTrue((assets / 'modified.png').exists())
             self.assertTrue((assets / 'preexisting.png').exists())
 
-    def test_prompt_uses_local_bundle(self):
-        task = {'entry_key': 'k', 'sequence': 7, 'paper_metadata': {'subject': '数学'}, 'output_dir': 'parsed/test'}
-        prompt = controller.extraction_prompt(task, 0, None)
-        self.assertIn('pipeline/local_cache/007/agent_bundle.json', prompt)
-        self.assertIn('pipeline/scratch/007/extract', prompt)
-        self.assertIn('pipeline/scratch/007/review', controller.review_prompt(task, None))
-        self.assertIn('禁止重新运行 OCR', prompt)
-        self.assertIn('mode=agent_only', prompt)
-
-    def test_repair_is_targeted_unless_draft_is_untrusted(self):
-        task = {'entry_key': 'k', 'sequence': 7, 'paper_metadata': {'subject': '数学'}, 'output_dir': 'parsed/test'}
-        targeted = controller.extraction_prompt(task, 1, 'report.json', True)
-        self.assertIn('定点返修', targeted)
-        self.assertIn('禁止从头重新提取', targeted)
-        full = controller.extraction_prompt(task, 1, 'report.json', False)
-        self.assertIn('重新逐页检查整卷', full)
-        self.assertNotIn('定点返修', full)
-        self.assertNotIn('返修', controller.extraction_prompt(task, 0, None))
-
     def test_ocr_slots_cap_concurrent_inference(self):
         with tempfile.TemporaryDirectory() as directory:
             slots = Path(directory) / 'slots'

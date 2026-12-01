@@ -1,8 +1,8 @@
 """Keep the 2026 queue running across service outages and long-paper pauses.
 
 Each controller run rebuilds state from status.json, so a restart only loses the
-in-flight invocations. Leftover per-invocation opencode trees are killed before
-each relaunch so nothing keeps writing a paper after the controller gave up on it.
+in-flight API calls. The controller is the only writer, so nothing is left
+running after it exits.
 """
 import argparse
 import json
@@ -35,21 +35,18 @@ def counts():
     return result
 
 
-def kill_stale_agents():
-    command = ("Get-CimInstance Win32_Process | Where-Object { $_.Name -eq 'opencode.exe' -and "
-               "$_.CommandLine -match 'run .*(pipeline|_orchestration|backup/orchestration)[./]runs' } | ForEach-Object { "
-               "Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }")
-    subprocess.run(['powershell.exe', '-NoProfile', '-Command', command],
-                   capture_output=True, timeout=120, check=False)
-
-
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument('--parallel', type=int, default=3, help='Concurrent agent sessions (papers in flight).')
-    parser.add_argument('--timeout', type=int, default=5400, help='Seconds allowed per agent stage.')
+    parser.add_argument('--parallel', type=int, default=3, help='Papers processed concurrently.')
+    parser.add_argument('--timeout', type=int, default=900, help='Seconds allowed per API request.')
     parser.add_argument('--ocr-slots', type=int, default=0,
                         help='Papers allowed in local OCR at once; 0 = logical CPUs // 4.')
     args = parser.parse_args()
+    missing = [name for name in ('GAOKAO_API_BASE', 'GAOKAO_API_KEY', 'GAOKAO_MODEL') if not os.environ.get(name)]
+    if missing:
+        # Restarting cannot fix configuration; fail once instead of looping.
+        emit('SUPERVISOR_CONFIG_MISSING ' + ', '.join(missing))
+        return 2
     environment = dict(os.environ)
     if args.ocr_slots:
         # Read by local_extraction.py under either controller.
@@ -63,7 +60,6 @@ def main():
             code = subprocess.call([*command, '--parallel', str(args.parallel), '--timeout', str(args.timeout),
                                     '--allow-unverified-pilot'],
                                    cwd=ROOT, stdout=log, stderr=subprocess.STDOUT, env=environment)
-        kill_stale_agents()
         after = counts()
         emit(f'SUPERVISOR_EXIT code={code} counts={json.dumps(after, ensure_ascii=False)}')
         if not (set(after) - SETTLED):
