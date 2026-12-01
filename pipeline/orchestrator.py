@@ -46,6 +46,8 @@ class Settings:
 
 
 class Pipeline:
+    kind = 'extract'     # processing.runs[].kind written to log.json
+
     def __init__(self, root, docs, media, gateway, store, settings, queue_dir, log=print):
         self.root, self.docs, self.media = Path(root), Path(docs), media
         self.gw, self.store, self.settings = gateway, store, settings
@@ -69,7 +71,7 @@ class Pipeline:
                 if skipped:
                     results[task['entry_key']] = skipped
                     continue
-                parsed = parse_pool.submit(self.parse, task)
+                parsed = parse_pool.submit(self.start, task)
                 jobs[papers.submit(self.process, task, parsed)] = task['entry_key']
             for future in concurrent.futures.as_completed(jobs):
                 results[jobs[future]] = future.result()
@@ -105,6 +107,19 @@ class Pipeline:
             return 'unsupported'
         return None
 
+    def start(self, task):
+        """Open the paper's processing run (its clock includes local parse), then parse."""
+        self.store.begin(task['entry_key'], self.kind)
+        return self.parse(task)
+
+    def processing_run(self, key):
+        """Close the paper's run and return its log.json processing.runs record."""
+        run = self.store.finish(key)
+        if run is None:
+            return None
+        return {'kind': run['kind'], 'pipeline': PIPELINE_VERSION, 'prompt_version': prompts.PROMPT_VERSION,
+                **{name: value for name, value in run.items() if name != 'kind'}}
+
     def parse(self, task):
         started = time.monotonic()
         bundle = self.media.parse(task)
@@ -113,6 +128,12 @@ class Pipeline:
         return bundle
 
     def process(self, task, parsed):
+        try:
+            return self.extract_paper(task, parsed)
+        finally:
+            self.store.finish(task['entry_key'])   # no-op when accept already closed the run
+
+    def extract_paper(self, task, parsed):
         key = task['entry_key']
         try:
             bundle = parsed.result()
@@ -332,6 +353,9 @@ class Pipeline:
             extraction['notes'] = notes
         index, questions, log = paper_io.split(data)
         log['units'] = records
+        run = self.processing_run(key)
+        if run:
+            log['processing'] = {'runs': [run]}     # a fresh extraction starts a new history
         if paper_io.status(out) == 'verified':
             raise RuntimeError('输出目录在处理期间被标为 verified，不覆盖')
         paper_io.write_dir(out, index, questions, log)

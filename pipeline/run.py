@@ -1,11 +1,16 @@
 """Single entry point of the exam pipeline. Run from the project root:
 
   python -I -X utf8 pipeline/run.py run    [--keys K ...] [--year 2026] [--parallel 8] [--min-review light] [--limit N]
+  python -I -X utf8 pipeline/run.py review [--keys K ...] [--subject 生物] [--year 2025] [--status draft needs_review]
+                                           [--limit N] [--parallel 8] [--dry-run]
   python -I -X utf8 pipeline/run.py parse  [--keys K ...] [--year 2026] [--limit N]
   python -I -X utf8 pipeline/run.py status [--papers]
   python -I -X utf8 pipeline/run.py eval   (--keys K ... | --limit N) [--out DIR]
 
-run --publish commits the changed parsed/ directories to a new results/<time>
+review re-checks results already in parsed/ (never verified ones) with the strong
+model, page by page against the source, without re-extracting; see review.py.
+
+run --publish / review --publish commit the changed parsed/ directories to a new results/<time>
 branch (see publish.py) instead of touching the base branch.
 """
 import sys
@@ -27,6 +32,7 @@ import local_parse  # noqa: E402
 import paper_io  # noqa: E402
 import prompts  # noqa: E402
 import publish  # noqa: E402
+import review  # noqa: E402
 from gateway import Gateway  # noqa: E402
 from orchestrator import Pipeline, Settings  # noqa: E402
 from risk import Policy  # noqa: E402
@@ -92,7 +98,7 @@ def select(tasks, args):
     return tasks[:args.limit] if args.limit else tasks
 
 
-def build(args, root_state, queue_dir):
+def build(args, root_state, queue_dir, pipeline_class=Pipeline):
     """Wire the production pipeline: real client, local parse, shared cache."""
     try:
         fast = llm.load_config(timeout=args.timeout)
@@ -105,10 +111,19 @@ def build(args, root_state, queue_dir):
     store = Store(Path(root_state) / 'pipeline.db')
     gateway = Gateway(fast, strong, Cache(STATE / 'cache.db'), store, media, limiter=limiter,
                       structured=os.environ.get('GAOKAO_STRUCTURED') == '1', schemas=prompts.response_schemas(DOCS))
-    policy = Policy(low=args.risk_low, high=args.risk_high, min_review=args.min_review, sample_rate=args.sample_rate)
+    policy = Policy(low=getattr(args, 'risk_low', .3), high=getattr(args, 'risk_high', .7),
+                    min_review=getattr(args, 'min_review', 'none'), sample_rate=getattr(args, 'sample_rate', .05))
     settings = Settings(parallel=args.parallel, ocr_slots=args.ocr_slots or local_parse.slot_count(4),
                         replace_drafts=getattr(args, 'replace_drafts', False), policy=policy)
-    return Pipeline(ROOT, DOCS, media, gateway, store, settings, queue_dir), store
+    return pipeline_class(ROOT, DOCS, media, gateway, store, settings, queue_dir), store
+
+
+def publish_if_asked(args):
+    if args.publish:
+        try:
+            publish.publish(ROOT, base=args.base, push=not args.no_push)
+        except publish.PublishError as error:
+            raise SystemExit(f'publish: {error}')
 
 
 def command_run(args):
@@ -120,11 +135,30 @@ def command_run(args):
         results = pipeline.run(tasks)
     print(json.dumps({'results': dict(collections.Counter(results.values())), **store.summary()},
                      ensure_ascii=False, indent=2))
-    if args.publish:
-        try:
-            publish.publish(ROOT, base=args.base, push=not args.no_push)
-        except publish.PublishError as error:
-            raise SystemExit(f'publish: {error}')
+    publish_if_asked(args)
+
+
+def command_review(args):
+    """Review existing draft / needs_review results; verified ones are never selected."""
+    tasks, skipped = review.select(ROOT, keys=args.keys, subject=args.subject, year=args.year,
+                                   statuses=args.status, limit=args.limit)
+    print(f'REVIEW {len(tasks)} ready ({sum(t["units"] for t in tasks)} units); {len(skipped)} skipped', flush=True)
+    for item in skipped:
+        print(json.dumps({'paper': item.get('entry_key'), 'dir': item.get('output_dir'), 'skipped': item['reason']},
+                         ensure_ascii=False), flush=True)
+    if args.dry_run:
+        for task in tasks:
+            print(json.dumps({'paper': task['entry_key'], 'dir': task['output_dir'], 'status': task['status'],
+                              'units': task['units'], 'sources': 'ready', 'files': task['source_files']},
+                             ensure_ascii=False))
+        return
+    with exclusive(STATE / 'controller.lock'):
+        pipeline, store = build(args, STATE, HERE / 'review_queue', review.ReviewPipeline)
+        results = pipeline.run(tasks)
+    counts = collections.Counter(results.values())
+    counts.update(item['reason'].split(':')[0] for item in skipped)
+    print(json.dumps({'results': dict(counts), **store.summary()}, ensure_ascii=False, indent=2))
+    publish_if_asked(args)
 
 
 def command_parse(args):
@@ -141,7 +175,8 @@ def command_status(args):
     store = Store(STATE / 'pipeline.db')
     print(json.dumps(store.summary(), ensure_ascii=False, indent=2))
     if args.papers:
-        for row in store.execute('SELECT entry_key, status, mode, detail FROM papers ORDER BY status, entry_key'):
+        for row in store.execute('SELECT entry_key, status, mode, run_kind, started_at, finished_at, wall_seconds, '
+                                 'detail FROM papers ORDER BY status, entry_key'):
             print(json.dumps(row, ensure_ascii=False))
 
 
@@ -186,14 +221,29 @@ def main():
     models.add_argument('--timeout', type=int, default=900, help='seconds per API request')
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     commands = parser.add_subparsers(dest='command', required=True)
-    run = commands.add_parser('run', parents=[common, models])
+    publishing = argparse.ArgumentParser(add_help=False)
+    publishing.add_argument('--publish', action='store_true',
+                            help='afterwards commit changed parsed/ directories to a new results/<time> branch')
+    publishing.add_argument('--base', default='main', help='branch the result branch starts from (default main)')
+    publishing.add_argument('--no-push', action='store_true', help='with --publish: create the branch locally only')
+    run = commands.add_parser('run', parents=[common, models, publishing])
     run.add_argument('--replace-drafts', action='store_true',
                      help='overwrite existing non-verified results not written by this pipeline')
-    run.add_argument('--publish', action='store_true',
-                     help='afterwards commit changed parsed/ directories to a new results/<time> branch')
-    run.add_argument('--base', default='main', help='branch the result branch starts from (default main)')
-    run.add_argument('--no-push', action='store_true', help='with --publish: create the branch locally only')
     run.set_defaults(handler=command_run)
+    checking = commands.add_parser('review', parents=[publishing],
+                                   help='review existing draft/needs_review results (never verified) without re-extracting')
+    checking.add_argument('--keys', nargs='*', help='paper.id (entry_key) values to review')
+    checking.add_argument('--subject', help='only this subject, e.g. 生物')
+    checking.add_argument('--year', help='only papers of this year')
+    checking.add_argument('--status', nargs='+', choices=review.STATUSES, default=['draft'],
+                          help='which results to review (default draft); verified is never touched')
+    checking.add_argument('--limit', type=int, help='at most N papers')
+    checking.add_argument('--parallel', type=int, default=8, help='concurrent model calls (not papers)')
+    checking.add_argument('--timeout', type=int, default=900, help='seconds per API request')
+    checking.add_argument('--ocr-slots', type=int, default=0, help='papers in local OCR at once; 0 = CPUs // 4')
+    checking.add_argument('--dry-run', action='store_true',
+                          help='only list the papers, unit counts and source readiness; no parse, no model calls')
+    checking.set_defaults(handler=command_review)
     commands.add_parser('parse', parents=[common]).set_defaults(handler=command_parse)
     status = commands.add_parser('status')
     status.add_argument('--papers', action='store_true', help='also list every paper')

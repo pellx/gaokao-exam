@@ -7,23 +7,23 @@ publish
   Compares parsed/ on disk with the base branch, and creates a new branch on
   top of the base holding exactly one commit. That commit changes only the
   paper directories under parsed/ that differ from the base, plus Index.json,
-  which on a result branch is a *delta*: only the papers this batch added,
-  updated or removed (format exam-library-index-delta/v1). pipeline/, raw/
-  and every other file stay as they are in the base. The working tree, the
-  current branch and the real git index are never touched: the commit is
+  which on a result branch is a *delta* (format exam-library-index-delta/v2):
+  only the papers this batch added, updated or removed, each as a paper node
+  of the same shape as in the full index, plus a batch summary. pipeline/,
+  raw/ and every other file stay as they are in the base. The working tree,
+  the current branch and the real git index are never touched: the commit is
   built in a temporary index. The base branch itself is never moved.
 
 merge
   Builds a merge commit of BRANCH into the target branch: parsed/ changes are
-  taken from BRANCH, and the target's full Index.json is updated from the
-  delta (papers rows, parsed/ file records, unprocessed raw files, summary).
-  Refuses when the branch touches anything but parsed/ and Index.json, or when
-  the target changed the same paper directories since the branch was cut.
-  Nothing is pushed unless --push is given.
+  taken from BRANCH, and Index.json is rebuilt in full (exam-library-index/v2)
+  from the merged commit's own content (parsed/ and pipeline/manifests/; raw/
+  is not needed). Refuses when the branch touches anything but parsed/ and
+  Index.json, when the target changed the same paper directories since the
+  branch was cut, or when the branch's delta does not describe exactly the
+  paper directories the branch changes. Nothing is pushed unless --push is given.
 """
 import argparse
-import collections
-import hashlib
 import importlib.util
 import json
 import os
@@ -35,11 +35,11 @@ from pathlib import Path, PurePosixPath
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
-DELTA = 'exam-library-index-delta/v1'
-FULL = 'exam-library-index/v1'
 _spec = importlib.util.spec_from_file_location('gaokao_build_index', HERE / 'build_index.py')
 index_builder = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(index_builder)
+DELTA = index_builder.DELTA_FORMAT
+FULL = index_builder.FORMAT
 
 
 class PublishError(RuntimeError):
@@ -60,10 +60,10 @@ def rev(root, name):
 
 def paper_dir(name):
     """parsed/<学科>/<年份>/<类型>/<原卷文件名>/... -> that paper directory."""
-    parts = PurePosixPath(name).parts
-    if len(parts) < 6 or parts[0] != 'parsed':
+    directory = index_builder.paper_dir(name)
+    if directory is None:
         raise PublishError(f'Unexpected file outside a paper directory: {name}')
-    return '/'.join(parts[:5])
+    return directory
 
 
 def tree_files(root, commit, prefix='parsed'):
@@ -88,8 +88,8 @@ def disk_files(root):
     return {name: ('100644', blob) for name, blob in zip(names, blobs.decode().split())}
 
 
-def commit_tree(root, parent_tree, entries, parents, message):
-    """New commit = parent_tree with entries applied ({path: (mode, blob) or None to delete})."""
+def make_tree(root, parent_tree, entries):
+    """New tree = parent_tree with entries applied ({path: (mode, blob) or None to delete})."""
     with tempfile.TemporaryDirectory() as scratch:
         env = {'GIT_INDEX_FILE': str(Path(scratch) / 'index')}
         git(root, 'read-tree', parent_tree, env=env)
@@ -101,7 +101,10 @@ def commit_tree(root, parent_tree, entries, parents, message):
                 lines.append(f'{value[0]} {value[1]}\t{path}')
         if lines:
             git(root, 'update-index', '--index-info', data=('\n'.join(lines) + '\n').encode('utf-8'), env=env)
-        tree = git(root, 'write-tree', env=env).decode().strip()
+        return git(root, 'write-tree', env=env).decode().strip()
+
+
+def commit_tree(root, tree, parents, message):
     args = ['commit-tree', tree]
     for parent in parents:
         args += ['-p', parent]
@@ -118,9 +121,9 @@ def dumps(value):
 
 def describe(delta):
     counts = delta['summary']
-    statuses = '、'.join(f'{k} {v}' for k, v in sorted(counts['extraction_status'].items())) or '无'
-    return (f'新增 {counts["papers_added"]} 卷，更新 {counts["papers_updated"]} 卷，'
-            f'删除 {counts["papers_removed"]} 卷（本批状态：{statuses}）')
+    statuses = '、'.join(f'{k} {v}' for k, v in counts['status'].items() if v) or '无'
+    return (f'新增 {counts["added"]} 卷，更新 {counts["updated"]} 卷，'
+            f'删除 {counts["removed"]} 卷（本批状态：{statuses}）')
 
 
 # ---------------------------------------------------------------- publish
@@ -133,37 +136,53 @@ def changed_dirs(base_files, disk):
     return sorted(changed)
 
 
-def build_delta(root, base_name, base_commit, base_files, disk, dirs, queue_status):
-    added, updated, removed, errors = [], [], [], []
+def build_delta(root, base_name, base_commit, base_files, disk, dirs):
+    """The delta Index.json of one batch; paper nodes are built exactly as in the full index."""
+    ws = index_builder.Workspace(root, {name: ((Path(root) / name).stat().st_size, blob)
+                                        for name, (_, blob) in disk.items()}, None)
+    manifests = index_builder.load_manifests(ws)
+    added, updated, removed, incomplete = [], [], [], []
     for directory in dirs:
         paper = f'{directory}/paper.json'
         if paper in disk:
-            row, row_errors, _ = index_builder.paper_row(Path(root) / paper, queue_status, root=root)
-            (updated if paper in base_files else added).append(row)
-            errors.extend(row_errors)
+            node = index_builder.node_for_dir(ws, manifests, directory)
+            (updated if paper in base_files else added).append(node)
         elif paper in base_files:
-            removed.append(paper)
+            removed.append({'entry_key': base_paper_id(root, base_commit, directory), 'path': directory})
+        else:
+            incomplete.append(directory)
     batch = added + updated
     try:
-        code = rev(root, 'HEAD')
+        head = rev(root, 'HEAD')
     except PublishError:
-        code = None
+        head = None
+    summary = index_builder.tally(batch)
     return {
         'format': DELTA,
-        'generated_at': datetime.now(timezone.utc).isoformat(),
+        'generated_at': datetime.now(timezone.utc).isoformat(timespec='seconds'),
+        'generated_from': {'kind': 'working_tree', 'head': head},
         'base': {'branch': base_name, 'commit': base_commit},
-        'pipeline': {'version': 'pipeline-v2', 'commit': code},
+        'pipeline': index_builder.PIPELINE,
         'summary': {
-            'papers_added': len(added), 'papers_updated': len(updated), 'papers_removed': len(removed),
-            'extraction_status': dict(collections.Counter(row['extraction_status'] for row in batch)),
-            'directories': len(dirs),
+            'added': len(added), 'updated': len(updated), 'removed': len(removed),
+            'incomplete': len(incomplete), 'directories': len(dirs),
+            'status': {s: summary[s] for s in index_builder.RESULT_STATUSES + ('invalid',)},
+            'questions': summary['questions'],
+            'processing': index_builder.processing_summary(batch),
         },
         'papers': {'added': added, 'updated': updated, 'removed': removed},
-        'errors': errors,
+        'incomplete': incomplete,
     }
 
 
-def publish(root=ROOT, base='main', branch=None, push=True, remote='origin', queue_status=None, log=print):
+def base_paper_id(root, commit, directory):
+    try:
+        return json.loads(git(root, 'show', f'{commit}:{directory}/paper.json')).get('paper', {}).get('id')
+    except (PublishError, ValueError):
+        return None
+
+
+def publish(root=ROOT, base='main', branch=None, push=True, remote='origin', log=print):
     """Create (and by default push) a result branch. Returns {'branch', 'commit', 'delta'} or None."""
     root = Path(root)
     base_commit = rev(root, base)
@@ -177,16 +196,14 @@ def publish(root=ROOT, base='main', branch=None, push=True, remote='origin', que
     if not dirs:
         log(f'parsed/ is identical to {base}; nothing to publish')
         return None
-    if queue_status is None:
-        queue_status = index_builder.read_queue_status(root / 'pipeline/state/pipeline.db')
-    delta = build_delta(root, base, base_commit, base_files, disk, dirs, queue_status)
+    delta = build_delta(root, base, base_commit, base_files, disk, dirs)
     entries = {}
     for name in set(base_files) | set(disk):
         if paper_dir(name) in dirs and base_files.get(name) != disk.get(name):
             entries[name] = disk.get(name)
     entries['Index.json'] = ('100644', write_blob(root, dumps(delta)))
     message = f'处理结果：{describe(delta)}\n\n基于 {base} {base_commit[:10]}；只含 parsed/ 与 Index.json（增量）。\n'
-    commit = commit_tree(root, base_commit + '^{tree}', entries, [base_commit], message)
+    commit = commit_tree(root, make_tree(root, base_commit + '^{tree}', entries), [base_commit], message)
     git(root, 'branch', branch, commit)
     log(f'Created branch {branch} at {commit[:10]}: {describe(delta)}')
     if push:
@@ -197,72 +214,40 @@ def publish(root=ROOT, base='main', branch=None, push=True, remote='origin', que
 
 # ---------------------------------------------------------------- merge
 
-def blob_bytes(root, blobs):
-    """{blob: bytes} via one cat-file --batch call."""
-    if not blobs:
-        return {}
-    out = git(root, 'cat-file', '--batch', data=('\n'.join(blobs) + '\n').encode())
-    result, position = {}, 0
-    for blob in blobs:
-        header_end = out.index(b'\n', position)
-        _, _, size = out[position:header_end].decode().split()
-        start = header_end + 1
-        result[blob] = out[start:start + int(size)]
-        position = start + int(size) + 1
-    return result
-
-
-def apply_delta(full, delta, new_parsed, dirs, root):
-    """Fold a delta into a full index. new_parsed: {path: (mode, blob)} of parsed/ after the merge."""
-    if full.get('format') != FULL:
-        raise PublishError(f'Target Index.json is not a full index ({full.get("format")!r})')
+def check_delta(delta, ws, branch_dirs, merged_parsed):
+    """The delta must list exactly the paper directories the branch changes, with the same content."""
     if delta.get('format') != DELTA:
-        raise PublishError(f'Branch Index.json is not a delta index ({delta.get("format")!r})')
-    rows = delta['papers']['added'] + delta['papers']['updated']
-    touched = {row['paper_json'] for row in rows} | set(delta['papers']['removed'])
-    prefixes = tuple(d + '/' for d in dirs)
-
-    old_rows = {row['paper_json']: row for row in full.get('papers', [])}
-    released = {s for p in delta['papers']['removed'] + [r['paper_json'] for r in rows]
-                for s in old_rows.get(p, {}).get('source_files', [])}
-    papers = [row for row in full.get('papers', []) if row['paper_json'] not in touched] + rows
-    papers.sort(key=lambda row: row['paper_json'])
-
-    names = [n for n in new_parsed if n.startswith(prefixes)]
-    contents = blob_bytes(root, sorted({new_parsed[n][1] for n in names}))
-    exists = new_parsed.__contains__
-    records = [{'path': n, 'category': index_builder.category_of(n, exists),
-                'bytes': len(contents[new_parsed[n][1]]),
-                'sha256': hashlib.sha256(contents[new_parsed[n][1]]).hexdigest()} for n in names]
-    files = [f for f in full.get('files', []) if not f['path'].startswith(prefixes)] + records
-    files.sort(key=lambda f: (f['category'] != 'raw', f['path']))
-
-    raw = {f['path'] for f in files if f['category'] == 'raw'}
-    referenced = {s for row in papers for s in row.get('source_files', [])}
-    unprocessed = set(full.get('unprocessed_raw_files', [])) - referenced
-    unprocessed |= {s for s in released if s in raw and s not in referenced}
-    errors = [e for e in full.get('errors', []) if e.get('path') not in touched] + delta.get('errors', [])
-
-    merged = dict(full)
-    merged.update({
-        'generated_at': datetime.now(timezone.utc).isoformat(),
-        'papers': papers, 'files': files, 'errors': errors,
-        'unprocessed_raw_files': sorted(unprocessed),
-    })
-    if delta.get('pipeline'):
-        merged['pipeline'] = {**full.get('pipeline', {}), 'version': delta['pipeline'].get('version')}
-    summary = dict(full.get('summary', {}))
-    summary.update({
-        'processed_papers': len(papers),
-        'valid_processed_papers': sum(row['extraction_status'] != 'invalid_json' for row in papers),
-        'processed_assets': sum(f['category'] == 'processed_asset' for f in files),
-        'indexed_files': len(files), 'unprocessed_raw_files': len(unprocessed),
-        'extraction_status': dict(collections.Counter(row['extraction_status'] for row in papers)),
-        'queue_status': dict(collections.Counter(row['queue_status'] for row in papers)),
-        'index_errors': len(errors),
-    })
-    merged['summary'] = summary
-    return merged
+        raise PublishError(f'Branch Index.json is not a {DELTA} delta ({delta.get("format")!r}); publish it again')
+    papers = delta.get('papers') or {}
+    listed = {}
+    for group in ('added', 'updated', 'removed'):
+        for node in papers.get(group) or []:
+            path = node.get('path') if group == 'removed' else (node.get('result') or {}).get('path')
+            listed.setdefault(path, []).append(group)
+    for path in delta.get('incomplete') or []:
+        listed.setdefault(path, []).append('incomplete')
+    problems = [f'{p}: listed as {"/".join(g)}' for p, g in sorted(listed.items(), key=str) if len(g) > 1]
+    problems += [f'{p}: changed but not in the delta' for p in branch_dirs if p not in listed]
+    problems += [f'{p}: in the delta but not changed' for p in sorted(listed, key=str) if p not in branch_dirs]
+    for path, groups in sorted(listed.items(), key=str):
+        if path not in branch_dirs or len(groups) > 1:
+            continue
+        has_paper = f'{path}/paper.json' in merged_parsed
+        if groups[0] in ('added', 'updated') and not has_paper:
+            problems.append(f'{path}: listed as {groups[0]} but has no paper.json')
+        elif groups[0] in ('removed', 'incomplete') and has_paper:
+            problems.append(f'{path}: listed as {groups[0]} but has a paper.json')
+    nodes = {(n.get('result') or {}).get('path'): n for g in ('added', 'updated') for n in papers.get(g) or []}
+    for path, node in sorted(nodes.items(), key=str):
+        if path not in branch_dirs or f'{path}/paper.json' not in merged_parsed:
+            continue
+        info = index_builder.describe_result(ws, path)
+        if node['result'].get('content_digest') != info['digest']:
+            problems.append(f'{path}: delta content_digest does not match the branch content')
+        if node.get('status') != info['status'] or node.get('entry_key') != info['id']:
+            problems.append(f'{path}: delta status/entry_key does not match the branch content')
+    if problems:
+        raise PublishError('Delta Index.json does not match the branch: ' + '; '.join(problems[:10]))
 
 
 def merge(branch, root=ROOT, into='main', push=False, remote='origin', log=print):
@@ -282,18 +267,27 @@ def merge(branch, root=ROOT, into='main', push=False, remote='origin', log=print
     if conflicts:
         raise PublishError(f'{into} also changed these paper directories since {branch} was cut: {conflicts[:10]}')
 
-    delta = json.loads(git(root, 'show', f'{source}:Index.json'))
-    full = json.loads(git(root, 'show', f'{target}:Index.json'))
+    try:
+        delta = json.loads(git(root, 'show', f'{source}:Index.json'))
+    except (PublishError, ValueError) as error:
+        raise PublishError(f'{branch} has no readable delta Index.json: {error}')
     branch_files, target_files = tree_files(root, source), tree_files(root, target)
     entries = {}
     for name in set(branch_files) | set(target_files):
         if name.startswith(tuple(d + '/' for d in branch_dirs)) and branch_files.get(name) != target_files.get(name):
             entries[name] = branch_files.get(name)
-    new_parsed = {n: v for n, v in {**target_files, **entries}.items() if v is not None}
-    merged = apply_delta(full, delta, new_parsed, branch_dirs, root)
-    entries['Index.json'] = ('100644', write_blob(root, dumps(merged)))
-    message = f'合并处理结果 {branch}：{describe(delta)}\n'
-    commit = commit_tree(root, target + '^{tree}', entries, [target, source], message)
+    merged_parsed = {n for n, v in {**target_files, **entries}.items() if v is not None}
+    tree = make_tree(root, target + '^{tree}', entries)
+    origin = {'kind': 'merge', 'into': into, 'branch': branch, 'parents': [target, source]}
+    try:
+        with index_builder.git_workspace(root, tree, origin=origin) as ws:
+            check_delta(delta, ws, branch_dirs, merged_parsed)
+            full = index_builder.build(ws)
+    except index_builder.BuildError as error:
+        raise PublishError(str(error))
+    tree = make_tree(root, tree, {'Index.json': ('100644', write_blob(root, dumps(full)))})
+    message = f'合并处理结果 {branch}：{describe(delta)}\n\nIndex.json 由合并后的内容全量重建（{FULL}）。\n'
+    commit = commit_tree(root, tree, [target, source], message)
 
     head = subprocess.run(['git', 'symbolic-ref', '--quiet', 'HEAD'], cwd=root, capture_output=True)
     if head.returncode == 0 and head.stdout.decode().strip() == f'refs/heads/{into}':
@@ -315,7 +309,7 @@ def main():
     one.add_argument('--branch', help='name of the new branch (default results/<time>)')
     one.add_argument('--no-push', action='store_true', help='create the branch locally only')
     one.add_argument('--remote', default='origin')
-    two = commands.add_parser('merge', help='merge a result branch, folding its delta into the full Index.json')
+    two = commands.add_parser('merge', help='merge a result branch and rebuild the full Index.json from the merged content')
     two.add_argument('branch')
     two.add_argument('--into', default='main')
     two.add_argument('--push', action='store_true')

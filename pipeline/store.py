@@ -7,6 +7,8 @@ import json
 import os
 import sqlite3
 import threading
+import time
+import uuid
 from contextlib import contextmanager
 from datetime import datetime, timezone
 from pathlib import Path
@@ -24,6 +26,10 @@ CREATE TABLE IF NOT EXISTS calls(
   seconds REAL, cache_hit INTEGER, created_at TEXT);
 CREATE TABLE IF NOT EXISTS cache(key TEXT PRIMARY KEY, value TEXT, created_at TEXT);
 """
+# Columns added after the first release; older state databases are migrated in place.
+LATER_COLUMNS = {'papers': {'run_id': 'TEXT', 'run_kind': 'TEXT', 'started_at': 'TEXT', 'finished_at': 'TEXT',
+                            'wall_seconds': 'REAL'},
+                 'calls': {'run_id': 'TEXT'}}
 
 
 def now():
@@ -65,6 +71,47 @@ class Cache(Database):
 
 
 class Store(Database):
+    """papers / units / calls. Every call made while a paper's run is open carries that run's id,
+    so one run's model use can be summed without counting earlier runs of the same paper."""
+
+    def __init__(self, path):
+        super().__init__(path)
+        self.open_runs = {}
+        with self.lock:
+            for table, columns in LATER_COLUMNS.items():
+                present = {row[1] for row in self.connection.execute(f'PRAGMA table_info({table})')}
+                for name, kind in columns.items():
+                    if name not in present:
+                        self.connection.execute(f'ALTER TABLE {table} ADD COLUMN {name} {kind}')
+            self.connection.commit()
+
+    def begin(self, entry_key, kind):
+        """Open a processing run of one paper (extract or review); returns its id."""
+        run_id = f'{kind}-{datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S")}-{uuid.uuid4().hex[:8]}'
+        self.open_runs[entry_key] = {'id': run_id, 'kind': kind, 'started_at': now(), 'clock': time.monotonic()}
+        self.paper(entry_key, run_id=run_id, run_kind=kind, started_at=self.open_runs[entry_key]['started_at'],
+                   finished_at=None, wall_seconds=None)
+        return run_id
+
+    def finish(self, entry_key):
+        """Close the paper's open run; returns the processing.runs record of log.json (None if none is open)."""
+        run = self.open_runs.pop(entry_key, None)
+        if run is None:
+            return None
+        finished, wall = now(), round(time.monotonic() - run['clock'], 3)
+        self.paper(entry_key, finished_at=finished, wall_seconds=wall)
+        rows = self.execute(
+            "SELECT model, cache_hit, seconds, prompt_tokens, cached_tokens, completion_tokens FROM calls "
+            "WHERE entry_key=? AND run_id=? AND stage != 'parse'", (entry_key, run['id']))
+        live = [row for row in rows if not row['cache_hit']]
+        return {'kind': run['kind'], 'started_at': run['started_at'], 'finished_at': finished,
+                'wall_seconds': wall, 'model_calls': len(live), 'cache_hits': len(rows) - len(live),
+                'model_seconds': round(sum(row['seconds'] or 0 for row in live), 3),
+                'prompt_tokens': sum(row['prompt_tokens'] or 0 for row in live),
+                'cached_tokens': sum(row['cached_tokens'] or 0 for row in live),
+                'completion_tokens': sum(row['completion_tokens'] or 0 for row in live),
+                'models': sorted({row['model'] for row in rows if row['model']})}
+
     def _upsert(self, table, keys, fields):
         fields = {**keys, **fields, 'updated_at': now()}
         names = ', '.join(fields)
@@ -87,11 +134,12 @@ class Store(Database):
 
     def call(self, entry_key, unit_id, stage, model, usage, seconds, cache_hit):
         usage = usage or {}
+        run = self.open_runs.get(entry_key)
         self.execute('INSERT INTO calls(entry_key, unit_id, stage, model, prompt_tokens, completion_tokens, '
-                     'cached_tokens, seconds, cache_hit, created_at) VALUES(?,?,?,?,?,?,?,?,?,?)',
+                     'cached_tokens, seconds, cache_hit, created_at, run_id) VALUES(?,?,?,?,?,?,?,?,?,?,?)',
                      (entry_key, unit_id, stage, model, usage.get('prompt_tokens', 0),
                       usage.get('completion_tokens', 0), usage.get('cached_tokens', 0),
-                      round(seconds, 3), int(cache_hit), now()))
+                      round(seconds, 3), int(cache_hit), now(), run['id'] if run else None))
 
     def summary(self):
         audits = self.execute("SELECT audit, COUNT(*) AS n FROM units WHERE audit IS NOT NULL GROUP BY audit")

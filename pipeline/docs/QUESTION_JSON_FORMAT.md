@@ -175,6 +175,14 @@ JSON 使用 UTF-8、无 BOM；路径统一使用 `/`，不使用 Windows 绝对�
     "q021": {"kind": "question", "label": "21", "status": "passed", "tier": "low", "risk": 0.1, "rounds": 0},
     "q022": {"kind": "question", "label": "第二节", "status": "human_queue", "tier": "high", "risk": 0.9,
              "review_model": "strong-model", "rounds": 2, "issues": ["p2 答案无法辨认"]}
+  },
+  "processing": {
+    "runs": [
+      {"kind": "extract", "pipeline": "pipeline-v2", "prompt_version": "v2.1",
+       "started_at": "2026-12-01T08:00:00+00:00", "finished_at": "2026-12-01T08:03:12+00:00", "wall_seconds": 192.4,
+       "model_calls": 9, "cache_hits": 0, "model_seconds": 410.7, "prompt_tokens": 61234, "cached_tokens": 30112,
+       "completion_tokens": 8120, "models": ["fast-model", "strong-model"]}
+    ]
   }
 }
 ```
@@ -205,7 +213,24 @@ JSON 使用 UTF-8、无 BOM；路径统一使用 `/`，不使用 Windows 绝对�
 | `paper` | 是 | 所属试卷的 `paper.id`。 |
 | `extraction` | 是 | `status`、`tool`、`created_at` 和全卷备注 `notes`。 |
 | `nodes` | 否 | 以节点路径为键（`q016/p2`、材料 `m001`），值为该节点的 `needs_review`、`notes`。 |
-| `units` | 否 | 管线逐个提取单元（顶层题、材料、共用选项）的记录：`status`（`passed` / `human_queue` / `extraction_failed`）、复核档位 `tier`、风险分 `risk` 及其原因、复核模型、返修轮数 `rounds`、是否抽检 `audit`（`pass` / `miss`）和未解决的问题 `issues`。 |
+| `units` | 否 | 管线逐个提取单元（顶层题、材料、共用选项）的记录：`status`（`passed` / `human_queue` / `extraction_failed`）、复核档位 `tier`、风险分 `risk` 及其原因、复核模型、返修轮数 `rounds`、是否抽检 `audit`（`pass` / `miss`）和未解决的问题 `issues`。复核已有结果（`run.py review`）写入的记录没有 `tier` / `risk`。 |
+| `processing` | 否 | 处理用时：`runs` 数组，管线每处理完一卷追加一条。`run.py run` 从头提取时新建（只有这一条），`run.py review` 保留已有记录并追加。 |
+
+`processing.runs` 每条的字段（全部必需）：
+
+| 字段 | 含义 |
+|---|---|
+| `kind` | `extract`（提取）或 `review`（复核已有结果）。 |
+| `pipeline` / `prompt_version` | 管线版本（如 `pipeline-v2`）和提示词版本。 |
+| `started_at` / `finished_at` | ISO 8601。开始于该卷开始处理（含本地解析），结束于写盘前。 |
+| `wall_seconds` | 两者之间的墙钟秒数。 |
+| `model_calls` | 本次实际发到模型接口的请求数（不含缓存命中）。 |
+| `cache_hits` | 本次由缓存直接给出结果的调用数。 |
+| `model_seconds` | `model_calls` 各请求耗时之和；调用并行，可能大于 `wall_seconds`。 |
+| `prompt_tokens` / `cached_tokens` / `completion_tokens` | `model_calls` 的 token 合计。 |
+| `models` | 本次用到的模型 ID（含缓存命中）。 |
+
+统计只取本次运行的调用，不含该卷以前各次运行。
 
 `extraction.status` 的含义：
 

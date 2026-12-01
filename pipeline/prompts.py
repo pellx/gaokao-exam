@@ -133,6 +133,8 @@ def unit_parts(unit, plan):
     if plan.get('mode') == 'whole_page':
         head.append('本卷为整页模式：图片是整页，只提取本单元的内容，其余题目不要输出。'
                     '若本题依赖的共享材料不属于本题，不要抄写，在根节点设置 needs_review 并在 notes 说明。')
+    if unit.get('scope'):
+        head.append(unit['scope'])          # set only by the review of existing results (review.py)
     if unit.get('context'):
         head.append(f'所在部分的说明：{unit["context"]}')
     if unit['kind'] == 'material':
