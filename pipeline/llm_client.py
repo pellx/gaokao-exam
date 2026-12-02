@@ -16,6 +16,7 @@ RateLimiter is the one limiter shared by every thread of a run.
 import hashlib
 import json
 import os
+from pathlib import Path
 import random
 import threading
 import time
@@ -51,6 +52,36 @@ class Config:
     extra: dict = field(default_factory=dict)
     max_tokens: int = 0
     timeout: int = 900
+
+
+def load_dotenv(path, environment=None):
+    """Fill missing variables from a KEY=value file (default: the project's .env).
+
+    Variables already set in the environment win, so a shell export overrides the file.
+    Blank lines and # comments are skipped; an optional leading "export " and matching
+    surrounding quotes are stripped. Returns the names that were set. Values are never printed.
+    """
+    environment = os.environ if environment is None else environment
+    path = Path(path)
+    if not path.is_file():
+        return []
+    loaded = []
+    for number, line in enumerate(path.read_text(encoding='utf-8-sig').splitlines(), 1):
+        line = line.strip()
+        if not line or line.startswith('#'):
+            continue
+        if line.startswith('export '):
+            line = line[len('export '):].lstrip()
+        name, separator, value = line.partition('=')
+        name, value = name.strip(), value.strip()
+        if not separator or not name.isidentifier():
+            raise RuntimeError(f'{path.name} line {number}: expected KEY=value')
+        if len(value) >= 2 and value[0] == value[-1] and value[0] in '"\'':
+            value = value[1:-1]
+        if name not in environment:
+            environment[name] = value
+            loaded.append(name)
+    return loaded
 
 
 def load_config(environment=None, timeout=900, model_variable='GAOKAO_MODEL'):

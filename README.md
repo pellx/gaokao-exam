@@ -112,10 +112,12 @@ python -I pipeline/fetch_ocr_models.py                      # 下载 PP-OCRv5 �
 
 模型通过 OpenAI 兼容的 `/chat/completions` 接口直接调用，不经过任何 agent 框架，请求里只有管线自己构造的消息。
 
+配置可以写在终端环境变量里，也可以写在项目根目录的 `.env` 文件中：`cp .env.example .env` 后填写。`run.py` 启动时读取 `.env`，终端里已设置的同名变量优先。`.env` 已被 `.gitignore` 排除，不会入库；结果分支也只提交 `parsed/` 和 `Index.json`。
+
 | 环境变量 | 必需 | 说明 |
 |---|---|---|
 | `GAOKAO_API_BASE` | 是 | 接口地址，到 `/v1` 为止 |
-| `GAOKAO_API_KEY` | 是 | Bearer 密钥；不写入仓库、不写入日志 |
+| `GAOKAO_API_KEY` | 是 | Bearer 密钥；只放在环境变量或 `.env`，不写入日志 |
 | `GAOKAO_MODEL` | 是 | 快模型，**必须支持图片输入**；用于大纲、提取、轻复核 |
 | `GAOKAO_MODEL_STRONG` | 否 | 强模型，用于强复核和抽检；默认同 `GAOKAO_MODEL` |
 | `GAOKAO_API_EXTRA` | 否 | 合并进每个请求体的 JSON，如 `{"reasoning_effort": "high"}` |

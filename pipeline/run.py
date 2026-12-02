@@ -206,6 +206,7 @@ def command_eval(args):
 
 
 def main():
+    llm.load_dotenv(ROOT / '.env')  # shell variables take precedence over the file
     common = argparse.ArgumentParser(add_help=False)
     common.add_argument('--keys', nargs='*', help='entry_key values to process')
     common.add_argument('--year', help='only papers of this year (default: all years)')
