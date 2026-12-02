@@ -138,8 +138,10 @@ def changed_dirs(base_files, disk):
 
 def build_delta(root, base_name, base_commit, base_files, disk, dirs):
     """The delta Index.json of one batch; paper nodes are built exactly as in the full index."""
-    ws = index_builder.Workspace(root, {name: ((Path(root) / name).stat().st_size, blob)
-                                        for name, (_, blob) in disk.items()}, None)
+    names = sorted(disk)
+    sizes = index_builder.blob_sizes(root, [disk[name][1] for name in names])
+    ws = index_builder.Workspace(root, {name: (size, disk[name][1])
+                                        for name, size in zip(names, sizes)}, None)
     manifests = index_builder.load_manifests(ws)
     added, updated, removed, incomplete = [], [], [], []
     for directory in dirs:

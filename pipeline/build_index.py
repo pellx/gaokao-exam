@@ -118,6 +118,24 @@ def git_toplevel(root):
     return Path(result.stdout.decode('utf-8').strip()).resolve() if result.returncode == 0 else None
 
 
+def blob_sizes(root, blobs, options=()):
+    """Object sizes for an ordered sequence of blobs already in the object database."""
+    out = git(root, *options, 'cat-file', '--batch-check=%(objectsize)',
+              data=('\n'.join(blobs) + '\n').encode()).decode().split()
+    return [int(size) for size in out]
+
+
+def path_listing(root, names, git_dir=None):
+    """{path: (bytes, blob)} exactly as Git stores these working-tree files."""
+    options = [f'--git-dir={git_dir}', f'--work-tree={root}'] if git_dir else []
+    blobs = git(root, *options, 'hash-object', '-w', '--stdin-paths',
+                data=('\n'.join(names) + '\n').encode('utf-8')).decode().split()
+    # hash-object applies text filters (for example CRLF -> LF), so the blob
+    # size can differ from stat().st_size on disk.
+    sizes = blob_sizes(root, blobs, options)
+    return {n: (size, b) for n, b, size in zip(names, blobs, sizes)}
+
+
 def disk_workspace(root=None):
     """The working tree. Inside a git repository, untracked files count and ignored files do not."""
     root = Path(root or ROOT)
@@ -126,17 +144,23 @@ def disk_workspace(root=None):
         out = git(root, 'ls-files', '-z', '--cached', '--others', '--exclude-standard', '--', 'parsed')
         names = sorted({n for n in out.decode('utf-8').split('\0') if n and (root / n).is_file()})
         if names:
-            blobs = git(root, 'hash-object', '--stdin-paths',
-                        data=('\n'.join(names) + '\n').encode('utf-8')).decode().split()
-            files = {n: ((root / n).stat().st_size, b) for n, b in zip(names, blobs)}
+            files = path_listing(root, names)
         head = subprocess.run(['git', '-C', str(root), 'rev-parse', '--verify', '--quiet', 'HEAD'],
                               capture_output=True).stdout.decode().strip() or None
     elif (root / 'parsed').is_dir():
-        for directory, _, names in os.walk(root / 'parsed'):
+        names = sorted((Path(directory) / name).relative_to(root).as_posix()
+                       for directory, _, filenames in os.walk(root / 'parsed')
+                       for name in filenames)
+        if names and shutil.which('git'):
+            # Use the same Git text conversion as a real working tree, without
+            # requiring the plain directory itself to be a repository.
+            with tempfile.TemporaryDirectory() as temporary:
+                subprocess.run(['git', 'init', '-q', '--bare', temporary], check=True, capture_output=True)
+                files = path_listing(root, names, temporary)
+        else:
             for name in names:
-                path = Path(directory) / name
-                data = path.read_bytes()
-                files[path.relative_to(root).as_posix()] = (len(data), blob_id(data))
+                data = (root / name).read_bytes()
+                files[name] = (len(data), blob_id(data))
     return Workspace(root, files, {'kind': 'working_tree', 'head': head})
 
 
