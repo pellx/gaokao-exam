@@ -1,0 +1,1507 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2024|三模|北京二中|化学|三模",
+    "title": "2024年北京二中高三三模化学试题及答案",
+    "year": 2024,
+    "kind": "三模",
+    "subject": "化学",
+    "district": "东城",
+    "school": "北京二中",
+    "variant": "三模",
+    "academic_year": "2023-2024"
+  },
+  "source": {
+    "file": "../../../../../raw/化学/2024/三模/chemistry-2024-mock3-dongcheng-school-beijingerzhong.pdf",
+    "page_count": 14,
+    "sha256": "addc8d7e985d9cfc945ca3cbd5fe4933c0e143cffdf8dd87c16c47ad547c8547"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "已核对第1—13页；第14页为广告页，未转录。第1—10页为试题，第11—13页为参考答案。",
+      "第15题题头标“11分”，参考答案页标“15．（12分）”且各小问分值合计12分；转录保留题头11分及参考答案原有分值。",
+      "第17题结构图较多，部分采用新增裁图；答案结构图引用答案页图。",
+      "已剔除北京高考在线、京考一点通、微信号、二维码等扫描水印与广告噪声。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "00b72a7409d306474c15ee43eb6d8a6949d88a35d6d2458083da26dac5415575",
+      "page": 1,
+      "bbox": [
+        105.0,
+        225.0,
+        505.0,
+        455.0
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "52cd63836df5bd24a4f503f0b4b19f4ff086553bb7764b43ee0f4766ccea4a1f",
+      "page": 1,
+      "bbox": [
+        90.0,
+        480.0,
+        510.0,
+        600.0
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "d05e9772a362542c1420fcb9e8b119be9d039cc5bc7a80bc043905b3f95154a6",
+      "page": 1,
+      "bbox": [
+        180.0,
+        730.0,
+        235.0,
+        760.0
+      ]
+    },
+    "a004": {
+      "path": "assets/a004.png",
+      "kind": "image",
+      "sha256": "94039b968d13dd98acb3e6f748193de44707032b9db41d16adf58997d11c68b7",
+      "page": 2,
+      "bbox": [
+        350.3,
+        96.7,
+        481.2,
+        176.2
+      ]
+    },
+    "a005": {
+      "path": "assets/a005.png",
+      "kind": "image",
+      "sha256": "befa0d4be6806a257db6508f951ab105a9bdcf4aa278839502278d6be8f9fe97",
+      "page": 2,
+      "bbox": [
+        195.4,
+        354.5,
+        423.3,
+        480.0
+      ]
+    },
+    "a006": {
+      "path": "assets/a006.png",
+      "kind": "image",
+      "sha256": "fc17c18d0021c4d02e2cb235f7c2cd55b5a1f2a26d900785760765d9c356a350",
+      "page": 3,
+      "bbox": [
+        110.0,
+        54.5,
+        525.8,
+        127.5
+      ]
+    },
+    "a007": {
+      "path": "assets/a007.png",
+      "kind": "image",
+      "sha256": "194d42fb770bbd3e81ad1b724d12632e124f5ec6c7fab00fbfc1f9363d1f0f96",
+      "page": 3,
+      "bbox": [
+        112.8,
+        237.9,
+        515.8,
+        312.3
+      ]
+    },
+    "a008": {
+      "path": "assets/a008.png",
+      "kind": "image",
+      "sha256": "f235f1dca7c2750f894dea956b31a2ae1db22c3aa98def6ce082a1d4d1e59f09",
+      "page": 3,
+      "bbox": [
+        357.5,
+        637.4,
+        526.1,
+        718.3
+      ]
+    },
+    "a009": {
+      "path": "assets/a009.png",
+      "kind": "image",
+      "sha256": "b8ec3c17f2e9b0bdcb84feaa6c6ece48729bfa4b4e2fe9812dbbb9fa2e5f6b07",
+      "page": 4,
+      "bbox": [
+        75.1,
+        48.7,
+        476.1,
+        177.6
+      ]
+    },
+    "a010": {
+      "path": "assets/a010.png",
+      "kind": "image",
+      "sha256": "584f8c2716db5e8364eecc01e453d1f3848fef6367c23789561e7d02b231f7b7",
+      "page": 5,
+      "bbox": [
+        160.1,
+        93.6,
+        426.7,
+        285.2
+      ]
+    },
+    "a011": {
+      "path": "assets/a011.png",
+      "kind": "image",
+      "sha256": "7bc2c04769edec792cb5f921857dc5966c110709bd7996e78069ffacad8de31f",
+      "page": 6,
+      "bbox": [
+        228.3,
+        113.5,
+        372.9,
+        209.8
+      ]
+    },
+    "a012": {
+      "path": "assets/a012.png",
+      "kind": "image",
+      "sha256": "3b3f7315cd10848b5249eb78774e3c1643cede67b283a598139f512b5d778f93",
+      "page": 8,
+      "bbox": [
+        45.0,
+        55.0,
+        525.0,
+        300.0
+      ]
+    },
+    "a013": {
+      "path": "assets/a013.png",
+      "kind": "image",
+      "sha256": "8d84a8cc5efdcde5ea54f8ad838f53f0dcc05f192952c031efd5628b00bdf5df",
+      "page": 8,
+      "bbox": [
+        55.0,
+        300.0,
+        505.0,
+        455.0
+      ]
+    },
+    "a014": {
+      "path": "assets/a014.png",
+      "kind": "image",
+      "sha256": "4c18950a22314147de1220fdf7e4f0bb260d524947efa7f9861a8c0d2f8dbc15",
+      "page": 12,
+      "bbox": [
+        88.8,
+        361.3,
+        200.5,
+        396.6
+      ]
+    },
+    "a015": {
+      "path": "assets/a015.png",
+      "kind": "image",
+      "sha256": "3acf7ae7a47c50f69e1eed8f0a008cfdb9056590a47f8fc624b68ef9df716461",
+      "page": 12,
+      "bbox": [
+        86.7,
+        405.2,
+        306.1,
+        624.6
+      ]
+    },
+    "a016": {
+      "path": "assets/a016.png",
+      "kind": "image",
+      "sha256": "2e6130c583f5c1cdeee846ef0f007db36a850673865d58c0fd6811b34219a1e6",
+      "page": 8,
+      "bbox": [
+        55.0,
+        575.0,
+        535.0,
+        775.0
+      ]
+    },
+    "a017": {
+      "path": "assets/a017.png",
+      "kind": "image",
+      "sha256": "26faf17870125ca2a6631953503a22505a4f24647a24fd86b66ac4f6367e8fc7",
+      "page": 9,
+      "bbox": [
+        169.0,
+        88.5,
+        478.1,
+        188.2
+      ]
+    },
+    "a018": {
+      "path": "assets/a018.png",
+      "kind": "image",
+      "sha256": "f7476dd8e41c787d1528c20bdffdcf9e3cbafff6d4c8524e3f8bdec887760ad5",
+      "page": 9,
+      "bbox": [
+        202.2,
+        399.1,
+        434.6,
+        551.0
+      ]
+    },
+    "a019": {
+      "path": "assets/a019.png",
+      "kind": "image",
+      "sha256": "221b5ef6607a8784be09c9a108fe42be0efe646a72f30b4def256e40d83f389d",
+      "page": 10,
+      "bbox": [
+        96.3,
+        148.8,
+        473.7,
+        262.3
+      ]
+    },
+    "a020": {
+      "path": "assets/a020.png",
+      "kind": "image",
+      "sha256": "712fff88351da352056ab72f5a5d236561007c88cfdea7f4559c33124940422f",
+      "page": 10,
+      "bbox": [
+        113.1,
+        528.7,
+        462.4,
+        643.9
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": [
+        "“高山流水觅知音”。下列中国古乐器中，主要由硅酸盐材料制成的是",
+        {
+          "asset": "a001",
+          "caption": "第1题图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "九霄环佩木古琴"
+        },
+        {
+          "key": "B",
+          "content": "裴李岗文化骨笛"
+        },
+        {
+          "key": "C",
+          "content": "商朝后期陶埙"
+        },
+        {
+          "key": "D",
+          "content": "曾侯乙青铜编钟"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": [
+        "下列化学用语或模型正确的是",
+        {
+          "asset": "a002",
+          "caption": "第2题选项图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\mathrm{CO_2}$的电子式（见选项图）"
+        },
+        {
+          "key": "B",
+          "content": "$\\mathrm{P_4}$的空间结构（见选项图）"
+        },
+        {
+          "key": "C",
+          "content": "$\\mathrm{Al^{3+}}$的结构示意图（见选项图）"
+        },
+        {
+          "key": "D",
+          "content": "$\\mathrm{CH_3CHO}$的空间填充模型（见选项图）"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "下列说法不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "通过X射线衍射可测定青蒿素晶体的结构"
+        },
+        {
+          "key": "B",
+          "content": "利用盐析的方法可将蛋白质从溶液中分离"
+        },
+        {
+          "key": "C",
+          "content": "苯酚与甲醛通过加聚反应得到酚醛树脂"
+        },
+        {
+          "key": "D",
+          "content": "可用新制氢氧化铜悬浊液鉴别苯、乙醛和醋酸溶液"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "$N_A$为阿伏加德罗常数的值。下列叙述正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": [
+            "$0.50\\ \\mathrm{mol}$",
+            {
+              "asset": "a003",
+              "caption": "第4题A项分子图"
+            },
+            "分子中共价键的数目为$2N_A$"
+          ]
+        },
+        {
+          "key": "B",
+          "content": "标准状况下，$2.24\\ \\mathrm{L}\\ \\mathrm{SO_3}$中电子的数目为$4.00N_A$"
+        },
+        {
+          "key": "C",
+          "content": "$\\mathrm{pH}=2$的$\\mathrm{H_2SO_4}$溶液中$\\mathrm{H^+}$的数目为$0.02N_A$"
+        },
+        {
+          "key": "D",
+          "content": "常温常压下，$28\\ \\mathrm{g}\\ \\mathrm{CO}$和$\\mathrm{N_2}$的混合气体原子数目为$2N_A$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": [
+        "2022年诺贝尔化学奖授予研究“点击化学”的科学家。图中所示化合物是“点击化学”研究中的常用分子。关于该化合物，说法不正确的是",
+        {
+          "asset": "a004",
+          "caption": "第5题化合物结构图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "能发生加成反应"
+        },
+        {
+          "key": "B",
+          "content": "最多能与等物质的量的$\\mathrm{NaOH}$反应"
+        },
+        {
+          "key": "C",
+          "content": "能使溴水和酸性$\\mathrm{KMnO_4}$溶液褪色"
+        },
+        {
+          "key": "D",
+          "content": "能与氨基酸和蛋白质中的氨基反应"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": "下列反应的离子方程式正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "碘化亚铁溶液与等物质的量的氯气：$2\\mathrm{Fe^{2+}}+2\\mathrm{I^-}+2\\mathrm{Cl_2}=2\\mathrm{Fe^{3+}}+\\mathrm{I_2}+4\\mathrm{Cl^-}$"
+        },
+        {
+          "key": "B",
+          "content": "向次氯酸钙溶液通入足量二氧化碳：$\\mathrm{ClO^-}+\\mathrm{CO_2}+\\mathrm{H_2O}=\\mathrm{HClO}+\\mathrm{HCO_3^-}$"
+        },
+        {
+          "key": "C",
+          "content": "铜与稀硝酸：$\\mathrm{Cu}+4\\mathrm{H^+}+2\\mathrm{NO_3^-}=\\mathrm{Cu^{2+}}+2\\mathrm{NO_2}\\uparrow+2\\mathrm{H_2O}$"
+        },
+        {
+          "key": "D",
+          "content": "向硫化钠溶液通入足量二氧化硫：$\\mathrm{S^{2-}}+2\\mathrm{SO_2}+2\\mathrm{H_2O}=\\mathrm{H_2S}+2\\mathrm{HSO_3^-}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": [
+        "化学烫发巧妙利用了头发中蛋白质发生化学反应实现对头发的“定型”，其变化过程示意图如下。下列说法不正确的是",
+        {
+          "asset": "a005",
+          "caption": "第7题烫发过程示意图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "药剂A具有还原性"
+        },
+        {
+          "key": "B",
+          "content": "①→②过程若有$2\\ \\mathrm{mol}\\ \\mathrm{S—S}$键断裂，则转移$4\\ \\mathrm{mol}$电子"
+        },
+        {
+          "key": "C",
+          "content": "②→③过程若药剂B是$\\mathrm{H_2O_2}$，其还原产物为$\\mathrm{O_2}$"
+        },
+        {
+          "key": "D",
+          "content": "化学烫发通过改变头发中某些蛋白质中$\\mathrm{S—S}$键位置来实现头发的定型"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": [
+        "根据实验操作及现象，下列结论中正确的是",
+        {
+          "table": {
+            "caption": "第8题实验操作及现象与结论",
+            "header": [
+              "选项",
+              "实验操作及现象",
+              "结论"
+            ],
+            "rows": [
+              [
+                "A",
+                "常温下将铁片分别插入稀硝酸和浓硝酸中，前者产生无色气体，后者无明显现象",
+                "稀硝酸的氧化性比浓硝酸强"
+              ],
+              [
+                "B",
+                "取一定量$\\mathrm{Na_2SO_3}$样品，溶解后加入$\\mathrm{BaCl_2}$溶液，产生白色沉淀。加入浓$\\mathrm{HNO_3}$，仍有沉淀",
+                "此样品中含有$\\mathrm{SO_4^{2-}}$"
+              ],
+              [
+                "C",
+                "将银和$\\mathrm{AgNO_3}$溶液与铜和$\\mathrm{Na_2SO_4}$溶液组成原电池。连通后银表面有银白色金属沉积，铜电极附近溶液逐渐变蓝",
+                "$\\mathrm{Cu}$的金属性比$\\mathrm{Ag}$强"
+              ],
+              [
+                "D",
+                "向溴水中加入苯，振荡后静置，水层颜色变浅",
+                "溴与苯发生了加成反应"
+              ]
+            ]
+          }
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "稀硝酸的氧化性比浓硝酸强"
+        },
+        {
+          "key": "B",
+          "content": "此样品中含有$\\mathrm{SO_4^{2-}}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\mathrm{Cu}$的金属性比$\\mathrm{Ag}$强"
+        },
+        {
+          "key": "D",
+          "content": "溴与苯发生了加成反应"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": [
+        "聚酰胺(PA)具有良好的力学性能，一种合成路线如图所示。下列说法正确的是",
+        {
+          "asset": "a006",
+          "caption": "第9题合成路线图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "PA可通过水解反应重新生成Z"
+        },
+        {
+          "key": "B",
+          "content": "①和②的反应类型都是取代反应"
+        },
+        {
+          "key": "C",
+          "content": "该合成路线中甲醇可循环使用"
+        },
+        {
+          "key": "D",
+          "content": "$1\\ \\mathrm{mol}$ PA最多与$(n+1)\\ \\mathrm{mol}\\ \\mathrm{NaOH}$反应"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": [
+        "$\\mathrm{LiMn_2O_4}$作为一种新型锂电池正极材料受到广泛关注。由菱锰矿（$\\mathrm{MnCO_3}$，含有少量$\\mathrm{Si}$、$\\mathrm{Fe}$、$\\mathrm{Ni}$、$\\mathrm{Al}$等元素）制备$\\mathrm{LiMn_2O_4}$的流程如下：",
+        {
+          "asset": "a007",
+          "caption": "第10题制备流程图"
+        },
+        "已知：$K_{\\mathrm{sp}}[\\mathrm{Fe(OH)_3}]=2.8\\times10^{-39}$，$K_{\\mathrm{sp}}[\\mathrm{Al(OH)_3}]=1.3\\times10^{-33}$，$K_{\\mathrm{sp}}[\\mathrm{Ni(OH)_2}]=5.5\\times10^{-16}$。下列说法正确的是"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "加入少量$\\mathrm{MnO_2}$的作用是将$\\mathrm{Fe^{2+}}$氧化为$\\mathrm{Fe^{3+}}$，使用$\\mathrm{H_2O_2}$替代$\\mathrm{MnO_2}$效果更好"
+        },
+        {
+          "key": "B",
+          "content": "反应器流出的溶液$\\mathrm{pH}=4$，此时用石灰乳调节至$\\mathrm{pH}\\approx7$，目的是除去$\\mathrm{Fe^{3+}}$"
+        },
+        {
+          "key": "C",
+          "content": "加入少量$\\mathrm{BaS}$溶液后滤渣的成分为$\\mathrm{NiS}$"
+        },
+        {
+          "key": "D",
+          "content": "为保持电解液成分稳定，应不断补充$\\mathrm{MnSO_4}$溶液，排出含酸电解液，电解废液可在反应器中循环利用"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "single_choice",
+      "stem": [
+        "室温钠-硫电池被认为是一种成本低、比能量高的能源存储系统。一种室温钠-硫电池的结构如图所示。将钠箔置于聚苯并咪唑膜上作为一个电极，表面喷涂有硫黄粉末的炭化纤维素纸作为另一电极。工作时，在硫电极发生反应：",
+        "$\\frac{1}{2}\\mathrm{S_8}+\\mathrm{e^-}\\rightarrow\\frac{1}{2}\\mathrm{S_8^{2-}}$，$\\frac{1}{2}\\mathrm{S_8^{2-}}+\\mathrm{e^-}\\rightarrow\\mathrm{S_4^{2-}}$，$2\\mathrm{Na^+}+\\frac{x}{4}\\mathrm{S_4^{2-}}+2(1-\\frac{x}{4})\\mathrm{e^-}\\rightarrow\\mathrm{Na_2S}_x$",
+        {
+          "asset": "a008",
+          "caption": "第11题室温钠-硫电池结构图"
+        },
+        "下列叙述不正确的是"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "充电时$\\mathrm{Na^+}$从钠电极向硫电极迁移"
+        },
+        {
+          "key": "B",
+          "content": "放电时外电路电子流动的方向是$a\\rightarrow b$"
+        },
+        {
+          "key": "C",
+          "content": "放电时正极反应为：$2\\mathrm{Na^+}+\\frac{1}{8}\\mathrm{S_8}+2\\mathrm{e^-}\\rightarrow\\mathrm{Na_2S}$"
+        },
+        {
+          "key": "D",
+          "content": "炭化纤维素纸的作用是增强硫电极导电性能"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "single_choice",
+      "stem": [
+        "化学小组探究$\\mathrm{Fe^{2+}}$与$\\mathrm{SCN^-}$是否存在反应，实验过程如下图所示。",
+        {
+          "asset": "a009",
+          "caption": "第12题实验过程图"
+        },
+        "下列分析不正确的是"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "②中溶液无色是因为$\\mathrm{Fe}+2\\mathrm{Fe^{3+}}=3\\mathrm{Fe^{2+}}$，导致平衡$\\mathrm{Fe^{3+}}+3\\mathrm{SCN^-}\\rightleftharpoons\\mathrm{Fe(SCN)_3}$逆向移动"
+        },
+        {
+          "key": "B",
+          "content": "③中溶液略显黄色，可能是因为②→③过程中$\\mathrm{Fe^{2+}}$被空气氧化"
+        },
+        {
+          "key": "C",
+          "content": "④中溶液颜色比①浅，说明$\\mathrm{Fe^{2+}}$与$\\mathrm{SCN^-}$反应导致$c(\\mathrm{SCN^-})$减小"
+        },
+        {
+          "key": "D",
+          "content": "将向①中加入的2滴水改为2滴$0.3\\ \\mathrm{mol/L}\\ \\mathrm{FeSO_4}$溶液，两次实验后的溶液颜色相同"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "single_choice",
+      "stem": [
+        "在恒温恒容密闭容器中充入一定量$\\mathrm{W(g)}$，发生如下反应：",
+        "$2\\mathrm{W(g)}\\overset{①}{\\rightleftharpoons}4\\mathrm{X(g)}+\\mathrm{Y(g)}$，且存在③、②所示转化关系，最终涉及$2\\mathrm{Z(g)}$。",
+        "反应②和③的反应速率分别满足$v_2(\\mathrm{X})=k_2c^2(\\mathrm{X})$和$v_3(\\mathrm{Z})=k_3c(\\mathrm{Z})$，其中$k_2$、$k_3$分别为反应②和③的速率常数，反应③的活化能大于反应②。测得$\\mathrm{W(g)}$的浓度随时间的变化如下表。",
+        {
+          "table": {
+            "caption": "测得W(g)的浓度随时间的变化",
+            "header": [
+              "$t/\\mathrm{min}$",
+              "0",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "rows": [
+              [
+                "$c(\\mathrm{W})/(\\mathrm{mol\\cdot L^{-1}})$",
+                "0.160",
+                "0.113",
+                "0.080",
+                "0.056",
+                "0.040",
+                "0.028"
+              ]
+            ]
+          }
+        },
+        "下列说法正确的是"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$0\\sim2\\ \\mathrm{min}$内，$\\mathrm{W}$的平均反应速率为$0.080\\ \\mathrm{mol\\cdot L^{-1}\\cdot min^{-1}}$"
+        },
+        {
+          "key": "B",
+          "content": "若增大容器容积，平衡时$\\mathrm{Z}$的产率增大"
+        },
+        {
+          "key": "C",
+          "content": "若$k_2=k_3$，平衡时$c(\\mathrm{X})=c(\\mathrm{Z})$"
+        },
+        {
+          "key": "D",
+          "content": "若升高温度，平衡时$c(\\mathrm{Z})$减小"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "single_choice",
+      "stem": [
+        "一种制备$\\mathrm{Cu_2O}$的工艺路线如图所示，反应Ⅱ所得溶液$\\mathrm{pH}$在3~4之间，反应Ⅲ需及时补加$\\mathrm{NaOH}$以保持反应在$\\mathrm{pH}=5$条件下进行。常温下，$\\mathrm{H_2SO_3}$的电离平衡常数$K_{a1}=1.3\\times10^{-2}$，$K_{a2}=6.3\\times10^{-8}$。下列说法正确的是",
+        {
+          "asset": "a010",
+          "caption": "第14题制备Cu2O工艺路线图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "反应Ⅰ、Ⅱ、Ⅲ均为氧化还原反应"
+        },
+        {
+          "key": "B",
+          "content": "低温真空蒸发主要目的是防止$\\mathrm{NaHSO_3}$被氧化"
+        },
+        {
+          "key": "C",
+          "content": "溶液Y可循环用于反应Ⅱ所在操作单元吸收气体Ⅰ"
+        },
+        {
+          "key": "D",
+          "content": "若$\\mathrm{Cu_2O}$产量不变，参与反应Ⅲ的X与$\\mathrm{CuSO_4}$物质的量之比$\\frac{n(\\mathrm{X})}{n(\\mathrm{CuSO_4})}$增大时，需补加$\\mathrm{NaOH}$的量增多"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "composite",
+      "score": 11,
+      "stem": [
+        "晶态$\\mathrm{SiO_2}$的晶胞如图。",
+        {
+          "asset": "a011",
+          "caption": "第15题晶态SiO2晶胞图"
+        },
+        "（4）无机硅胶（化学式用$m\\mathrm{SiO_2}\\cdot n\\mathrm{H_2O}$表示）是一种高活性吸附材料，可由硅元素最高价氧化物对应的水化物原硅酸（$\\mathrm{Si(OH)_4}$）发生分子间脱水获得。"
+      ],
+      "parts": [
+        {
+          "id": "q015_p1",
+          "label": "（1）①",
+          "type": "fill_blank",
+          "stem": "基态硅原子的价层电子排布式为______。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "$3s^23p^2$",
+                "score": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "q015_p2",
+          "label": "（1）②",
+          "type": "fill_blank",
+          "stem": "晶态$\\mathrm{SiO_2}$中1个$\\mathrm{Si}$原子周围有______个紧邻的$\\mathrm{O}$原子。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "4",
+                "score": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "q015_p3",
+          "label": "（2）",
+          "type": "fill_blank",
+          "stem": "碳与硅属同族元素，其氧化物二氧化碳固态下又称干冰，熔点为$-78.5℃$，远低于二氧化硅，其原因为______。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "$\\mathrm{CO_2}$是分子晶体，其分子间作用力远弱于$\\mathrm{SiO_2}$中共价键",
+                "score": 2
+              }
+            ]
+          }
+        },
+        {
+          "id": "q015_p4",
+          "label": "（3）",
+          "type": "fill_blank",
+          "stem": "某种硅玻璃可近似看做$\\mathrm{SiO_2}$晶体。在硅玻璃中常常出现晶体缺陷：在应该有$\\mathrm{O}$的位置上少了一些$\\mathrm{O}$，旁边的$\\mathrm{Si}$原子只能形成$\\mathrm{Si-Si}$键保持稳定。当硅玻璃的组成为$\\mathrm{SiO_{1.9}}$时，其中$\\mathrm{Si-Si}$键与$\\mathrm{Si-O}$键的个数比为______。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "1:38",
+                "score": 2
+              }
+            ]
+          }
+        },
+        {
+          "id": "q015_p5",
+          "label": "（4）①",
+          "type": "fill_blank",
+          "stem": "原硅酸钠（$\\mathrm{Na_4SiO_4}$）溶液可吸收空气中的$\\mathrm{CO_2}$生成$\\mathrm{H_4SiO_4}$，结合元素周期律解释该反应发生的原因：______。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "空气中的$\\mathrm{CO_2}$溶于水形成$\\mathrm{H_2CO_3}$，原硅酸是硅元素最高价氧化物对应的水化物，$\\mathrm{C}$和$\\mathrm{Si}$同主族，非金属性$\\mathrm{C}>\\mathrm{Si}$，最高价氧化物对应水化物的酸性$\\mathrm{H_2CO_3}>\\mathrm{H_4SiO_4}$，所以由$\\mathrm{H_2CO_3}$可以制取$\\mathrm{H_4SiO_4}$。",
+                "score": 2
+              }
+            ]
+          }
+        },
+        {
+          "id": "q015_p6",
+          "label": "（4）②",
+          "type": "fill_blank",
+          "stem": "从结构的角度分析$\\mathrm{H_4SiO_4}$脱水后溶解度降低的原因：______。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "原硅酸脱水后，羟基相对数量减少，与水形成氢键的数目减少，同时可能发生交联形成空间网状结构",
+                "score": 2
+              }
+            ]
+          }
+        },
+        {
+          "id": "q015_p7",
+          "label": "（4）③",
+          "type": "fill_blank",
+          "stem": "$\\mathrm{H_4SiO_4}$脱水过程中能量变化很小，结合化学键变化分析其原因可能是______。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "脱水过程中断键和成键（$\\mathrm{Si—O}$键和$\\mathrm{H—O}$键）的种类与数目均相同，故断键吸收和成键放出的能量接近",
+                "score": 2
+              }
+            ]
+          }
+        }
+      ],
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "score": 10,
+      "stem": "谷氨酸（$\\mathrm{HOOC{-}CH_2{-}CH_2{-}CH(NH_2){-}COOH}$）是人体内的基本氨基酸之一，家用调味料味精中含有其一钠盐（$\\mathrm{HOOC{-}CH_2{-}CH_2{-}CH(NH_2){-}COONa}$），谷氨酸一钠与食盐共存时可增强食品鲜味。",
+      "parts": [
+        {
+          "id": "q016_p1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": "根据结构分析，谷氨酸一钠可溶于水，既能与酸反应又能与碱反应。其中能与$\\mathrm{H^+}$反应的基团是______。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "$\\mathrm{-COO^-}$",
+                "score": 1
+              },
+              {
+                "content": "$\\mathrm{-NH_2}$",
+                "score": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "q016_p2",
+          "label": "（2）",
+          "type": "fill_blank",
+          "stem": "谷氨酸分子中，与氨基相邻位置上的羧基酸性强于另一个羧基，原因是______。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "$\\mathrm{-NH_2}$具有吸电子效应，增强了相邻$\\mathrm{-COOH}$中羟基的极性",
+                "score": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "q016_p3",
+          "label": "（3）①",
+          "type": "fill_blank",
+          "stem": "甲醛法可测定谷氨酸一钠含量。将一定质量味精样品溶于水，向所得溶液中加入过量36%甲醛溶液，再以酚酞为指示剂，用$\\mathrm{NaOH}$溶液进行滴定。已知：$\\mathrm{R{-}NH_2}+2\\mathrm{HCHO}\\rightarrow\\mathrm{R{-}N(CH_2OH)_2}$。滴定时发生反应的化学方程式是______。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "$\\mathrm{HOOCCH_2CH_2CH[N(CH_2OH)_2]COONa+NaOH\\rightarrow NaOOCCH_2CH_2CH[N(CH_2OH)_2]COONa+H_2O}$",
+                "score": 2
+              }
+            ]
+          }
+        },
+        {
+          "id": "q016_p4",
+          "label": "（3）②",
+          "type": "fill_blank",
+          "stem": "若不加入甲醛，测定结果不准确，可能的原因是______。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "氨基影响羧基和$\\mathrm{NaOH}$的中和反应",
+                "score": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "q016_p5",
+          "label": "（4）①",
+          "type": "fill_blank",
+          "stem": "银量法可测定$\\mathrm{NaCl}$含量。取$m$克味精溶于水，加入少量$\\mathrm{K_2CrO_4}$溶液做指示剂，用$c\\ \\mathrm{mol/L}$的$\\mathrm{AgNO_3}$溶液滴定，当出现砖红色沉淀时达滴定终点，消耗$v\\ \\mathrm{mL}\\ \\mathrm{AgNO_3}$溶液。（味精中其它成分不干扰$\\mathrm{NaCl}$测定）资料：$\\mathrm{AgCl}$，$K_{\\mathrm{sp}}=2\\times10^{-10}$；$\\mathrm{Ag_2CrO_4}$为砖红色固体，$K_{\\mathrm{sp}}=2\\times10^{-12}$。滴定终点时，$c(\\mathrm{Cl^-})=1\\times10^{-5}\\ \\mathrm{mol/L}$，为保证$\\mathrm{K_2CrO_4}$能恰好指示滴定终点，此时溶液中的$c(\\mathrm{CrO_4^{2-}})=$______$\\ \\mathrm{mol/L}$。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "$5\\times10^{-3}$",
+                "score": 2
+              }
+            ]
+          }
+        },
+        {
+          "id": "q016_p6",
+          "label": "（4）②",
+          "type": "fill_blank",
+          "stem": "该味精样品中$\\mathrm{NaCl}$的质量分数是______。（相对原子质量：$\\mathrm{Na}\\ 23$；$\\mathrm{Cl}\\ 35.5$）",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "$5.85\\times cv/m\\%$",
+                "score": 2
+              }
+            ]
+          }
+        }
+      ],
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "score": 13,
+      "stem": [
+        "有机物K是药物合成中间体，其合成路线如下：",
+        {
+          "asset": "a012",
+          "caption": "第17题合成路线图"
+        },
+        {
+          "asset": "a013",
+          "caption": "第17题已知反应图"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q017_p1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": "A的名称是______，B的官能团是______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "甲苯",
+              "羰基、羧基"
+            ]
+          }
+        },
+        {
+          "id": "q017_p2",
+          "label": "（2）",
+          "type": "fill_blank",
+          "stem": "C的结构简式是______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              {
+                "asset": "a014",
+                "caption": "第17题（2）答案结构简式"
+              }
+            ]
+          }
+        },
+        {
+          "id": "q017_p3",
+          "label": "（3）",
+          "type": "multiple_choice",
+          "stem": "下列关于E、F说法正确的是______。",
+          "options": [
+            {
+              "key": "A",
+              "content": "E、F都存在遇$\\mathrm{FeCl_3}$显紫色的同分异构体"
+            },
+            {
+              "key": "B",
+              "content": "核磁共振氢谱和红外光谱能区分E和F"
+            },
+            {
+              "key": "C",
+              "content": "在加热和$\\mathrm{Cu}$催化条件下，F能被氧气氧化"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "A",
+              "B"
+            ]
+          }
+        },
+        {
+          "id": "q017_p4",
+          "label": "（4）",
+          "type": "fill_blank",
+          "stem": "写出G→H的化学方程式______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              {
+                "asset": "a015",
+                "caption": "第17题（4）—（6）①答案图"
+              }
+            ]
+          }
+        },
+        {
+          "id": "q017_p5",
+          "label": "（5）",
+          "type": "fill_blank",
+          "stem": "I→J的过程中还可能生成两种副产物，与J互为同分异构体，写出一种副产物的结构简式______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "见答案图（两种副产物任写一种）",
+              {
+                "asset": "a015",
+                "caption": "第17题（4）—（6）①答案图"
+              }
+            ]
+          }
+        },
+        {
+          "id": "q017_p6",
+          "label": "（6）①",
+          "type": "fill_blank",
+          "stem": [
+            "由K合成化合物P",
+            {
+              "asset": "a016",
+              "caption": "第17题（6）K合成P路线及已知反应图"
+            },
+            "M的结构简式是______。"
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": [
+              {
+                "asset": "a015",
+                "caption": "第17题（4）—（6）①答案图"
+              }
+            ]
+          }
+        },
+        {
+          "id": "q017_p7",
+          "label": "（6）②",
+          "type": "fill_blank",
+          "stem": "综合分析合成过程，K→Q的目的是______。",
+          "answer": {
+            "source": "question_document",
+            "content": "保护羰基，防止羰基被还原"
+          }
+        }
+      ],
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "score": 12,
+      "stem": [
+        "某氯化铅渣中含$\\mathrm{PbCl_2}$和少量$\\mathrm{AgCl}$、$\\mathrm{CuCl_2}$等物质，分步回收其中金属元素的工艺如下：",
+        {
+          "asset": "a017",
+          "caption": "第18题工艺流程图"
+        },
+        {
+          "table": {
+            "caption": "已知：",
+            "header": [
+              "物质",
+              "$\\mathrm{PbCl_2}$",
+              "$\\mathrm{PbSO_4}$",
+              "$\\mathrm{CuS}$",
+              "$\\mathrm{AgCl}$",
+              "$\\mathrm{Ag_2SO_4}$"
+            ],
+            "rows": [
+              [
+                "$K_{\\mathrm{sp}}$",
+                "$1.6\\times10^{-5}$",
+                "$1.7\\times10^{-8}$",
+                "$6.0\\times10^{-36}$",
+                "$1.8\\times10^{-10}$",
+                "$1.6\\times10^{-5}$"
+              ]
+            ]
+          }
+        }
+      ],
+      "parts": [
+        {
+          "id": "q018_p1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": "过程中，加入硫酸的目的是______。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "提高$c(\\mathrm{H^+})$，抑制$\\mathrm{Cu^{2+}}$水解；提高$c(\\mathrm{SO_4^{2-}})$，促进$\\mathrm{PbCl_2}$转化为$\\mathrm{PbSO_4}$",
+                "score": 2
+              }
+            ]
+          }
+        },
+        {
+          "id": "q018_p2",
+          "label": "（2）①",
+          "type": "fill_blank",
+          "stem": "过程Ⅱ用浓氨水分离滤渣1中成分。用化学方程式表示氨水的作用______。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "$\\mathrm{AgCl+2NH_3=[Ag(NH_3)_2]Cl}$",
+                "score": 2
+              }
+            ]
+          }
+        },
+        {
+          "id": "q018_p3",
+          "label": "（2）②",
+          "type": "fill_blank",
+          "stem": [
+            "相同时间内，滤渣2中银含量随反应温度的变化如下图所示，分析银含量随温度升高先减小后增大的原因：______。",
+            {
+              "asset": "a018",
+              "caption": "滤渣2中银含量随反应温度变化图"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "低于$50℃$时，随温度升高，$\\mathrm{AgCl}$溶于氨水速率加快，$\\mathrm{Ag^+}$浸出率升高；高于$50℃$时，随温度升高，$\\mathrm{NH_3}$挥发速率加快，$\\mathrm{Ag^+}$浸出率降低",
+                "score": 2
+              }
+            ]
+          }
+        },
+        {
+          "id": "q018_p4",
+          "label": "（3）",
+          "type": "fill_blank",
+          "stem": "滤渣2中的主要成分是铅蓄电池的电极材料，充电时可转化成$\\mathrm{Pb}$单质，该电池充电时的总反应方程式为______。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "$2\\mathrm{PbSO_4}+2\\mathrm{H_2O}\\xrightarrow{电解}\\mathrm{Pb}+\\mathrm{PbO_2}+2\\mathrm{H_2SO_4}$",
+                "score": 2
+              }
+            ]
+          }
+        },
+        {
+          "id": "q018_p5",
+          "label": "（4）",
+          "type": "fill_blank",
+          "stem": "向滤液2中加入$\\mathrm{N_2H_4\\cdot H_2O}$可实现Ⅲ中转化，将反应的离子方程式补充完整：$\\square$______$+\\mathrm{N_2H_4\\cdot H_2O}=\\mathrm{N_2}\\uparrow+\\mathrm{H_2O}+\\square$______$+\\square$______$+\\square\\mathrm{NH_3}\\uparrow$",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "$4[\\mathrm{Ag(NH_3)_2}]^++\\mathrm{N_2H_4\\cdot H_2O}=\\mathrm{N_2}\\uparrow+\\mathrm{H_2O}+4\\mathrm{Ag}\\downarrow+4\\mathrm{NH_4^+}+4\\mathrm{NH_3}\\uparrow$",
+                "score": 2
+              }
+            ]
+          }
+        },
+        {
+          "id": "q018_p6",
+          "label": "（5）",
+          "type": "fill_blank",
+          "stem": "向滤液1通入过量$\\mathrm{H_2S}$可将$\\mathrm{Cu^{2+}}$转化为$\\mathrm{CuS}$，通过计算说明反应能生成$\\mathrm{CuS}$的原因：______。（已知：$K_{a1}(\\mathrm{H_2S})=9\\times10^{-8}$，$K_{a2}(\\mathrm{H_2S})=1\\times10^{-13}$）",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "$\\mathrm{H_2S+Cu^{2+}\\rightleftharpoons CuS\\downarrow+2H^+}$，$K=K_{a1}\\times K_{a2}/K_{\\mathrm{sp}}=1.5\\times10^{15}$，$K$值说明反应正向进行程度很大",
+                "score": 2
+              }
+            ]
+          }
+        }
+      ],
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "score": 12,
+      "stem": [
+        "蔗糖与浓硫酸发生反应时有白雾产生。某化学小组对其成分进行探究。",
+        "查阅资料：",
+        "i. 白雾中可能含有$\\mathrm{SO_2}$、$\\mathrm{CO_2}$、$\\mathrm{CO}$、水蒸气。",
+        "ii. 常温下，$\\mathrm{CO}$可与银氨溶液反应：$\\mathrm{CO}+2\\mathrm{Ag(NH_3)_2OH}=2\\mathrm{Ag}\\downarrow+(\\mathrm{NH_4})_2\\mathrm{CO_3}+2\\mathrm{NH_3}$。",
+        "iii. 文献中实验及现象如下：",
+        {
+          "asset": "a019",
+          "caption": "第19题文献实验装置图"
+        },
+        "a处注入浓硫酸后，混合物逐渐变为黑色，黑色物质体积膨胀，生成白雾；c、d处颜色褪去；e处固体白色变为蓝色；f处产生少量白色浑浊；g处生成黑色浑浊。",
+        "I. 小组同学对文献中实验现象进行分析。"
+      ],
+      "parts": [
+        {
+          "id": "q019_p1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": "a处变为黑色，体现浓硫酸______性。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "脱水",
+                "score": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "q019_p2",
+          "label": "（2）",
+          "type": "single_choice",
+          "stem": "针对c、d、e处现象，分析不正确的是______。",
+          "options": [
+            {
+              "key": "A",
+              "content": "c处品红褪色，说明浓硫酸具有强氧化性"
+            },
+            {
+              "key": "B",
+              "content": "d处可能是$\\mathrm{SO_2}$使高锰酸钾溶液褪色"
+            },
+            {
+              "key": "C",
+              "content": "将e处无水$\\mathrm{CuSO_4}$移至a、c之间，可证明产物有水"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "C"
+            ]
+          }
+        },
+        {
+          "id": "q019_p3",
+          "label": "（3）",
+          "type": "fill_blank",
+          "stem": "f处沉淀较少，可能是因为通入气体过量导致。写出$\\mathrm{SO_2}$过量时，沉淀变少的化学方程式______。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "$\\mathrm{CaSO_3+SO_2+H_2O=Ca(HSO_3)_2}$",
+                "score": 2
+              },
+              {
+                "content": "$\\mathrm{CaCO_3+2SO_2+H_2O=Ca(HSO_3)_2+CO_2}$",
+                "score": 2
+              }
+            ]
+          }
+        },
+        {
+          "id": "q019_p4",
+          "label": "（4）",
+          "type": "fill_blank",
+          "stem": "经检验，g处黑色固体是$\\mathrm{Ag}$，但不能确认白雾含$\\mathrm{CO}$。从氧化还原角度说明理由______。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "$\\mathrm{SO_2}$也具有还原性，可能还原$\\mathrm{Ag(NH_3)_2OH}$",
+                "score": 2
+              }
+            ]
+          }
+        },
+        {
+          "id": "q019_p5",
+          "label": "（5）",
+          "type": "fill_blank",
+          "stem": [
+            "II. 综合上述分析，小组同学对实验进行改进。",
+            {
+              "asset": "a020",
+              "caption": "第19题改进实验装置图"
+            },
+            "证明有$\\mathrm{CO}$生成的实验现象是______。"
+          ],
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "f处始终未见浑浊，g处有黑色固体",
+                "score": 2
+              }
+            ]
+          }
+        },
+        {
+          "id": "q019_p6",
+          "label": "（6）",
+          "type": "fill_blank",
+          "stem": "设计实验证明反应后k处溶液中含有$\\mathrm{CO_3^{2-}}$。取反应后k处溶液，______。（写出实验操作、预期现象与结论）",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "加入足量$\\mathrm{H_2O_2}$溶液充分反应后，加入盐酸，若有无色气体产生，证明有$\\mathrm{CO_3^{2-}}$存在。（合理答案给分）",
+                "score": 2
+              }
+            ]
+          }
+        }
+      ],
+      "pages": [
+        10
+      ]
+    }
+  ]
+}

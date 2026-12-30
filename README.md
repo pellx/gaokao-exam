@@ -143,8 +143,8 @@ math-2026-mock3-xicheng-school-beishidaerfuzhong.pdf
 
 - `catalog`：827 条去重卷目名录，含年份、批次、区县/学校、科目、标题、题数、核查状态与来源 URL；原始数据在 `pipeline/manifests/papers_catalog.json`。
 - `source_pages`：81 条来源网页记录，含页面文件名、来源 URL、大小与 SHA-256；原始数据在 `pipeline/manifests/source_pages.json`。网页快照本体在本地归档 `backup/data/original_downloads/source_pages/`，不入库。
-- `papers`：已处理的 190 份结果，含 `paper.json` 路径、SHA-256、抽取状态（verified 110、needs_review 13、draft 67）和队列状态（verified 88、blocked 3、paused 10、pending 183）。
-- `unprocessed_raw_files`：尚未处理的 829 份原卷。
+- `papers`：已处理的 1015 份结果，含 `paper.json` 路径、SHA-256、抽取状态（verified 110、needs_review 13、draft 892）和队列状态（verified 88、blocked 3、paused 10、pending 183）。
+- `unprocessed_raw_files`：尚未处理的 8 份原卷。
 - `files`：`raw/` 与 `parsed/` 下全部 4606 个文件的路径、大小和哈希。
 - `errors`：索引时发现的问题，当前为 0 条。
 

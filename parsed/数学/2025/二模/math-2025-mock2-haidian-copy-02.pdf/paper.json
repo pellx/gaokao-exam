@@ -1,0 +1,905 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2025|二模|海淀|数学|copy-02",
+    "title": "2025北京海淀区高三二模数学试题及答案",
+    "year": 2025,
+    "kind": "二模",
+    "subject": "数学",
+    "district": "海淀",
+    "academic_year": "2024-2025"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2025/二模/math-2025-mock2-haidian-copy-02.pdf",
+    "page_count": 11,
+    "sha256": "32654e398b910b21d1aba7abf8f634dc3b5fdf7e6c754c8d42a73efdb404d42e"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "核对第1—5页题面与第6—11页参考答案页图；页眉页脚及扫描噪声已剔除。",
+      "试卷题面（17）标14分、（18）标13分，参考答案页（17）标13分、（18）标14分；转录按题面分值，不改题号。",
+      "参考答案中（16）第（Ⅱ）问只给出选条件①、②的解答，未出现选条件③的解答；未补写。",
+      "（18）题题干统计表原表头“小学生/初中生/高中生”各跨“愿意/不愿意”两列，已展开为独立列。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "08ebd1f9cef980e55bfe8031142a1a6f5f372d1ac5a5ad264907757758e41b21",
+      "page": 2,
+      "bbox": [
+        140.8,
+        177.6,
+        351.4,
+        253.8
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "3ec01c84467821318fe37681a0610a7b95dae34f48a25f8450400e9bbdbf6d22",
+      "page": 2,
+      "bbox": [
+        430.2,
+        266.4,
+        528.2,
+        367.6
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "4a8268e702fd222b0933da9d40bbee7c56f9e7825fa5a61d76e980b867f67415",
+      "page": 3,
+      "bbox": [
+        382.8,
+        83.6,
+        539.8,
+        238.9
+      ]
+    },
+    "a004": {
+      "path": "assets/a004.png",
+      "kind": "image",
+      "sha256": "8ae43d3e47ff5372eb3b28630fd794654da9ef28bcf6449ef3d45adcc803a0e7",
+      "page": 4,
+      "bbox": [
+        147.7,
+        171.7,
+        288.2,
+        290.4
+      ]
+    },
+    "a005": {
+      "path": "assets/a005.png",
+      "kind": "image",
+      "sha256": "8ab886b47c05fd25d22e8b2e0b4cabb96842cc55b479b511f817d3e9c091cd35",
+      "page": 4,
+      "bbox": [
+        289.3,
+        204.7,
+        426.7,
+        289.0
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知向量$\\boldsymbol a=(1,2)$，$\\boldsymbol b=(x,-1)$．若$\\boldsymbol a$与$\\boldsymbol b$共线，则$x=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-\\frac12$"
+        },
+        {
+          "key": "B",
+          "content": "$-2$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac12$"
+        },
+        {
+          "key": "D",
+          "content": "$2$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知集合$A=\\{-1,0,1,2\\}$，$B=\\{x\\mid a<x<2\\}$．若$a\\in\\mathbf Z$，且$A\\cap B=\\{1\\}$，则$a=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-1$"
+        },
+        {
+          "key": "B",
+          "content": "$0$"
+        },
+        {
+          "key": "C",
+          "content": "$1$"
+        },
+        {
+          "key": "D",
+          "content": "$2$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知$A(-2,0)$，$B(2,0)$．若动点$P$满足$|PA|-|PB|=2$，则$P$的轨迹方程为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$x^2-\\frac{y^2}{3}=1$"
+        },
+        {
+          "key": "B",
+          "content": "$x^2-\\frac{y^2}{3}=1\\ (x\\le -1)$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac{y^2}{3}-x^2=1$"
+        },
+        {
+          "key": "D",
+          "content": "$x^2-\\frac{y^2}{3}=1\\ (x\\ge 1)$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "在$(x+\\frac{a}{x^2})^5$的展开式中，$x^2$的系数为$-10$，则$a=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-1$"
+        },
+        {
+          "key": "B",
+          "content": "$1$"
+        },
+        {
+          "key": "C",
+          "content": "$-2$"
+        },
+        {
+          "key": "D",
+          "content": "$2$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "圆心为$(-1,2)$且与$x$轴相切的圆的方程是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$(x-1)^2+(y+2)^2=2$"
+        },
+        {
+          "key": "B",
+          "content": "$(x+1)^2+(y-2)^2=2$"
+        },
+        {
+          "key": "C",
+          "content": "$(x-1)^2+(y+2)^2=4$"
+        },
+        {
+          "key": "D",
+          "content": "$(x+1)^2+(y-2)^2=4$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "设$a,b,c\\in\\mathbf R$，$abc\\ne0$，且$a>b>c$，则",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac ab+\\frac bc>2$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac ba+\\frac cb<2$"
+        },
+        {
+          "key": "C",
+          "content": "$2a>b+c$"
+        },
+        {
+          "key": "D",
+          "content": "$a+b>c$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知$\\{a_n\\}$是等差数列，$\\{b_n\\}$是等比数列，其中$a_1=b_1=1$，$a_3=b_3=3$，则",
+      "options": [
+        {
+          "key": "A",
+          "content": "$a_4<b_4$"
+        },
+        {
+          "key": "B",
+          "content": "$a_4>b_4$"
+        },
+        {
+          "key": "C",
+          "content": "$a_5<b_5$"
+        },
+        {
+          "key": "D",
+          "content": "$a_5>b_5$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知$\\boldsymbol a,\\boldsymbol b$是非零平面向量．则“$\\boldsymbol a\\cdot\\boldsymbol b<\\boldsymbol a^2$”是“$|\\boldsymbol b|<|\\boldsymbol a|$”的",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分而不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要而不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充分必要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "在锐角$\\triangle ABC$中，$\\cos A=\\cos 2B$，则$\\frac ab$的一个取值可能为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac23$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac32$"
+        },
+        {
+          "key": "C",
+          "content": "$2$"
+        },
+        {
+          "key": "D",
+          "content": "$3$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "score": 4,
+      "stem": [
+        "中华人民共和国国家标准（GB11533-2011）中的《标准对数视力表》采用的是五分视力记录方式（缪氏记录法）：$L=5-\\lg\\frac{kd}{D}$，其中，$L$为被测试眼睛的视力值，$d$为该眼睛能分辨清楚的最低一行“E”形视标笔划宽度（单位：毫米），$D$为眼睛到视标的距离（单位：米），如图1所示，$k$是与$d,D$无关的常量．",
+        {
+          "asset": "a001",
+          "caption": "图1"
+        },
+        "图2是标准视力表的一部分，一个右眼视力值为5.0的人在距离视力表5米处进行检测，能分辨的最低一行视标为图2中虚线框部分．因条件所限，小明在距离该视力表3米处进行检测，若此时他的右眼能分辨的最低一行视标也为图2中虚线框部分，不考虑其它因素的影响，则与小明右眼的实际视力值最接近的为（参考数据：$\\lg2\\approx0.30$，$\\lg3\\approx0.48$）",
+        {
+          "asset": "a002",
+          "caption": "图2 部分标准视力表示意图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$4.5$"
+        },
+        {
+          "key": "B",
+          "content": "$4.6$"
+        },
+        {
+          "key": "C",
+          "content": "$4.8$"
+        },
+        {
+          "key": "D",
+          "content": "$5.0$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "若$(x+2i)i=y-i$（$x,y\\in\\mathbf R$，$i$为虚数单位），则$x+y=$______．",
+      "answer": {
+        "source": "question_document",
+        "content": "$-3$"
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "抛物线$x^2=-4y$的焦点坐标为______．",
+      "answer": {
+        "source": "question_document",
+        "content": "$(0,-1)$"
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "在平面直角坐标系$xOy$中，若点$A(2\\cos\\theta,2\\sin\\theta)$绕原点$O$逆时针旋转$\\frac{\\pi}{3}$可得到点$B$，则$|AB|=$______，点$A,B$到直线$l:x=2$的距离之和的最大值为______．",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$2$",
+          "$4+2\\sqrt3$"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "已知函数$f(x)=\\frac{2^x}{2^x+4}$，则$f(x)$的值域为______，曲线$y=f(x)$的对称中心为______．",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$(0,1)$",
+          "$(2,\\frac12)$"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": [
+        "如图，在正方体$ABCD-A_1B_1C_1D_1$中，$AB=2$，$P,Q$为上底面$A_1B_1C_1D_1$（包含边界）内的两个动点，且满足$PQ=1$，$PQ//AB$．给出下面四个结论：",
+        {
+          "asset": "a003",
+          "caption": "（15）题图"
+        },
+        "①当$P$与$D_1$重合时，五面体$PQABCD$的体积为$\\frac{10}{3}$；",
+        "②记直线$AA_1$分别与平面$PAD$和平面$QBC$所成角为$\\alpha,\\beta$，则$\\tan\\alpha+\\tan\\beta$的值不变；",
+        "③存在$P,Q$，使得$DP\\perp BQ$；",
+        "④存在$P,Q$，使得五面体$PQABCD$中，面$ABCD$所在平面与其余四个面所在平面的四个夹角中，有三个相等．",
+        "其中，所有正确结论的序号为______．"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "①②④"
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "score": 13,
+      "stem": "已知函数$f(x)=\\cos(\\frac{\\pi}{3}-2\\omega x)+2\\sin^2\\omega x-1\\ (\\omega>0)$．",
+      "pages": [
+        3
+      ],
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "若$\\omega=\\frac12$，求$f(0)$及$f(x)$的单调递增区间；",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$f(x)=\\cos\\frac{\\pi}{3}\\cos2\\omega x+\\sin\\frac{\\pi}{3}\\sin2\\omega x-\\cos2\\omega x=\\frac{\\sqrt3}{2}\\sin2\\omega x-\\frac12\\cos2\\omega x=\\sin(2\\omega x-\\frac{\\pi}{6})$．",
+              "若$\\omega=\\frac12$，则$f(x)=\\sin(x-\\frac{\\pi}{6})$，所以$f(0)=-\\frac12$．",
+              "因为$y=\\sin x$的单调增区间为$[-\\frac{\\pi}{2}+2k\\pi,\\frac{\\pi}{2}+2k\\pi]$，$k\\in\\mathbf Z$，所以$x-\\frac{\\pi}{6}\\in[-\\frac{\\pi}{2}+2k\\pi,\\frac{\\pi}{2}+2k\\pi]$，$k\\in\\mathbf Z$，所以$x\\in[-\\frac{\\pi}{3}+2k\\pi,\\frac{2\\pi}{3}+2k\\pi]$，$k\\in\\mathbf Z$．",
+              "所以$f(x)$的单调递增区间为$[-\\frac{\\pi}{3}+2k\\pi,\\frac{2\\pi}{3}+2k\\pi]$，$k\\in\\mathbf Z$．"
+            ]
+          },
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q016_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "已知$f(x)$在区间$[0,\\frac{\\pi}{3}]$上单调递增，再从条件①、条件②、条件③这三个条件中选择一个作为已知，使函数$f(x)$存在且唯一确定，求$f(x)$的最小正周期．条件①：$f(0)+f(\\frac{\\pi}{6})=0$；条件②：$x=\\frac{\\pi}{3}$是$f(x)$的一个极值点；条件③：$x=\\frac{7\\pi}{12}$是$f(x)$的一个零点．注：如果选择的条件不符合要求，第（Ⅱ）问得0分；如果选择多个符合要求的条件分别解答，按第一个解答计分．",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "选条件①：因为$\\omega>0$，$f(x)$在区间$[0,\\frac{\\pi}{3}]$上单调递增，所以$\\frac T2=\\frac{2\\pi}{4\\omega}\\ge\\frac{\\pi}{3}$，即$\\omega\\le\\frac32$．因为$f(x)=\\sin(2\\omega x-\\frac{\\pi}{6})$，$f(0)+f(\\frac{\\pi}{6})=0$，所以$\\sin(-\\frac{\\pi}{6})+\\sin(\\frac{\\omega\\pi}{3}-\\frac{\\pi}{6})=0$，即$\\sin(\\frac{\\omega\\pi}{3}-\\frac{\\pi}{6})=\\frac12$．又因为$f(x)$在区间$[0,\\frac{\\pi}{3}]$上单调递增，所以$\\frac{\\omega\\pi}{3}-\\frac{\\pi}{6}=2k\\pi+\\frac{\\pi}{6}$，$k\\in\\mathbf Z$，即$\\omega=6k+1$，$k\\in\\mathbf Z$．又$0<\\omega\\le\\frac32$，所以$\\omega=1$，所以$f(x)$最小正周期$T=\\pi$．",
+              "选条件②：因为$\\omega>0$，$f(x)$在区间$[0,\\frac{\\pi}{3}]$上单调递增，所以$\\frac T2=\\frac{2\\pi}{4\\omega}\\ge\\frac{\\pi}{3}$，即$\\omega\\le\\frac32$．因为$x=\\frac{\\pi}{3}$是$f(x)$的一个极值点，$f(x)$在区间$[0,\\frac{\\pi}{3}]$上单调递增，所以$f(\\frac{\\pi}{3})=1$，所以$\\frac{2\\omega\\pi}{3}-\\frac{\\pi}{6}=2k\\pi+\\frac{\\pi}{2}$，$k\\in\\mathbf Z$，即$\\omega=3k+1$，$k\\in\\mathbf Z$．又$0<\\omega\\le\\frac32$，所以$\\omega=1$，所以$f(x)$最小正周期$T=\\pi$．"
+            ]
+          },
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "score": 14,
+      "stem": [
+        "如图1，五边形$ABCEF$中，$AC//EF$，$AC\\perp CE$，$AB\\perp BC$，$AC=2BC=2CE=4$．将三角形$ABC$沿$AC$翻折，使得平面$ABC\\perp$平面$ACEF$，如图2．",
+        {
+          "asset": "a004",
+          "caption": "图1"
+        },
+        {
+          "asset": "a005",
+          "caption": "图2"
+        }
+      ],
+      "pages": [
+        4
+      ],
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "（Ⅰ）",
+          "type": "proof",
+          "stem": "求证：$AB\\perp$平面$BCE$；",
+          "answer": {
+            "source": "question_document",
+            "content": "因为平面$ABC\\perp$平面$ACEF$，平面$ABC\\cap$平面$ACEF=AC$，$CE\\perp AC$，所以$CE\\perp$平面$ABC$，所以$CE\\perp AB$．又因为$AB\\perp BC$，$BC\\cap CE=C$，所以$AB\\perp$平面$BCE$．"
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q017_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "记直线$AF$与平面$BEF$所成角为$\\theta$．若$\\sin\\theta=\\frac{\\sqrt{21}}7$，求$EF$长．",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "过点$C$在平面$ABC$内作$AC$的垂线$CD$．因为$CE\\perp$平面$ABC$，所以$CD\\perp CE$，$CD\\perp AC$．建立空间直角坐标系，设$EF=a$，$a>0$，则$A(4,0,0)$，$F(a,2,0)$，$B(1,0,\\sqrt3)$，$E(0,2,0)$．所以$\\overrightarrow{AF}=(a-4,2,0)$，$\\overrightarrow{BE}=(-1,2,-\\sqrt3)$，$\\overrightarrow{EF}=(a,0,0)$．",
+              "设平面$BEF$的法向量为$\\boldsymbol n=(x,y,z)$，则$\\begin{cases}\\boldsymbol n\\cdot\\overrightarrow{BE}=0,\\\\\\boldsymbol n\\cdot\\overrightarrow{EF}=0,\\end{cases}$即$\\begin{cases}-x+2y-\\sqrt3 z=0,\\\\ ax=0.\\end{cases}$令$y=\\sqrt3$，则$z=2$，于是$\\boldsymbol n=(0,\\sqrt3,2)$．",
+              "所以$\\sin\\theta=|\\cos\\langle\\overrightarrow{AF},\\boldsymbol n\\rangle|=\\frac{2\\sqrt3}{\\sqrt7\\sqrt{(a-4)^2+4}}=\\frac{\\sqrt{21}}7$，所以$a=4$，即$EF=4$．"
+            ]
+          },
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "score": 13,
+      "stem": [
+        "某运动品牌拟推出一款青少年新品跑鞋．在前期市场调研时，从某市随机调查了200名中小学生对黑、白两种颜色的新品跑鞋的购买意愿，统计数据如下（单位：人）：",
+        {
+          "table": {
+            "caption": "购买意愿统计（单位：人）",
+            "header": [
+              "颜色",
+              "小学生愿意",
+              "小学生不愿意",
+              "初中生愿意",
+              "初中生不愿意",
+              "高中生愿意",
+              "高中生不愿意"
+            ],
+            "rows": [
+              [
+                "黑色",
+                "80",
+                "20",
+                "40",
+                "20",
+                "20",
+                "20"
+              ],
+              [
+                "白色",
+                "60",
+                "40",
+                "30",
+                "30",
+                "30",
+                "10"
+              ]
+            ]
+          }
+        }
+      ],
+      "pages": [
+        4
+      ],
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "从该市的全体中小学生中随机抽取1人，估计其愿意购买黑色新品跑鞋的概率$p$；",
+          "answer": {
+            "source": "question_document",
+            "content": "$p=\\frac{80+40+20}{200}=0.7$．"
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q018_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "从该市初中生、高中生两个不同群体中各自随机抽取1人，记$X$为这2人中愿意购买白色新品跑鞋的人数，求$X$的分布列和数学期望$EX$；",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "初中生愿意购买白色新品跑鞋的概率为$\\frac12$，高中生愿意购买白色新品跑鞋的概率为$\\frac34$，$X$的取值范围为$\\{0,1,2\\}$．",
+              "$P(X=0)=\\frac12\\times\\frac14=\\frac18$，$P(X=1)=\\frac12\\times\\frac34+\\frac12\\times\\frac14=\\frac12$，$P(X=2)=\\frac12\\times\\frac34=\\frac38$．",
+              {
+                "table": {
+                  "caption": "$X$的分布列",
+                  "header": [
+                    "X",
+                    "0",
+                    "1",
+                    "2"
+                  ],
+                  "rows": [
+                    [
+                      "P(X)",
+                      "\\frac18",
+                      "\\frac12",
+                      "\\frac38"
+                    ]
+                  ]
+                }
+              },
+              "$EX=0\\times\\frac18+1\\times\\frac12+2\\times\\frac38=\\frac54$．"
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q018_3",
+          "label": "（Ⅲ）",
+          "type": "short_answer",
+          "stem": "假设该市$A$学校内的小学生、初中生和高中生的人数之比为$2:2:1$，从$A$学校的全体中小学生中随机抽取1人，将其愿意购买黑色新品跑鞋的概率估计值记为$p_A$．试比较$p_A$与（Ⅰ）中的$p$的大小．（结论不要求证明）",
+          "answer": {
+            "source": "question_document",
+            "content": "$p_A<p$．"
+          },
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知椭圆$C:\\frac{x^2}{6}+\\frac{y^2}{2}=1$．设直线$l:y=x+m$交椭圆$C$于不同的两点$A,B$，与$y$轴交于点$P$．",
+      "pages": [
+        5
+      ],
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "当$m=0$时，求$|AB|$的值；",
+          "answer": {
+            "source": "question_document",
+            "content": "当$m=0$时，$l$为$y=x$，代入椭圆方程得$\\frac{x^2}{6}+\\frac{x^2}{2}=1$，解得$x^2=\\frac32$，所以$|AB|=2\\sqrt{x^2+y^2}=2\\sqrt3$．"
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q019_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "若点$Q$满足$|PQ|=3$且$|QA|=|QB|$，求$\\angle AQB$的大小．",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "由$\\begin{cases}y=x+m,\\\\\\frac{x^2}{6}+\\frac{y^2}{2}=1\\end{cases}$得$4x^2+6mx+3m^2-6=0$．$\\Delta=36m^2-16(3m^2-6)=96-12m^2>0$，解得$m^2<8$，即$-2\\sqrt2<m<2\\sqrt2$．",
+              "设$A(x_1,y_1)$，$B(x_2,y_2)$，$AB$中点为$M$，则$x_1+x_2=-\\frac{3m}{2}$，$x_1x_2=\\frac{3m^2-6}{4}$．可得$x_M=-\\frac{3m}{4}$，$y_M=\\frac m4$，即$M(-\\frac{3m}{4},\\frac m4)$．",
+              "由题意可得$P(0,m)$，所以$|MP|=\\sqrt{(-\\frac{3m}{4})^2+(\\frac m4-m)^2}=\\frac{3\\sqrt2}{4}|m|$．可得$|MQ|=\\sqrt{|PQ|^2-|MP|^2}=\\sqrt{9-(\\frac{3\\sqrt2}{4}|m|)^2}=\\frac{3\\sqrt2}{4}\\sqrt{8-m^2}$．",
+              "又因为$|MB|=\\frac12|AB|=\\frac12\\sqrt{1+k^2}|x_1-x_2|=\\frac{\\sqrt2}{2}\\sqrt{(x_1+x_2)^2-4x_1x_2}=\\frac{\\sqrt6}{4}\\sqrt{8-m^2}$．",
+              "因为$|QA|=|QB|$，所以$QM\\perp AB$．在$Rt\\triangle QMB$中，$|MQ|=\\sqrt3|MB|$，所以$\\angle AQB=\\frac{\\pi}{3}$．"
+            ]
+          },
+          "pages": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知函数$f(x)=e^{-x}\\ln(x+1)-ax$．",
+      "pages": [
+        5
+      ],
+      "parts": [
+        {
+          "id": "q020_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求曲线$y=f(x)$在$(0,f(0))$处的切线方程；",
+          "answer": {
+            "source": "question_document",
+            "content": "$f(x)$的定义域为$(-1,+\\infty)$．因为$f(x)=e^{-x}\\ln(x+1)-ax$，所以$f(0)=0$，$f'(x)=[-\\ln(x+1)+\\frac1{x+1}]e^{-x}-a$，所以$f'(0)=1-a$，所以曲线$y=f(x)$在$x=0$处的切线方程为$y=(1-a)x$．"
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q020_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "求$f(x)$在区间$(-1,0)$上的极值点个数；",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "由题设$g(x)=f'(x)$，所以$g'(x)=[\\ln(1+x)-\\frac2{1+x}-\\frac1{(1+x)^2}]e^{-x}$．因为$x\\in(-1,0)$，所以$\\ln(1+x)<0$，$-\\frac2{1+x}<0$，$-\\frac1{(1+x)^2}<0$，所以$g'(x)<0$在$(-1,0)$上恒成立，所以$g(x)=f'(x)$在区间$(-1,0)$上单调递减，$g(0)=f'(0)=1-a$．",
+              "①当$a\\le1$时，$f'(x)>f'(0)=1-a\\ge0$对于任意的$x\\in(-1,0)$恒成立，所以$f(x)$在$(-1,0)$上单调递增，所以$f(x)$在$(-1,0)$上无极值点．",
+              "②当$a>1$时，$f'(0)=1-a<0$，$f'(\\frac1a-1)=(\\ln a+a)e^{1-\\frac1a}-a>ae^{1-\\frac1a}-a>a-a=0$，所以存在唯一的$x_0\\in(\\frac1a-1,0)$，使得$f'(x)=0$，其中$-1<\\frac1a-1<0$．$f'(x)$与$f(x)$的变化情况为：在$(-1,x_0)$上$f'(x)>0$，$f(x)$递增；在$x_0$处取极大值；在$(x_0,0)$上$f'(x)<0$，$f(x)$递减．所以$f(x)$在$(-1,0)$上有一个极大值点，无极小值点．",
+              "综上，当$a\\le1$时$f(x)$在$(-1,0)$上的极值点个数为0；当$a>1$时$f(x)$在$(-1,0)$上的极值点个数为1．"
+            ]
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q020_3",
+          "label": "（Ⅲ）",
+          "type": "short_answer",
+          "stem": "若$\\forall s,t\\in(-1,+\\infty)$且$s+t\\le0$，都有$f(s)+f(t)\\le0$成立，直接写出$a$的取值范围．",
+          "answer": {
+            "source": "question_document",
+            "content": "$a$取值范围为$(-\\infty,1]$．"
+          },
+          "pages": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "score": 15,
+      "stem": "记$|M|$表示有穷集合$M$的元素个数．已知$m,n$是正整数，集合$S=\\{1,2,\\ldots,n\\}$．若集合序列$Q:A_1,A_2,\\ldots,A_m$满足下列三个性质，则称$Q$是“平衡序列”：①$|A_k|\\ge2$，其中$k=1,2,\\ldots,m$；②$A_k\\subseteq S$，其中$k=1,2,\\ldots,m$；③对于$S$中的任意两个不同元素$i,j$，都存在唯一的$k\\in\\{1,2,\\ldots,m\\}$，使得$\\{i,j\\}\\subseteq A_k$．",
+      "pages": [
+        5
+      ],
+      "parts": [
+        {
+          "id": "q021_1",
+          "label": "（Ⅰ）",
+          "type": "short_answer",
+          "stem": "设$m=n=5$，判断下列两个集合序列是否是“平衡序列”？（结论不要求证明）$Q_1:\\{1,2\\},\\{1,3,4,5\\},\\{2,3\\},\\{2,4\\},\\{2,5\\}$；$Q_2:\\{1,2,3\\},\\{1,4,5\\},\\{2,4\\},\\{3,4\\},\\{3,5\\}$．",
+          "answer": {
+            "source": "question_document",
+            "content": "$Q_1$是平衡的，$Q_2$不是平衡的．"
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q021_2",
+          "label": "（Ⅱ）",
+          "type": "composite",
+          "stem": "已知$n\\ge3$且集合序列$Q:A_1,A_2,\\ldots,A_m$是“平衡序列”，对于$i=1,2,\\ldots,n$，定义：$B_i=\\{k\\mid i\\in A_k,\\ k=1,2,\\ldots,m\\}$．证明：",
+          "pages": [
+            5
+          ],
+          "parts": [
+            {
+              "id": "q021_2_1",
+              "label": "（i）",
+              "type": "proof",
+              "stem": "当$1\\notin A_1$时，$|B_1|\\ge|A_1|$；",
+              "answer": {
+                "source": "question_document",
+                "content": "当$1\\notin A_1$时，对于$A_1$中的每个元素$j$，考虑$\\{1,j\\}$．由③知存在唯一的$k_j\\ne1$，满足$\\{1,j\\}\\subseteq A_{k_j}$，则$k_j\\in B_1$．将每一个$j\\in A_1$对应到$k_j\\in B_1$．若$j\\ne j'$，就有$k_j\\ne k_{j'}$，否则$\\{j,j'\\}\\subseteq A_1$且$\\{j,j'\\}\\subseteq A_{k_j}$与③矛盾．所以$|A_1|\\le|B_1|$．"
+              },
+              "pages": [
+                5
+              ]
+            },
+            {
+              "id": "q021_2_2",
+              "label": "（ii）",
+              "type": "proof",
+              "stem": "$m\\ge n$．",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "对$A_1,A_2,\\ldots,A_m$中所有元素的总个数算两次（重复出现的计多次），一方面总个数就是$|A_1|+|A_2|+\\cdots+|A_m|$，另一方面，按照每个元素出现的次数计算，这个总个数也是$|B_1|+|B_2|+\\cdots+|B_n|$，所以$|A_1|+|A_2|+\\cdots+|A_m|=|B_1|+|B_2|+\\cdots+|B_n|$．（*）",
+                  "不妨设$|B_1|,|B_2|,\\ldots,|B_n|$中最小的（之一）为$|B_n|$，且$B_n=\\{1,2,\\ldots,t\\}$，由②③知$1<t<n$．再不妨设$s\\in A_s$（$s=1,2,\\ldots,t$）．",
+                  "由（i）的证明方法可证：当$i\\notin A_k$时，$|B_i|\\ge|A_k|$．由③知$s\\notin A_{s+1}$（$s=1,2,\\ldots,t-1$），$t\\notin A_1$，所以$|A_{s+1}|\\le|B_s|$（$s=1,2,\\ldots,t-1$），$|A_1|\\le|B_t|$．又因为$n\\notin A_{t+1},A_{t+2},\\ldots,A_m$，所以$|A_{t+1}|,|A_{t+2}|,\\ldots,|A_m|$都不大于$|B_n|$．",
+                  "全部相加得$|A_1|+|A_2|+\\cdots+|A_m|\\le|B_1|+|B_2|+\\cdots+|B_t|+(m-t)|B_n|$．由$|B_n|$的最小性知$|B_1|+|B_2|+\\cdots+|B_n|\\ge|B_1|+|B_2|+\\cdots+|B_t|+(n-t)|B_n|$．结合（*）可得$|B_1|+|B_2|+\\cdots+|B_t|+(m-t)|B_n|\\ge|B_1|+|B_2|+\\cdots+|B_t|+(n-t)|B_n|$，所以$m\\ge n$．"
+                ]
+              },
+              "pages": [
+                5
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

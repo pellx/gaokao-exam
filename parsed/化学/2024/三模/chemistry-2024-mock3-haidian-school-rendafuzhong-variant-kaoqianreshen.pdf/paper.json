@@ -1,0 +1,1221 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2024|三模|人大附中|化学|考前热身",
+    "title": "2024年北京人大附中高三考前热身化学试题及答案",
+    "year": 2024,
+    "kind": "三模",
+    "subject": "化学",
+    "district": "海淀",
+    "school": "人大附中",
+    "variant": "考前热身",
+    "academic_year": "2023-2024"
+  },
+  "source": {
+    "file": "../../../../../raw/化学/2024/三模/chemistry-2024-mock3-haidian-school-rendafuzhong-variant-kaoqianreshen.pdf",
+    "page_count": 12,
+    "sha256": "bc2b252fae96b5080b808d2167676e6ede6f046189eed18cf083086c37aae25f"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "按原卷卷头录入为人附中2024届高三化学热身练习；清单标题为“高三考前热身化学试题及答案”。",
+      "已核对第1—11页试题与参考答案；第12页为宣传广告页，未转录。",
+      "选择题第9题表格、第19题表格已按页图逐格核对；第6题装置图、第11题结构图及第16题已知反应区另声明裁图。",
+      "复杂结构式、有机合成路线及部分参考答案图示以图像资产引用，避免误写。",
+      "已按独立复核意见对照原页返修：q004 asset_wrong_question"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "8c63df0de85ac947871b5324abb350f1e6be1cfe2b50e656573fa643e90b573e",
+      "page": 10,
+      "bbox": [
+        48.7,
+        474.5,
+        471.2,
+        757.0
+      ]
+    }
+  },
+  "materials": {},
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "下列物质在生活中的应用与氧化还原反应无关的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "用硅藻土中浸润的$\\mathrm{KMnO_4}$吸收水果散发的乙烯"
+        },
+        {
+          "key": "B",
+          "content": "用暖宝贴（成分：铁粉、水、食盐、活性炭等）供热"
+        },
+        {
+          "key": "C",
+          "content": "$\\mathrm{FeSO_4}$补血剂与维生素C配合使用效果更佳"
+        },
+        {
+          "key": "D",
+          "content": "用可溶性的铁盐、铝盐作净水剂"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "下列化学用语使用不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "基态Cu原子的价层电子排布式：$3d^{10}4s^1$"
+        },
+        {
+          "key": "B",
+          "content": "乙烯的实验式：$\\mathrm{C_2H_4}$"
+        },
+        {
+          "key": "C",
+          "content": "顺-2-丁烯的结构简式：$\\mathrm{\\underset{H}{\\overset{CH_3}{C}}=\\underset{H}{\\overset{CH_3}{C}}}$"
+        },
+        {
+          "key": "D",
+          "content": "次氯酸的电子式：$\\mathrm{H:\\ddot{O}:\\ddot{Cl}:}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "依据元素周期律，下列判断不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "第一电离能：$\\mathrm{Li<Be<B}$"
+        },
+        {
+          "key": "B",
+          "content": "电负性：$\\mathrm{N<O<F}$"
+        },
+        {
+          "key": "C",
+          "content": "热稳定性：$\\mathrm{SiH_4<CH_4<NH_3}$"
+        },
+        {
+          "key": "D",
+          "content": "酸性：$\\mathrm{H_2SiO_3<H_3PO_4<HClO_4}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "常温下，1体积水可溶解约700体积氨。用圆底烧瓶收集$\\mathrm{NH_3}$后进行喷泉实验，下列说法正确的是\n{\"asset\":\"a_s01_p001_f01\",\"caption\":\"喷泉实验装置\"}",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\mathrm{NH_3}$和$\\mathrm{NH_4^+}$中的H—N—H键角相同"
+        },
+        {
+          "key": "B",
+          "content": "$\\mathrm{NH_3}$、$\\mathrm{H_2O}$分子中的共价键都是$s\\text{-}sp^3\\ \\sigma$键"
+        },
+        {
+          "key": "C",
+          "content": "圆底烧瓶中剩余少量气体，是因为$\\mathrm{NH_3}$的溶解已达到饱和"
+        },
+        {
+          "key": "D",
+          "content": "取烧瓶内部分液体滴$\\mathrm{H_2SO_4}$溶液至$\\mathrm{pH=7}$，溶液中$c(\\mathrm{NH_4^+})=c(\\mathrm{SO_4^{2-}})$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": "下列方程式与所给事实不相符的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "用FeS固体除去污水中的$\\mathrm{Hg^{2+}}$：$\\mathrm{FeS+Hg^{2+}=HgS+Fe^{2+}}$"
+        },
+        {
+          "key": "B",
+          "content": "AgCl沉淀溶于氨水：$\\mathrm{AgCl+2NH_3=[Ag(NH_3)_2]Cl}$"
+        },
+        {
+          "key": "C",
+          "content": "乙醛和新制$\\mathrm{Cu(OH)_2}$共热出现砖红色浑浊：$\\mathrm{CH_3CHO+Cu(OH)_2+NaOH\\xrightarrow{\\Delta}CH_3COONa+Cu_2O\\downarrow+2H_2O}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\mathrm{SO_2}$通入氯水中，溶液褪色：$\\mathrm{SO_2+Cl_2+2H_2O=2HCl+H_2SO_4}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": "下列实验装置不正确的是\n{\"asset\":\"a_s01_p002_q6fig\",\"caption\":\"实验装置图\"}",
+      "options": [
+        {
+          "key": "A",
+          "content": "制备$\\mathrm{NH_4Cl}$固体"
+        },
+        {
+          "key": "B",
+          "content": "制取并收集氨气"
+        },
+        {
+          "key": "C",
+          "content": "铁粉与水蒸气反应"
+        },
+        {
+          "key": "D",
+          "content": "制取乙酸乙酯"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": "冠醚分子可识别$\\mathrm{Li^+}$，实现卤水中$\\mathrm{Li^+}$的萃取，其合成方法如下。下列说法不正确的是\n{\"asset\":\"a_s01_p002_f01\",\"caption\":\"冠醚合成方法\"}",
+      "options": [
+        {
+          "key": "A",
+          "content": "过程Ⅰ发生取代反应"
+        },
+        {
+          "key": "B",
+          "content": "$\\mathrm{Li^+}$与Z通过离子键相结合"
+        },
+        {
+          "key": "C",
+          "content": "Z的核磁共振氢谱有四组峰"
+        },
+        {
+          "key": "D",
+          "content": "过程Ⅱ增加了$\\mathrm{Li^+}$在有机溶剂中的溶解度"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": "用$N_A$表示阿伏加德罗常数。下列说法正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$1\\mathrm{mol}\\ \\mathrm{N_2H_4}$含有$\\pi$键的数目为$N_A$"
+        },
+        {
+          "key": "B",
+          "content": "$1\\mathrm{L}\\ 0.1\\mathrm{mol/L}\\ \\mathrm{CH_3COOH}$溶液含$\\mathrm{CH_3COO^-}$的数目为$0.1N_A$"
+        },
+        {
+          "key": "C",
+          "content": "$14\\mathrm{g}$乙烯和丙烯的混合气体含有的极性共价键数为$2N_A$"
+        },
+        {
+          "key": "D",
+          "content": "$22.4\\mathrm{L}$（标准状况）$\\mathrm{Cl_2}$与足量$\\mathrm{NaOH}$溶液充分反应，电子转移数为$2N_A$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": "一定温度下，在2个容积均为$1\\mathrm{L}$的恒容密闭容器中，加入一定量的反应物，发生反应：$2\\mathrm{NO}(g)+2\\mathrm{CO}(g)\\rightleftharpoons \\mathrm{N_2}(g)+2\\mathrm{CO_2}(g)\\quad \\Delta H<0$，相关数据见下表。\n{\"table\":{\"caption\":\"反应数据\",\"header\":[\"容器编号\",\"温度/℃\",\"起始物质的量/mol NO(g)\",\"起始物质的量/mol CO(g)\",\"平衡物质的量/mol CO₂(g)\"],\"rows\":[[\"Ⅰ\",\"$T_1$\",\"0.2\",\"0.2\",\"0.1\"],[\"Ⅱ\",\"$T_2$\",\"0.2\",\"0.2\",\"0.12\"]]}}\n下列说法不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$T_1>T_2$"
+        },
+        {
+          "key": "B",
+          "content": "达到平衡所需要的时间：Ⅰ<Ⅱ"
+        },
+        {
+          "key": "C",
+          "content": "Ⅱ中反应达到平衡时，NO的转化率为60%"
+        },
+        {
+          "key": "D",
+          "content": "对于Ⅰ，平衡后向容器中再充入$0.2\\mathrm{mol}\\ \\mathrm{CO}$和$0.2\\mathrm{mol}\\ \\mathrm{CO_2}$，平衡正向移动"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": "下列关于常温下的$\\mathrm{NaClO}$溶液说法不正确的是\n资料：25℃时，$K_a(\\mathrm{HClO})=4.0\\times10^{-8}$，$K_{a1}(\\mathrm{H_2CO_3})=4.5\\times10^{-7}$，$K_{a2}(\\mathrm{H_2CO_3})=4.7\\times10^{-11}$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\mathrm{NaClO}$溶液显碱性"
+        },
+        {
+          "key": "B",
+          "content": "在酸性条件下$\\mathrm{NaClO}$溶液可能与$\\mathrm{NaCl}$溶液反应产生氯气"
+        },
+        {
+          "key": "C",
+          "content": "$\\mathrm{pH=9.0}$的$\\mathrm{NaClO}$和$\\mathrm{HClO}$的混合溶液中，$c(\\mathrm{ClO^-})<c(\\mathrm{Na^+})<c(\\mathrm{HClO})$"
+        },
+        {
+          "key": "D",
+          "content": "$\\mathrm{NaClO}$溶液与少量$\\mathrm{CO_2}$反应的离子方程式为$\\mathrm{CO_2+ClO^-+H_2O=HClO+HCO_3^-}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "single_choice",
+      "stem": "M和N在一定条件下可制得环氧树脂粘合剂P，其结构如下：\n{\"asset\":\"a_s01_p003_q11fig\",\"caption\":\"M、N及P的结构\"}\n下列说法不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "M苯环上的一溴代物有2种"
+        },
+        {
+          "key": "B",
+          "content": "N含有2种官能团"
+        },
+        {
+          "key": "C",
+          "content": "生成$1\\mathrm{mol}\\ \\mathrm{P}$的同时生成$(n+2)\\mathrm{mol}\\ \\mathrm{HCl}$"
+        },
+        {
+          "key": "D",
+          "content": "相同条件下，苯酚也可以和N反应生成结构与P相似的高分子"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "single_choice",
+      "stem": "设计如图装置回收金属钴。保持细菌所在环境pH稳定，借助其降解乙酸盐生成$\\mathrm{CO_2}$，将废旧锂离子电池的正极材料$\\mathrm{LiCoO_2(s)}$转化为$\\mathrm{Co^{2+}}$，工作时保持厌氧环境，并定时将乙室溶液转移至甲室。已知电极材料均为石墨材质，右侧装置为原电池。下列说法不正确的是\n{\"asset\":\"a_s01_p003_f02\",\"caption\":\"回收金属钴装置\"}",
+      "options": [
+        {
+          "key": "A",
+          "content": "装置工作时，离子通过阳膜进入甲室"
+        },
+        {
+          "key": "B",
+          "content": "装置工作一段时间后，乙室应补充盐酸"
+        },
+        {
+          "key": "C",
+          "content": "乙室电极反应式为$\\mathrm{LiCoO_2+2H_2O+e^-=Li^++Co^{2+}+4OH^-}$"
+        },
+        {
+          "key": "D",
+          "content": "若甲室$\\mathrm{Co^{2+}}$减少$200\\mathrm{mg}$，乙室$\\mathrm{Co^{2+}}$增加$300\\mathrm{mg}$，则此时已进行过溶液转移"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "single_choice",
+      "stem": "依地酸铁钠是一种强化补铁剂。某实验小组采用如下实验探究该补铁剂中铁元素的化合价。（已知：依地酸根是常见的配体，邻二氮菲可与$\\mathrm{Fe^{2+}}$形成橙红色配合物）\n{\"asset\":\"a_s01_p004_f02\",\"caption\":\"实验流程\"}\n下列说法正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "依据现象②和③推测，依地酸铁钠中不含$\\mathrm{Fe(III)}$"
+        },
+        {
+          "key": "B",
+          "content": "依据现象②和⑤推测，依地酸铁钠中含$\\mathrm{Fe(II)}$"
+        },
+        {
+          "key": "C",
+          "content": "依据现象①、②和③推测，$\\mathrm{SCN^-}$与$\\mathrm{Fe^{3+}}$形成配合物的稳定性强于依地酸铁钠"
+        },
+        {
+          "key": "D",
+          "content": "依据现象①、④和⑤推测，与依地酸根相比，邻二氮菲与$\\mathrm{Fe^{2+}}$形成的配合物更稳定"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "single_choice",
+      "stem": "$\\mathrm{CO_2}$转化可减少$\\mathrm{CO_2}$排放并实现资源利用。$\\mathrm{CO_2}$催化氧化乙烷制乙烯的主要反应有：\n① $\\mathrm{C_2H_6(g)\\rightleftharpoons C_2H_4(g)+H_2(g)}$\n② $\\mathrm{CO_2(g)+H_2(g)\\rightleftharpoons CO(g)+H_2O(g)}$\n反应的能量变化如图1所示。体系中还存在其他副反应。相同时间内，乙烷的转化率、乙烯的选择性与温度的关系如图2所示。\n已知：乙烯的选择性为转化的乙烷中生成乙烯的百分比\n{\"asset\":\"a_s01_p004_f01\",\"caption\":\"图1\"}\n{\"asset\":\"a_s01_p004_f03\",\"caption\":\"图2\"}\n下列说法不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\mathrm{C_2H_6(g)+CO_2(g)\\rightleftharpoons C_2H_4(g)+CO(g)+H_2O(g)\\quad \\Delta H=+177\\mathrm{kJ/mol}}$"
+        },
+        {
+          "key": "B",
+          "content": "反应②比反应①的速率小，是总反应的决速步"
+        },
+        {
+          "key": "C",
+          "content": "在图2所画曲线的温度范围内，温度越高，乙烯的产率越低"
+        },
+        {
+          "key": "D",
+          "content": "其他条件不变，适当增大投料比$n(\\mathrm{CO_2}):n(\\mathrm{C_2H_6})$，能提高$\\mathrm{C_2H_6}$的转化率"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "composite",
+      "score": 12,
+      "stem": "（12分）硼及其化合物在科研、工业等方面用途广泛。\n{\"asset\":\"a_s01_p005_f01\",\"caption\":\"图1\"}\n{\"asset\":\"a_s01_p005_f02\",\"caption\":\"图2\"}",
+      "parts": [
+        {
+          "id": "q015_a",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": "基态B原子价层电子排布式是______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$2s^22p^1$（1分）"
+            ]
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q015_b",
+          "label": "（2）",
+          "type": "multiple_choice",
+          "stem": "硼原子与氮原子结合可以形成多种晶体。其中六方氮化硼与石墨相似，具有层状结构，可作高温润滑剂。立方相氮化硼是超硬材料，耐磨性高。它们的晶体结构如图1所示，下列关于这两种晶体的说法正确的是______（填序号）。",
+          "options": [
+            {
+              "key": "a",
+              "content": "六方氮化硼晶体层间不存在化学键"
+            },
+            {
+              "key": "b",
+              "content": "六方氮化硼结构与石墨相似却不导电"
+            },
+            {
+              "key": "c",
+              "content": "两种晶体中的B和N之间的作用力均为共价键"
+            },
+            {
+              "key": "d",
+              "content": "立方氮化硼含有$\\sigma$键和$\\pi$键，属于共价晶体，所以硬度大"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "a",
+              "b",
+              "c"
+            ]
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q015_c",
+          "label": "（3）①",
+          "type": "short_answer",
+          "stem": "$\\mathrm{NaBH_4}$是一种重要的储氢材料，其晶胞结构由Ⅰ、Ⅱ两部分组成，如图2所示。Ⅰ不是晶胞，从结构角度说明原因______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "Ⅰ中8个顶点的原子不相同，上下两个面上的原子也不相同，无法进行无隙并置，因此不是晶胞（1分）"
+            ]
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q015_d",
+          "label": "（3）②",
+          "type": "fill_blank",
+          "stem": "已知阿伏加德罗常数为$N_A$，该晶体的密度为______$\\mathrm{g\\cdot cm^{-3}}$。（$1\\mathrm{nm}=10^{-7}\\mathrm{cm}$）",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$\\dfrac{76}{N_A\\times a^3\\times10^{-21}}$"
+            ]
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q015_e",
+          "label": "（4）①",
+          "type": "short_answer",
+          "stem": "氨硼烷（$\\mathrm{NH_3BH_3}$）可由$\\mathrm{NaBH_4}$制备，方法如下：\n$\\mathrm{NaBH_4\\xrightarrow{BF_3}B_2H_6\\xrightarrow{THF}THF\\cdot BH_3\\xrightarrow{NH_3}NH_3\\cdot BH_3}$\n已知：i.元素的电负性：H-2.1、B-2.0；ii.卤化物水解，需先与水分子配位。\n$\\mathrm{CF_4}$不能水解，但$\\mathrm{BF_3}$能水解。原因是______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "卤化物的水解需要与水配位，$\\mathrm{CF_4}$不能水解是因为$\\mathrm{CF_4}$中心碳原子没有空轨道，不能与水形成配位键，而$\\mathrm{BF_3}$有一个空轨道可以结合一个水分子提供的孤对电子形成配位键。"
+            ]
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q015_f",
+          "label": "（4）②",
+          "type": "short_answer",
+          "stem": "在水中的溶解性：THF（四氢呋喃）>环戊烷，原因是______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "THF中的氧原子可以和水分子形成分子间氢键增大其在水溶液中的溶解性；同时由于THF和水分子都是极性分子，而环戊烷是非极性分子，根据相似相溶原理，THF更易溶于水。"
+            ]
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q015_g",
+          "label": "（4）③",
+          "type": "fill_blank",
+          "stem": "此法生成的$\\mathrm{NH_3BH_3}$会继续与$\\mathrm{THF\\cdot BH_3}$反应生成副产物$[\\mathrm{NH_3BH_2NH_3}]^+[\\mathrm{BH_4}]^-$。过程如下：\n{\"asset\":\"a_s01_p005_f03\",\"caption\":\"副产物生成过程\"}\n第2步反应______能量（填“吸收”或“放出”）。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "吸收（1分）"
+            ]
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q015_h",
+          "label": "（4）④",
+          "type": "fill_blank",
+          "stem": "可用$\\mathrm{NH_3}$和DMA（二甲胺$\\mathrm{CH_3-NH-CH_3}$）代替THF进行氨硼烷的制备，$\\mathrm{NH_3}$、DMA和THF分别与B原子的结合能力由大到小的顺序为______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$\\mathrm{NH_3>DMA>THF}$（1分）"
+            ]
+          },
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "score": 12,
+      "stem": "（12分）依匹哌唑M（结构见图）是一种多巴胺活性调节剂，其合成路线如下：\n{\"asset\":\"a_s01_p006_f04\",\"caption\":\"M的结构\"}\n{\"asset\":\"a_s01_p006_f02\",\"caption\":\"合成路线（上）\"}\n{\"asset\":\"a_s01_p006_f03\",\"caption\":\"合成路线（中）\"}\n{\"asset\":\"a_s01_p006_q16known\",\"caption\":\"已知反应及试剂b结构\"}",
+      "parts": [
+        {
+          "id": "q016_a",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": "A分子中含有的官能团名称是______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "碳碳双键、醚键（各1分）"
+            ]
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q016_b",
+          "label": "（2）",
+          "type": "fill_blank",
+          "stem": "C为反式结构，其结构简式是______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "反式结构（结构式见参考答案图，1分）",
+              {
+                "asset": "a001",
+                "caption": "参考答案图示"
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q016_c",
+          "label": "（3）",
+          "type": "short_answer",
+          "stem": "D→E的化学方程式是______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "化学方程式见参考答案图",
+              {
+                "asset": "a001",
+                "caption": "参考答案图示"
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q016_d",
+          "label": "（4）",
+          "type": "fill_blank",
+          "stem": "G的结构简式是______；G→H的反应类型为______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "G的结构式见参考答案图（1分）",
+              "取代（1分）",
+              {
+                "asset": "a001",
+                "caption": "参考答案图示"
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q016_e",
+          "label": "（5）",
+          "type": "fill_blank",
+          "stem": "K转化为L的过程中，$\\mathrm{K_2CO_3}$可吸收生成的HBr，则试剂a的结构简式是______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$\\mathrm{H_2N(CH_2)_4Br}$（1分）",
+              {
+                "asset": "a001",
+                "caption": "参考答案图示"
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q016_f",
+          "label": "（6）",
+          "type": "short_answer",
+          "stem": "X是K的同分异构体，写出满足下列条件的X结构简式（不包括立体异构体）______。\na. 只含有一个环的芳香族化合物；\nb. 红外光谱显示分子内含有硝基；\nc. 核磁共振氢谱显示共有3组峰。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "两种结构式见参考答案图（各1分）",
+              {
+                "asset": "a001",
+                "caption": "参考答案图示"
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q016_g",
+          "label": "（7）",
+          "type": "short_answer",
+          "stem": "由化合物N（结构见图）经过多步反应可制备试剂b，其中Q→W过程中有$\\mathrm{CH_3OH}$生成，写出P、W的结构简式______、______。\n{\"asset\":\"a_s01_p006_f01\",\"caption\":\"N制备试剂b流程\"}",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "P、W的结构式见参考答案图（各1分）",
+              {
+                "asset": "a001",
+                "caption": "参考答案图示"
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "score": 12,
+      "stem": "（12分）$\\mathrm{Na_2Cr_2O_7\\cdot2H_2O}$是一种重要的化工原料，可用于制革、印染等工业。\n（1）以铬铁矿（主要成分为$\\mathrm{FeO\\cdot Cr_2O_3}$，还含有$\\mathrm{MgO、Al_2O_3、SiO_2}$等）为原料制备$\\mathrm{Na_2Cr_2O_7\\cdot2H_2O}$的工艺流程如图。\n{\"asset\":\"a_s01_p007_f03\",\"caption\":\"工艺流程图\"}\n已知：$\\mathrm{Al_2O_3}$与纯碱焙烧转化为$\\mathrm{NaAlO_2}$，$\\mathrm{SiO_2}$与纯碱焙烧转化为$\\mathrm{Na_2SiO_3}$。",
+      "parts": [
+        {
+          "id": "q017_a",
+          "label": "（1）①",
+          "type": "short_answer",
+          "stem": "焙烧时将矿料磨碎且气体与矿料逆流而行，其目的是______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "增大接触面积，提高反应速率，使矿石充分反应（1分）"
+            ]
+          },
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "q017_b",
+          "label": "（1）②",
+          "type": "short_answer",
+          "stem": "焙烧的目的是将$\\mathrm{FeO\\cdot Cr_2O_3}$转化为$\\mathrm{Na_2CrO_4}$并将Al、Si氧化物转化为可溶性钠盐，写出焙烧时$\\mathrm{FeO\\cdot Cr_2O_3}$发生的化学方程式______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$4\\mathrm{FeO\\cdot Cr_2O_3}+7\\mathrm{O_2}+8\\mathrm{Na_2CO_3}\\xrightarrow{\\Delta}2\\mathrm{Fe_2O_3}+8\\mathrm{Na_2CrO_4}+8\\mathrm{CO_2}$"
+            ]
+          },
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "q017_c",
+          "label": "（1）③",
+          "type": "fill_blank",
+          "stem": "滤渣1主要含有______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$\\mathrm{Fe_2O_3}$和MgO（1分）"
+            ]
+          },
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "q017_d",
+          "label": "（1）④",
+          "type": "composite",
+          "stem": "矿物中相关元素可溶性组分的物质的量浓度$c$与pH的关系如下图所示。\n{\"asset\":\"a_s01_p007_f01\",\"caption\":\"c-pH关系图\"}",
+          "parts": [
+            {
+              "id": "q017_d1",
+              "label": "ⅰ",
+              "type": "fill_blank",
+              "stem": "过程Ⅲ中用$\\mathrm{H_2SO_4}$溶液的目的是______，pH的理论范围为______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "调节溶液pH使$\\mathrm{SiO_3^{2-}}$与$\\mathrm{AlO_2^-}$转化为沉淀除去（1分）",
+                  "$4.5\\sim9.3$（1分）"
+                ]
+              },
+              "pages": [
+                7
+              ]
+            },
+            {
+              "id": "q017_d2",
+              "label": "ⅱ",
+              "type": "fill_blank",
+              "stem": "过程Ⅳ发生反应$2\\mathrm{CrO_4^{2-}}+2\\mathrm{H^+}\\rightleftharpoons \\mathrm{Cr_2O_7^{2-}}+\\mathrm{H_2O}$，计算该反应的$K=$______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "$10^{14.8}$（1分）"
+                ]
+              },
+              "pages": [
+                7
+              ]
+            }
+          ],
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "q017_e",
+          "label": "（2）",
+          "type": "fill_blank",
+          "stem": "测定产品中$\\mathrm{Na_2Cr_2O_7\\cdot2H_2O}$的质量分数。称取$a\\mathrm{g}$产品，用$500\\mathrm{mL}$容量瓶配制为待测液。取$25\\mathrm{mL}$待测液于锥形瓶中，加入蒸馏水和稀硫酸等，用$b\\mathrm{mol\\cdot L^{-1}}(\\mathrm{NH_4})_2\\mathrm{Fe(SO_4)_2}$标准溶液滴定至终点，消耗标准溶液$v\\mathrm{mL}$。产品中$\\mathrm{Na_2Cr_2O_7\\cdot2H_2O}$（摩尔质量为$M\\mathrm{g\\cdot mol^{-1}}$）的质量分数为______。（列计算式）",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$\\dfrac{bvM}{300a}$"
+            ]
+          },
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "q017_f",
+          "label": "（3）①",
+          "type": "single_choice",
+          "stem": "利用膜电解技术，以$\\mathrm{Na_2CrO_4}$溶液为阳极室电解质溶液，$\\mathrm{NaOH}$溶液为阴极室电解质溶液也可以制备$\\mathrm{Na_2Cr_2O_7}$，装置如图。\n{\"asset\":\"a_s01_p007_f02\",\"caption\":\"膜电解装置\"}\n离子交换膜应该选用______（填序号）。",
+          "options": [
+            {
+              "key": "a",
+              "content": "阴离子交换膜"
+            },
+            {
+              "key": "b",
+              "content": "质子交换膜"
+            },
+            {
+              "key": "c",
+              "content": "阳离子交换膜"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "c"
+            ]
+          },
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "q017_g",
+          "label": "（3）②",
+          "type": "short_answer",
+          "stem": "结合方程式解释$\\mathrm{Na_2Cr_2O_7}$产生的原理______。\n已知：酸性条件下$\\mathrm{Cr_2O_7^{2-}}$被还原为$\\mathrm{Cr^{3+}}$。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "阳极发生反应：$2\\mathrm{H_2O}-4e^-=\\mathrm{O_2}\\uparrow+4\\mathrm{H^+}$，导致$c(\\mathrm{H^+})$增大，促进平衡$2\\mathrm{CrO_4^{2-}}+2\\mathrm{H^+}\\rightleftharpoons \\mathrm{Cr_2O_7^{2-}}+\\mathrm{H_2O}$正向移动，产生$\\mathrm{Cr_2O_7^{2-}}$，同时部分$\\mathrm{Na^+}$移向阴极区，在阳极生成$\\mathrm{Na_2Cr_2O_7}$。"
+            ]
+          },
+          "pages": [
+            7
+          ]
+        }
+      ],
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "score": 11,
+      "stem": "（11分）了解化石燃料燃烧过程中二氧化硫（$\\mathrm{SO_2}$）和氮氧化物（$\\mathrm{NO_x}$）的处理对改善环境推动可持续发展具有重要意义。结合所学知识，回答下列问题：",
+      "parts": [
+        {
+          "id": "q018_a",
+          "label": "Ⅰ.（1）",
+          "type": "short_answer",
+          "stem": "用活性炭吸附$\\mathrm{NO_x}$。活性炭可以和$\\mathrm{NO_x}$反应。一定条件下，当$1\\mathrm{mol}\\ \\mathrm{NO}$与活性炭完全反应生成两种无毒的气体时，放出$17\\mathrm{kJ}$的热量，写出其反应的热化学方程式______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$\\mathrm{C(s)+2NO(g)=N_2(g)+CO_2(g)}\\quad \\Delta H=-34.0\\mathrm{kJ\\cdot mol^{-1}}$"
+            ]
+          },
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q018_b",
+          "label": "Ⅰ.（2）",
+          "type": "composite",
+          "stem": "活性炭吸附$\\mathrm{NO_2}$反应如下：$2\\mathrm{C(s)}+2\\mathrm{NO_2(g)}\\rightleftharpoons \\mathrm{N_2(g)}+2\\mathrm{CO_2(g)}\\quad \\Delta H=-64.2\\mathrm{kJ\\cdot mol^{-1}}$。在$T_1℃$时，该反应在$2\\mathrm{L}$容器中测得反应不同时间各物质的物质的量如下：\n{\"table\":{\"caption\":\"反应过程物质的量数据\",\"header\":[\"时间（min）\",\"0\",\"10\",\"20\",\"30\",\"40\",\"50\"],\"rows\":[[\"NO₂（mol）\",\"2\",\"1.16\",\"0.80\",\"0.80\",\"1.23\",\"1.23\"],[\"N₂（mol）\",\"0\",\"0.42\",\"0.60\",\"0.60\",\"0.80\",\"0.80\"]]}}",
+          "parts": [
+            {
+              "id": "q018_b1",
+              "label": "（2）",
+              "type": "fill_blank",
+              "stem": "0～10min内，$\\mathrm{NO_2}$的平均反应速率$v(\\mathrm{NO_2})=$______，30min时，该反应的平衡常数$K=$______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "$0.042\\mathrm{mol/(L\\cdot min)}$（1分）",
+                  "$0.675$（1分）"
+                ]
+              },
+              "pages": [
+                8
+              ]
+            }
+          ],
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q018_c",
+          "label": "Ⅰ.（3）",
+          "type": "single_choice",
+          "stem": "30min后，只改变某一条件，反应重新达到平衡；根据表中的数据判断改变的条件可能是______（填字母）。",
+          "options": [
+            {
+              "key": "a",
+              "content": "加入活性炭"
+            },
+            {
+              "key": "b",
+              "content": "通入$\\mathrm{NO_2}$"
+            },
+            {
+              "key": "c",
+              "content": "缩小容器的体积"
+            },
+            {
+              "key": "d",
+              "content": "加入合适的催化剂"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "b"
+            ]
+          },
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q018_d",
+          "label": "Ⅱ.（4）",
+          "type": "short_answer",
+          "stem": "$\\mathrm{SO_2}$烟气脱除。工业上可用纳米MgO分散到一定浓度的$\\mathrm{MgSO_4}$溶液中，配制成$\\mathrm{SO_2}$烟气脱硫试剂。将含有$\\mathrm{SO_2}$的烟气以一定流速持续通入到该脱硫试剂中，实时监测出口处气体中$\\mathrm{SO_2}$脱除效率及脱硫试剂溶液的pH值，如图1所示。\n{\"asset\":\"a_s01_p008_f01\",\"caption\":\"图1 烟气脱硫效率与溶液pH值\"}\n{\"asset\":\"a_s01_p008_f02\",\"caption\":\"图2 亚硫酸盐含硫粒子物质的量分数与pH的关系\"}\n已知：ⅰ.纳米MgO活性较高，常温下可以与水反应；ⅱ.$\\mathrm{MgSO_3}$在水中难溶，$\\mathrm{Mg(HSO_3)_2}$可溶。\n烟气脱硫开始阶段溶液呈碱性，很快pH值降到4左右，烟气脱硫效率始终很高。结合化学用语解释其原因______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$\\mathrm{Mg(OH)_2\\rightleftharpoons Mg^{2+}+2OH^-}$溶液pH值显碱性，主要反应为：$\\mathrm{OH^-+SO_2=HSO_3^-}$或$\\mathrm{Mg(OH)_2+2SO_2=2HSO_3^-+Mg^{2+}}$"
+            ]
+          },
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q018_e",
+          "label": "Ⅱ.（5）",
+          "type": "short_answer",
+          "stem": "脱硫试剂中$\\mathrm{Mg^{2+}}$维持较高的初始浓度，对脱硫效率有显著影响。实验发现，在600s以后，随着$\\mathrm{SO_2}$的脱除，溶液pH值几乎不变，但$\\mathrm{MgSO_4}$浓度逐渐升高，结合图2中含硫微粒的分布情况，用离子方程式解释其可能原因______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$\\mathrm{Mg(OH)_2+2HSO_3^-+Mg^{2+}=2MgSO_3+2H_2O}$，$\\mathrm{SO_2+H_2O+MgSO_3=2HSO_3^-+Mg^{2+}}$，$2\\mathrm{MgSO_3}+\\mathrm{O_2}=2\\mathrm{Mg^{2+}}+2\\mathrm{SO_4^{2-}}$或$2\\mathrm{Mg(OH)_2}+2\\mathrm{SO_2}+\\mathrm{O_2}=2\\mathrm{Mg^{2+}}+2\\mathrm{SO_4^{2-}}+2\\mathrm{H_2O}$"
+            ]
+          },
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q018_f",
+          "label": "Ⅱ.（6）",
+          "type": "short_answer",
+          "stem": "为了提高烟气的脱硫效率，在不增加化学试剂的情况下，可以采取的措施有：提高分散系中MgO与$\\mathrm{MgSO_4}$的浓度、______（写出两条）。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "减缓烟气通入速度、提高反应体系温度、降低烟气中$\\mathrm{SO_2}$浓度、充分搅拌等（其他合理答案均可）。"
+            ]
+          },
+          "pages": [
+            8
+          ]
+        }
+      ],
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "score": 11,
+      "stem": "（11分）某小组探究影响金属与水反应剧烈程度的因素。",
+      "parts": [
+        {
+          "id": "q019_a",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": "分别将等质量的Na块和Mg条（打磨光亮）投入水中，记录现象如下：\n{\"table\":{\"caption\":\"Na、Mg与水反应现象\",\"header\":[\"Na块与水反应现象\",\"Mg条与水反应现象\"],\"rows\":[[\"Na块在水中剧烈反应，……，发出响声，直至钠消失\",\"Mg条表面缓慢产生少量气泡，数分钟后反应停止，未收集到气体，镁条表面失去光泽\"]]}}\n补全Na与水反应的实验现象：______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "浮在水面上，熔成小球，迅速游动（1分）"
+            ]
+          },
+          "pages": [
+            9
+          ]
+        },
+        {
+          "id": "q019_b",
+          "label": "（2）",
+          "type": "composite",
+          "stem": "探究Mg与水反应缓慢的原因。\n资料：ⅰ.Mg与水反应时，Mg表面覆盖了致密的$\\mathrm{Mg(OH)_2}$导致反应缓慢；ⅱ.$\\mathrm{NH_4^+}$和$\\mathrm{HCO_3^-}$可以加快Mg与水反应。\n同学们为了验证$\\mathrm{NH_4^+}$和$\\mathrm{HCO_3^-}$对Mg与水反应的促进作用，用与水反应后的Mg条与4种盐溶液进行对比实验，结果如下：\n{\"table\":{\"caption\":\"对比实验\",\"header\":[\"实验序号\",\"a\",\"b\",\"c\",\"d\"],\"rows\":[[\"盐溶液（均为0.1mol/L）\",\"NH₄Cl\",\"NaHCO₃\",\"NaCl\",\"NH₄HCO₃\"],[\"溶液起始pH\",\"5.1\",\"8.3\",\"7.0\",\"7.8\"],[\"30min时产生气体体积（mL）\",\"1.5\",\"0.7\",\"<0.1\",\"1.4\"],[\"气体的主要成分\",\"H₂\",\"H₂\",\"H₂\",\"H₂\"],[\"30min时镁条表面情况\",\"大量固体附着（固体可溶于盐酸）\",\"大量固体附着（固体可溶于盐酸）\",\"大量固体附着（固体可溶于盐酸）\",\"大量固体附着（固体可溶于盐酸）\"]]}}",
+          "parts": [
+            {
+              "id": "q019_b1",
+              "label": "（2）①",
+              "type": "short_answer",
+              "stem": "根据$\\mathrm{Mg(OH)_2}$的溶解平衡可解释$\\mathrm{NH_4^+}$和$\\mathrm{HCO_3^-}$的作用。$\\mathrm{Mg(OH)_2}$的溶解平衡表达式是______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "$\\mathrm{Mg(OH)_2(s)\\rightleftharpoons Mg^{2+}(aq)+2OH^-(aq)}$（1分）"
+                ]
+              },
+              "pages": [
+                9
+              ]
+            },
+            {
+              "id": "q019_b2",
+              "label": "（2）②",
+              "type": "short_answer",
+              "stem": "经检验，a中还生成少量其他气体，可进一步证明$\\mathrm{NH_4^+}$促进Mg与水反应。检验该气体的方法是______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "用湿润的红色石蕊试纸接触气体，试纸变蓝则有$\\mathrm{NH_3}$产生"
+                ]
+              },
+              "pages": [
+                9
+              ]
+            },
+            {
+              "id": "q019_b3",
+              "label": "（2）③",
+              "type": "short_answer",
+              "stem": "上表中能够说明$\\mathrm{HCO_3^-}$对Mg与水反应起促进作用的证据是______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "30min时，实验b产生的气体体积远大于实验c（1分）"
+                ]
+              },
+              "pages": [
+                9
+              ]
+            },
+            {
+              "id": "q019_b4",
+              "label": "（2）④",
+              "type": "short_answer",
+              "stem": "b、d所得固体中还检验出碱式碳酸镁［用$\\mathrm{Mg_2(OH)_2CO_3}$表示］，写出生成该固体的离子方程式______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "$2\\mathrm{Mg(OH)_2}+2\\mathrm{HCO_3^-}=\\mathrm{Mg_2(OH)_2CO_3}+2\\mathrm{H_2O}+\\mathrm{CO_3^{2-}}$"
+                ]
+              },
+              "pages": [
+                9
+              ]
+            },
+            {
+              "id": "q019_b5",
+              "label": "（2）⑤",
+              "type": "short_answer",
+              "stem": "综合实验a～d可以得到的结论是：$\\mathrm{NH_4^+}$和$\\mathrm{HCO_3^-}$都能与$\\mathrm{Mg(OH)_2}$作用加快Mg与水反应，______（补充两点）。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "同浓度时，$\\mathrm{NH_4^+}$的作用大于$\\mathrm{HCO_3^-}$；$\\mathrm{NH_4^+}$和$\\mathrm{HCO_3^-}$共同存在时促进作用并未叠加"
+                ]
+              },
+              "pages": [
+                9
+              ]
+            }
+          ],
+          "pages": [
+            9
+          ]
+        },
+        {
+          "id": "q019_c",
+          "label": "（3）",
+          "type": "short_answer",
+          "stem": "实验表明：与水反应的剧烈程度$\\mathrm{K>Na>Ca>Mg}$。结合上述实验说明影响金属与水反应剧烈程度的因素有______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "金属活动性和相应金属氢氧化物的溶解性"
+            ]
+          },
+          "pages": [
+            9
+          ]
+        }
+      ],
+      "pages": [
+        9
+      ]
+    }
+  ]
+}

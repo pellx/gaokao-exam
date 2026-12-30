@@ -1,0 +1,826 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2026|三模|一六一中|数学|暖身",
+    "title": "2026北京一六一中高三暖身卷数学试题及答案",
+    "year": 2026,
+    "kind": "三模",
+    "subject": "数学",
+    "district": "西城",
+    "school": "一六一中",
+    "variant": "暖身",
+    "academic_year": "2025-2026"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2026/三模/math-2026-mock3-xicheng-school-yiliuyizhong-variant-nuanshen.pdf",
+    "page_count": 15,
+    "sha256": "f75fcd10c0cacd722d93f1219eadbdb14dadcee62071be9b008777d1dc2a861a"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "已核对页：1-14，其中1-6为试题，7-14为同卷参考答案；第15页为平台简介广告，未转录。",
+      "第7页集中选择题答案表已拆分到第1-10题。",
+      "题10、14、16、18的配图引用候选asset；第8页答案中的坐标系图未引用，第15页广告图未引用。",
+      "题17为选择条件型试题，参考答案包含选择条件①②与选择条件①③两种解答及不可选择条件②③的说明，均按原卷保留。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "9376faa567930bae2aa9dc101cd612fe8a6ef11abcd8be3d7eb7b16ea115f06c",
+      "page": 2,
+      "bbox": [
+        381.8,
+        596.7,
+        504.5,
+        719.0
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "afe64fbcab8fe7edd23a19be6aa9cf78aa993bc86aabfebdd45192cf85534d8f",
+      "page": 3,
+      "bbox": [
+        211.5,
+        434.2,
+        343.4,
+        547.0
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "b098d64b374ab86ee67fb45830106e477a13a22feb56b03be6f54edb0eec29ea",
+      "page": 3,
+      "bbox": [
+        351.0,
+        446.9,
+        465.8,
+        550.4
+      ]
+    },
+    "a004": {
+      "path": "assets/a004.png",
+      "kind": "image",
+      "sha256": "018e6ab4b0dd8fd12d3e93a8bdec42c6b4340d0738a475786c9510fee4f62861",
+      "page": 4,
+      "bbox": [
+        389.4,
+        160.4,
+        519.6,
+        307.1
+      ]
+    },
+    "a005": {
+      "path": "assets/a005.png",
+      "kind": "image",
+      "sha256": "4b46e900639f0188578fddccb1b3436f737b51b7d783c30d5cf52978cb625152",
+      "page": 5,
+      "bbox": [
+        153.5,
+        226.9,
+        533.3,
+        356.8
+      ]
+    }
+  },
+  "materials": {},
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "若集合 $A=\\{1,2,3,4,5,9\\}$，$B=\\{x|x+1\\in A\\}$，则 $A\\cap B=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\{1,3,4\\}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\{2,3,4\\}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\{1,2,3,4\\}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\{0,1,2,3,4,9\\}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知单位向量 $\\boldsymbol{a}$，$\\boldsymbol{b}$ 满足 $|\\boldsymbol{a}-\\boldsymbol{b}|=1$，则 $\\boldsymbol{a}$ 与 $\\boldsymbol{b}$ 的夹角为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{\\pi}{6}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{\\pi}{3}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac{2\\pi}{3}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\frac{5\\pi}{6}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知复数 $z$ 在复平面内对应的点位于第一象限，且满足 $|z|=5$，$z+\\bar z=6$，则复数 $z$ 的实部和虚部分别为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$3,4i$"
+        },
+        {
+          "key": "B",
+          "content": "$4,3$"
+        },
+        {
+          "key": "C",
+          "content": "$4,3i$"
+        },
+        {
+          "key": "D",
+          "content": "$3,4$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知实数 $a,b,c,d$ 满足：$a>b>c>d$，则下列不等式恒成立的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$a+c>b+d$"
+        },
+        {
+          "key": "B",
+          "content": "$a-c<b-d$"
+        },
+        {
+          "key": "C",
+          "content": "$ab>cd$"
+        },
+        {
+          "key": "D",
+          "content": "$ac>bd$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "抛物线 $y^2=4x$ 的焦点 $F$，点 $P_n(x_n,y_n)(n\\in\\mathbb{N}^*)$ 在抛物线上. 若 $|P_{n+1}F|-|P_nF|=1$，则",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\{x_n\\}$ 是等差数列"
+        },
+        {
+          "key": "B",
+          "content": "$\\{x_n\\}$ 是等比数列"
+        },
+        {
+          "key": "C",
+          "content": "$\\{y_n\\}$ 是等差数列"
+        },
+        {
+          "key": "D",
+          "content": "$\\{y_n\\}$ 是等比数列"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "函数 $f(x)$ 的图象向右平移2个单位长度，所得图象与曲线 $y=1+\\log_2 x$ 关于 $y$ 轴对称，则 $f(x)=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\log_2(2x-4)$"
+        },
+        {
+          "key": "B",
+          "content": "$\\log_2(x+2)$"
+        },
+        {
+          "key": "C",
+          "content": "$\\log_2(-2x-4)$"
+        },
+        {
+          "key": "D",
+          "content": "$\\log_2(-x+2)$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知圆 $C:x^2+y^2-6x+8=0$，若双曲线 $y^2-\\frac{x^2}{m^2}=1(m>0)$ 的一条渐近线与圆 $C$ 相切，则 $m=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{1}{8}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{\\sqrt{2}}{4}$"
+        },
+        {
+          "key": "C",
+          "content": "$2\\sqrt{2}$"
+        },
+        {
+          "key": "D",
+          "content": "$8$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "在 $\\triangle ABC$ 中，则“$2\\sin(A+B)+\\sin(A-B)=0$”是“$\\triangle ABC$ 为钝角三角形”的",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分而不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要而不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充分必要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "充电电池是电动汽车的核心部件之一，如何提高充电速度是电池制造商重点关注的研究方向. 已知电池充入的电量 $E$（单位：$\\mathrm{kW}\\cdot\\mathrm{h}$）与充电时间 $t$（单位：$\\mathrm{min}$）满足函数 $E(t)=M(1-e^{-kt})$，其中 $M$ 表示电池的容量，$k$ 表示电池的充电效率. 研究人员对 $A,B$ 两个型号的电池进行充电测试，电池 $A$ 的容量为 $80\\mathrm{kW}\\cdot\\mathrm{h}$，充电 $30\\mathrm{min}$ 充入了 $40\\mathrm{kW}\\cdot\\mathrm{h}$ 的电量；电池 $B$ 的容量为 $60\\mathrm{kW}\\cdot\\mathrm{h}$，充电 $15\\mathrm{min}$ 充入了 $20\\mathrm{kW}\\cdot\\mathrm{h}$ 的电量. 设电池 $A$ 的充电效率为 $k_1$，电池 $B$ 的充电效率为 $k_2$，则",
+      "options": [
+        {
+          "key": "A",
+          "content": "$k_1<k_2$"
+        },
+        {
+          "key": "B",
+          "content": "$k_1>k_2$"
+        },
+        {
+          "key": "C",
+          "content": "$k_1=k_2$"
+        },
+        {
+          "key": "D",
+          "content": "$k_1,k_2$ 大小关系无法确定"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "score": 4,
+      "stem": [
+        "如图，在直角梯形 $ABCD$ 中，$AB\\parallel CD$，$AB\\perp BC$，$AB=2$，$CD=1$，$BC=a(a>0)$，$P$ 为线段 $AD$（含端点）上一个动点，设 $\\overrightarrow{AP}=x\\overrightarrow{AD}$，$\\overrightarrow{PB}\\cdot\\overrightarrow{PC}=y$，对于函数 $y=f(x)$，下面结论中错误的是",
+        {
+          "asset": "a001",
+          "caption": "（第10题图）"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\forall a\\in(0,+\\infty)$，都有 $f(1)=1$"
+        },
+        {
+          "key": "B",
+          "content": "$\\forall a\\in(0,+\\infty)$，函数 $f(x)$ 的最大值都等于4"
+        },
+        {
+          "key": "C",
+          "content": "当 $a=1$ 时，函数 $f(x)$ 是减函数"
+        },
+        {
+          "key": "D",
+          "content": "当 $a=2$ 时，函数 $f(x)$ 的值域为 $[1,4]$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "在 $\\left(x+\\frac{1}{x}\\right)^n$ 的展开式中，若第3项的系数为10，则 $n=$______.",
+      "answer": {
+        "source": "question_document",
+        "content": "5"
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "设函数 $f(x)=\\begin{cases}(x-a+1)(x+1),&x<1,\\\\3^x-a,&x\\ge1.\\end{cases}$\n①当 $a=0$ 时，$f(f(-2))=$______；\n②若 $f(x)$ 恰有2个零点，则 $a$ 的一个取值是______.",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "3",
+          "$(-\\infty,0)\\cup(0,2)\\cup[3,+\\infty)$之一"
+        ],
+        "rubric": [
+          {
+            "content": "第一空：3",
+            "score": 2
+          },
+          {
+            "content": "第二空：$(-\\infty,0)\\cup(0,2)\\cup[3,+\\infty)$之一",
+            "score": 3
+          }
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "在 $\\triangle ABC$ 中，$b=5$，$c=6$，$\\cos A=\\frac{3}{4}$，则 $\\frac{\\sin 2C}{\\sin A}=$______.",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\frac{3}{8}$"
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": [
+        "数学中有许多形状优美，寓意独特的几何体，图1所示的礼品包装盒就是其中之一，这个包装盒是一个八面体，它的示意图如图2所示：下底面 $ABCD$ 是边长为8（单位：$\\mathrm{cm}$）的正方形，$\\triangle EAB$，$\\triangle FBC$，$\\triangle GCD$，$\\triangle HDA$ 均为正三角形，且它们所在的平面都与底面 $ABCD$ 垂直，则该包装盒的上底面 $HEFG$ 面积是______$\\mathrm{cm}^2$，面 $HEA$ 与底面 $ABCD$ 所成夹角的正切值为______.",
+        {
+          "asset": "a002",
+          "caption": "图1"
+        },
+        {
+          "asset": "a003",
+          "caption": "图2"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$32$",
+          "$\\sqrt{6}$"
+        ],
+        "rubric": [
+          {
+            "content": "第一空：$32$",
+            "score": 2
+          },
+          {
+            "content": "第二空：$\\sqrt{6}$",
+            "score": 3
+          }
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "已知数列 $\\{a_n\\}$ 满足 $a_{n+2}=a_{n+1}+2a_n(n=1,2,3,\\cdots)$，且 $a_1=1$. 给出下列四个结论：\n①若 $a_2\\in(0,+\\infty)$，当 $n\\ge3$ 时，$a_{n+1}>a_n$；\n②若 $a_2\\in(-2,0)$，当 $n\\ge3$ 时，$a_{n+1}<a_n$；\n③若 $a_2\\in(-1,0)$，对任意正数 $M$，存在正整数 $N_0$，当 $n>N_0$ 时，$a_n>M$；\n④若 $a_2\\in(-\\infty,-1)$，对任意负数 $M$，存在正整数 $N_0$，当 $n>N_0$ 时，$a_n<M$.\n其中，正确结论的序号是______.",
+      "answer": {
+        "source": "question_document",
+        "content": "①③④",
+        "rubric": [
+          {
+            "content": "无错选，全部选对",
+            "score": 5
+          },
+          {
+            "content": "选对两个",
+            "score": 4
+          },
+          {
+            "content": "选对一个",
+            "score": 2
+          }
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "score": 14,
+      "stem": [
+        "如图，在三棱柱 $ABC-A_1B_1C_1$ 中，四边形 $ABB_1A_1$ 为矩形，$D,E$ 分别为 $AC$，$A_1C_1$ 的中点，$AB=BC=AE=\\sqrt{5}$，$AC=AA_1=2$.",
+        {
+          "asset": "a004",
+          "caption": "（第16题图）"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "（Ⅰ）",
+          "type": "proof",
+          "stem": "求证：$AC\\perp$ 平面 $BDE$；",
+          "answer": {
+            "source": "question_document",
+            "content": "证明：在三棱柱 $ABC-A_1B_1C_1$ 中，四边形 $AA_1C_1C$ 为平行四边形.\n又 $D,E$ 为 $AC,A_1C_1$ 的中点，$\\therefore DE\\parallel AA_1$，且 $DE=AA_1=2$.\n在三角形 $ABC$ 中，$AB=BC=\\sqrt{5}$，$D$ 为 $AC$ 中点，$\\therefore AC\\perp BD$，且 $AD=1$.\n$\\therefore AE^2=ED^2+AD^2$，$\\therefore ED\\perp AC$，且 $AA_1\\perp AC$.\n$\\because DE\\cap BD=D$，$DE,BD\\subset$ 平面 $BDE$，$\\therefore AC\\perp$ 平面 $BDE$."
+          }
+        },
+        {
+          "id": "q016_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "求直线 $DE$ 与平面 $ABE$ 所成角的正弦值；",
+          "answer": {
+            "source": "question_document",
+            "content": "解：又四边形 $ABB_1A_1$ 为矩形，则 $AA_1\\perp AB$，所以 $ED\\perp AB$.\n所以 $ED\\perp$ 面 $ABC$，因此 $ED\\perp DB$.\n如图，以 $D$ 为原点，分别以 $DA,DB,DE$ 为 $x,y,z$ 轴建立空间直角坐标系.\n在直角三角形 $ABD$ 中，$AB=\\sqrt{5}$，$AD=\\frac12 AC=1$，$\\therefore BD=2$.\n$D(0,0,0)$，$E(0,0,2)$，$A(1,0,0)$，$B(0,2,0)$，\n$\\overrightarrow{DE}=(0,0,2)$，$\\overrightarrow{AB}=(-1,2,0)$，$\\overrightarrow{AE}=(-1,0,2)$.\n设平面 $ABE$ 的法向量为 $\\boldsymbol m=(x,y,z)$，\n$\\begin{cases}\\overrightarrow{AB}\\cdot\\boldsymbol m=-x+2y=0,\\\\\\overrightarrow{AE}\\cdot\\boldsymbol m=-x+2z=0,\\end{cases}$\n令 $x=2$，则 $y=1,z=1$，所以 $\\boldsymbol m=(2,1,1)$.\n设直线 $DE$ 与平面 $ABE$ 所成角为 $\\theta$，\n所以 $\\sin\\theta=\\left|\\cos\\langle\\overrightarrow{DE},\\boldsymbol m\\rangle\\right|=\\frac{|\\overrightarrow{DE}\\cdot\\boldsymbol m|}{|\\overrightarrow{DE}||\\boldsymbol m|}=\\frac{2}{2\\times\\sqrt{4+1+1}}=\\frac{\\sqrt6}{6}$."
+          }
+        },
+        {
+          "id": "q016_3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "求点 $D$ 到平面 $ABE$ 的距离.",
+          "answer": {
+            "source": "question_document",
+            "content": "解：设点 $D$ 到平面 $ABE$ 的距离为 $d$，所以 $d=\\frac{|\\overrightarrow{DE}\\cdot\\boldsymbol m|}{|\\boldsymbol m|}=\\frac{2}{\\sqrt6}=\\frac{\\sqrt6}{3}$."
+          }
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "score": 13,
+      "stem": "已知函数 $f(x)=4\\sin\\frac{\\omega x}{2}\\cos\\left(\\frac{\\omega x}{2}-\\frac{\\pi}{3}\\right)+m(\\omega>0)$. 在下列条件①、条件②、条件③这三个条件中，选择可以确定 $\\omega$ 和 $m$ 值的两个条件作为已知.\n条件①：$f(x)$ 最小正周期为 $\\pi$；\n条件②：$f(x)$ 最大值与最小值之和为0；\n条件③：$f(0)=2$.\n注：如果选择多组条件分别解答，按第一个解答计分.",
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求 $f\\left(\\frac{\\pi}{3}\\right)$ 的值；",
+          "answer": {
+            "source": "question_document",
+            "content": "解：$f(x)=4\\sin\\frac{\\omega x}{2}\\left(\\frac12\\cos\\frac{\\omega x}{2}+\\frac{\\sqrt3}{2}\\sin\\frac{\\omega x}{2}\\right)+m$\n$=2\\sin\\frac{\\omega x}{2}\\cos\\frac{\\omega x}{2}+2\\sqrt3\\sin^2\\frac{\\omega x}{2}+m$\n$=\\sin\\omega x+\\sqrt3(1-\\cos\\omega x)+m$\n$=\\sin\\omega x-\\sqrt3\\cos\\omega x+\\sqrt3+m$\n$=2\\sin\\left(\\omega x-\\frac{\\pi}{3}\\right)+\\sqrt3+m$.\n选择条件①②：\n由条件①得，$T=\\frac{2\\pi}{|\\omega|}=\\pi$，又因为 $\\omega>0$，所以 $\\omega=2$.\n由②知，$(2+\\sqrt3+m)+(-2+\\sqrt3+m)=0$，所以 $m=-\\sqrt3$.\n则 $f(x)=2\\sin\\left(2x-\\frac{\\pi}{3}\\right)$，所以 $f\\left(\\frac{\\pi}{3}\\right)=2\\sin\\left(\\frac{2\\pi}{3}-\\frac{\\pi}{3}\\right)=2\\sin\\frac{\\pi}{3}=\\sqrt3$.\n选择条件①③：\n由条件①得，$T=\\frac{2\\pi}{|\\omega|}=\\pi$，又因为 $\\omega>0$，所以 $\\omega=2$.\n由③知，$f(0)=2\\sin\\left(-\\frac{\\pi}{3}\\right)+\\sqrt3+m=2$，所以 $m=2$.\n则 $f(x)=2\\sin\\left(2x-\\frac{\\pi}{3}\\right)+\\sqrt3+2$.\n所以 $f\\left(\\frac{\\pi}{3}\\right)=2\\sin\\frac{\\pi}{3}+\\sqrt3+2=2\\sqrt3+2$."
+          }
+        },
+        {
+          "id": "q017_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "若函数 $f(x)$ 在区间 $[0,a]$ 上是增函数，求实数 $a$ 的最大值.",
+          "answer": {
+            "source": "question_document",
+            "content": "解：令 $-\\frac{\\pi}{2}+2k\\pi\\le 2x-\\frac{\\pi}{3}\\le\\frac{\\pi}{2}+2k\\pi(k\\in\\mathbb{Z})$，\n所以 $-\\frac{\\pi}{12}+k\\pi\\le x\\le\\frac{5\\pi}{12}+k\\pi(k\\in\\mathbb{Z})$，\n所以函数 $f(x)$ 的单调增区间为 $\\left[-\\frac{\\pi}{12}+k\\pi,\\frac{5\\pi}{12}+k\\pi\\right](k\\in\\mathbb{Z})$.\n因为函数 $f(x)$ 在 $[0,a]$ 上单调递增，且 $0\\in\\left[-\\frac{\\pi}{12},\\frac{5\\pi}{12}\\right]$，此时 $k=0$，\n所以 $a\\le\\frac{5\\pi}{12}$，故实数 $a$ 的最大值为 $\\frac{5\\pi}{12}$.\n说明：不可以选择条件②③：\n由②知，$(2+\\sqrt3+m)+(-2+\\sqrt3+m)=0$，所以 $m=-\\sqrt3$；\n由③知，$f(0)=2\\sin\\left(-\\frac{\\pi}{3}\\right)+\\sqrt3+m=2$，所以 $m=2$；矛盾.\n所以函数 $f(x)$ 不能同时满足条件②和③."
+          }
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "score": 13,
+      "stem": [
+        "交通拥堵指数（TPI）是表征交通拥堵程度的客观指标，用 TPI 表示，TPI 越大代表拥堵程度越高. 某平台计算 TPI 的公式为：$\\mathrm{TPI}=\\frac{\\text{实际行程时间}}{\\text{畅通行程时间}}$，并按 TPI 的大小将城市道路拥堵程度划分，如下表所示的4个等级：",
+        {
+          "table": {
+            "caption": "城市道路拥堵程度等级划分",
+            "header": [
+              "TPI",
+              "[1,1.5)",
+              "[1.5,2)",
+              "[2,4)",
+              "不低于4"
+            ],
+            "rows": [
+              [
+                "拥堵等级",
+                "畅通",
+                "缓行",
+                "拥堵",
+                "严重拥堵"
+              ]
+            ]
+          }
+        },
+        "某市2026年元旦及前后共7天与2025年同期的交通高峰期城市道路 TPI 的统计数据如下图",
+        {
+          "asset": "a005",
+          "caption": "2026年与2025年同期交通高峰期城市道路TPI统计图"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "从2025年元旦及前后共7天中任取1天，求这一天交通高峰期城市道路拥堵程度为“拥堵”的概率；",
+          "answer": {
+            "source": "question_document",
+            "content": "解：2025年元旦及前后共7天中，交通高峰期城市道路拥堵程度为“拥堵”有2天.\n设事件 $A=$“从2025年元旦及前后共7天中任取1天，这一天交通高峰期城市道路拥堵程度为‘拥堵’”，\n则 $P(A)=\\frac{2}{7}$."
+          }
+        },
+        {
+          "id": "q018_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "从2026年元旦及前后共7天中任取3天，将这3天中交通高峰期城市道路 TPI 比2025年同日 TPI 高的天数记为 $X$，求 $X$ 的分布列及数学期望 $E(X)$；",
+          "answer": {
+            "source": "question_document",
+            "content": "解：$X$ 的所有可能取值为 $0,1,2$.\n$P(X=0)=\\frac{C_5^3}{C_7^3}=\\frac{2}{7}$，$P(X=1)=\\frac{C_5^2C_2^1}{C_7^3}=\\frac{4}{7}$，$P(X=2)=\\frac{C_5^1C_2^2}{C_7^3}=\\frac{1}{7}$.\n所以 $X$ 的分布列为：$X$ 取 $0,1,2$ 时，$P$ 分别为 $\\frac{2}{7},\\frac{4}{7},\\frac{1}{7}$.\n$E(X)=0\\times\\frac{2}{7}+1\\times\\frac{4}{7}+2\\times\\frac{1}{7}=\\frac{6}{7}$."
+          }
+        },
+        {
+          "id": "q018_3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "把12月29日作为第1天，将2026年元旦前后共7天的交通高峰期城市道路 TPI 依次记为 $a_1,a_2,\\cdots,a_7$，将2025年同期 TPI 依次记为 $b_1,b_2,\\cdots,b_7$. 记 $c_i=a_i-b_i(i=1,2,\\cdots,7)$，$\\bar c=\\frac17\\sum_{i=1}^7c_i$. 请直接写出 $|c_i-\\bar c|$ 取得最大值时 $i$ 的值.",
+          "answer": {
+            "source": "question_document",
+            "content": "6"
+          }
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知椭圆 $C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的离心率为 $\\frac{\\sqrt3}{2}$，圆 $O:x^2+y^2=1$ 经过椭圆 $C$ 的上、下顶点.",
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求椭圆 $C$ 的方程和焦距；",
+          "answer": {
+            "source": "question_document",
+            "content": "解：由题意，$\\begin{cases}e=\\frac ca=\\frac{\\sqrt3}{2},\\\\b=1,\\\\a^2=b^2+c^2,\\end{cases}$ 解得 $a=2,b=1,c=\\sqrt3$.\n所求椭圆方程为 $\\frac{x^2}{4}+y^2=1$. 所以焦距 $2c=2\\sqrt3$."
+          }
+        },
+        {
+          "id": "q019_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "已知椭圆左顶点为 $A$，点 $P,Q$ 分别是椭圆 $C$ 和圆 $O$ 上的动点（$P,Q$ 不在坐标轴上），且直线 $PQ$ 与 $x$ 轴平行，线段 $AP$ 的垂直平分线与 $y$ 轴交于点 $M$，圆 $O$ 在点 $Q$ 处的切线与 $y$ 轴交于点 $N$. 求线段 $MN$ 长度的最小值.",
+          "answer": {
+            "source": "question_document",
+            "content": "解：设 $P(x_0,y_0)(x_0y_0\\ne0)$ 且 $\\frac{x_0^2}{4}+y_0^2=1$.\n由题意，设 $Q(x_1,y_0)(x_1y_0\\ne0)$ 且 $x_1^2+y_0^2=1$.\n因为 $A(-2,0)$，所以线段 $AP$ 的中点为 $\\left(\\frac{x_0-2}{2},\\frac{y_0}{2}\\right)$.\n又直线 $AP$ 的斜率为 $k_{AP}=\\frac{y_0}{x_0+2}$，所以线段 $AP$ 的中垂线的斜率为 $-\\frac{x_0+2}{y_0}$.\n故线段 $AP$ 的中垂线方程为 $y-\\frac{y_0}{2}=-\\frac{x_0+2}{y_0}\\left(x-\\frac{x_0-2}{2}\\right)$.\n令 $x=0$，得 $y_M=\\frac{y_0}{2}+\\frac{(x_0+2)(x_0-2)}{2y_0}=\\frac{x_0^2+y_0^2-4}{2y_0}$.\n由 $\\frac{x_0^2}{4}+y_0^2=1$，可得 $x_0^2-4=-4y_0^2$，代入上式，得 $y_M=\\frac{-3y_0^2}{2y_0}=-\\frac32y_0$，所以 $M\\left(0,-\\frac32y_0\\right)$.\n因为直线 $OQ$ 的斜率为 $k_{OQ}=\\frac{y_0}{x_1}$，所以圆 $O$ 在点 $Q$ 处的切线斜率为 $-\\frac{x_1}{y_0}$.\n所以切线方程为 $y-y_0=-\\frac{x_1}{y_0}(x-x_1)$.\n令 $x=0$ 得 $y_N=y_0+\\frac{x_1^2}{y_0}=\\frac{x_1^2+y_0^2}{y_0}=\\frac1{y_0}$，所以 $N\\left(0,\\frac1{y_0}\\right)$.\n所以线段 $MN$ 长度\n$|MN|=|y_N-y_M|=\\left|\\frac1{y_0}+\\frac32y_0\\right|=\\frac1{|y_0|}+\\frac32|y_0|\\ge2\\sqrt{\\frac32}=\\sqrt6$.\n（当且仅当 $\\frac1{|y_0|}=\\frac32|y_0|$，即 $y_0=\\pm\\frac{\\sqrt6}{3}$ 时等号成立）\n所以线段 $MN$ 长度的最小值为 $\\sqrt6$."
+          }
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知函数 $f(x)=\\ln(ax+1)$ 与 $g(x)=2\\sqrt{x+1}$ 在 $x=0$ 处的切线平行.",
+      "parts": [
+        {
+          "id": "q020_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求 $a$ 的值；",
+          "answer": {
+            "source": "question_document",
+            "content": "解：$f'(x)=\\frac{a}{ax+1}$，$g'(x)=\\frac1{\\sqrt{x+1}}$，\n因为函数 $f(x)$ 与 $g(x)$ 在 $x=0$ 处的切线平行，所以 $\\begin{cases}f'(0)=a,\\\\g'(0)=1,\\end{cases}$\n又 $f(0)\\ne g(0)$，因此 $a=1$."
+          }
+        },
+        {
+          "id": "q020_2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "求证：$f(x)\\le e^x-1$；",
+          "answer": {
+            "source": "question_document",
+            "content": "证明：令 $G(x)=e^x-1-\\ln(x+1)(x>-1)$，\n$G'(x)=e^x-\\frac1{x+1}=\\frac{(x+1)e^x-1}{x+1}$.\n令 $m(x)=(x+1)e^x-1$ 与 $G'(x)$ 符号相同，则 $m'(x)=(x+2)e^x>0$，$m(x)$ 在 $(-1,+\\infty)$ 上为增函数.\n又 $m(0)=0$，则 $m(x)$ 在 $(-1,+\\infty)$ 上有且仅有一个零点 $x=0$.\n当 $x>0$ 时，$m(x)>0$，$G'(x)>0$，在 $(0,+\\infty)$ 上 $G(x)$ 为增函数；\n当 $-1<x<0$ 时，$m(x)<0$，$G'(x)<0$，$G(x)$ 在 $(-1,0)$ 上为减函数.\n则函数在 $x=0$ 处取得最小值 $G(0)=0$，所以 $f(x)\\le e^x-1$ 成立."
+          }
+        },
+        {
+          "id": "q020_3",
+          "label": "（Ⅲ）",
+          "type": "proof",
+          "stem": "令 $h(x)=xf(x)-\\cos x$，问函数 $h(x)$ 图象上是否存在关于原点对称的点？若存在，试确定对称点的组数；若不存在，请说明理由.",
+          "answer": {
+            "source": "question_document",
+            "content": "解：设点 $P(m,n)$ 为函数 $h(x)$ 图象上的点，则 $P(m,n)$ 关于原点对称的点为 $P'(-m,-n)$.\n$\\begin{cases}m\\ln(m+1)-\\cos m=n,\\\\-m\\ln(-m+1)-\\cos m=-n,\\end{cases}$\n$\\Rightarrow m\\ln\\frac{m+1}{1-m}-2\\cos m=0$.\n设函数 $F(m)=m\\ln\\frac{m+1}{1-m}-2\\cos m(-1<m<1)$.\n又 $F(-m)=-m\\ln\\frac{-m+1}{1+m}-2\\cos(-m)=m\\ln\\frac{1+m}{1-m}-2\\cos m=F(m)$，$F(m)$ 为偶函数.\n当 $0\\le m<1$ 时，$F'(m)=\\ln\\frac{m+1}{1-m}+\\frac{2m}{1-m^2}+2\\sin m$.\n$\\because\\frac{m+1}{1-m}=\\frac{-(1-m)+2}{1-m}=\\frac2{1-m}-1\\ge1$，\n$\\therefore\\ln\\frac{m+1}{1-m}\\ge0$，则 $F'(m)\\ge0$，所以函数 $F(m)$ 为增函数，$F(m)\\ge F(0)=-2$.\n$F\\left(\\frac45\\right)=\\frac85\\ln3-2\\cos\\frac45>\\frac85-2\\cos\\frac45=2\\left(\\frac45-\\cos\\frac45\\right)>2\\left(\\frac45-\\cos\\frac{\\pi}{4}\\right)>0$，\n即方程 $F(m)=0$ 在 $[0,1)$ 上有唯一解.\n综上可知函数 $h(x)$ 图象上存在唯一一对关于原点对称的点."
+          }
+        }
+      ],
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知数列 $A:a_1,a_2,\\cdots,a_N(N\\ge3)$ 的各项均为正整数，设集合 $T=\\{x|x=a_j-a_i,1\\le i<j\\le N\\}$，记 $T$ 的元素个数为 $P(T)$.",
+      "parts": [
+        {
+          "id": "q021_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "若数列 $A:1,2,4,3$，求集合 $T$，并写出 $P(T)$ 的值；",
+          "answer": {
+            "source": "question_document",
+            "content": "解：因为 $a_1=1,a_2=2,a_3=4,a_4=3$，所以 $T=\\{1,2,3,-1\\}$，$P(T)=4$."
+          }
+        },
+        {
+          "id": "q021_2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "若 $A$ 是递增数列，求证：“$P(T)=N-1$”的充要条件是“$A$ 为等差数列”；",
+          "answer": {
+            "source": "question_document",
+            "content": "证明：充分性：若 $A$ 是等差数列，设公差为 $d$.\n因为数列 $A$ 是递增数列，所以 $d>0$.\n则当 $j>i$ 时，$a_j-a_i=(j-i)d$.\n所以 $T=\\{d,2d,\\cdots,(N-1)d\\}$，$P(T)=N-1$.\n必要性：若 $P(T)=N-1$.\n因为 $A$ 是递增数列，所以 $a_2-a_1<a_3-a_1<\\cdots<a_N-a_1$，\n所以 $a_2-a_1,a_3-a_1,\\cdots,a_N-a_1\\in T$，且互不相等.\n所以 $T=\\{a_2-a_1,a_3-a_1,\\cdots,a_N-a_1\\}$.\n又 $a_3-a_2<a_4-a_2<\\cdots<a_{N-1}-a_2<a_N-a_2<a_N-a_1$，\n所以 $a_3-a_2,a_4-a_2,\\cdots,a_N-a_2,a_N-a_1\\in T$，且互不相等.\n所以 $a_3-a_2=a_2-a_1$，$a_4-a_2=a_3-a_1$，$\\cdots$，$a_N-a_2=a_{N-1}-a_1$.\n所以 $a_2-a_1=a_3-a_2=\\cdots=a_N-a_{N-1}$，所以 $A$ 为等差数列."
+          }
+        },
+        {
+          "id": "q021_3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "若 $N=2n+1$，数列 $A$ 由 $1,2,3,\\cdots,n,2n$ 这 $n+1$ 个数组成，且这 $n+1$ 个数在数列 $A$ 中每个至少出现一次，求 $P(T)$ 的取值个数.",
+          "answer": {
+            "source": "question_document",
+            "content": "解：因为数列 $A$ 由 $1,2,3,\\cdots,n,2n$ 这 $n+1$ 个数组成，任意两个不同的数作差，差值只可能为 $\\pm1,\\pm2,\\pm3,\\cdots,\\pm(n-1)$ 和 $\\pm(2n-1),\\pm(2n-2),\\cdots,\\pm n$，共 $2(n-1)+2n=4n-2$ 个不同的值；且对任意的 $m=1,2,3,\\cdots,n-1,n,\\cdots,2n-1$，$m$ 和 $-m$ 这两个数中至少有一个在集合 $T$ 中.\n又因为 $1,2,3,\\cdots,n,2n$ 这 $n+1$ 个数在数列 $A$ 中共出现 $N=2n+1$ 次，所以数列 $A$ 中存在 $a_i=a_j(i\\ne j)$，所以 $0\\in T$.\n综上，$P(T)\\le4n-1$，且 $P(T)\\ge2n$.\n设数列 $A_0:1,1,2,2,3,3,4,4,\\cdots,n,n,2n$，此时 $T=\\{0,1,2,\\cdots,2n-1\\}$，$P(T)=2n$.\n现对数列 $A_0$ 分别作如下变换：\n把一个1移动到2,3之间，得到数列：$1,2,2,1,3,3,4,4,\\cdots,n,n,2n$，此时 $T=\\{0,1,2,3,\\cdots,(2n-1),-1\\}$，$P(T)=2n+1$.\n把一个1移动到3,4之间，得到数列：$1,2,2,3,3,1,4,4,\\cdots,n,n,2n$，此时 $T=\\{0,1,2,3,\\cdots,(2n-1),-1,-2\\}$，$P(T)=2n+2$.\n$\\cdots\\cdots$\n把一个1移动到 $n-1,n$ 之间，得到数列：$1,2,2,3,3,4,4,\\cdots,n-1,n-1,1,n,n,2n$，此时 $T=\\{0,1,2,3,\\cdots,(2n-1),-1,-2,\\cdots,2-n\\}$，$P(T)=2n+n-2=3n-2$.\n把一个1移动到 $n,2n$ 之间，得到数列：$1,2,2,3,3,4,4,\\cdots,n,n,1,2n$，此时 $T=\\{0,1,2,3,\\cdots,2n-1,-1,-2,\\cdots,1-n\\}$，$P(T)=2n+n-1=3n-1$.\n再对数列 $A_0$ 依次作如下变换：\n把一个1移为 $2n$ 的后一项，得到数列 $A_1:1,2,2,3,3,4,4,\\cdots,n,n,2n,1$，此时 $T=\\{0,1,2,3,\\cdots,2n-1,-1,-2,\\cdots,1-n,1-2n\\}$，$P(T)=3n$；\n再把一个2移为 $2n$ 的后一项，得到数列 $A_2:1,2,3,3,4,4,\\cdots,n,n,2n,2,1$，此时 $T=\\{0,1,2,3,\\cdots,2n-1,-1,-2,\\cdots,1-n,1-2n,2-2n\\}$，$P(T)=3n+1$；\n依此类推……\n最后把一个 $n$ 移为 $2n$ 的后一项，得到数列 $A_n:1,2,3,4,\\cdots,n,2n,n,n-1,\\cdots,2,1$，此时 $T=\\{0,1,2,3,\\cdots,2n-1,-1,-2,\\cdots,1-n,1-2n,2-2n,\\cdots,-n\\}$，$P(T)=4n-1$.\n综上所述，$P(T)$ 可以取到从 $2n$ 到 $4n-1$ 的所有 $2n$ 个整数值，所以 $P(T)$ 的取值个数为 $2n$."
+          }
+        }
+      ],
+      "pages": [
+        6
+      ]
+    }
+  ]
+}

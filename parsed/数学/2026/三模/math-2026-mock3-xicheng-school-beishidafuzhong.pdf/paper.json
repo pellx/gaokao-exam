@@ -1,0 +1,648 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2026|三模|北师大附中|数学|三模",
+    "title": "2026北京北师大附中高三三模数学试题及答案",
+    "year": 2026,
+    "kind": "三模",
+    "subject": "数学",
+    "district": "西城",
+    "school": "北师大附中",
+    "variant": "三模",
+    "academic_year": "2025-2026"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2026/三模/math-2026-mock3-xicheng-school-beishidafuzhong.pdf",
+    "page_count": 9,
+    "sha256": "951928f085da9104a1e270c9e6afbbc0bd9fb1ba030c204ffde74ca395c4e3d9"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "已核对第1—8页页图；第9页为北京高考在线平台简介及二维码广告，已剔除，不转录。",
+      "本PDF未附答案或评分参考，故所有题目均省略answer字段。",
+      "第14题、第16题配图按页图归属登记为assets；第18题数据表按页图逐格转录。",
+      "第8页第21题数表矩阵字号较小，已按页图逐项核对。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "4dc3f0e4611a8597397960c0919c85a28047ee25857e0f6d5cc4e8871db15261",
+      "page": 3,
+      "bbox": [
+        400.7,
+        538.2,
+        514.8,
+        661.6
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "a9727909cee70d4accfc2e6324e54ca17e31f81e48c8a61099230ee3ecf0448f",
+      "page": 4,
+      "bbox": [
+        315.7,
+        498.7,
+        523.0,
+        644.4
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "(1)",
+      "type": "single_choice",
+      "stem": "已知集合 $M=\\{x\\mid x+2\\ge0\\}$，$N=\\{x\\mid x-1<0\\}$，则 $M\\cap N=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\{x\\mid -2\\le x<1\\}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\{x\\mid -2<x\\le1\\}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\{x\\mid x\\ge-2\\}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\{x\\mid x<1\\}$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "(2)",
+      "type": "single_choice",
+      "stem": "在复平面内，复数 $z=\\dfrac{2-i}{i}$ 的共轭复数 $\\overline{z}$ 对应的点的坐标是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$(-1,-2)$"
+        },
+        {
+          "key": "B",
+          "content": "$(-1,2)$"
+        },
+        {
+          "key": "C",
+          "content": "$(-2,-1)$"
+        },
+        {
+          "key": "D",
+          "content": "$(-2,1)$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "(3)",
+      "type": "single_choice",
+      "stem": "已知数列 $\\{a_n\\}$，$\\{b_n\\}$ 都是等差数列，$a_1+b_1=3$，$a_3+b_3=9$，则 $a_6+b_6=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "12"
+        },
+        {
+          "key": "B",
+          "content": "15"
+        },
+        {
+          "key": "C",
+          "content": "18"
+        },
+        {
+          "key": "D",
+          "content": "24"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "(4)",
+      "type": "single_choice",
+      "stem": "已知抛物线 $C:y^2=2mx$ 上的点到其准线的距离的最小值为 $2$，则 $m=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$2$"
+        },
+        {
+          "key": "B",
+          "content": "$4$"
+        },
+        {
+          "key": "C",
+          "content": "$\\pm2$"
+        },
+        {
+          "key": "D",
+          "content": "$\\pm4$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "(5)",
+      "type": "single_choice",
+      "stem": "已知非零实数 $a,b$ 满足 $a+b>1$，则",
+      "options": [
+        {
+          "key": "A",
+          "content": "$a^{-1}+b^{-1}>1$"
+        },
+        {
+          "key": "B",
+          "content": "$a^2+b^2>1$"
+        },
+        {
+          "key": "C",
+          "content": "$3a^2+2b^2>1$"
+        },
+        {
+          "key": "D",
+          "content": "$a^3+b^3>1$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "(6)",
+      "type": "single_choice",
+      "stem": "已知函数 $f(x)$ 是偶函数，当 $x\\ge0$ 时，$f(x)=\\begin{cases}2^x+m,&0\\le x<2,\\\\[2mm]\\dfrac{8}{x}+m,&x\\ge2.\\end{cases}$ 若 $y=f(x)$ 的图象与 $x$ 轴恰有 $4$ 个公共点，则 $m$ 的取值范围是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$(-\\infty,-4)$"
+        },
+        {
+          "key": "B",
+          "content": "$(-4,-1)$"
+        },
+        {
+          "key": "C",
+          "content": "$(-4,-1]$"
+        },
+        {
+          "key": "D",
+          "content": "$(-1,+\\infty)$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "(7)",
+      "type": "single_choice",
+      "stem": "已知 $\\boldsymbol a,\\boldsymbol b$ 为非零向量，则“$\\boldsymbol a+\\boldsymbol b$ 与 $\\boldsymbol a-\\boldsymbol b$ 共线”是“$\\boldsymbol a$ 与 $\\boldsymbol b$ 共线”的",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分而不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要而不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充分必要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "(8)",
+      "type": "single_choice",
+      "stem": "已知函数 $f(x)=\\sin\\omega x+\\sqrt3\\cos\\omega x(\\omega>0)$．若 $f(x)$ 在区间 $\\left[0,\\dfrac{\\pi}{3}\\right]$ 上既不是增函数也不是减函数，则 $\\omega$ 的取值范围是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\left(0,\\dfrac12\\right)$"
+        },
+        {
+          "key": "B",
+          "content": "$(0,1)$"
+        },
+        {
+          "key": "C",
+          "content": "$\\left(\\dfrac12,+\\infty\\right)$"
+        },
+        {
+          "key": "D",
+          "content": "$(1,+\\infty)$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "(9)",
+      "type": "single_choice",
+      "stem": "某企业采用大模型训练一款智能协作机器人，该机器人完成单次精密装配任务所需时间 $t$（单位：秒）与训练迭代次数 $n(n\\in\\mathbf{N}^*)$ 的函数关系式为 $t(n)=50e^{-0.1n}+10$．定义“边际时间缩短量”为 $\\Delta t(n)=t(n)-t(n+1)$，当 $\\Delta t(n)<0.5$ 时，继续训练节省的工时收益将低于算力成本，应停止训练．则达到停止训练条件的迭代次数 $n$ 至少为（参考数据：$e^{-0.1}\\approx0.90,\\ln10\\approx2.30$）",
+      "options": [
+        {
+          "key": "A",
+          "content": "22"
+        },
+        {
+          "key": "B",
+          "content": "24"
+        },
+        {
+          "key": "C",
+          "content": "26"
+        },
+        {
+          "key": "D",
+          "content": "28"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "(10)",
+      "type": "single_choice",
+      "stem": "已知 $\\Omega=\\{(x,y)\\mid x+y=2\\}$，$\\Gamma=\\{(x,y)\\mid x^2-xy+1=0,x>0\\}$ 是平面直角坐标系中的点集，则",
+      "options": [
+        {
+          "key": "A",
+          "content": "对任意不同的两点 $A,B\\in\\Omega$，存在点 $C\\in\\Gamma$，使得 $\\triangle ABC$ 为正三角形"
+        },
+        {
+          "key": "B",
+          "content": "对任意不同的两点 $A,B\\in\\Omega$，存在点 $C\\in\\Gamma$，使得 $\\triangle ABC$ 为等腰直角三角形"
+        },
+        {
+          "key": "C",
+          "content": "对任意点 $A\\in\\Gamma$，存在点 $B\\in\\Gamma$，$C,D\\in\\Omega$，使得四边形 $ABCD$ 为菱形"
+        },
+        {
+          "key": "D",
+          "content": "存在互不重合的四点 $A,B\\in\\Omega$，$C,D\\in\\Gamma$，使得四边形 $ABCD$ 为正方形"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "(11)",
+      "type": "fill_blank",
+      "stem": "已知双曲线 $C:\\dfrac{x^2}{a^2}-y^2=1(a>0)$ 的一条渐近线方程为 $y=2x$，则 $a=$______．",
+      "score": 5,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "(12)",
+      "type": "fill_blank",
+      "stem": "已知 $(x-2)^4=a_0+a_1x+a_2x^2+a_3x^3+a_4x^4$，则 $a_1+a_2+a_3=$______．",
+      "score": 5,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "(13)",
+      "type": "fill_blank",
+      "stem": "已知 $\\alpha,\\beta\\in(0,\\pi)$，且 $\\sin\\alpha+\\sin\\left(\\beta-\\dfrac{\\pi}{2}\\right)=0$，$\\sin\\beta+\\cos\\alpha=0$．则满足条件的一组 $\\alpha,\\beta$ 的值可以是 $\\alpha=$______，$\\beta=$______．",
+      "score": 5,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "(14)",
+      "type": "fill_blank",
+      "stem": [
+        "如图，两个完全相同的正四棱柱 $\\Omega_1$ 和 $\\Omega_2$ “垂直贯穿”构成一个多面体，其中 $\\Omega_1$ 的侧棱与 $\\Omega_2$ 的侧棱垂直．$\\Omega_1$ 的一组相对的侧棱与 $\\Omega_2$ 的一组相对的侧棱分别交于 $A,B,C,D$ 四点，另外一组相对的侧棱与 $\\Omega_2$ 的另一组相对的侧棱分别交于 $O,O_1$ 两点．已知 $\\Omega_1$ 和 $\\Omega_2$ 的底面边长为 $\\sqrt2$，侧棱长为 $3$，则该多面体的体积为______．",
+        {
+          "asset": "a001",
+          "caption": "第14题图"
+        }
+      ],
+      "score": 5,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "(15)",
+      "type": "fill_blank",
+      "stem": "已知数列 $\\{a_n\\}$ 满足 $2a_{n+1}=(a_n-2)^2+4$，给出下列四个结论：\n①$\\exists a_1\\in\\mathbb{R}$，使得 $\\{a_n\\}$ 为常数列；\n②若 $a_1=1$，则 $a_n<3$；\n③若 $a_1=-1$，则 $\\exists M\\in\\mathbb{R}$，使得 $n>m$ 时，$a_n<M$；\n④若 $a_1>4$，则 $\\{a_n\\}$ 为递增数列．\n其中所有正确结论的序号是______．",
+      "score": 5,
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "(16)",
+      "type": "composite",
+      "stem": [
+        "如图，在五面体 $ABCDFE$ 中，平面 $ABCD\\perp$ 平面 $ADFE$，底面 $ABCD$ 是边长为 $2$ 的菱形，$AE=DF$，$EF=1$，$\\angle EAD=60^\\circ$．",
+        {
+          "asset": "a002",
+          "caption": "第16题图"
+        }
+      ],
+      "score": 13,
+      "parts": [
+        {
+          "id": "q016_p1",
+          "label": "（Ⅰ）",
+          "type": "proof",
+          "stem": "若点 $M,N$ 分别为棱 $DF$ 和棱 $BC$ 的中点，求证：$MN\\parallel$ 平面 $ABF$；"
+        },
+        {
+          "id": "q016_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "若 $\\angle BAD=90^\\circ$，求直线 $DE$ 与平面 $ABF$ 所成的角．"
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "(17)",
+      "type": "composite",
+      "stem": "已知在 $\\triangle ABC$ 中，$a\\sin B=\\sqrt3 b\\cos\\dfrac{B+C}{2}$．",
+      "score": 14,
+      "parts": [
+        {
+          "id": "q017_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求角 $A$；"
+        },
+        {
+          "id": "q017_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "从条件①、条件②、条件③这三组条件中选择一个作为已知，使 $\\triangle ABC$ 存在且唯一确定，并求 $AC$ 边上的高．\n①$a=7$，$\\tan(B-A)=\\dfrac{5\\sqrt3}{11}$；\n②$a=7$，$S_{\\triangle ABC}=6\\sqrt3$；\n③$b+c=11$，$\\sin C=\\dfrac{3\\sqrt3}{14}$．\n注：如果选择的条件不符合要求，第（Ⅱ）问得 $0$ 分；如果选择多个符合要求的条件分别解答，按第一个解答计分．"
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "(18)",
+      "type": "composite",
+      "stem": [
+        "2026年4月19日北京亦庄半程马拉松比赛圆满结束，1.2万名跑者与超百支机器人赛队“人机共跑”．最终齐天大圣队的“闪电”机器人以50分26秒夺冠，超越人类半马世界纪录．现从国内研发机器人的尖端企业中，随机搜集10支参赛队伍，得到相关数据如下表：",
+        {
+          "table": {
+            "caption": "第18题表",
+            "header": [
+              "最终排名",
+              "参赛队伍",
+              "操控方式",
+              "完赛时间(min)",
+              "加权系数"
+            ],
+            "rows": [
+              [
+                "1",
+                "齐天大圣队",
+                "自主导航",
+                "50.26",
+                "1"
+              ],
+              [
+                "2",
+                "雷霆闪电队",
+                "自主导航",
+                "50.56",
+                "1"
+              ],
+              [
+                "3",
+                "星火燎原队",
+                "自主导航",
+                "53.01",
+                "1"
+              ],
+              [
+                "4",
+                "南天门战队",
+                "自主导航",
+                "54.24",
+                "1"
+              ],
+              [
+                "5",
+                "逐鹿狂飙队",
+                "自主导航",
+                "55.01",
+                "1"
+              ],
+              [
+                "6",
+                "绝影赤兔队",
+                "遥控操作",
+                "48.19",
+                "1.2"
+              ],
+              [
+                "7",
+                "北创天工队",
+                "自主导航",
+                "75",
+                "1"
+              ],
+              [
+                "8",
+                "小米追风队",
+                "遥控操作",
+                "暂未公布",
+                "1.2"
+              ],
+              [
+                "9",
+                "优必选行者",
+                "遥控操作",
+                "暂未公布",
+                "1.2"
+              ],
+              [
+                "10",
+                "华为跃动队",
+                "遥控操作",
+                "暂未公布",
+                "1.2"
+              ]
+            ]
+          }
+        },
+        "其中最终排名按照最终成绩从小到大排序而成，最终成绩=完赛时间×加权系数．"
+      ],
+      "score": 13,
+      "parts": [
+        {
+          "id": "q018_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "在上述10支参赛队伍中随机选出3支队伍，求所选3支队伍中恰有2支队伍的机器人采用自主导航完赛的概率；"
+        },
+        {
+          "id": "q018_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "假设样本数据代表了国内研发机器人尖端企业的发展情况，用频率估计概率．从国内研发机器人尖端企业中随机选择两款机器人参加半程马拉松友谊赛，假设它们的长跑成绩互相独立，设这两款机器人中最终成绩不超过 $60\\min$ 的个数为 $X$，求出 $X$ 的分布列和数学期望 $E(X)$；"
+        },
+        {
+          "id": "q018_p3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "2026年3月乌干达选手基普利莫以57分20秒的成绩打破男子半马世界纪录．在样本中随机选出 $k(2\\le k\\le10,k\\in\\mathbf{N}^*)$ 支队伍，记 $p_k$ 为选出的队伍中恰有2支队伍最终成绩超过男子半马世界纪录的概率，当 $p_k$ 最大时，直接写出此时 $k$ 的值．（结论不要求证明）"
+        }
+      ],
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "(19)",
+      "type": "composite",
+      "stem": "已知椭圆 $W:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1(a>b>0)$ 的离心率为 $\\dfrac{\\sqrt{10}}{4}$，$A$ 为椭圆 $W$ 上一点，且点 $A$ 到椭圆 $W$ 的两个焦点的距离之和等于 $4\\sqrt2$．",
+      "score": 15,
+      "parts": [
+        {
+          "id": "q019_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求椭圆 $W$ 的方程；"
+        },
+        {
+          "id": "q019_p2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "设 $C(0,1)$，$D(0,4)$，过点 $D$ 的直线 $l$ 与椭圆交于 $M,N$ 两点；连接 $CM,CN$ 分别交椭圆 $W$ 于 $P,Q$ 两点，求证：直线 $PQ$ 过定点．"
+        }
+      ],
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "(20)",
+      "type": "composite",
+      "stem": "已知函数 $f(x)=\\ln|x-a|+2\\sqrt{2a-x}$，$g(x)=\\ln(2x)+\\dfrac12-x^2e^{-x}$．",
+      "score": 15,
+      "parts": [
+        {
+          "id": "q020_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "当 $a=0$ 时，求曲线 $y=f(x)$ 在点 $(-1,f(-1))$ 处的切线斜率；"
+        },
+        {
+          "id": "q020_p2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "求证：对任意 $x\\in[2,+\\infty)$，$g(x)>1$ 恒成立；"
+        },
+        {
+          "id": "q020_p3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "设函数 $h(x)=xf(x)-2x\\sqrt{2a-x}+a(x-1)e^x(a>1)$，曲线 $y=h(x)$ 在点 $A(-a,h(-a))$ 处的切线为 $l$，直线 $l$ 与 $x$ 轴，$y$ 轴分别交于点 $B(m,0),C(0,n)$．求使得 $m+n>0$ 成立的整数 $a$ 的最小值．（参考数据：$\\ln2\\approx0.69,e^2\\approx7.39,e^3\\approx20.09$）"
+        }
+      ],
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "(21)",
+      "type": "composite",
+      "stem": "$A$ 是一个4行4列的数表，记其第 $i$ 行第 $j$ 列的数字为 $a_{ij}$，$a_{ij}\\in\\{0,1\\}$．若 $A$ 的每一行和每一列中同一数字恰出现2次，则称 $A$ 为 $\\Gamma$ 方．\n定义 $A$ 的一次翻转操作为：对于 $A$ 中任意四个数 $a_{i_1j_1},a_{i_1j_2},a_{i_2j_1},a_{i_2j_2}(i_1<i_2,j_1<j_2)$，将 $a_{i_1j_1}$ 替换为 $a_{i_2j_2}$，$a_{i_2j_2}$ 替换为 $a_{i_1j_1}$，$a_{i_2j_1}$ 替换为 $a_{i_1j_2}$，$a_{i_1j_2}$ 替换为 $a_{i_2j_1}$，其余位置的数保持不变．\n若数表 $B$ 可由数表 $A$ 通过若干次翻转操作得到，则称 $A$ 与 $B$ 可连通，否则称 $A$ 与 $B$ 不可连通．\n给定 $\\Gamma$ 方 $A=\\begin{pmatrix}1&0&1&0\\\\0&1&0&1\\\\1&0&1&0\\\\0&1&0&1\\end{pmatrix}$．",
+      "score": 15,
+      "parts": [
+        {
+          "id": "q021_p1",
+          "label": "（Ⅰ）",
+          "type": "short_answer",
+          "stem": "已知 $C_1=\\begin{pmatrix}1&1&0&0\\\\1&1&0&1\\\\0&0&1&1\\\\0&0&1&1\\end{pmatrix}$，$C_2=\\begin{pmatrix}1&0&0&1\\\\0&1&0&1\\\\1&0&1&0\\\\0&1&1&0\\end{pmatrix}$，直接判断 $C_1$，$C_2$ 能否由 $A$ 通过一次翻转操作得到；"
+        },
+        {
+          "id": "q021_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "设 $\\Gamma$ 方 $D=\\begin{pmatrix}1&1&0&0\\\\1&0&1&0\\\\0&1&0&1\\\\0&0&1&1\\end{pmatrix}$，问 $D$ 能否与 $A$ 连通？若能连通，求出所需翻转操作的次数 $n$ 的最小值；若不能，说明理由；"
+        },
+        {
+          "id": "q021_p3",
+          "label": "（Ⅲ）",
+          "type": "proof",
+          "stem": "是否存在与 $A$ 不可连通的 $\\Gamma$ 方？说明理由．"
+        }
+      ],
+      "pages": [
+        8
+      ]
+    }
+  ]
+}

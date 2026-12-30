@@ -1,0 +1,1002 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2025|三模|十一学校|数学|三模",
+    "title": "2025年北京十一学校高三三模数学试题及答案",
+    "year": 2025,
+    "kind": "三模",
+    "subject": "数学",
+    "district": "海淀",
+    "school": "十一学校",
+    "variant": "三模",
+    "academic_year": "2024-2025"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2025/三模/math-2025-mock3-haidian-school-shiyixuexiao.pdf",
+    "page_count": 28,
+    "sha256": "8626ce96affaabe7f0dfac008f3cde1958dfd3927cb2f6aae7e60b30cbac2cf9"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "已核对第1-5页试题、第6-27页参考答案；第28页为广告页未转录。",
+      "表格与图形按页图核对；部分OCR公式、下标和分式已据页图校正。",
+      "第16题条件选择、第17题折叠图、第18题表与柱状图、第21题定义均已核对。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "694a6dfb0dda9ba33de7ab84d554757dde4e7a71a9df4869e30bcb2d998e73a5",
+      "page": 1,
+      "bbox": [
+        36.7,
+        619.1,
+        141.2,
+        714.7
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "22e3205bfcb7495c20ff3d805c7e947acf51e00e50ab7815dcc967af9ebdacc4",
+      "page": 2,
+      "bbox": [
+        35.0,
+        78.2,
+        175.5,
+        172.8
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "f395c6d55cc1759c9babc507e6e73820c958ed558c679d794364ae4d4c74f61c",
+      "page": 2,
+      "bbox": [
+        33.6,
+        250.2,
+        561.4,
+        447.0
+      ]
+    },
+    "a004": {
+      "path": "assets/a004.png",
+      "kind": "image",
+      "sha256": "08ea87b9731a55e8b9988ef7cd427bfd93a4cff028410f9eddc65bad379bd9b7",
+      "page": 2,
+      "bbox": [
+        30.5,
+        666.1,
+        176.8,
+        794.3
+      ]
+    },
+    "a005": {
+      "path": "assets/a005.png",
+      "kind": "image",
+      "sha256": "880d83bdaac22bf466e8edd870fe55b258498f056aed2df34b30e52dc4a59978",
+      "page": 3,
+      "bbox": [
+        33.2,
+        411.4,
+        204.3,
+        530.7
+      ]
+    },
+    "a006": {
+      "path": "assets/a006.png",
+      "kind": "image",
+      "sha256": "e8869ec442d2aa6098efdc2718fbce4c7493895e863436656e562f6a96959b91",
+      "page": 3,
+      "bbox": [
+        356.4,
+        560.8,
+        576.1,
+        669.1
+      ]
+    },
+    "a007": {
+      "path": "assets/a007.png",
+      "kind": "image",
+      "sha256": "84abb678d3a127878b4480045e0cf8cf3e0839d0e98fa56163774cb7be03a600",
+      "page": 4,
+      "bbox": [
+        163.7,
+        376.7,
+        442.2,
+        536.0
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "$A=\\{x|-1<x<2\\}$，$B=\\{x|x\\ge0\\}$，则 $A\\cap B$ 等于（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\{x|x>-1\\}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\{x|-1<x\\le0\\}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\{x|0\\le x<2\\}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\{x|0<x<2\\}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "若复数 $z$ 满足 $\\frac{2}{z}=1-i$，则 $z=$（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$1+i$"
+        },
+        {
+          "key": "B",
+          "content": "$1-i$"
+        },
+        {
+          "key": "C",
+          "content": "$-1+i$"
+        },
+        {
+          "key": "D",
+          "content": "$-1-i$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "已知向量 $\\vec a=(1,3)$，$\\vec b=(1,-1)$，$\\vec c=(-2,4)$，则 $\\vec b\\cdot(\\vec a+\\vec c)=$（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-8$"
+        },
+        {
+          "key": "B",
+          "content": "$8$"
+        },
+        {
+          "key": "C",
+          "content": "$-4$"
+        },
+        {
+          "key": "D",
+          "content": "$4$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "在 $(x+1)^n$ 的展开式中，$x^2$ 的系数为 $15$，则 $n$ 的值为（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$3$"
+        },
+        {
+          "key": "B",
+          "content": "$4$"
+        },
+        {
+          "key": "C",
+          "content": "$5$"
+        },
+        {
+          "key": "D",
+          "content": "$6$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": "已知圆 $C:(x-1)^2+(y-2)^2=25$，直线 $l:mx-y-2m=0$，则直线 $l$ 与圆 $C$ 的公共点个数为（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$0$个"
+        },
+        {
+          "key": "B",
+          "content": "$1$个"
+        },
+        {
+          "key": "C",
+          "content": "$2$个"
+        },
+        {
+          "key": "D",
+          "content": "与 $m$ 有关，不能确定"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": "已知 $f(x)=\\ln\\left(\\frac{x-b}{1-x}\\right)$，$b\\in\\mathbb R$，则“$b=-1$”是“$f(x)$是奇函数”的（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充分必要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": [
+        "渐进式延迟退休方案是指采取较缓而稳妥的方式逐步延长退休年龄．对于男职工，新方案将延迟法定退休年龄每4个月延迟1个月，逐步将男职工的法定退休年龄从原六十周岁延迟至六十三周岁．如果男职工延迟法定退休年龄部分对照表如表所示：",
+        {
+          "table": {
+            "caption": "表1",
+            "header": [
+              "出生时间",
+              "1965年1月-4月",
+              "1965年5月-8月",
+              "1965年9月-12月",
+              "1966年1月-4月",
+              "…"
+            ],
+            "rows": [
+              [
+                "新方案法定退休年龄",
+                "60岁+1个月",
+                "60岁+2个月",
+                "60岁+3个月",
+                "60岁+4个月",
+                "…"
+              ]
+            ]
+          }
+        },
+        "那么1970年5月出生的男职工退休年龄为（　　）"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "61岁+4个月"
+        },
+        {
+          "key": "B",
+          "content": "61岁+5个月"
+        },
+        {
+          "key": "C",
+          "content": "61岁+6个月"
+        },
+        {
+          "key": "D",
+          "content": "61岁+7个月"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": [
+        "已知双曲线 $C:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$，若双曲线的左、右两支上各存在一点 $P,Q$，使 $\\triangle OPQ$ 为等边三角形，则该双曲线离心率的一个可能取值为（　　）",
+        {
+          "asset": "a001",
+          "caption": "图1"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac12$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac32$"
+        },
+        {
+          "key": "C",
+          "content": "$2$"
+        },
+        {
+          "key": "D",
+          "content": "$3$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": [
+        "已知函数 $f(x)=\\begin{cases}|\\ln x|,&x>0\\\\ e^x,&x\\le0\\end{cases}$，若函数 $g(x)=f(x)-|x-k|$ 恰有 $2$ 个零点，则实数 $k$ 的取值范围是（　　）",
+        {
+          "asset": "a002",
+          "caption": "图1"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$[-1,e)$"
+        },
+        {
+          "key": "B",
+          "content": "$(-\\infty,-1]\\cup[e,+\\infty)$"
+        },
+        {
+          "key": "C",
+          "content": "$(-1,1]$"
+        },
+        {
+          "key": "D",
+          "content": "$(-\\infty,-1)\\cup[1,+\\infty)$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": [
+        "已知函数 $f(x)=4\\sin(2x+\\frac{\\pi}{6})$，且函数 $g(x)=f(x)-a$ 在 $[0,n\\pi]$，$(n\\in\\mathbb N^*)$ 内恰有 $2025$ 个零点，则满足条件的有序数对 $(a,n)$（　　）",
+        {
+          "asset": "a003",
+          "caption": "图1"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "有且仅有1对"
+        },
+        {
+          "key": "B",
+          "content": "有且仅有2对"
+        },
+        {
+          "key": "C",
+          "content": "有且仅有3对"
+        },
+        {
+          "key": "D",
+          "content": "有无数对"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "stem": "抛物线 $y=2x^2$ 的准线方程为 ______．",
+      "answer": {
+        "source": "question_document",
+        "content": "$y=-\\frac18$"
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "stem": "已知一个圆锥的轴截面是一个斜边长为 $2\\sqrt2$ 的等腰直角三角形，则此圆锥的表面积为 ______．",
+      "answer": {
+        "source": "question_document",
+        "content": "$(2+2\\sqrt2)\\pi$"
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "stem": "在平面直角坐标系 $xOy$ 中，已知点 $A(\\frac35,\\frac45)$，若点 $A$ 绕原点顺时针旋转 $\\frac{5\\pi}{6}$ 到点 $B$，则点 $B$ 的横坐标为 ______．",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\frac{4-3\\sqrt3}{10}$"
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "stem": [
+        "已知 $\\vec e_1,\\vec e_2$ 为两个单位向量，且 $\\langle\\vec e_1,\\vec e_2\\rangle=\\frac{\\pi}{3}$，$O$ 是平面内的一个定点，$N$ 是平面内的一个动点，$\\overrightarrow{ON}=x\\vec e_1+y\\vec e_2$，$x,y\\in\\mathbb R$．（1）若 $x=1,y=2$，则 $|\\overrightarrow{ON}|=$ ______；（2）若 $|x|+|y|=1$，则点 $N$ 的轨迹围成的图形面积为 ______．",
+        {
+          "asset": "a004",
+          "caption": "图1"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$\\sqrt7$",
+          "$\\sqrt3$"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "stem": "已知无穷数列 $\\{a_n\\}$ 满足：对任意 $n\\in\\mathbb N^*$，有 $a_n>0$，且 $a_{n+2}=\\begin{cases}a_{n+1}-a_n,&a_{n+1}>a_n\\\\ a_{n+1}+a_n,&a_{n+1}\\le a_n\\end{cases}$，给出下列四个结论：①存在无穷多个 $k\\in\\mathbb N^*$，使得 $a_{k+2}=a_{k+1}+a_k$；②存在 $k\\in\\mathbb N^*$，对任意 $m\\in\\mathbb N^*$，有 $a_k=a_{k+3m}$；③对任意 $k\\in\\mathbb N^*$，有 $a_k+a_{k+2}=a_{k+4}$；④对任意 $k\\in\\mathbb N^*$，存在互不相同的 $i_1,i_2,\\cdots,i_k$，使得 $\\frac{a_1+a_2+\\cdots+a_{3k}}{a_{i_1}+a_{i_2}+\\cdots+a_{i_k}}=2$．其中所有正确结论的序号是 ______．",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "①③④"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "stem": "（13分）在 $\\triangle ABC$ 中，已知 $c\\cos B=a-\\frac12 b$．",
+      "parts": [
+        {
+          "id": "q016_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求 $\\angle C$．",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{\\pi}{3}$",
+            "rubric": [
+              {
+                "content": "由正弦定理及已知式得 $\\sin C\\cos B=\\sin A-\\frac12\\sin B$，整理得 $\\sin B\\cos C=\\frac12\\sin B$，从而 $\\cos C=\\frac12$，又 $C\\in(0,\\pi)$，所以 $C=\\frac{\\pi}{3}$．",
+                "score": 6
+              }
+            ]
+          },
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q016_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": [
+            "若 $3\\sin A=2\\sin B$，再从条件①、条件②、条件③这三个条件中选择一个作为已知，使 $\\triangle ABC$ 存在且唯一确定，求 $BC$ 边上中线的长．条件①：$a+b=5$；条件②：$c=\\frac{\\sqrt7}{3}b$；条件③：$\\triangle ABC$ 的面积为 $\\frac{3\\sqrt3}{2}$．注：如果选择的条件不符合要求，第（Ⅱ）问得0分；如果选择多个符合要求的条件分别解答，按第一个解答计分．",
+            {
+              "asset": "a005",
+              "caption": "图1"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "选条件①：由 $3\\sin A=2\\sin B$ 得 $3a=2b$，又 $a+b=5$，得 $a=2,b=3$；$CD=1$，在 $\\triangle ACD$ 中由余弦定理得 $AD^2=7$，所以 $BC$ 边上中线的长为 $\\sqrt7$．",
+                "score": 7
+              },
+              {
+                "content": "选条件③：由面积得 $ab=6$，又 $3a=2b$，得 $a=2,b=3$，同理得 $BC$ 边上中线的长为 $\\sqrt7$．",
+                "score": 7
+              },
+              {
+                "content": "选条件②：由 $3a=2b$ 及 $c=\\frac{\\sqrt7}{3}b$ 可得等式恒成立，$\\triangle ABC$ 不唯一，不符合题意，第（Ⅱ）问得0分．",
+                "score": 0
+              }
+            ]
+          },
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "stem": [
+        "（14分）如图，在直角 $\\triangle ABC$ 中，$AB=BC=3$，点 $E,F$ 分别在线段 $AB,AC$ 上，且 $EF\\parallel BC$，将 $\\triangle AEF$ 沿 $EF$ 折起到 $\\triangle PEF$ 的位置，使得二面角 $P-EF-B$ 的大小为 $60^\\circ$．",
+        {
+          "asset": "a006",
+          "caption": "图1"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q017_p1",
+          "label": "（Ⅰ）",
+          "type": "short_answer",
+          "stem": "（3分）设平面 $PEB$ 与平面 $PFC$ 的交线为 $m$，请直接写出 $m$ 与直线 $CF$ 的位置关系．",
+          "answer": {
+            "source": "question_document",
+            "content": "相交"
+          },
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q017_p2",
+          "label": "（Ⅱ）",
+          "type": "composite",
+          "stem": "（11分）若点 $E$ 为线段 $AB$ 的靠近 $B$ 点的三等分点．",
+          "parts": [
+            {
+              "id": "q017_p2_1",
+              "label": "（i）",
+              "type": "proof",
+              "stem": "（5分）求证：$PB\\perp$ 平面 $BCFE$．",
+              "answer": {
+                "source": "question_document",
+                "rubric": [
+                  {
+                    "content": "在 $Rt\\triangle ABC$ 中，$AB\\perp BC$，又 $EF\\parallel BC$，所以 $EF\\perp AB$，翻折后 $EF\\perp PE$，$EF\\perp BE$；由二面角得 $\\angle PEB=60^\\circ$，$PE=2,BE=1$，得 $PB=\\sqrt3$，所以 $BE^2+PB^2=PE^2$，故 $PB\\perp EB$；进而 $EF\\perp$ 平面 $PBE$，得 $EF\\perp PB$，又 $PB\\perp EB$，$EF\\cap EB=E$，所以 $PB\\perp$ 平面 $BCFE$．",
+                    "score": 5
+                  }
+                ]
+              },
+              "pages": [
+                3
+              ]
+            },
+            {
+              "id": "q017_p2_2",
+              "label": "（ii）",
+              "type": "calculation",
+              "stem": "（6分）求 $PC$ 与平面 $PEF$ 所成角 $\\theta$ 的正弦值．",
+              "answer": {
+                "source": "question_document",
+                "content": "$\\frac14$",
+                "rubric": [
+                  {
+                    "content": "以 $B$ 为原点，$BC,BE,BP$ 分别为 $x,y,z$ 轴正方向建系，得 $P(0,0,\\sqrt3)$，$C(3,0,0)$，$E(0,1,0)$，$F(2,1,0)$；求得平面 $PEF$ 的法向量 $\\vec n=(0,\\sqrt3,1)$，$\\overrightarrow{PC}=(3,0,-\\sqrt3)$，所以 $\\sin\\theta=|\\cos\\langle\\vec n,\\overrightarrow{PC}\\rangle|=\\frac14$．",
+                    "score": 6
+                  }
+                ]
+              },
+              "pages": [
+                3
+              ]
+            }
+          ],
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "stem": [
+        "（13分）某AI大模型想象力引擎处理用户问题分为“深度思考”模式，“联网搜索”模式和“兼用”模式（即同时使用“深度思考”和“联网搜索”）三种模式，用户可根据需求在提问时自由选择．为了调查用户对不同模式的使用频率和使用大模型研究问题的种类，该公司调查了不同用户最近提出的共10000个问题作为样本，得到如下表格．",
+        {
+          "table": {
+            "caption": "表1",
+            "header": [
+              "模式/问题类别",
+              "生活类问题",
+              "学习类问题",
+              "其他类问题"
+            ],
+            "rows": [
+              [
+                "深度思考",
+                "1100",
+                "600",
+                "300"
+              ],
+              [
+                "联网搜索",
+                "1200",
+                "1500",
+                "300"
+              ],
+              [
+                "兼用",
+                "1500",
+                "2500",
+                "1000"
+              ]
+            ]
+          }
+        },
+        "假设每个用户的每个问题的模式选择与问题类别均相互独立，用频率估计概率．"
+      ],
+      "parts": [
+        {
+          "id": "q018_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "（3分）在样本中随机抽取一个问题，求该问题的处理模式是“兼用”模式的概率．",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac12$",
+            "rubric": [
+              {
+                "content": "“兼用”模式样本数量为 $1500+2500+1000=5000$，故概率为 $\\frac{5000}{10000}=\\frac12$．",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q018_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "（7分）在使用“联网搜索”模式处理的所有问题中随机选取2个，估计生活类问题个数不超过学习类问题个数的概率．",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{19}{25}$",
+            "rubric": [
+              {
+                "content": "在“联网搜索”模式中，生活类、学习类、其他类问题的概率分别估计为 $\\frac25,\\frac12,\\frac1{10}$；所求概率为 $\\left(\\frac25\\right)^0\\left(1-\\frac25\\right)^2+2\\times\\frac25\\times\\frac12=\\frac{19}{25}$．",
+                "score": 7
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q018_p3",
+          "label": "（Ⅲ）",
+          "type": "short_answer",
+          "stem": [
+            "（3分）不同模式处理问题的时间可以大致分为三组：$(0,20]$，$(20,40]$，$(40,+\\infty)$（单位：秒）．在网络正常的时候，使用三种模式处理用户问题所需时间比例统计如下图所示．假设小明已经使用该AI大模型的同一种模式解决了两个问题，其中一个问题的处理时间 $t_1\\in(0,20]$，另一个问题的处理时间 $t_2\\in(40,+\\infty)$．若不考虑其他因素干扰，判断小明在解决这两个问题时最有可能使用的是哪种模式．（结论不要求证明）",
+            {
+              "asset": "a007",
+              "caption": "图1"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "“兼用”模式"
+          },
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "stem": "（15分）已知椭圆 $\\frac{x^2}{8}+\\frac{y^2}{4}=1$ 的左、右焦点分别为 $F_1,F_2$，过坐标原点的直线交椭圆于 $A,B$ 两点，点 $A$ 在第一象限．",
+      "parts": [
+        {
+          "id": "q019_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "（5分）求椭圆的焦距；若 $\\overrightarrow{AF_1}\\cdot\\overrightarrow{AF_2}=2$，求点 $A$ 的坐标．",
+          "answer": {
+            "source": "question_document",
+            "content": "焦距为 $4$；$A(2,\\sqrt2)$",
+            "rubric": [
+              {
+                "content": "由 $a=2\\sqrt2,b=2$，得 $2c=2\\sqrt{a^2-b^2}=4$；设 $A(x_0,y_0)$，由 $\\overrightarrow{AF_1}\\cdot\\overrightarrow{AF_2}=2$ 得 $x_0^2+y_0^2=6$，结合椭圆方程得 $x_0^2=4,y_0^2=2$，又 $x_0>0,y_0>0$，所以 $A(2,\\sqrt2)$．",
+                "score": 5
+              }
+            ]
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q019_p2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "（10分）若 $AE\\perp x$ 轴，垂足为 $E$，连结 $BE$ 并延长交椭圆于点 $C$，取线段 $BC$ 中点 $G$，求证：$|GA|=|GB|$．",
+          "answer": {
+            "source": "question_document",
+            "content": "由 $k_{OG}k_{AB}=-1$ 得 $OG\\perp AB$，又 $O$ 为线段 $AB$ 中点，所以 $|GA|=|GB|$．",
+            "rubric": [
+              {
+                "content": "证明 $OG\\perp AB$，再由 $O$ 为线段 $AB$ 中点，得 $|GA|=|GB|$．",
+                "score": 10
+              }
+            ]
+          },
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "stem": "（15分）已知函数 $f(x)=a\\ln\\sqrt{x}-\\sin x$，曲线 $y=f(x)$ 在点 $(\\frac{\\pi}{2},f(\\frac{\\pi}{2}))$ 处的切线斜率为 $\\frac1\\pi$．",
+      "parts": [
+        {
+          "id": "q020_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "（3分）求 $a$ 的值．",
+          "answer": {
+            "source": "question_document",
+            "content": "$a=1$",
+            "rubric": [
+              {
+                "content": "由 $f'(x)=\\frac{a}{2x}-\\cos x$，得 $f'(\\frac{\\pi}{2})=\\frac{a}{\\pi}=\\frac1\\pi$，解得 $a=1$．",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q020_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "（7分）求 $f(x)$ 在 $(0,2\\pi]$ 上的零点个数．",
+          "answer": {
+            "source": "question_document",
+            "content": "$1$个",
+            "rubric": [
+              {
+                "content": "分段研究：$(0,1]$、$(1,\\frac{\\pi}{2}]$、$(\\frac{\\pi}{2},\\pi)$、$[\\pi,2\\pi]$，可得 $f(x)$ 在 $(0,2\\pi]$ 上的零点个数为 $1$．",
+                "score": 7
+              }
+            ]
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q020_p3",
+          "label": "（Ⅲ）",
+          "type": "proof",
+          "stem": "（5分）证明：$f'(x)$ 在 $(0,\\frac{\\pi}{2})$ 上存在两个零点 $x_1,x_2$，且 $|x_2-x_1|>\\frac14$．",
+          "answer": {
+            "source": "question_document",
+            "content": "$f'(x)$ 在 $(0,\\frac{\\pi}{2})$ 上存在两个零点 $x_1,x_2$，且 $|x_2-x_1|>\\frac14$．",
+            "rubric": [
+              {
+                "content": "令 $g(x)=1-2x\\cos x$，通过 $g'(x)$ 与 $g(x)$ 的单调性及零点存在性定理，证明 $g(x)$ 在 $(0,\\frac{\\pi}{2})$ 上存在两个零点；并由 $g(\\frac{\\pi}{3})<0$，$g(\\frac{\\pi}{4})<0$ 得 $(\\frac{\\pi}{4},\\frac{\\pi}{3})\\subseteq(x_1,x_2)$，从而 $|x_2-x_1|>\\frac{\\pi}{3}-\\frac{\\pi}{4}=\\frac{\\pi}{12}>\\frac14$．",
+                "score": 5
+              }
+            ]
+          },
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "stem": "（15分）设 $A_0$ 是一个项数为 $n(n\\ge2)$ 的数列，其中每一项均为集合 $\\{0,1,2\\}$ 中的元素．定义数列 $A_j(j\\in\\mathbb N^*)$ 如下：若 $A_{j-1}:x_1,x_2,\\ldots,x_n$，则 $A_j:y_1,y_2,\\ldots,y_n$，其中，当 $x_i=x_{i+1}$ 时，$y_i=x_i$，当 $x_i\\ne x_{i+1}$ 时，$y_i=3-x_i-x_{i+1}$，$i=1,2,\\ldots,n$，其中记 $x_{n+1}=x_1$．",
+      "parts": [
+        {
+          "id": "q021_p1",
+          "label": "（Ⅰ）",
+          "type": "fill_blank",
+          "stem": "（4分）①若数列 $A_0:0,1,2$，则 $A_3:$ ______；②若数列 $A_0:1,1,2,0$，则 $A_4:$ ______．",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$0,1,2$",
+              "$0,2,2,0$"
+            ]
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q021_p2",
+          "label": "（Ⅱ）",
+          "type": "composite",
+          "stem": "对于给定的正整数 $n$，若正整数 $m$ 满足对任意 $A_0$，均有数列 $A_m$ 与 $A_0$ 为同一数列，则称 $m$ 为“$n$阶好数”．",
+          "parts": [
+            {
+              "id": "q021_p2_1",
+              "label": "（i）",
+              "type": "calculation",
+              "stem": "（5分）求最小的“3阶好数”．",
+              "answer": {
+                "source": "question_document",
+                "content": "$3$",
+                "rubric": [
+                  {
+                    "content": "最小的“3阶好数”为 $3$．",
+                    "score": 5
+                  }
+                ]
+              },
+              "pages": [
+                5
+              ]
+            },
+            {
+              "id": "q021_p2_2",
+              "label": "（ii）",
+              "type": "calculation",
+              "stem": "（6分）求使得“$n$阶好数”存在的 $n$ 的所有可能取值．",
+              "answer": {
+                "source": "question_document",
+                "content": "$n=2k+1(k\\in\\mathbb N^*)$",
+                "rubric": [
+                  {
+                    "content": "当 $n$ 为偶数时不存在“$n$阶好数”；当 $n$ 为奇数时存在，故所有可能取值为 $n=2k+1(k\\in\\mathbb N^*)$．",
+                    "score": 6
+                  }
+                ]
+              },
+              "pages": [
+                5
+              ]
+            }
+          ],
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    }
+  ]
+}

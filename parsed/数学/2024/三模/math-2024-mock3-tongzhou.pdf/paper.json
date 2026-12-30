@@ -1,0 +1,1235 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2024|三模|潞河中学|数学|三模",
+    "title": "2024北京潞河中学高三三模数学试题及答案",
+    "year": 2024,
+    "kind": "三模",
+    "subject": "数学",
+    "district": "通州",
+    "school": "潞河中学",
+    "variant": "三模",
+    "academic_year": "2023-2024"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2024/三模/math-2024-mock3-tongzhou.pdf",
+    "page_count": 14,
+    "sha256": "581aee0a4a951696cc81d9eb3b4bd813ac41793f39d39b9a6dd0200411aba92e"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "已核对源PDF第1—13页文本层/OCR与页图；第14页为广告页，未转录。",
+      "第17题（II）题干要求“正切值”，所附答案末步写“余弦值为 $\\frac{\\sqrt5}{5}$”，均按原卷照录。",
+      "第15题集中答案写“①④”，解析处将②、④合并说明；答案按原卷记“①④”。",
+      "第21题（II）结论指数处OCR有干扰，按题设及差分推导核对后记作 $a=a_2^{k-1}$。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "30774d6996bc8bad79a6a1049694f1595c655fbfbcfe70a1877b08db881b67d3",
+      "page": 1,
+      "bbox": [
+        197.8,
+        630.8,
+        373.9,
+        699.7
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "f9fb0cdde5ebaafec22bc1f72abd769bb99ec69b76dfa6f4f213ab20a8967ad6",
+      "page": 6,
+      "bbox": [
+        279.3,
+        535.4,
+        406.5,
+        639.2
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "1472c244da9df781c725ece4567d9faae324b09f5a0a6f239f4125319271bfdd",
+      "page": 6,
+      "bbox": [
+        47.6,
+        701.6,
+        199.1,
+        833.2
+      ]
+    },
+    "a004": {
+      "path": "assets/a004.png",
+      "kind": "image",
+      "sha256": "1be08a98cd4989fd26198f114bc04af8c4c2d3f37403cd8093b6bb69031c6b51",
+      "page": 3,
+      "bbox": [
+        359.2,
+        638.7,
+        533.3,
+        724.4
+      ]
+    },
+    "a005": {
+      "path": "assets/a005.png",
+      "kind": "image",
+      "sha256": "304e86f97beef32fa4741e4cb3aaa1681262e462c936f534fc544127bb5638d3",
+      "page": 8,
+      "bbox": [
+        52.1,
+        85.0,
+        195.0,
+        157.3
+      ]
+    },
+    "a006": {
+      "path": "assets/a006.png",
+      "kind": "image",
+      "sha256": "964812e087150fa0d1e4b7137ac789f7a6f1b29a3758eaa0895f714e07744920",
+      "page": 10,
+      "bbox": [
+        40.8,
+        612.2,
+        182.7,
+        755.8
+      ]
+    }
+  },
+  "materials": {},
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "已知 $U$ 为整数集，$A=\\{x\\in\\mathbf{Z}\\mid x^2\\ge 4\\}$，则 $\\complement_U A=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\{-1,0,1\\}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\{-1,0,1,2\\}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\{0,1,2\\}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\{-2,-1,0,1,2\\}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "记等差数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$．若 $a_5=7$，$a_{10}=2$，则 $S_{14}=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$49$"
+        },
+        {
+          "key": "B",
+          "content": "$63$"
+        },
+        {
+          "key": "C",
+          "content": "$70$"
+        },
+        {
+          "key": "D",
+          "content": "$126$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "若 $zi=z+i$，则 $z\\bar z=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac12$"
+        },
+        {
+          "key": "B",
+          "content": "$1$"
+        },
+        {
+          "key": "C",
+          "content": "$2$"
+        },
+        {
+          "key": "D",
+          "content": "$4$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "若 $(1-2x)^5=a_0+a_1x+a_2x^2+\\cdots+a_5x^5$，则 $a_2=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$80$"
+        },
+        {
+          "key": "B",
+          "content": "$-80$"
+        },
+        {
+          "key": "C",
+          "content": "$40$"
+        },
+        {
+          "key": "D",
+          "content": "$81$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": "已知 $a>0,b>0$，则“$a^2+b^2>2$”是“$a+b>2$”的",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": [
+        "已知函数 $f(x)$ 在区间 $\\left[-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right]$ 的图象如下图所示，则 $f(x)$ 的解析式可能为",
+        {
+          "asset": "a001",
+          "caption": "题6图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{x^3-x}{2^x+2^{-x}}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{1-x^2}{2^x+2^{-x}}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac{x\\cos2x}{2^x+2^{-x}}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\frac{\\sin2x}{2^x+2^{-x}}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": "已知 $|\\vec a|=5$，$\\vec b=(-1,2)$，$\\vec a$ 在 $\\vec b$ 上的投影向量为 $\\vec m=(-2,4)$，则向量 $\\vec a$ 与 $\\vec b$ 夹角余弦值为（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-\\frac{\\sqrt5}{5}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{\\sqrt5}{5}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac25$"
+        },
+        {
+          "key": "D",
+          "content": "$\\frac{2\\sqrt5}{5}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": "已知等轴双曲线的渐近线与抛物线 $y^2=2px(p>0)$ 的准线交于 $A,B$ 两点，抛物线焦点为 $F$，$\\triangle AFB$ 的面积为 $4$，则 $AF$ 的长度为（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$2$"
+        },
+        {
+          "key": "B",
+          "content": "$\\sqrt5$"
+        },
+        {
+          "key": "C",
+          "content": "$2\\sqrt2$"
+        },
+        {
+          "key": "D",
+          "content": "$\\sqrt{10}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": "已知函数 $f(x)=\\cos(\\omega x+\\varphi)\\left(\\omega>0,0<\\varphi<\\frac{\\pi}{2}\\right)$ 的图象在 $y$ 轴上的截距为 $\\frac12$，$\\frac{\\pi}{12}$ 是该函数的最小正零点，则（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\varphi=\\frac{\\pi}{6}$"
+        },
+        {
+          "key": "B",
+          "content": "$f(x)+f'(x)\\le2$ 恒成立"
+        },
+        {
+          "key": "C",
+          "content": "$f(x)$ 在 $\\left(0,\\frac{\\pi}{3}\\right)$ 上单调递减"
+        },
+        {
+          "key": "D",
+          "content": "将 $y=f(x)$ 的图象向右平移 $\\frac{\\pi}{3}$ 个单位，得到的图象关于 $y$ 轴对称"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "analysis": "【解】函数 $f(x)=\\cos(\\omega x+\\varphi)$ 的图象在 $y$ 轴上的截距为 $\\frac12$，所以 $\\cos\\varphi=\\frac12$．因为 $0<\\varphi<\\frac{\\pi}{2}$，所以 $\\varphi=\\frac{\\pi}{3}$，故A错误；又因为 $\\frac{\\pi}{12}$ 是该函数的最小正零点，所以 $\\cos\\left(\\omega\\frac{\\pi}{12}+\\frac{\\pi}{3}\\right)=0$，所以 $\\omega\\frac{\\pi}{12}+\\frac{\\pi}{3}=\\frac{\\pi}{2}$，解得 $\\omega=2$，所以 $f(x)=\\cos\\left(2x+\\frac{\\pi}{3}\\right)$，$f'(x)=-2\\sin\\left(2x+\\frac{\\pi}{3}\\right)$，所以 $f(x)+f'(x)=\\cos\\left(2x+\\frac{\\pi}{3}\\right)-2\\sin\\left(2x+\\frac{\\pi}{3}\\right)=\\sqrt5\\cos\\left(2x+\\frac{\\pi}{3}+\\theta\\right)\\le\\sqrt5$，故B错误；当 $x\\in\\left(0,\\frac{\\pi}{3}\\right)$ 时，$2x+\\frac{\\pi}{3}\\in\\left(\\frac{\\pi}{3},\\pi\\right)\\subset(0,\\pi)$，故C正确；将 $y=f(x)$ 的图象向右平移 $\\frac{\\pi}{3}$ 个单位，得到 $y=\\cos\\left[2\\left(x-\\frac{\\pi}{3}\\right)+\\frac{\\pi}{3}\\right]=\\cos\\left(2x-\\frac{\\pi}{3}\\right)$，是非奇非偶函数，图象不关于 $y$ 轴对称，故D错误．故选：C．",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": "在平面直角坐标系 $xOy$ 中，已知 $A(-3,0)$，$B(1,0)$，$P$ 为圆 $C:(x-3)^2+(y-3)^2=1$ 上动点，则 $|PA|^2+|PB|^2$ 的最小值为（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$34$"
+        },
+        {
+          "key": "B",
+          "content": "$40$"
+        },
+        {
+          "key": "C",
+          "content": "$44$"
+        },
+        {
+          "key": "D",
+          "content": "$48$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "analysis": [
+        "【详解】设 $P(x,y)$，则 $|PA|^2+|PB|^2=(x+3)^2+y^2+(x-1)^2+y^2=2x^2+2y^2+4x+10=2\\left[(x+1)^2+y^2\\right]+8$，即 $|PA|^2+|PB|^2$ 等价于点 $P$ 到点 $Q(-1,0)$ 的距离的平方的两倍加八．又 $|PQ|\\ge|QC|-|PC|=\\sqrt{(3+1)^2+3^2}-1=5-1=4$，即 $|PA|^2+|PB|^2\\ge2\\times4^2+8=40$．故选：B．",
+        {
+          "asset": "a002",
+          "caption": "解析图"
+        }
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "stem": "已知随机变量 $X\\sim N(\\mu,\\sigma^2)$，$Y\\sim B(6,p)$，且 $P(X\\ge4)=\\frac12$，$E(X)=E(Y)$，则 $p=$______．",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$\\frac23$"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "stem": "已知 $a=2^{-1.1}$，$b=\\log_{\\frac14}\\frac13$，$c=\\log_2 3$，则三者大小关系为______（按从小到大顺序）",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$a<b<c$"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "stem": "已知过点 $P(4,-3)$ 的直线（不过原点）与圆 $C:x^2+(y+5)^2=a$ 相切，且在 $x$ 轴、$y$ 轴上的截距相等，则 $a$ 的值为______．",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$18$"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "stem": "已知函数 $f(x)=\\begin{cases}\\log_{\\frac12}(1-x),&-1\\le x\\le n\\\\2^{2-|x-1|}-3,&n<x\\le m\\end{cases}$ 的值域是 $[-1,1]$，若 $n\\in\\left[0,\\frac12\\right)$，则 $m$ 的取值范围是______．",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$m\\in[1,2]$"
+        ]
+      },
+      "analysis": [
+        "【详解】当 $x>1$ 时，$x-1>0$，此时 $y=2^{2-|x-1|}-3=2^{3-x}-3$ 单调递减；当 $-1<x<1$ 时，$x-1<0$，此时 $y=2^{2-|x-1|}-3=2^{1+x}-3$ 单调递增．所以 $y=2^{2-|x-1|}-3$ 在 $(-1,1)$ 上单调递增，在 $(1,+\\infty)$ 上单调递减，所以当 $x=1$ 时取得最大值，为 $2^2-3=1$．作出 $y=\\log_{\\frac12}(1-x)$ 与 $y=2^{2-|x-1|}-3$ 在 $[-1,+\\infty)$ 上的图象如图所示：",
+        {
+          "asset": "a003",
+          "caption": "解析图"
+        },
+        "当 $n\\in\\left[0,\\frac12\\right)$，$x\\in[-1,n]$ 时，$1-x\\in[1-n,2]$，此时 $f(x)=\\log_{\\frac12}(1-x)\\in\\left[-1,\\log_{\\frac12}(1-n)\\right]$，此时 $-1\\le f(x)\\le\\log_{\\frac12}(1-n)<1$．因为 $f(x)$ 的值域为 $[-1,1]$，则 $x\\in(n,m]$ 时，$f(x)=1$ 必有解，即 $2^{2-|x-1|}-3=1$，解得 $x=1$，由图知 $m\\in[1,2]$．"
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "stem": "若数列 $\\{b_n\\}$、$\\{c_n\\}$ 均为严格增数列，且对任意正整数 $n$，都存在正整数 $m$，使得 $b_m\\in[c_n,c_{n+1}]$，则称数列 $\\{b_n\\}$ 为数列 $\\{c_n\\}$ 的“$M$ 数列”．已知数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，则下列结论中正确的是______．\n①存在等差数列 $\\{a_n\\}$，使得 $\\{a_n\\}$ 是 $\\{S_n\\}$ 的“$M$ 数列”\n②存在等比数列 $\\{a_n\\}$，使得 $\\{a_n\\}$ 是 $\\{S_n\\}$ 的“$M$ 数列”\n③存在等差数列 $\\{a_n\\}$，使得 $\\{S_n\\}$ 是 $\\{a_n\\}$ 的“$M$ 数列”\n④存在等比数列 $\\{a_n\\}$，使得 $\\{S_n\\}$ 是 $\\{a_n\\}$ 的“$M$ 数列”",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "①④"
+        ]
+      },
+      "analysis": "①：$a_n=n$，$S_n=\\frac{n(n+1)}2$，$S_{n+1}=\\frac{(n+1)(n+2)}2\\Rightarrow a_{\\frac{n(n+1)}2}\\in[S_n,S_{n+1}]$ 恒成立，正确．②、④：$a_n=2^{n-1}$，$S_n=2^n-1\\Rightarrow\\begin{cases}a_{n+1}\\in[S_n,S_{n+1}],\\\\S_n\\in[a_n,a_{n+1}]\\end{cases}$，故④正确．③：$a_n=a_1+(n-1)d$，$S_n=na_1+\\frac{n(n-1)}2d\\Rightarrow S_{n+1}-S_n=a_1+nd$，当 $n\\to\\infty$ 时，存在 $a_m\\in[S_n,S_{n+1}]$ 且 $a_{m+1}=a_m+d\\in[S_n,S_{n+1}]\\Rightarrow$ 无 $S_k\\in[a_m,a_{m+1}]$，故③为假命题．",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "score": 13,
+      "stem": "在 $\\triangle ABC$ 中，内角 $A,B,C$ 所对的边分别为 $a,b,c$．已知\n$$b\\sin A=a\\cos\\left(B-\\frac{\\pi}{6}\\right).$$",
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "（I）",
+          "type": "calculation",
+          "stem": "求角 $B$ 的大小；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "由正弦定理得 $\\sin B\\sin A=\\sin A\\cos\\left(B-\\frac{\\pi}{6}\\right)$",
+                "score": 1
+              },
+              {
+                "content": "因为 $\\sin A>0$，所以 $\\sin B=\\cos\\left(B-\\frac{\\pi}{6}\\right)$",
+                "score": 2
+              },
+              {
+                "content": "可得 $\\sin B=\\frac{\\sqrt3}{2}\\cos B+\\frac12\\sin B$",
+                "score": 3
+              },
+              {
+                "content": "即 $\\sin B=\\sqrt3\\cos B$，$\\tan B=\\sqrt3$",
+                "score": 4
+              },
+              {
+                "content": "又 $B\\in(0,\\pi)$，可得 $B=\\frac{\\pi}{3}$",
+                "score": 5
+              }
+            ]
+          },
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q016_2",
+          "label": "（II）",
+          "type": "calculation",
+          "stem": "设 $a=2$，$c=3$，求 $\\sin(2A-B)$ 的值．",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "在 $\\triangle ABC$ 中，由余弦定理得：$b^2=a^2+c^2-2ac\\cos B=7$，$b=\\sqrt7$",
+                "score": 6
+              },
+              {
+                "content": "由 $b\\sin A=a\\cos\\left(B-\\frac{\\pi}{6}\\right)$ 以及 $B=\\frac{\\pi}{3}$，可得 $\\sin A=\\frac{\\sqrt3}{\\sqrt7}$",
+                "score": 7
+              },
+              {
+                "content": "因为 $a<c$，所以 $A$ 是锐角，所以 $\\cos A=\\frac2{\\sqrt7}$",
+                "score": 8
+              },
+              {
+                "content": "因此 $\\sin2A=2\\sin A\\cos A=\\frac{4\\sqrt3}{7}$",
+                "score": 9
+              },
+              {
+                "content": "$\\cos2A=2\\cos^2A-1=\\frac17$",
+                "score": 10
+              },
+              {
+                "content": "所以 $\\sin(2A-B)=\\sin2A\\cos B-\\cos2A\\sin B=\\frac{4\\sqrt3}{7}\\times\\frac12-\\frac17\\times\\frac{\\sqrt3}{2}=\\frac{3\\sqrt3}{14}$",
+                "score": 12
+              },
+              {
+                "content": "综上，$B=\\frac{\\pi}{3}$，$\\sin(2A-B)=\\frac{3\\sqrt3}{14}$",
+                "score": 13
+              }
+            ]
+          },
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "score": 13,
+      "stem": [
+        "如图，在三棱锥 $P-ABC$ 中，$AB=4$，$AC=2$，$\\angle CAB=60^\\circ$，$BC\\perp AP$．",
+        {
+          "asset": "a004",
+          "caption": "题17图"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "（I）",
+          "type": "proof",
+          "stem": "证明：平面 $ACP\\perp$ 平面 $ABC$；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "在 $\\triangle ABC$ 中，由余弦定理得 $BC^2=AB^2+AC^2-2AB\\cdot AC\\cos60^\\circ=4^2+2^2-2\\times4\\times2\\times\\frac12=12$",
+                "score": 2
+              },
+              {
+                "content": "所以 $BC^2+AC^2=AB^2$，所以 $BC\\perp AC$",
+                "score": 3
+              },
+              {
+                "content": "又 $BC\\perp AP$，$AP\\cap AC=A$，$AP\\subset$ 面 $APC$，$AC\\subset$ 面 $APC$，所以 $BC\\perp$ 平面 $ACP$",
+                "score": 4
+              },
+              {
+                "content": "又 $BC\\subset$ 平面 $ABC$，所以平面 $ACP\\perp$ 平面 $ABC$",
+                "score": 5
+              }
+            ]
+          },
+          "pages": [
+            3,
+            7,
+            8
+          ]
+        },
+        {
+          "id": "q017_2",
+          "label": "（II）",
+          "type": "calculation",
+          "stem": "若 $PA=2$，$PB=4$，求二面角 $P-AB-C$ 大小的正切值．",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": [
+                  "以 $C$ 为原点，$CA,CB$ 所在直线为 $x,y$ 轴，建立如图所示的空间直角坐标系 $C-xyz$．",
+                  {
+                    "asset": "a005",
+                    "caption": "解析图"
+                  },
+                  "则 $A(2,0,0)$，$B(0,2\\sqrt3,0)$，设 $P(x,0,z)$，其中 $z>0$．由 $PA=2$，$PB=4$ 得 $\\begin{cases}(x-2)^2+z^2=4,\\\\x^2+12+z^2=16,\\end{cases}$ 所以 $x=1$，$z=\\sqrt3$，即 $P(1,0,\\sqrt3)$．",
+                  "所以 $\\overrightarrow{AB}=(-2,2\\sqrt3,0)$，$\\overrightarrow{AP}=(-1,0,\\sqrt3)$．"
+                ],
+                "score": 7
+              },
+              {
+                "content": "设平面 $PAB$ 的法向量为 $\\vec m=(x,y,z)$，则 $\\begin{cases}\\vec m\\cdot\\overrightarrow{AB}=0,\\\\\\vec m\\cdot\\overrightarrow{AP}=0,\\end{cases}$ 即 $\\begin{cases}-2x+2\\sqrt3y=0,\\\\-x+\\sqrt3z=0,\\end{cases}$ 取 $x=\\sqrt3$，则 $y=1$，$z=1$，所以 $\\vec m=(\\sqrt3,1,1)$．",
+                "score": 9
+              },
+              {
+                "content": "又平面 $ABC$ 的法向量为 $\\vec n=(0,0,1)$，设二面角 $P-AB-C$ 的大小为 $\\theta$．",
+                "score": 10
+              },
+              {
+                "content": "因为 $\\theta$ 为锐角，所以 $\\cos\\theta=\\frac{|\\vec m\\cdot\\vec n|}{|\\vec m||\\vec n|}=\\frac{\\sqrt5}{5}$．",
+                "score": 12
+              },
+              {
+                "content": "所以，二面角 $P-AB-C$ 的平面角的余弦值为 $\\frac{\\sqrt5}{5}$．",
+                "score": 13
+              }
+            ]
+          },
+          "pages": [
+            3,
+            8
+          ]
+        }
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "score": 14,
+      "stem": [
+        "某工厂的机器上有一种易损元件 $A$，这种元件在使用过程中发生损坏时，需要送维修处维修．工厂规定当日损坏的元件 $A$ 在次日早上 $8:30$ 之前送到维修处，并要求维修人员当日必须完成所有损坏元件 $A$ 的维修工作．每个工人独立维修 $A$ 元件需要时间相同．维修处记录了某月从1日到20日每天维修元件 $A$ 的个数，具体数据如下表：",
+        {
+          "table": {
+            "caption": "某月1日到20日每天维修元件A的个数",
+            "header": [
+              "日期",
+              "1日",
+              "2日",
+              "3日",
+              "4日",
+              "5日",
+              "6日",
+              "7日",
+              "8日",
+              "9日",
+              "10日"
+            ],
+            "rows": [
+              [
+                "元件 $A$ 个数",
+                "9",
+                "15",
+                "12",
+                "18",
+                "12",
+                "18",
+                "9",
+                "9",
+                "24",
+                "12"
+              ],
+              [
+                "日期",
+                "11日",
+                "12日",
+                "13日",
+                "14日",
+                "15日",
+                "16日",
+                "17日",
+                "18日",
+                "19日",
+                "20日"
+              ],
+              [
+                "元件 $A$ 个数",
+                "12",
+                "24",
+                "15",
+                "15",
+                "15",
+                "12",
+                "15",
+                "15",
+                "15",
+                "24"
+              ]
+            ]
+          }
+        },
+        "从这20天中随机选取一天，随机变量 $X$ 表示在维修处该天元件 $A$ 的维修个数．"
+      ],
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "（I）",
+          "type": "calculation",
+          "stem": "求 $X$ 的分布列与数学期望；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": [
+                  "$X$ 的取值为：$9,12,15,18,24$；$P(X=9)=\\frac3{20}$，$P(X=12)=\\frac5{20}$，$P(X=15)=\\frac7{20}$，$P(X=18)=\\frac2{20}$，$P(X=24)=\\frac3{20}$．$X$ 的分布列为：",
+                  {
+                    "table": {
+                      "caption": "X的分布列",
+                      "header": [
+                        "$X$",
+                        "9",
+                        "12",
+                        "15",
+                        "18",
+                        "24"
+                      ],
+                      "rows": [
+                        [
+                          "$P$",
+                          "$\\frac3{20}$",
+                          "$\\frac5{20}$",
+                          "$\\frac7{20}$",
+                          "$\\frac2{20}$",
+                          "$\\frac3{20}$"
+                        ]
+                      ]
+                    }
+                  },
+                  "故 $X$ 的数学期望 $E(X)=9\\times\\frac3{20}+12\\times\\frac5{20}+15\\times\\frac7{20}+18\\times\\frac2{20}+24\\times\\frac3{20}=15$．"
+                ],
+                "score": 8
+              }
+            ]
+          },
+          "pages": [
+            4,
+            8
+          ]
+        },
+        {
+          "id": "q018_2",
+          "label": "（II）",
+          "type": "calculation",
+          "stem": "若 $a,b\\in\\mathbf{N}^*$，且 $b-a=6$，求 $P(a\\le X\\le b)$ 最大值；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "当 $P(a\\le X\\le b)$ 取到最大值时，$a,b$ 的值可能为：$\\begin{cases}a=9,\\\\b=15,\\end{cases}$ 或 $\\begin{cases}a=12,\\\\b=18,\\end{cases}$ 或 $\\begin{cases}a=18,\\\\b=24.\\end{cases}$",
+                "score": 9
+              },
+              {
+                "content": "经计算 $P(9\\le X\\le15)=\\frac{15}{20}$，$P(12\\le X\\le18)=\\frac{14}{20}$，$P(18\\le X\\le24)=\\frac5{20}$．",
+                "score": 10
+              },
+              {
+                "content": "所以 $P(a\\le X\\le b)$ 的最大值为 $\\frac{15}{20}=\\frac34$．",
+                "score": 11
+              }
+            ]
+          },
+          "pages": [
+            4,
+            9
+          ]
+        },
+        {
+          "id": "q018_3",
+          "label": "（III）",
+          "type": "calculation",
+          "stem": "目前维修处有两名工人从事维修工作，为使每个维修工人每天维修元件 $A$ 的个数的数学期望不超过4个，至少需要增加几名维修工人？（只需写出结论）",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "至少增加2人．",
+                "score": 14
+              }
+            ]
+          },
+          "pages": [
+            4,
+            9
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知函数 $f(x)=kx-(k+1)\\ln x-\\frac1x$．",
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "（I）",
+          "type": "calculation",
+          "stem": "当 $k=\\frac12$ 时，求函数 $f(x)$ 的单调区间和极值；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "因为 $f(x)=kx-(k+1)\\ln x-\\frac1x$，所以 $f'(x)=k-\\frac{k+1}{x}+\\frac1{x^2}=\\frac{kx^2-(k+1)x+1}{x^2}$．",
+                "score": 1
+              },
+              {
+                "content": "当 $k=\\frac12$ 时，$f'(x)=\\frac{\\frac12(x-2)(x-1)}{x^2}$．",
+                "score": 2
+              },
+              {
+                "content": "令 $f'(x)=0$，得 $x_1=1,x_2=2$．",
+                "score": 3
+              },
+              {
+                "content": [
+                  "所以 $f'(x),f(x)$ 随 $x$ 的变化情况如下表：",
+                  {
+                    "table": {
+                      "caption": "单调性与极值",
+                      "header": [
+                        "$x$",
+                        "$(0,1)$",
+                        "$1$",
+                        "$(1,2)$",
+                        "$2$",
+                        "$(2,+\\infty)$"
+                      ],
+                      "rows": [
+                        [
+                          "$f'(x)$",
+                          "$+$",
+                          "$0$",
+                          "$-$",
+                          "$0$",
+                          "$+$"
+                        ],
+                        [
+                          "$f(x)$",
+                          "$\\nearrow$",
+                          "极大值",
+                          "$\\searrow$",
+                          "极小值",
+                          "$\\nearrow$"
+                        ]
+                      ]
+                    }
+                  }
+                ],
+                "score": 6
+              },
+              {
+                "content": "所以 $f(x)$ 在 $x=1$ 处取得极大值 $f(1)=-\\frac12$，在 $x=2$ 处取得极小值 $f(2)=\\frac12-\\frac32\\ln2$．",
+                "score": 7
+              },
+              {
+                "content": "函数 $f(x)$ 的单调递增区间为 $(0,1)$，$(2,+\\infty)$；单调递减区间为 $(1,2)$．",
+                "score": 8
+              }
+            ]
+          },
+          "pages": [
+            4,
+            9
+          ]
+        },
+        {
+          "id": "q019_2",
+          "label": "（II）",
+          "type": "proof",
+          "stem": "求证：当 $0<k<1$ 时，关于 $x$ 的不等式 $f(x)>1$ 在区间 $[1,e]$ 上无解．（其中 $e=2.71828\\ldots$）",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "不等式 $f(x)>1$ 在区间 $[1,e]$ 上无解，等价于 $f(x)\\le1$ 在区间 $[1,e]$ 上恒成立，即函数 $f(x)$ 在区间 $[1,e]$ 上的最大值小于等于1．因为 $f'(x)=\\frac{k\\left(x-\\frac1k\\right)(x-1)}{x^2}$，令 $f'(x)=0$，得 $x_1=\\frac1k,x_2=1$．",
+                "score": 9
+              },
+              {
+                "content": "因为 $0<k<1$，所以 $\\frac1k>1$．当 $\\frac1k\\ge e$ 时，$f'(x)\\le0$ 对 $x\\in[1,e]$ 成立，函数 $f(x)$ 在区间 $[1,e]$ 上单调递减．",
+                "score": 10
+              },
+              {
+                "content": "所以函数 $f(x)$ 在区间 $[1,e]$ 上的最大值为 $f(1)=k-1<1$，所以不等式 $f(x)>1$ 在区间 $[1,e]$ 上无解．",
+                "score": 11
+              },
+              {
+                "content": [
+                  "当 $\\frac1k<e$ 时，$f'(x),f(x)$ 随 $x$ 的变化情况如下表：",
+                  {
+                    "table": {
+                      "caption": "单调性",
+                      "header": [
+                        "$x$",
+                        "$\\left(1,\\frac1k\\right)$",
+                        "$\\frac1k$",
+                        "$\\left(\\frac1k,e\\right)$"
+                      ],
+                      "rows": [
+                        [
+                          "$f'(x)$",
+                          "$-$",
+                          "$0$",
+                          "$+$"
+                        ],
+                        [
+                          "$f(x)$",
+                          "$\\searrow$",
+                          "极小值",
+                          "$\\nearrow$"
+                        ]
+                      ]
+                    }
+                  },
+                  "所以函数 $f(x)$ 在区间 $[1,e]$ 上的最大值为 $f(1)$ 或 $f(e)$．"
+                ],
+                "score": 13
+              },
+              {
+                "content": "此时 $f(1)=k-1<1$，$f(e)=ke-(k+1)-\\frac1e$，所以 $f(e)-1=ke-(k+1)-\\frac1e-1=k(e-1)-2-\\frac1e<(e-1)-2-\\frac1e=e-3-\\frac1e<0$．",
+                "score": 14
+              },
+              {
+                "content": "综上，当 $0<k<1$ 时，关于 $x$ 的不等式 $f(x)>1$ 在区间 $[1,e]$ 上无解．",
+                "score": 15
+              }
+            ]
+          },
+          "pages": [
+            4,
+            9,
+            10
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知椭圆 $E:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的上、下顶点为 $B,C$，左焦点为 $F$，定点 $P(-2,\\sqrt3)$，$\\overrightarrow{PF}=\\overrightarrow{FC}$．",
+      "parts": [
+        {
+          "id": "q020_1",
+          "label": "（I）",
+          "type": "calculation",
+          "stem": "求椭圆 $E$ 的标准方程；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "由题意，$\\overrightarrow{PF}=\\overrightarrow{FC}$，则 $F$ 为 $P,C$ 的中点，所以 $x_F=\\frac{x_P+0}{2}=-1$，$\\therefore c=1$．",
+                "score": 1
+              },
+              {
+                "content": "$y_F=\\frac{y_P+y_C}{2}=0$，$\\therefore y_C=-\\sqrt3$，即 $b=\\sqrt3$．",
+                "score": 2
+              },
+              {
+                "content": "$\\therefore a^2=b^2+c^2=4$．",
+                "score": 3
+              },
+              {
+                "content": "所以椭圆 $E$ 的标准方程为 $\\frac{x^2}{4}+\\frac{y^2}{3}=1$．",
+                "score": 4
+              }
+            ]
+          },
+          "pages": [
+            5,
+            10
+          ]
+        },
+        {
+          "id": "q020_2",
+          "label": "（II）",
+          "type": "calculation",
+          "stem": "过点 $B$ 作斜率为 $k(k<0)$ 的直线 $l$ 交椭圆 $E$ 于另一点 $D$，直线 $l$ 与 $x$ 轴交于点 $M$（$M$ 在 $B,D$ 之间），直线 $PM$ 与 $y$ 轴交于点 $N$，若 $S_{\\triangle DMN}=\\frac{\\sqrt3}{5}$，求 $k$ 的值．",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": [
+                  "法一：设直线 $l$ 的方程为 $y=kx+\\sqrt3(k<0)$，与椭圆 $E$ 的方程联立，$\\begin{cases}y=kx+\\sqrt3,\\\\\\frac{x^2}{4}+\\frac{y^2}{3}=1,\\end{cases}$ 整理得 $(4k^2+3)x^2+8\\sqrt3kx=0$．",
+                  {
+                    "asset": "a006",
+                    "caption": "解析图"
+                  }
+                ],
+                "score": 6
+              },
+              {
+                "content": "$\\Delta=108-4(4k^2+3)(9-12k^2)=192k^4>0$，$\\therefore x_D=\\frac{-8\\sqrt3k}{3+4k^2}$．",
+                "score": 7
+              },
+              {
+                "content": "直线 $l$ 与 $x$ 轴相交于点 $M$，令 $y=0$，$\\therefore x_M=-\\frac{\\sqrt3}{k}$．",
+                "score": 8
+              },
+              {
+                "content": "所以直线 $PM$ 的斜率为 $\\frac{y_P-y_M}{x_P-x_M}=\\frac{\\sqrt3}{-2+\\frac{\\sqrt3}{k}}=\\frac{\\sqrt3k}{\\sqrt3-2k}$．",
+                "score": 9
+              },
+              {
+                "content": "直线 $PM$ 的方程为 $y-\\sqrt3=\\frac{\\sqrt3k}{\\sqrt3-2k}(x+2)$．",
+                "score": 10
+              },
+              {
+                "content": "令 $x=0$，$\\therefore y_N=\\frac3{\\sqrt3-2k}$．",
+                "score": 11
+              },
+              {
+                "content": "因为 $S_{\\triangle DMN}=S_{\\triangle BND}-S_{\\triangle BMN}=\\frac12|BN|\\cdot|x_D|-\\frac12|BN|\\cdot|x_M|=\\frac12(\\sqrt3-y_N)(x_D-x_M)=\\frac12\\left(\\sqrt3-\\frac3{\\sqrt3-2k}\\right)\\left(\\frac{-8\\sqrt3k}{3+4k^2}+\\frac{\\sqrt3}{k}\\right)$",
+                "score": 12
+              },
+              {
+                "content": "$=\\frac{-\\sqrt3k}{\\sqrt3-2k}\\cdot\\frac{\\sqrt3(3-4k^2)}{(3+4k^2)k}=-\\frac{3(\\sqrt3+2k)}{3+4k^2}$．",
+                "score": 13
+              },
+              {
+                "content": "所以 $-\\frac{3(\\sqrt3+2k)}{3+4k^2}=\\frac{\\sqrt3}{5}$，所以 $\\frac{3+2\\sqrt3k}{3+4k^2}=-\\frac15$，所以 $2k^2+5\\sqrt3k+9=0$，解得 $k=-\\sqrt3$ 或 $k=-\\frac{3\\sqrt3}{2}$．所以 $k$ 的值为 $-\\sqrt3$ 或 $-\\frac{3\\sqrt3}{2}$．",
+                "score": 15
+              }
+            ]
+          },
+          "pages": [
+            5,
+            10,
+            11
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "score": 15,
+      "stem": "约数，又称因数．它的定义如下：若整数 $a$ 除以整数 $m(m\\ne0)$ 除得的商正好是整数而没有余数，我们就称 $a$ 为 $m$ 的倍数，称 $m$ 为 $a$ 的约数．\n设正整数 $a$ 有 $k$ 个正约数，即为 $a_1,a_2,\\ldots,a_{k-1},a_k$，$(a_1<a_2<\\cdots<a_k)$．",
+      "parts": [
+        {
+          "id": "q021_1",
+          "label": "（I）",
+          "type": "calculation",
+          "stem": "当 $k\\ge3$ 时，是否存在 $a_1,a_2,\\ldots,a_k$ 构成等比数列，若存在请写出一个满足条件的正整数 $a$ 的值，若不存在请说明理由；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "存在，比如 $1,2,4,8,16$ 为 $16$ 的所有约数．",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            5,
+            12
+          ]
+        },
+        {
+          "id": "q021_2",
+          "label": "（II）",
+          "type": "calculation",
+          "stem": "当 $k\\ge4$ 时，若 $a_2-a_1,a_3-a_2,\\ldots,a_k-a_{k-1}$ 构成等比数列，求正整数 $a$．",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "易知 $a_1=1$，$a_k=a$，$a_{k-1}=\\frac a{a_2}$，$a_{k-2}=\\frac a{a_3}$．",
+                "score": 4
+              },
+              {
+                "content": "$\\because k\\ge4$，依题意可知 $\\frac{a_3-a_2}{a_2-a_1}=\\frac{a_k-a_{k-1}}{a_{k-1}-a_{k-2}}$．",
+                "score": 5
+              },
+              {
+                "content": "$\\therefore\\frac{a_3-a_2}{a_2-a_1}=\\frac{a-\\frac a{a_2}}{\\frac a{a_2}-\\frac a{a_3}}$，化简可得 $(a_3-a_2)^2=(a_2-1)^2a_3$．",
+                "score": 7
+              },
+              {
+                "content": "因此可知 $a_3$ 是完全平方数，由于 $a_2$ 是整数 $a$ 的最小非1因子，所以 $a_3=a_2^2$．",
+                "score": 8
+              },
+              {
+                "content": "所以 $a_2-a_1,a_3-a_2,\\ldots,a_k-a_{k-1}$ 为 $a_2-1,a_2^2-a_2,\\ldots,a_2^{k-1}-a_2^{k-2}$，因此 $a=a_2^{k-1}(k\\ge3)$．",
+                "score": 9
+              }
+            ]
+          },
+          "pages": [
+            5,
+            12
+          ]
+        },
+        {
+          "id": "q021_3",
+          "label": "（III）",
+          "type": "proof",
+          "stem": "当 $k\\ge3$ 时，若 $a_1,a_2,\\ldots,a_k$ 是 $a$ 的所有正约数的一个排列，那么 $a_1,a_1+a_2,a_2+a_3,\\ldots,a_{k-1}+a_k$ 是否是另一个正整数的所有正约数的一个排列？并证明你的结论．",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "假设 $a_1,a_1+a_2,a_2+a_3,\\ldots,a_{k-1}+a_k$ 是另一个正整数 $b$ 的所有正约数的一个排列．$A=\\{a_1,a_2,\\ldots,a_k\\}$，$B=\\{a_1,a_1+a_2,a_2+a_3,\\ldots,a_{k-1}+a_k\\}$．",
+                "score": 10
+              },
+              {
+                "content": "易知 $a_i+a_{i+1}\\ge3(i=1,2,\\ldots,k-1)$，而 $1\\in B$，故 $a_1=1$．又知 $2\\notin B$，所以 $b$ 是奇数．",
+                "score": 10
+              },
+              {
+                "content": "所以 $a_1+a_2$ 为奇数，又 $a_2\\in A$，故 $a_2$ 是偶数．",
+                "score": 11
+              },
+              {
+                "content": "其中 $A$ 中最大的两个元素为 $a,\\frac a2$，显然 $B$ 中每个元素都不超过 $a+\\frac a2=\\frac{3a}{2}$，特别地，$b\\le\\frac{3a}{2}$．",
+                "score": 13
+              },
+              {
+                "content": "设 $a_i=a$，$a_j=\\frac a2$，其中 $i,j\\ge2$（因为 $a$ 有 $k(k\\ge3)$ 个正约数，$a_1=1$）．于是 $B$ 中存在两个元素 $a_{i-1}+a_i$，$a_{j-1}+a_j$，它们都大于 $\\frac a2$，进而都大于 $\\frac b3$，且都是 $b$ 的约数．这表明 $b$ 可以被2整除，与 $b$ 为奇数矛盾．因此假设不成立．",
+                "score": 15
+              }
+            ]
+          },
+          "pages": [
+            5,
+            12,
+            13
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    }
+  ]
+}

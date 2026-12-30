@@ -1,0 +1,1387 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2025|一模|房山|物理|copy-01",
+    "title": "2025北京房山高三一模物理试题及答案",
+    "year": 2025,
+    "kind": "一模",
+    "subject": "物理",
+    "district": "房山",
+    "academic_year": "2024-2025"
+  },
+  "source": {
+    "file": "../../../../../raw/物理/2025/一模/physics-2025-mock1-fangshan-copy-01.pdf",
+    "page_count": 13,
+    "sha256": "a9073cd0b2cc676708114044da97061137c060e5143a8ef9d7cdc699f8751c22"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "核对第1—12页试题与参考答案；第13页为广告页，已忽略。",
+      "已剔除页眉页脚及“北京高考在线、京考一点通、bjgkzx、gaokzx”等水印噪声。",
+      "参考答案均来自本卷第9—12页，answer.source 统一为 question_document。",
+      "第2页第7题两幅图分别引用候选图 a_s01_p002_f04、a_s01_p002_f05；其余均按原页归属引用。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "33869fcc91ea1e40ef140495edf9de6b22641cb358d001b7711c23928caf7ed0",
+      "page": 1,
+      "bbox": [
+        447.3,
+        316.8,
+        546.7,
+        399.1
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "54046325b9fcc5e0bf6f24cf9fb23b05f4b0e610b952bc897b4cff0a30e5842f",
+      "page": 1,
+      "bbox": [
+        440.8,
+        423.1,
+        558.3,
+        498.8
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "fa2b295751e9fb373efc053169f1f7c1377817e3af7c6438757af1287dd5d7f0",
+      "page": 1,
+      "bbox": [
+        426.0,
+        637.0,
+        524.4,
+        724.4
+      ]
+    },
+    "a004": {
+      "path": "assets/a004.png",
+      "kind": "image",
+      "sha256": "bc09d5841d7340204b54aeec3fc705d7f2a207ebe54f936b24426ec92b66e3d1",
+      "page": 2,
+      "bbox": [
+        355.4,
+        90.5,
+        514.8,
+        186.8
+      ]
+    },
+    "a005": {
+      "path": "assets/a005.png",
+      "kind": "image",
+      "sha256": "dfbb80230692e1e615b336f57451f5351d9318e11d7326aa4e387567f653a0bd",
+      "page": 2,
+      "bbox": [
+        383.5,
+        211.9,
+        510.3,
+        320.9
+      ]
+    },
+    "a006": {
+      "path": "assets/a006.png",
+      "kind": "image",
+      "sha256": "a17b1bf7e439f09ea8b172d071757b195756fc950c629c7c7b5ceafaf8a2a48d",
+      "page": 2,
+      "bbox": [
+        255.7,
+        448.4,
+        520.6,
+        540.6
+      ]
+    },
+    "a007": {
+      "path": "assets/a007.png",
+      "kind": "image",
+      "sha256": "d6ea573852ea1c66699706c43a4a5e9d16346274db77ecdf0487d21267b92f75",
+      "page": 2,
+      "bbox": [
+        333.1,
+        614.4,
+        472.3,
+        700.1
+      ]
+    },
+    "a008": {
+      "path": "assets/a008.png",
+      "kind": "image",
+      "sha256": "650d096fddd82830de302ecf3dcaac48b0aa6c4f7293ae0363f33db5aad8baa3",
+      "page": 2,
+      "bbox": [
+        427.1,
+        690.8,
+        542.6,
+        791.3
+      ]
+    },
+    "a009": {
+      "path": "assets/a009.png",
+      "kind": "image",
+      "sha256": "ffcb9fd1bcde5e5796882f66e694b47d7c77405c21d22ce14450b1cd790ebb25",
+      "page": 3,
+      "bbox": [
+        365.0,
+        116.2,
+        531.9,
+        185.5
+      ]
+    },
+    "a010": {
+      "path": "assets/a010.png",
+      "kind": "image",
+      "sha256": "32c20e7a205ae92eca5aec0edb159346020c0fa832475c3ba406a1c84849fa95",
+      "page": 3,
+      "bbox": [
+        375.6,
+        328.1,
+        539.8,
+        417.9
+      ]
+    },
+    "a011": {
+      "path": "assets/a011.png",
+      "kind": "image",
+      "sha256": "accfe0c0baab0c2e78baed80989ed95ff5548b873f93daa9c41afbd469719af7",
+      "page": 3,
+      "bbox": [
+        353.7,
+        504.7,
+        553.2,
+        600.0
+      ]
+    },
+    "a012": {
+      "path": "assets/a012.png",
+      "kind": "image",
+      "sha256": "c6a5cffb856fec044af3f3d9bccc78e45e26596db87770381ced75c483af8825",
+      "page": 4,
+      "bbox": [
+        409.9,
+        85.7,
+        530.9,
+        183.1
+      ]
+    },
+    "a013": {
+      "path": "assets/a013.png",
+      "kind": "image",
+      "sha256": "5e785d8c2104315efe70b01818e6536cd08e29d64f63b2ebbd76093db4d53d09",
+      "page": 4,
+      "bbox": [
+        377.7,
+        419.6,
+        539.5,
+        506.0
+      ]
+    },
+    "a014": {
+      "path": "assets/a014.png",
+      "kind": "image",
+      "sha256": "b00769b5494aedfe2c00ad3481ecc49b7cee2e1450be77ffec6d4da3ca33ce4c",
+      "page": 4,
+      "bbox": [
+        338.6,
+        673.3,
+        553.9,
+        794.3
+      ]
+    },
+    "a015": {
+      "path": "assets/a015.png",
+      "kind": "image",
+      "sha256": "f1225632c55a6d42ab107f7fc7cefba9ea4b71d68996ec012fb5d9ab7cee8627",
+      "page": 5,
+      "bbox": [
+        398.3,
+        378.5,
+        561.8,
+        462.5
+      ]
+    },
+    "a016": {
+      "path": "assets/a016.png",
+      "kind": "image",
+      "sha256": "2b2d64794e07ffe9dcb3006f834643e663135a169ddcf5e11205c4145207a098",
+      "page": 5,
+      "bbox": [
+        94.9,
+        490.6,
+        525.1,
+        605.8
+      ]
+    },
+    "a017": {
+      "path": "assets/a017.png",
+      "kind": "image",
+      "sha256": "c113fca4e062b3a079007c8b23538cca3970d416c50b505b1bb5cfbfb69e6c9b",
+      "page": 6,
+      "bbox": [
+        73.3,
+        61.4,
+        453.8,
+        220.4
+      ]
+    },
+    "a018": {
+      "path": "assets/a018.png",
+      "kind": "image",
+      "sha256": "832902ba38934804f0aaf5061a056465087e41fb12fbb834eefa256f126900cc",
+      "page": 6,
+      "bbox": [
+        114.5,
+        341.1,
+        451.4,
+        414.1
+      ]
+    },
+    "a019": {
+      "path": "assets/a019.png",
+      "kind": "image",
+      "sha256": "8a9c586de1b54872760323f9f7853e53d7a911f0b30fdcf7a62d3e3613dc910c",
+      "page": 6,
+      "bbox": [
+        420.5,
+        417.2,
+        563.5,
+        537.2
+      ]
+    },
+    "a020": {
+      "path": "assets/a020.png",
+      "kind": "image",
+      "sha256": "857039f5343fbf09ed3a343b41b311af8b07178d7255d92c6b637e732360cbe9",
+      "page": 6,
+      "bbox": [
+        428.1,
+        581.8,
+        565.2,
+        665.8
+      ]
+    },
+    "a021": {
+      "path": "assets/a021.png",
+      "kind": "image",
+      "sha256": "2173c4bb230c12a883797cfc1d0d24cdc8059117a3c1e890a39cea52ad341fe8",
+      "page": 7,
+      "bbox": [
+        145.3,
+        143.6,
+        406.5,
+        285.2
+      ]
+    },
+    "a022": {
+      "path": "assets/a022.png",
+      "kind": "image",
+      "sha256": "9b3d13ff2a734d0ef022af0aac2ee0b8c280885ce8d4e857c687ba6a1ff20a59",
+      "page": 7,
+      "bbox": [
+        437.3,
+        476.5,
+        519.9,
+        578.7
+      ]
+    },
+    "a023": {
+      "path": "assets/a023.png",
+      "kind": "image",
+      "sha256": "39673d09750f71f9cfe55af42a83da433ac9531d3df225fe8a03806eb3f4cdef",
+      "page": 7,
+      "bbox": [
+        404.4,
+        616.1,
+        549.4,
+        720.3
+      ]
+    },
+    "a024": {
+      "path": "assets/a024.png",
+      "kind": "image",
+      "sha256": "015f7b505cb52c3c6b5ab8488cf8c21f900858abd4dc2f70c462b39d1c63e491",
+      "page": 8,
+      "bbox": [
+        448.0,
+        51.1,
+        550.1,
+        118.3
+      ]
+    },
+    "a025": {
+      "path": "assets/a025.png",
+      "kind": "image",
+      "sha256": "c41a3227a359dace6dda332a01a70905bdc45506093d57d196db0abb306f969f",
+      "page": 8,
+      "bbox": [
+        449.7,
+        185.5,
+        560.0,
+        254.7
+      ]
+    }
+  },
+  "materials": {},
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": [
+        "如图所示，一束可见光 $a$ 射向半圆形玻璃砖的圆心 $O$，经折射后分为两束单色光 $b$ 和 $c$。下列说法正确的是",
+        {
+          "asset": "a001",
+          "caption": "题图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "此现象为光的全反射现象"
+        },
+        {
+          "key": "B",
+          "content": "光束 $b$ 的波长小于光束 $c$ 的波长"
+        },
+        {
+          "key": "C",
+          "content": "玻璃砖对光束 $b$ 的折射率小于对光束 $c$ 的折射率"
+        },
+        {
+          "key": "D",
+          "content": "在真空中光束 $b$ 的传播速度小于光束 $c$ 的传播速度"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": [
+        "氢原子的能级图如图所示，$H_\\alpha$ 和 $H_\\beta$ 是氢原子在能级跃迁过程中产生的光子。下列说法正确的是",
+        {
+          "asset": "a002",
+          "caption": "题图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$H_\\beta$ 光子的频率比 $H_\\alpha$ 光子的频率低"
+        },
+        {
+          "key": "B",
+          "content": "处于 $n=3$ 能级的氢原子电离至少需要吸收 $1.51\\,\\mathrm{eV}$ 的能量"
+        },
+        {
+          "key": "C",
+          "content": "氢原子从 $n=3$ 能级跃迁到 $n=2$ 能级时，对应的电子的轨道变小，电子的动能变小"
+        },
+        {
+          "key": "D",
+          "content": "处于 $n=3$ 能级的大量氢原子，向低能级跃迁过程中最多可辐射出 2 种频率的光子"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": [
+        "一定质量的理想气体由状态 $A$ 变化到状态 $B$ 的过程中，其体积 $V$ 随温度 $T$ 变化的图像如图所示。下列说法正确的是",
+        {
+          "asset": "a003",
+          "caption": "题图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "气体一定放出热量"
+        },
+        {
+          "key": "B",
+          "content": "气体对外界做功"
+        },
+        {
+          "key": "C",
+          "content": "气体分子的平均动能增大"
+        },
+        {
+          "key": "D",
+          "content": "单位时间内，与单位面积器壁碰撞的气体分子数减小"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": [
+        "如图甲所示，一单摆做小角度摆动，从某次摆球由左向右通过平衡位置时开始计时，相对平衡位置的位移 $x$ 随时间 $t$ 变化的图像如图乙所示。不计空气阻力，重力加速度 $g$ 取 $10\\,\\mathrm{m/s^2}$。下列说法正确的是",
+        {
+          "asset": "a004",
+          "caption": "图甲、图乙"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "单摆的摆长约为 $2.0\\,\\mathrm{m}$"
+        },
+        {
+          "key": "B",
+          "content": "从 $t=1.5\\,\\mathrm{s}$ 到 $t=2.0\\,\\mathrm{s}$ 时间内，摆球的动能逐渐增大"
+        },
+        {
+          "key": "C",
+          "content": "从 $t=0.5\\,\\mathrm{s}$ 到 $t=1.0\\,\\mathrm{s}$ 时间内，摆球所受回复力逐渐增大"
+        },
+        {
+          "key": "D",
+          "content": "单摆的位移 $x$ 随时间 $t$ 变化的关系式为 $x=8\\sin(2\\pi t)\\,\\mathrm{cm}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": [
+        "某航天器绕地球运行的轨道如图所示。航天器先进入圆轨道 1 做匀速圆周运动，再经椭圆轨道 2，最终进入圆轨道 3 做匀速圆周运动。轨道 2 分别与轨道 1、轨道 3 相切于 $P$、$Q$ 两点。下列说法正确的是",
+        {
+          "asset": "a005",
+          "caption": "题图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "航天器在轨道 1 的运行周期大于其在轨道 3 的运行周期"
+        },
+        {
+          "key": "B",
+          "content": "不论在轨道 1 还是在轨道 2 运行，航天器在 $P$ 点的速度大小相等"
+        },
+        {
+          "key": "C",
+          "content": "航天器在轨道 3 上运行的速度小于第一宇宙速度"
+        },
+        {
+          "key": "D",
+          "content": "航天器在轨道 2 上从 $P$ 点运动到 $Q$ 点过程中，地球对航天器的引力做正功"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": [
+        "一理想变压器原、副线圈匝数比为 $n_1:n_2=11:5$，如图甲所示，原线圈与正弦交流电源连接，副线圈接入一个 $10\\,\\Omega$ 的电阻。原线圈输入电压 $u$ 随时间 $t$ 的变化情况如图乙所示。下列说法正确的是",
+        {
+          "asset": "a006",
+          "caption": "图甲、图乙"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "电流表的示数为 $10\\,\\mathrm{A}$"
+        },
+        {
+          "key": "B",
+          "content": "电压表的示数为 $100\\,\\mathrm{V}$"
+        },
+        {
+          "key": "C",
+          "content": "变压器的输入功率为 $100\\,\\mathrm{W}$"
+        },
+        {
+          "key": "D",
+          "content": "经过 $60\\,\\mathrm{s}$ 电阻产生焦耳热为 $1.2\\times10^5\\,\\mathrm{J}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": [
+        "如图甲所示，直线 $AB$ 是一条电场线。一正电荷仅在静电力作用下，以一定初速度沿电场线从 $A$ 点运动到 $B$ 点，运动过程中速度 $v$ 随时间 $t$ 变化的图像如图乙所示。下列说法正确的是",
+        {
+          "asset": "a007",
+          "caption": "图甲"
+        },
+        {
+          "asset": "a008",
+          "caption": "图乙"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "该电场线的方向是由 $B$ 点指向 $A$ 点"
+        },
+        {
+          "key": "B",
+          "content": "该电场可能是负点电荷产生的"
+        },
+        {
+          "key": "C",
+          "content": "$A$ 点电势小于 $B$ 点电势"
+        },
+        {
+          "key": "D",
+          "content": "$A$ 点电场强度大于 $B$ 点电场强度"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": [
+        "如图所示，沿水平方向运动的汽车内，一质量为 $m_1$ 的物块紧贴在车厢左侧的竖直内壁上，且与车厢保持相对静止，物块与车厢左壁间的动摩擦因数为 $\\mu$；另一质量为 $m_2$ 的小球通过轻质细线与车厢顶部连接，细线与竖直方向的夹角为 $\\alpha$。重力加速度为 $g$，下列说法正确的是",
+        {
+          "asset": "a009",
+          "caption": "题图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "汽车一定向右加速运动"
+        },
+        {
+          "key": "B",
+          "content": "细线中的拉力大小为 $m_2g\\cos\\alpha$"
+        },
+        {
+          "key": "C",
+          "content": "物块与车厢左壁之间的摩擦力大小为 $\\mu m_1g\\tan\\alpha$"
+        },
+        {
+          "key": "D",
+          "content": "物块受到车厢左壁的弹力大小为 $m_1g\\tan\\alpha$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": [
+        "如图甲所示，物体 $A$ 以速度 $v_0$ 水平抛出，图甲中的虚线是物体 $A$ 做平抛运动的轨迹。图乙中的曲线是一光滑轨道，轨道的形状与物体 $A$ 的轨迹完全相同。让物体 $B$ 从轨道顶端无初速下滑，物体 $B$ 下滑过程中没有脱离轨道。物体 $A$、$B$ 质量相等，且都可以看作质点。下列说法正确的是",
+        {
+          "asset": "a010",
+          "caption": "图甲、图乙"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "物体 $B$ 的机械能不守恒"
+        },
+        {
+          "key": "B",
+          "content": "两物体重力的冲量不相等"
+        },
+        {
+          "key": "C",
+          "content": "两物体合力做功不相等"
+        },
+        {
+          "key": "D",
+          "content": "两物体落地时重力的瞬时功率相等"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": [
+        "如图所示为密立根油滴实验示意图，两块水平放置的平行金属板分别与电源的正负极相接，板间产生匀强电场。用一个喷雾器把许多油滴从上板中间的小孔喷入电场。油滴从喷口出来时由于摩擦而带负电，油滴的大小、质量各不相同。油滴进入电场时的初速度、油滴间的相互作用及空气对油滴的浮力忽略不计。下列说法正确的是",
+        {
+          "asset": "a011",
+          "caption": "实验示意图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "悬浮的油滴所带的电荷量一定相等"
+        },
+        {
+          "key": "B",
+          "content": "若某油滴向下加速运动，则重力和静电力的合力做负功"
+        },
+        {
+          "key": "C",
+          "content": "若某油滴向下加速运动，减小平行金属板间距离，可使油滴处于平衡状态"
+        },
+        {
+          "key": "D",
+          "content": "若某油滴悬浮不动，增加平行金属板两端电压，则油滴仍不动"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "single_choice",
+      "stem": [
+        "如图所示为小灯泡通电后其电流 $I$ 随电压 $U$ 变化的图像，$Q$、$P$ 为图像上两点，坐标分别为 $(U_1,I_1)$、$(U_2,I_2)$，$PN$ 为图像上 $P$ 点的切线。下列说法正确的是",
+        {
+          "asset": "a012",
+          "caption": "图像"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "随着所加电压的增大，小灯泡的电阻减小"
+        },
+        {
+          "key": "B",
+          "content": "当小灯泡两端的电压为 $U_1$ 时，小灯泡的电阻 $R=\\frac{U_1}{I_1}$"
+        },
+        {
+          "key": "C",
+          "content": "当小灯泡两端的电压为 $U_2$ 时，小灯泡的电阻 $R=\\frac{U_2}{I_2-I_1}$"
+        },
+        {
+          "key": "D",
+          "content": "当小灯泡两端的电压为 $U_2$ 时，小灯泡的功率数值上等于图像与横轴围成的面积大小"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "single_choice",
+      "stem": "“蹦极”运动中，长弹性绳的一端固定，另一端绑在人身上，人从几十米高处跳下。将蹦极过程简化为人沿竖直方向的运动。从绳恰好伸直，到人第一次下降至最低点的过程中，若不计空气阻力，下列说法正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "人的加速度一直在减小"
+        },
+        {
+          "key": "B",
+          "content": "绳对人的拉力始终做负功，人的动能一直减小"
+        },
+        {
+          "key": "C",
+          "content": "人下降到最低点时，人的重力势能全部转化为人的动能"
+        },
+        {
+          "key": "D",
+          "content": "人的动量最大时，绳对人的拉力等于人所受的重力"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "single_choice",
+      "stem": [
+        "某种电感式微小位移传感器是将位移信号转换成电信号的装置，原理图如图所示。软铁芯在线圈中可以随着待测物体左右平移。下列说法正确的是",
+        {
+          "asset": "a013",
+          "caption": "原理图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "若只减小软铁芯的直径，该传感器的灵敏度降低"
+        },
+        {
+          "key": "B",
+          "content": "若待测物体向左平移，软铁芯插入线圈，电路中的电流将增大"
+        },
+        {
+          "key": "C",
+          "content": "若待测物体向右平移，软铁芯从线圈中拔出，线圈的自感系数增大"
+        },
+        {
+          "key": "D",
+          "content": "若 $a$、$b$ 间接干电池和灵敏电流计，则该传感器可测量出待测物体的位移变化量"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "single_choice",
+      "stem": [
+        "半导体掺杂是集成电路生产中最基础的工作。如图所示为某晶圆掺杂机的简化模型图，平行金属板 $A$、$B$ 间电压为 $U$，产生竖直方向的匀强电场。上下两同轴的电磁线圈间的磁场可视为匀强磁场，其磁感应强度与所通电流 $I$ 成正比。由左侧离子发生器（图中没画出）产生电量为 $q$、质量为 $m$ 的离子，以速度 $v_0$ 沿电场的中央轴线飞入电场，当 $U=0$、$I=0$ 时，离子恰好打到晶圆圆心 $O$ 点。已知晶圆垂直纸面放置，在晶圆面内 $xOy$ 坐标系中，$x$ 轴为水平方向、$y$ 轴为竖直方向，若掺杂操作过程中，离子全部打在晶圆上，忽略离子的重力、空气阻力和离子间的相互作用力。在上述过程中，下列说法正确的是",
+        {
+          "asset": "a014",
+          "caption": "简化模型图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$U$ 越大，离子在竖直方向上偏离的位移越大，离子穿过两极板的时间越短"
+        },
+        {
+          "key": "B",
+          "content": "当 $I=0$ 时，离子在竖直方向上的偏离位移与 $U$ 成反比"
+        },
+        {
+          "key": "C",
+          "content": "当 $U=0$ 时，只要 $I\\ne0$，无论 $I$ 多大，离子都不可能打在 $x$ 轴上"
+        },
+        {
+          "key": "D",
+          "content": "经过电场和磁场后，离子打在晶圆上的动能与电流 $I$ 的大小无关"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "composite",
+      "score": 8,
+      "stem": "（8分）",
+      "parts": [
+        {
+          "id": "q015_01",
+          "label": "（1）",
+          "type": "single_choice",
+          "stem": "使用多用电表欧姆挡测量某电阻阻值时，下列说法正确的是______。",
+          "options": [
+            {
+              "key": "A",
+              "content": "测量时，不需要把该电阻与电路断开进行测量"
+            },
+            {
+              "key": "B",
+              "content": "测量时，发现指针非常靠近欧姆挡的零刻线，应将选择开关拨至倍率较大的挡位"
+            },
+            {
+              "key": "C",
+              "content": "更换挡位测量电阻阻值时，必须将红、黑表笔短接，重新进行欧姆调零"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "C"
+            ]
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q015_02",
+          "label": "（2）",
+          "type": "fill_blank",
+          "stem": [
+            "若某次测量使用欧姆挡为“$\\times10$”挡，则图甲中电阻的测量值 $R=$______。",
+            {
+              "asset": "a015",
+              "caption": "图甲"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "100"
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q015_03",
+          "label": "（3）",
+          "type": "composite",
+          "stem": [
+            "某同学利用图乙所示电路图研究电容器的充、放电过程。开关 $S$ 接 1，电容器充电，充电完毕后将开关 $S$ 由 1 拨至 2，电容器放电。",
+            {
+              "asset": "a016",
+              "caption": "图乙、图丙、图丁"
+            }
+          ],
+          "parts": [
+            {
+              "id": "q015_03_01",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "图丙是电容器放电过程中电流 $I$ 随时间 $t$ 变化的图像，试估算在 $0.2\\,\\mathrm{s}$ 时间内电容器放电的电荷量为______$\\mathrm{C}$。",
+              "answer": {
+                "source": "question_document",
+                "content": "4.0×10^{-4} C（3.6×10^{-4}～4.0×10^{-4}）"
+              },
+              "pages": [
+                5
+              ]
+            },
+            {
+              "id": "q015_03_02",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "图丁是电容器放电过程中电压 $U$ 随时间 $t$ 变化的图像。电容器放电瞬间开始计时，此时电压传感器记录数据为 $U_m$，$U-t$ 图像与坐标轴围成的面积为 $S_0$。根据该实验数据曲线可以粗测实验中电容器的电容 $C=$______。（用题中已知物理量 $U_m$、$R$ 和 $S_0$ 表示）",
+              "answer": {
+                "source": "question_document",
+                "content": "\\frac{S_0}{U_m R}"
+              },
+              "pages": [
+                5
+              ]
+            }
+          ],
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "score": 10,
+      "stem": "（10分）某同学通过实验验证机械能守恒定律。",
+      "parts": [
+        {
+          "id": "q016_01",
+          "label": "（1）",
+          "type": "single_choice",
+          "stem": [
+            "该同学用如图所示器材进行实验，下列图中实验操作正确的是______。",
+            {
+              "asset": "a017",
+              "caption": "实验操作图"
+            }
+          ],
+          "options": [
+            {
+              "key": "A",
+              "content": "图 A 所示操作"
+            },
+            {
+              "key": "B",
+              "content": "图 B 所示操作"
+            },
+            {
+              "key": "C",
+              "content": "图 C 所示操作"
+            },
+            {
+              "key": "D",
+              "content": "图 D 所示操作"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "B"
+            ]
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q016_02",
+          "label": "（2）",
+          "type": "fill_blank",
+          "stem": [
+            "按正确合理的方法进行操作，打出的一条纸带如图甲所示，在纸带上选取三个连续打出的点 $A$、$B$、$C$，测得它们到起始点 $O$ 的距离分别为 $h_1$、$h_2$、$h_3$。已知当地重力加速度为 $g$，重物的质量为 $m$，交流电的周期为 $T$。从 $O$ 点到 $B$ 点的过程中，重物的重力势能减小量为______，动能增加量为______。",
+            {
+              "asset": "a018",
+              "caption": "图甲"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "mgh_2",
+              "\\frac{m(h_3-h_1)^2}{8T^2}"
+            ]
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q016_03",
+          "label": "（3）",
+          "type": "short_answer",
+          "stem": [
+            "换用两个质量分别为 $m_1$、$m_2$ 的重物进行多次实验，记录下落高度 $h$ 和相应的速度大小 $v$，描绘 $v^2-h$ 图像如图乙所示。改变重物质量时，纸带与重物所受阻力不变，请根据图像分析说明两重物质量的大小关系。",
+            {
+              "asset": "a019",
+              "caption": "图乙"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "由题目分析可得：$mgh-fh=\\frac{1}{2}mv^2$，即 $v^2=(2g-\\frac{2f}{m})h$。质量大则斜率大，结合图像分析，利用 $m_1$ 做实验时的直线的斜率大于利用 $m_2$ 做实验时直线的斜率，则可判断 $m_1>m_2$。"
+          },
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "score": 9,
+      "stem": [
+        "（9分）2025年2月第九届亚洲冬季运动会在哈尔滨成功举办，跳台滑雪是极具观赏性的项目之一。某滑道示意图如图所示，长直助滑道 $AB$ 与弯曲滑道 $BC$ 平滑衔接，滑道 $BC$ 高为 $10\\,\\mathrm{m}$，$C$ 是半径为 $20\\,\\mathrm{m}$ 圆弧的最低点。质量为 $60\\,\\mathrm{kg}$ 的运动员从 $A$ 处由静止开始匀加速下滑，$BC$ 段的阻力忽略不计。$AB$ 长为 $100\\,\\mathrm{m}$，运动员到达 $B$ 点时速度大小为 $30\\,\\mathrm{m/s}$，取重力加速度 $g=10\\,\\mathrm{m/s^2}$。求：",
+        {
+          "asset": "a020",
+          "caption": "滑道示意图"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q017_01",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "在 $AB$ 段运动过程中，运动员加速度的大小 $a$。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "运动员沿 $AB$ 段做匀加速直线运动，由 $v^2-v_0^2=2ax$ 可得 $a=4.5\\,\\mathrm{m/s^2}$。",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q017_02",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "运动员经过 $C$ 点时的动能 $E_k$。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "$BC$ 段由动能定理：$mgh=E_k-\\frac{1}{2}mv_B^2$。运动员经过 $C$ 点时的动能为 $E_k=3.3\\times10^4\\,\\mathrm{J}$。",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q017_03",
+          "label": "（3）",
+          "type": "calculation",
+          "stem": "运动员经过 $C$ 点时所受支持力的大小 $F_N$。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "运动员在 $C$ 点受力情况：$F_N-mg=m\\frac{v_C^2}{R}$；则可得 $F_N=3900\\,\\mathrm{N}$。",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "score": 9,
+      "stem": [
+        "（9分）如图所示为某种可测速跑步机的原理图。该机底面固定着两平行金属导轨，导轨间充满匀强磁场，且通过导线与定值电阻相连。跑步机的绝缘橡胶带上镀有平行细金属条，金属条与导轨垂直。橡胶带运动时，磁场中始终只有一根金属条与两金属导轨接通。已知导轨间距为 $L$、长度为 $d$。磁感应强度为 $B$、方向垂直于纸面向里。定值电阻阻值为 $R$，每根细金属条的电阻为 $r$，橡胶带以速度 $v$ 匀速运动。",
+        {
+          "asset": "a021",
+          "caption": "原理图"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q018_01",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "求通过定值电阻的电流大小 $I$。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "电路中产生的感应电动势为 $E=BLv$，则通过定值电阻的电流 $I=\\frac{BLv}{R+r}$。",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "q018_02",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "求每根金属条穿过磁场的过程中，所受安培力对其做的功 $W$。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "金属条穿过磁场过程中受安培力为 $F=BIL=\\frac{B^2L^2v}{R+r}$，安培力对金属条做的功为 $W=-\\frac{B^2L^2vd}{R+r}$。",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "q018_03",
+          "label": "（3）",
+          "type": "calculation",
+          "stem": "某人在跑步机上锻炼，先后以 $v_1$、$v_2$ 两种速度使跑步机匀速运动，且 $v_1<v_2$。若两次运动过程中，跑步机上显示的里程均为 $s$。请你通过分析比较两次运动过程中定值电阻 $R$ 中产生焦耳热的大小。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "电阻 $R$ 中产生的焦耳热为 $Q=I^2Rt$，其中 $I=\\frac{E}{R+r}$，$t=\\frac{s}{v}$；则 $Q=I^2Rt=\\frac{B^2L^2vRs}{(R+r)^2}$。因 $v_1<v_2$，所以 $Q_1<Q_2$。",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            7
+          ]
+        }
+      ],
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "score": 10,
+      "stem": "（10分）在物理学中，我们常常采用类比的方法来研究问题。电场和磁场虽然性质不同，但它们在许多方面具有相似性，可以进行类比分析。",
+      "parts": [
+        {
+          "id": "q019_01",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "真空中静止的点电荷，电荷量为 $Q$，静电力常量为 $k$。请利用电场强度的定义和库仑定律，推导与点电荷 $Q$ 相距为 $r$ 处电场强度的大小 $E$。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "由库仑定律可得：$F=k\\frac{Qq}{r^2}$，电场强度 $E=\\frac{F}{q}$，则 $E=k\\frac{Q}{r^2}$。",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "q019_02",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": [
+            "电流可以产生磁场。如图甲所示，通有电流 $I_1$、$I_2$ 的两根导线平行放置且电流均向上。设 $I_1l_1$ 和 $I_2l_2$ 分别表示导线上 $M$、$N$ 两点处的电流元，$M$、$N$ 两点相距为 $r$。两电流元间的相互作用力与库仑力相似，请写出两电流元间相互作用的磁场力大小 $F$。（若需常量可用 $\\mu$ 表示）",
+            {
+              "asset": "a022",
+              "caption": "图甲"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "类比库仑定律可得两电流元间作用力为 $F=\\mu\\frac{I_1l_1I_2l_2}{r^2}$。",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "q019_03",
+          "label": "（3）",
+          "type": "calculation",
+          "stem": [
+            "环形电流也可产生磁场，如图乙所示，环形电流中心 $O$ 处产生磁场的磁感应强度大小为 $B=\\frac{\\mu_0 I}{2R}$，$\\mu_0$ 为常数，$I$ 为环形电流中的电流大小，$R$ 为环形电流半径。如图丙所示，一个电荷量为 $q$ 的点电荷以速度 $v$ 运动，这将在与速度垂直的方向上、与点电荷相距为 $d$ 的 $P$ 点产生磁场。请你利用环形电流产生磁场的规律，求该运动点电荷在 $P$ 点产生磁场的磁感应强度大小 $B_P$。",
+            {
+              "asset": "a023",
+              "caption": "图乙、图丙"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "$B_P=\\frac{\\mu_0qv}{4\\pi d^2}$。",
+                "score": 4
+              }
+            ]
+          },
+          "pages": [
+            7,
+            10,
+            11
+          ]
+        }
+      ],
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "score": 12,
+      "stem": "（12分）构建物理模型是一种研究物理问题的科学思维方法。",
+      "parts": [
+        {
+          "id": "q020_01",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": [
+            "如图甲所示，一个质量为 $0.18\\,\\mathrm{kg}$ 的垒球，以 $25\\,\\mathrm{m/s}$ 的水平速度飞向球棒，被球棒击打后，反向水平飞回，速度的大小为 $45\\,\\mathrm{m/s}$。若球棒与垒球的作用时间为 $0.002\\,\\mathrm{s}$，求球棒对垒球的平均作用力大小 $F$。",
+            {
+              "asset": "a024",
+              "caption": "图甲"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "以垒球飞向球棒的方向为正方向，垒球的初动量 $p=mv=4.5\\,\\mathrm{kg\\cdot m/s}$，末动量 $p'=mv'=-8.1\\,\\mathrm{kg\\cdot m/s}$；由动量定理可得垒球与球棒之间的平均作用力为 $F=\\frac{p'-p}{\\Delta t}$，即平均作用力大小为 $F=6300\\,\\mathrm{N}$。",
+                "score": 4
+              }
+            ]
+          },
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q020_02",
+          "label": "（2）",
+          "type": "composite",
+          "stem": [
+            "我们一般认为，飞船在远离星球的宇宙深处航行时，其他星体对飞船的万有引力作用很微弱，可忽略不计。此时飞船将不受外力作用而做匀速直线运动。设想有一质量为 $M$ 的宇宙飞船，正以速度 $v_0$ 在宇宙中飞行。如图乙所示，飞船可视为横截面积为 $S$ 的圆柱体。某时刻飞船监测到前面有一片尘埃云，已知尘埃云分布均匀，密度为 $\\rho$。",
+            {
+              "asset": "a025",
+              "caption": "图乙"
+            }
+          ],
+          "parts": [
+            {
+              "id": "q020_02_a",
+              "label": "a.",
+              "type": "calculation",
+              "stem": "假设尘埃碰到飞船时，立即吸附在飞船表面，若不采取任何措施，飞船将不断减速。求飞船的速度由 $v_0$ 减小 $1\\%$ 的过程中发生的位移大小 $x$。",
+              "answer": {
+                "source": "question_document",
+                "rubric": [
+                  {
+                    "content": "对飞船与尘埃云，以飞船的方向为正方向，由动量守恒定律可得：$Mv_0=(M+\\rho Sx)\\frac{99}{100}v_0$，则 $x=\\frac{M}{99\\rho S}$。",
+                    "score": 4
+                  }
+                ]
+              },
+              "pages": [
+                8
+              ]
+            },
+            {
+              "id": "q020_02_b",
+              "label": "b.",
+              "type": "calculation",
+              "stem": "假设尘埃与飞船发生的是弹性碰撞，且不考虑尘埃间的相互作用。为了保证飞船能以速度 $v_0$ 匀速穿过尘埃云，在刚进入尘埃云时，飞船立即开启内置的离子加速器。已知该离子加速器是利用电场加速带电粒子，形成向外发射的高速（远大于飞船速度）粒子流，从而对飞行器产生推力。喷射粒子过程中，飞船的加速度很小，可视为惯性系。若发射的是一价阳离子，每个阳离子的质量为 $m$，加速电压为 $U$，元电荷为 $e$。在加速过程中飞行器质量的变化可忽略，求单位时间内射出的阳离子数 $N$。",
+              "answer": {
+                "source": "question_document",
+                "rubric": [
+                  {
+                    "content": "设在很短时间 $\\Delta t$ 内，与飞船碰撞的尘埃质量为 $m'$，所受飞船的作用力为 $f'$。飞船与尘埃发生的是弹性碰撞，则 $Mv_0=Mv_1+m'v_2$，$\\frac{1}{2}Mv_0^2=\\frac{1}{2}Mv_1^2+\\frac{1}{2}m'v_2^2$，联立可得 $v_2=\\frac{2M}{M+m'}v_0$。由于 $M$ 远大于 $m'$，则碰后尘埃的速度为 $v_2=2v_0$。对尘埃由动量定理：$f'\\Delta t=m'v_2$，且 $m'=\\rho Sv_0\\Delta t$，则飞船所受阻力为 $f'=2\\rho Sv_0^2$。设一个阳离子在电场中加速后获得的速度为 $v$，由动能定理：$eU=\\frac{1}{2}mv^2$。设单位时间内射出的离子数为 $N$，则飞船受动力为 $F$，由动量定理：$F\\Delta t=N\\Delta t mv$。飞船匀速运动，则 $F=f'$，可得 $N=\\sqrt{\\frac{2}{eUm}}\\rho Sv_0^2$。",
+                    "score": 4
+                  }
+                ]
+              },
+              "pages": [
+                8,
+                11,
+                12
+              ]
+            }
+          ],
+          "pages": [
+            8
+          ]
+        }
+      ],
+      "pages": [
+        8
+      ]
+    }
+  ]
+}

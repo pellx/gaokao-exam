@@ -1,0 +1,1372 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2024|三模|人大附中|英语|三模",
+    "title": "2024北京人大附中高三三模英语试题及答案",
+    "year": 2024,
+    "kind": "三模",
+    "subject": "英语",
+    "district": "海淀",
+    "school": "人大附中",
+    "variant": "三模",
+    "academic_year": "2023-2024"
+  },
+  "source": {
+    "file": "../../../../../raw/英语/2024/三模/english-2024-mock3-haidian.pdf",
+    "page_count": 10,
+    "sha256": "a19dd93f9e9717b538e62f58459f5e229374f3ba96241572ecb96f70b37a4611"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "已核对第1—10页；已剔除页眉页脚、扫描水印及第10页广告内容。",
+      "原卷卷头为“人大附中2024届高三考前适应性训练”，清单标题为“2024北京人大附中高三三模英语试题及答案”。",
+      "原卷第8页至第43题结束，未见第三部分第二节书面表达题目，按原卷未补录。",
+      "阅读A篇地图按原页图引用候选图a_s01_p003_f01；其余广告、二维码和截图不登记。",
+      "共用短文材料置于各大题（composite）题干中，子题仅保留各自小题题干与答案。"
+    ]
+  },
+  "assets": {},
+  "questions": [
+    {
+      "id": "q_cloze",
+      "label": "第一节 完形填空",
+      "type": "composite",
+      "stem": "阅读下面短文，掌握其大意，从每题所给的A、B、C、D四个选项中，选出最佳选项，并在答题纸上将该项涂黑。\nWhile taking a 20-hour train ride along the edge of the Taklimakan Desert in northwestern China, I had the kind of humbling, educational, and above all else, wonderful ___1___ with a local that all travelers long for. A young Chinese man approached me on the train. My ___2___ friend spoke virtually no English, so I happily took the chance to practice my Chinese.\nOver several hours, he would tell me about how he had attended a two-year professional school to quickly find a job ___3___ highways in order to help support his family. Perhaps the most ___4___, however, was the fact that this man spent hours studying every day after hard physical labor. Without batting an eye, he would ___5___ a translated Emerson passage before asking about the literary influence of American writers as a whole. “And what do you all learn about Russian authors?” I ___6___ him asking at one point.\nIt would have been easy to ___7___ my assumptions about this highway builder who had never been more than a few hundred miles from home. But this highly informed, ___8___, and admirable person prevented me doing so. In the course of a couple of hours, he showed me just how much one can gain from ___9___ with an open mind, and a willingness to ___10___ with locals from all walks of life.",
+      "pages": [
+        1
+      ],
+      "parts": [
+        {
+          "id": "q001",
+          "label": "1",
+          "type": "single_choice",
+          "stem": "While taking a 20-hour train ride along the edge of the Taklimakan Desert in northwestern China, I had the kind of humbling, educational, and above all else, wonderful ___1___ with a local that all travelers long for.",
+          "options": [
+            {
+              "key": "A",
+              "content": "experiment"
+            },
+            {
+              "key": "B",
+              "content": "encounter"
+            },
+            {
+              "key": "C",
+              "content": "competition"
+            },
+            {
+              "key": "D",
+              "content": "appointment"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "B"
+            ]
+          },
+          "score": 1.5,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "id": "q002",
+          "label": "2",
+          "type": "single_choice",
+          "stem": "My ___2___ friend spoke virtually no English, so I happily took the chance to practice my Chinese.",
+          "options": [
+            {
+              "key": "A",
+              "content": "true"
+            },
+            {
+              "key": "B",
+              "content": "so-called"
+            },
+            {
+              "key": "C",
+              "content": "new"
+            },
+            {
+              "key": "D",
+              "content": "long-lost"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "C"
+            ]
+          },
+          "score": 1.5,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "id": "q003",
+          "label": "3",
+          "type": "single_choice",
+          "stem": "Over several hours, he would tell me about how he had attended a two-year professional school to quickly find a job ___3___ highways in order to help support his family.",
+          "options": [
+            {
+              "key": "A",
+              "content": "building"
+            },
+            {
+              "key": "B",
+              "content": "sweeping"
+            },
+            {
+              "key": "C",
+              "content": "checking"
+            },
+            {
+              "key": "D",
+              "content": "guarding"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "A"
+            ]
+          },
+          "score": 1.5,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "id": "q004",
+          "label": "4",
+          "type": "single_choice",
+          "stem": "Perhaps the most ___4___, however, was the fact that this man spent hours studying every day after hard physical labor.",
+          "options": [
+            {
+              "key": "A",
+              "content": "typical"
+            },
+            {
+              "key": "B",
+              "content": "obvious"
+            },
+            {
+              "key": "C",
+              "content": "natural"
+            },
+            {
+              "key": "D",
+              "content": "remarkable"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "D"
+            ]
+          },
+          "score": 1.5,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "id": "q005",
+          "label": "5",
+          "type": "single_choice",
+          "stem": "Without batting an eye, he would ___5___ a translated Emerson passage before asking about the literary influence of American writers as a whole.",
+          "options": [
+            {
+              "key": "A",
+              "content": "publish"
+            },
+            {
+              "key": "B",
+              "content": "quote"
+            },
+            {
+              "key": "C",
+              "content": "copy"
+            },
+            {
+              "key": "D",
+              "content": "download"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "B"
+            ]
+          },
+          "score": 1.5,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "id": "q006",
+          "label": "6",
+          "type": "single_choice",
+          "stem": "“And what do you all learn about Russian authors?” I ___6___ him asking at one point.",
+          "options": [
+            {
+              "key": "A",
+              "content": "anticipate"
+            },
+            {
+              "key": "B",
+              "content": "imagine"
+            },
+            {
+              "key": "C",
+              "content": "recall"
+            },
+            {
+              "key": "D",
+              "content": "catch"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "C"
+            ]
+          },
+          "score": 1.5,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "id": "q007",
+          "label": "7",
+          "type": "single_choice",
+          "stem": "It would have been easy to ___7___ my assumptions about this highway builder who had never been more than a few hundred miles from home.",
+          "options": [
+            {
+              "key": "A",
+              "content": "look into"
+            },
+            {
+              "key": "B",
+              "content": "rely on"
+            },
+            {
+              "key": "C",
+              "content": "go over"
+            },
+            {
+              "key": "D",
+              "content": "deal with"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "B"
+            ]
+          },
+          "score": 1.5,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "id": "q008",
+          "label": "8",
+          "type": "single_choice",
+          "stem": "But this highly informed, ___8___, and admirable person prevented me doing so.",
+          "options": [
+            {
+              "key": "A",
+              "content": "well-behaved"
+            },
+            {
+              "key": "B",
+              "content": "multi-skilled"
+            },
+            {
+              "key": "C",
+              "content": "warm-hearted"
+            },
+            {
+              "key": "D",
+              "content": "self-educated"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "D"
+            ]
+          },
+          "score": 1.5,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "id": "q009",
+          "label": "9",
+          "type": "single_choice",
+          "stem": "In the course of a couple of hours, he showed me just how much one can gain from ___9___ with an open mind, and a willingness to ___10___ with locals from all walks of life.",
+          "options": [
+            {
+              "key": "A",
+              "content": "traveling"
+            },
+            {
+              "key": "B",
+              "content": "reading"
+            },
+            {
+              "key": "C",
+              "content": "searching"
+            },
+            {
+              "key": "D",
+              "content": "teaching"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "A"
+            ]
+          },
+          "score": 1.5,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "id": "q010",
+          "label": "10",
+          "type": "single_choice",
+          "stem": "In the course of a couple of hours, he showed me just how much one can gain from ___9___ with an open mind, and a willingness to ___10___ with locals from all walks of life.",
+          "options": [
+            {
+              "key": "A",
+              "content": "cooperate"
+            },
+            {
+              "key": "B",
+              "content": "side"
+            },
+            {
+              "key": "C",
+              "content": "negotiate"
+            },
+            {
+              "key": "D",
+              "content": "engage"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "D"
+            ]
+          },
+          "score": 1.5,
+          "pages": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q_grammar",
+      "label": "第二节 语法填空",
+      "type": "composite",
+      "stem": "阅读下列短文，根据短文内容填空。在未给提示词的空白处仅填写1个适当的单词，在给出提示词的空白处用括号内所给词的正确形式填空。\nMrs. Bailey was important in the educational journey that carried me through school and into my profession. Before I joined her class, I ___11___ (doubt) my ability as a writer. She ___12___ (persuade) me to join the poetry society and lit in me a fire for literature. She recognised my potential and showed me that I could write with creativity and enthusiasm. Because of the confidence she inspired in me, I’ve carved out a ___13___ (success) profession as a journalist.\nSome university students carried out a campaign ___14___ they celebrated their whole day without cell phones. This move was ___15___ (improve) their relationships with their near and dear ones and to keep them away from the virtual life. Studies indicate that a majority of young people use their phones during lessons, over family meals or even at the cinema. The problem of phone addiction has been observed since a few years ago, with experts and psychologists ___16___ (try) to increase awareness about this problem.\nThe tiger shark ___17___ (consider) to be one of the most dangerous sharks in the world. Why are tiger sharks so dangerous? First, they like to live ___18___ waters where humans usually swim, so the chances of an encounter are much greater. Second, tiger sharks are so strong and aggressive that they can easily hit a person. And third, tiger sharks have teeth perfectly ___19___ (design) for cutting their food, so it is certain ___20___ the damage will be disastrous.",
+      "pages": [
+        1,
+        2
+      ],
+      "parts": [
+        {
+          "id": "q011",
+          "label": "11",
+          "type": "fill_blank",
+          "stem": "Before I joined her class, I ___11___ (doubt) my ability as a writer.",
+          "answer": {
+            "source": "question_document",
+            "content": "had doubted"
+          },
+          "score": 1.5,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "id": "q012",
+          "label": "12",
+          "type": "fill_blank",
+          "stem": "She ___12___ (persuade) me to join the poetry society and lit in me a fire for literature.",
+          "answer": {
+            "source": "question_document",
+            "content": "persuaded"
+          },
+          "score": 1.5,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "id": "q013",
+          "label": "13",
+          "type": "fill_blank",
+          "stem": "Because of the confidence she inspired in me, I’ve carved out a ___13___ (success) profession as a journalist.",
+          "answer": {
+            "source": "question_document",
+            "content": "successful"
+          },
+          "score": 1.5,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "id": "q014",
+          "label": "14",
+          "type": "fill_blank",
+          "stem": "Some university students carried out a campaign ___14___ they celebrated their whole day without cell phones.",
+          "answer": {
+            "source": "question_document",
+            "content": "where"
+          },
+          "score": 1.5,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "id": "q015",
+          "label": "15",
+          "type": "fill_blank",
+          "stem": "This move was ___15___ (improve) their relationships with their near and dear ones and to keep them away from the virtual life.",
+          "answer": {
+            "source": "question_document",
+            "content": "to improve"
+          },
+          "score": 1.5,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "id": "q016",
+          "label": "16",
+          "type": "fill_blank",
+          "stem": "The problem of phone addiction has been observed since a few years ago, with experts and psychologists ___16___ (try) to increase awareness about this problem.",
+          "answer": {
+            "source": "question_document",
+            "content": "trying"
+          },
+          "score": 1.5,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "id": "q017",
+          "label": "17",
+          "type": "fill_blank",
+          "stem": "The tiger shark ___17___ (consider) to be one of the most dangerous sharks in the world.",
+          "answer": {
+            "source": "question_document",
+            "content": "is considered/has been considered"
+          },
+          "score": 1.5,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "id": "q018",
+          "label": "18",
+          "type": "fill_blank",
+          "stem": "First, they like to live ___18___ waters where humans usually swim, so the chances of an encounter are much greater.",
+          "answer": {
+            "source": "question_document",
+            "content": "in/around/near"
+          },
+          "score": 1.5,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "id": "q019",
+          "label": "19",
+          "type": "fill_blank",
+          "stem": "And third, tiger sharks have teeth perfectly ___19___ (design) for cutting their food, so it is certain ___20___ the damage will be disastrous.",
+          "answer": {
+            "source": "question_document",
+            "content": "designed"
+          },
+          "score": 1.5,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "id": "q020",
+          "label": "20",
+          "type": "fill_blank",
+          "stem": "And third, tiger sharks have teeth perfectly ___19___ (design) for cutting their food, so it is certain ___20___ the damage will be disastrous.",
+          "answer": {
+            "source": "question_document",
+            "content": "that"
+          },
+          "score": 1.5,
+          "pages": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q_readA",
+      "label": "阅读理解 A",
+      "type": "composite",
+      "stem": "Welcome to Muir Woods! This rare ancient forest is a kingdom of coast redwoods, many over 600 years old.\nHow to get here?\nPeople using personal vehicles must have reservations before arriving at the park. (Details at www.gomuirwoods.com.)\nMuir Woods National Monument is open daily, 8 a. m. to sunset. Stop by Visitor Center to get trails (路线) and program information, and to take in exhibits.\nWhat’s your path?\nEnjoy a walk on the paved Redwood Creek Trail (also called Main Trail). Choose short, medium, or long loops (环线). Other trails go deep into Muir Woods and Mount Tamalpais State Park. (Refer to the map of Muir Woods on the right for details.)\nReady to explore more?\nMuir Woods is part of Golden Gate National Recreation Area, which includes Marin Headlands, Alcatraz, the Presidio, and Ocean Beach. Download the app at www.nps.gov/goga.\nStay safe and protect your park.\nWi-Fi and cell service are not available. Watch for poisonous plants and falling branches. Do not feed or disturb animals. Fishing is prohibited in the park. Do not mark or remove trees, flowers, or other natural features. Go to the park website for more safety tips and regulations.\nAccessibility\nWe make a great effort to make facilities, services, and programs accessible to all. For information, go to Visitor Center, ask a ranger, call, or check our website.\nMore Information\nMuir Woods National Monument www.nps.gov/muwo Mill Valley, CA 94941-2696\n（Muir Woods 地图：见 assets/a_s01_p003_f01）",
+      "pages": [
+        2,
+        3
+      ],
+      "parts": [
+        {
+          "id": "q021",
+          "label": "21",
+          "type": "single_choice",
+          "stem": "Muir Woods will probably attract ______.\n①redwood lovers ②hunting lovers ③fishing lovers ④hiking lovers",
+          "options": [
+            {
+              "key": "A",
+              "content": "①②"
+            },
+            {
+              "key": "B",
+              "content": "③④"
+            },
+            {
+              "key": "C",
+              "content": "①④"
+            },
+            {
+              "key": "D",
+              "content": "②③"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "C"
+            ]
+          },
+          "score": 2,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q022",
+          "label": "22",
+          "type": "single_choice",
+          "stem": "What can be learned from the passage?",
+          "options": [
+            {
+              "key": "A",
+              "content": "Muir woods is surrounded by highland and ocean beaches."
+            },
+            {
+              "key": "B",
+              "content": "Visitors can read electronic maps using Wi-Fi in Muir Woods."
+            },
+            {
+              "key": "C",
+              "content": "Visitors are advised to call Visitor Center for safety tips and regulations."
+            },
+            {
+              "key": "D",
+              "content": "Reservations should be made if visitors drive private cars to Muir Woods."
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "D"
+            ]
+          },
+          "score": 2,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q023",
+          "label": "23",
+          "type": "single_choice",
+          "stem": "According to the map of Muir Woods, ______.",
+          "options": [
+            {
+              "key": "A",
+              "content": "food and gifts can be bought on various sites in Muir Woods"
+            },
+            {
+              "key": "B",
+              "content": "Mill Valley is located on the southwest side of Muir Beach"
+            },
+            {
+              "key": "C",
+              "content": "Bootjack Trail can lead one to Visitor Center from Bridge 3"
+            },
+            {
+              "key": "D",
+              "content": "Bridge 4 is the farthest from the parking lots of all bridges"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "D"
+            ]
+          },
+          "score": 2,
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q_readB",
+      "label": "阅读理解 B",
+      "type": "composite",
+      "stem": "I write this on a spring morning, in the van I have called home for two years now.\nFrom one small window, I have a view of joggers pounding the sunny path by the Oxford Canal, and the other looks onto the busy railway line along which trains travel from Southampton Docks to Birmingham.\nThe woods where I’ve parked my van have grown up between them. This ancient van, a vehicle designed for freedom and the open road, has proved a stable solution for surviving the current housing crisis.\nI became a travel writer after my studies ended, committing to brief “residencies” with museums and art centres—where temporary accommodation is often provided in exchange for producing new work about a community. Over the years that followed, living and working on location in the polar regions or Scandinavia or the Alps, not settling down for very long, meant wherever I landed was always “home”.\nIt was necessary to adopt a more permanent engagement with locality. Oxford had often drawn me back. It’s a crossroads of reality and the imagination, the perfect city for a writer.\nIt takes a surprising amount of work to keep a tiny home in order: buying a used van online; ensuring the smooth running of a gas cooker and car batteries; fetching water and emptying the mobile toilet. I began to enjoy taking care of my immediate surroundings. Over the summer, I worked to turn waste-ground into a wild garden, replacing weeds with wild plants.\nI made friends with the self-sufficient boaters living nearby, always ready to share knowledge on the low-carbon simplicity of life without electricity. I’ve learnt that comfort can be found away from the bright infrastructure of urban life: in watching the birds that nest in the tree and the foxes playing in the woods at dawn, in making a cup of coffee on a spring morning.\nMy step away from conventional housing has been a necessary act of personal economy, but the benefits include taking nothing for granted, and unexpected delight.",
+      "pages": [
+        4
+      ],
+      "parts": [
+        {
+          "id": "q024",
+          "label": "24",
+          "type": "single_choice",
+          "stem": "The writer makes the van his home because ______.",
+          "options": [
+            {
+              "key": "A",
+              "content": "the feature of the van and that of his occupation are matching"
+            },
+            {
+              "key": "B",
+              "content": "the van equals to a crossroads of reality and the imagination"
+            },
+            {
+              "key": "C",
+              "content": "the views of joggers and trains outside of it can relieve his pressure"
+            },
+            {
+              "key": "D",
+              "content": "living and working on location in the polar regions are appealing to him"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "A"
+            ]
+          },
+          "score": 2,
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q025",
+          "label": "25",
+          "type": "single_choice",
+          "stem": "What does “immediate surroundings” in Paragraph 6 refer to?",
+          "options": [
+            {
+              "key": "A",
+              "content": "a used van"
+            },
+            {
+              "key": "B",
+              "content": "a gas cooker"
+            },
+            {
+              "key": "C",
+              "content": "a wild garden"
+            },
+            {
+              "key": "D",
+              "content": "a mobile toilet"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "C"
+            ]
+          },
+          "score": 2,
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q026",
+          "label": "26",
+          "type": "single_choice",
+          "stem": "Which of the following is the benefit of unconventional housing?",
+          "options": [
+            {
+              "key": "A",
+              "content": "Joining joggers to do exercise."
+            },
+            {
+              "key": "B",
+              "content": "Keeping a tiny home in order easily."
+            },
+            {
+              "key": "C",
+              "content": "Improving the economy of Oxford."
+            },
+            {
+              "key": "D",
+              "content": "Embracing delightful surprises."
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "D"
+            ]
+          },
+          "score": 2,
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q_readC",
+      "label": "阅读理解 C",
+      "type": "composite",
+      "stem": "When a young sawfly, a bee-like insect, is threatened by its attackers like ants, it emits a mixture of unpleasant smells to defend itself. These emissions can seriously annoy a potential enemy.\nScientists wanting to study these smelly compounds—to understand which aspects of them discourage attackers and why—face great challenges. Meetups between sawflies and ants in a lab are difficult to carry out. There is also a very limited quantity of the insects’ emissions. Jean-Luc Boevé, a zoologist who studies insects, from the Royal Belgian Institute of Natural Sciences, is an amateur musician and composer. He decided to try a different way—the sound approach. “To be honest, I considered this project so unpractical myself that I set it aside,” he said. It was months before Boevé and his partner, Rudi Giot, finally made a resolution to get started on it.\nThey chose 16 sawfly species’ emissions to translate into sounds. First, they figured out which molecules were present in each smelly compound and in what amounts. Then they assigned various characteristics of those molecules matching properties of sound. For example, smaller molecules like a kind of acid found in vinegar, a sour-tasting liquid, evaporate quickly, so Boevé and Giot assigned them sounds with higher pitch. Larger molecules were given lower-pitched sounds. In all, the scientists created individual audio descriptions for 20 molecules. Then they combined the sounds of each molecule present in a sawfly’s smell to construct the insect’s soundtrack. If a molecule was of higher proportion in an emission, they assigned it a higher volume. In such a case, the smaller a molecule is, the higher its pitch will be; and the higher the proportion of a molecule is, the higher its volume will be.\nTo test out the audio descriptions they created, Boevé and Giot examined people’s reactions to the soundtracks and compared them to ants’ reactions to the original smells. They played the 16 emission soundtracks and the 20 molecule sounds through speakers to about 50 study participants. Then the scientists measured how far people backed up to get to a “comfortable position” away from the noise. Most of the study volunteers told the researchers that the high pitch, as well as the high volume, was what made them withdraw. “Ants and volunteers moved away from a chemical and its matching soundtrack respectively,” the researchers wrote.\nBoevé said he hoped the process would give other zoologists a new way to compare sawflies’ chemical defenses with those from other insects. It may also offer researchers clues about which molecules fight off enemies most.",
+      "pages": [
+        4,
+        5
+      ],
+      "parts": [
+        {
+          "id": "q027",
+          "label": "27",
+          "type": "single_choice",
+          "stem": "What do we know about Boevé from paragraph 2?",
+          "options": [
+            {
+              "key": "A",
+              "content": "He was devoted to the research for several months."
+            },
+            {
+              "key": "B",
+              "content": "He started a new approach after months’ hesitation."
+            },
+            {
+              "key": "C",
+              "content": "He came up with a creative idea thanks to a composer."
+            },
+            {
+              "key": "D",
+              "content": "He was faced with difficulties in studying rare sawflies."
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "B"
+            ]
+          },
+          "score": 2,
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q028",
+          "label": "28",
+          "type": "single_choice",
+          "stem": "What can be concluded in terms of the sound approach?",
+          "options": [
+            {
+              "key": "A",
+              "content": "The volume of sounds is based on the proportion of molecules."
+            },
+            {
+              "key": "B",
+              "content": "Smaller molecules and lower pitch share similar characteristics."
+            },
+            {
+              "key": "C",
+              "content": "Audio descriptions of the molecules can be divided into 16 kinds."
+            },
+            {
+              "key": "D",
+              "content": "Participants were required to compare the sounds with the smells."
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "A"
+            ]
+          },
+          "score": 2,
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q029",
+          "label": "29",
+          "type": "single_choice",
+          "stem": "From paragraphs 4 and 5, we can learn that ______.",
+          "options": [
+            {
+              "key": "A",
+              "content": "the soundtracks are more than what humans are likely to bear"
+            },
+            {
+              "key": "B",
+              "content": "the ants dislike the sounds as much as humans hate the smells"
+            },
+            {
+              "key": "C",
+              "content": "humans’ reactions to the sounds resemble ants’ responses to the smells"
+            },
+            {
+              "key": "D",
+              "content": "other zoologists are looking for innovative ways of studying molecules"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "C"
+            ]
+          },
+          "score": 2,
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q030",
+          "label": "30",
+          "type": "single_choice",
+          "stem": "This passage is mainly intended to ______.",
+          "options": [
+            {
+              "key": "A",
+              "content": "demonstrate a scientific study on insects’ smells"
+            },
+            {
+              "key": "B",
+              "content": "introduce research on sawfly’s effect on humans"
+            },
+            {
+              "key": "C",
+              "content": "explain ways to transfer smells into soundtracks"
+            },
+            {
+              "key": "D",
+              "content": "test out people’s reaction to various soundtracks"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "A"
+            ]
+          },
+          "score": 2,
+          "pages": [
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q_readD",
+      "label": "阅读理解 D",
+      "type": "composite",
+      "stem": "Is it possible to persuade mankind to live without war? War is an ancient institution, which has occurred ever since men were organized into units larger than the family. In the past human race managed to survive it. Why should it not continue to survive even if wars go on occurring from time to time? Moreover, people like war, and will feel frustrated without it. And without war there will be no adequate opportunity for heroism or self-sacrifice.\nModern technology has changed this. Either man will abolish war, or war will abolish man. For the present, it is nuclear weapons that cause the most serious danger, but bacteriological or chemical weapons may, before long, offer an even greater threat. If we succeed in abolishing nuclear weapons, our work will not be done. It will never be done until we have succeeded in abolishing war. To do this, we need to persuade mankind to look upon international questions in a new way, not as contests of force, in which the victory goes to the side which is most skillful in killing people, but by arbitration (通过仲裁) in accordance with agreed principles of law. It is not easy to change very old mental habits, but this is what must be attempted.\nThere are those who say that the adoption of this or that ideology (意识形态) would prevent war. I believe this to be a big error. All ideologies are based upon dogmatic (武断的) statements that are, at best, doubtful, and at worst, totally false. Their followers believe in them so fanatically that they are willing to go to war in support of them.\nThe movement of world opinion during the past few years has been very largely such as we can welcome. It has become a commonplace that nuclear war must be avoided. Of course very difficult problems remain in the world, but the spirit in which they are being approached is a better one than it was some years ago. It has begun to be thought, even by the powerful men who decide whether we shall live or die, that negotiations should reach agreements even if both sides do not find these agreements wholly satisfactory. It has begun to be understood that the important conflict nowadays is not between different countries, but between man and the atom bomb.",
+      "pages": [
+        6
+      ],
+      "parts": [
+        {
+          "id": "q031",
+          "label": "31",
+          "type": "single_choice",
+          "stem": "From the passage we can learn that war now is ______.",
+          "options": [
+            {
+              "key": "A",
+              "content": "as bad as in the past"
+            },
+            {
+              "key": "B",
+              "content": "worse than in the past"
+            },
+            {
+              "key": "C",
+              "content": "as necessary as in the past"
+            },
+            {
+              "key": "D",
+              "content": "not so dangerous as in the past"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "B"
+            ]
+          },
+          "score": 2,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q032",
+          "label": "32",
+          "type": "single_choice",
+          "stem": "What does the underlined sentence in Paragraph 2 probably mean?",
+          "options": [
+            {
+              "key": "A",
+              "content": "Men, as well as war, will have to make the ultimate choice between the two."
+            },
+            {
+              "key": "B",
+              "content": "Modern technology has empowered man to choose whether to have war or not."
+            },
+            {
+              "key": "C",
+              "content": "At least 6,000 years later, man has finally decided to abandon war once and for all."
+            },
+            {
+              "key": "D",
+              "content": "People will eventually destroy themselves if they choose to go to war at modern times."
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "D"
+            ]
+          },
+          "score": 2,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q033",
+          "label": "33",
+          "type": "single_choice",
+          "stem": "As for ideology, what does the author intend to tell us?",
+          "options": [
+            {
+              "key": "A",
+              "content": "Certain ideology is superior regarding its truthfulness."
+            },
+            {
+              "key": "B",
+              "content": "It is useless to adopt an ideology to prevent war."
+            },
+            {
+              "key": "C",
+              "content": "Not every ideology is not worth fighting for."
+            },
+            {
+              "key": "D",
+              "content": "It is wrong to follow any ideology."
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "B"
+            ]
+          },
+          "score": 2,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q034",
+          "label": "34",
+          "type": "single_choice",
+          "stem": "Which would be the best title for the passage?",
+          "options": [
+            {
+              "key": "A",
+              "content": "War or No War, That Is A Question"
+            },
+            {
+              "key": "B",
+              "content": "Nuclear Weapons Bring the End of Human Race"
+            },
+            {
+              "key": "C",
+              "content": "Towards a Future Without War: A Call for Global Arbitration"
+            },
+            {
+              "key": "D",
+              "content": "From Ideology to Negotiation: A New Approach to International Conflicts"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "C"
+            ]
+          },
+          "score": 2,
+          "pages": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q_seven",
+      "label": "第二节",
+      "type": "composite",
+      "stem": "根据短文内容，从短文后的七个选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。\nMy, what a big beak you have!\nFor humans, adapting to climate change will mostly be a matter of technology. More air conditioning, better-designed houses and bigger flood defenses may help to make the effects of a warmer world less harmful. ___35___ In a paper published in Trends & Evolution, a team led by Sara Ryding, a PhD candidate at Deakin University, shows that is already happening. Climate change is already altering the bodies of many animal species, giving them bigger beaks (喙), legs and ears.\nIn some species of Australian parrot, for instance, beak size has increased by between 4% and 10% since 1871. Another study, this time in North American dark-eyed juncos, another bird, found the same pattern. ___36___\nAll that is perfectly consistent with evolutionary theory. “Allen’s rule”, named for Joel Asaph Allen, who suggested it in 1877, holds that warm-blooded animals in hot places tend to have larger body parts than those in temperate (温带的) regions. ___37___ Being richly filled with blood vessels, and not covered by feathers, beaks make an ideal place for birds to get rid of heat. Fennec foxes, meanwhile, which are native to the Sahara Desert, have strikingly large ears, especially compared with their Arctic cousins.\nMs. Ryding is not the first researcher to take that approach. But it is hard, when dealing with individual species, to prove that climate change was the cause of an anatomical (解剖学的) changes. All sorts of other factors, from changes in prey to the evolving reproductive preferences of males or females, might have been driving the changes. ___38___ The team combined data from different species in different places. Since they have little in common apart from living on a warming planet, climate change is the most reasonable explanation.\n___39___ That may change as warming accelerates. Since any evolutionary adaptation comes with trade-offs (妥协), it is unclear how far the process might go. Bigger beaks might make feeding harder, for instance. Larger wings are heavier, and bigger legs cost more energy to grow.",
+      "pages": [
+        7,
+        8
+      ],
+      "parts": [
+        {
+          "id": "q035",
+          "label": "35",
+          "type": "single_choice",
+          "stem": "For humans, adapting to climate change will mostly be a matter of technology. More air conditioning, better-designed houses and bigger flood defenses may help to make the effects of a warmer world less harmful. ___35___",
+          "options": [
+            {
+              "key": "A",
+              "content": "However, looking at the bigger picture makes the pattern clearer."
+            },
+            {
+              "key": "B",
+              "content": "For now, at least, the increase is small, never much more than 10%."
+            },
+            {
+              "key": "C",
+              "content": "Animals will have to rely on changing their bodies or their behaviors."
+            },
+            {
+              "key": "D",
+              "content": "It seems that the future world is going to be hotter than humans are used to."
+            },
+            {
+              "key": "E",
+              "content": "Therefore, the negative effects of a warmer world are visible in these animals’ bodies."
+            },
+            {
+              "key": "F",
+              "content": "Such adaptations boost an animal’s surface area relative to its body, helping it to release extra heat."
+            },
+            {
+              "key": "G",
+              "content": "Similar trends are seen in mammals, with species of mice and bats evolving bigger ears, legs and wings."
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "C"
+            ]
+          },
+          "score": 2,
+          "pages": [
+            7,
+            8
+          ]
+        },
+        {
+          "id": "q036",
+          "label": "36",
+          "type": "single_choice",
+          "stem": "In some species of Australian parrot, for instance, beak size has increased by between 4% and 10% since 1871. Another study, this time in North American dark-eyed juncos, another bird, found the same pattern. ___36___",
+          "options": [
+            {
+              "key": "A",
+              "content": "However, looking at the bigger picture makes the pattern clearer."
+            },
+            {
+              "key": "B",
+              "content": "For now, at least, the increase is small, never much more than 10%."
+            },
+            {
+              "key": "C",
+              "content": "Animals will have to rely on changing their bodies or their behaviors."
+            },
+            {
+              "key": "D",
+              "content": "It seems that the future world is going to be hotter than humans are used to."
+            },
+            {
+              "key": "E",
+              "content": "Therefore, the negative effects of a warmer world are visible in these animals’ bodies."
+            },
+            {
+              "key": "F",
+              "content": "Such adaptations boost an animal’s surface area relative to its body, helping it to release extra heat."
+            },
+            {
+              "key": "G",
+              "content": "Similar trends are seen in mammals, with species of mice and bats evolving bigger ears, legs and wings."
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "G"
+            ]
+          },
+          "score": 2,
+          "pages": [
+            7,
+            8
+          ]
+        },
+        {
+          "id": "q037",
+          "label": "37",
+          "type": "single_choice",
+          "stem": "All that is perfectly consistent with evolutionary theory. “Allen’s rule”, named for Joel Asaph Allen, who suggested it in 1877, holds that warm-blooded animals in hot places tend to have larger body parts than those in temperate (温带的) regions. ___37___",
+          "options": [
+            {
+              "key": "A",
+              "content": "However, looking at the bigger picture makes the pattern clearer."
+            },
+            {
+              "key": "B",
+              "content": "For now, at least, the increase is small, never much more than 10%."
+            },
+            {
+              "key": "C",
+              "content": "Animals will have to rely on changing their bodies or their behaviors."
+            },
+            {
+              "key": "D",
+              "content": "It seems that the future world is going to be hotter than humans are used to."
+            },
+            {
+              "key": "E",
+              "content": "Therefore, the negative effects of a warmer world are visible in these animals’ bodies."
+            },
+            {
+              "key": "F",
+              "content": "Such adaptations boost an animal’s surface area relative to its body, helping it to release extra heat."
+            },
+            {
+              "key": "G",
+              "content": "Similar trends are seen in mammals, with species of mice and bats evolving bigger ears, legs and wings."
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "F"
+            ]
+          },
+          "score": 2,
+          "pages": [
+            7,
+            8
+          ]
+        },
+        {
+          "id": "q038",
+          "label": "38",
+          "type": "single_choice",
+          "stem": "Ms. Ryding is not the first researcher to take that approach. But it is hard, when dealing with individual species, to prove that climate change was the cause of an anatomical (解剖学的) changes. All sorts of other factors, from changes in prey to the evolving reproductive preferences of males or females, might have been driving the changes. ___38___",
+          "options": [
+            {
+              "key": "A",
+              "content": "However, looking at the bigger picture makes the pattern clearer."
+            },
+            {
+              "key": "B",
+              "content": "For now, at least, the increase is small, never much more than 10%."
+            },
+            {
+              "key": "C",
+              "content": "Animals will have to rely on changing their bodies or their behaviors."
+            },
+            {
+              "key": "D",
+              "content": "It seems that the future world is going to be hotter than humans are used to."
+            },
+            {
+              "key": "E",
+              "content": "Therefore, the negative effects of a warmer world are visible in these animals’ bodies."
+            },
+            {
+              "key": "F",
+              "content": "Such adaptations boost an animal’s surface area relative to its body, helping it to release extra heat."
+            },
+            {
+              "key": "G",
+              "content": "Similar trends are seen in mammals, with species of mice and bats evolving bigger ears, legs and wings."
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "A"
+            ]
+          },
+          "score": 2,
+          "pages": [
+            7,
+            8
+          ]
+        },
+        {
+          "id": "q039",
+          "label": "39",
+          "type": "single_choice",
+          "stem": "___39___ That may change as warming accelerates.",
+          "options": [
+            {
+              "key": "A",
+              "content": "However, looking at the bigger picture makes the pattern clearer."
+            },
+            {
+              "key": "B",
+              "content": "For now, at least, the increase is small, never much more than 10%."
+            },
+            {
+              "key": "C",
+              "content": "Animals will have to rely on changing their bodies or their behaviors."
+            },
+            {
+              "key": "D",
+              "content": "It seems that the future world is going to be hotter than humans are used to."
+            },
+            {
+              "key": "E",
+              "content": "Therefore, the negative effects of a warmer world are visible in these animals’ bodies."
+            },
+            {
+              "key": "F",
+              "content": "Such adaptations boost an animal’s surface area relative to its body, helping it to release extra heat."
+            },
+            {
+              "key": "G",
+              "content": "Similar trends are seen in mammals, with species of mice and bats evolving bigger ears, legs and wings."
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "B"
+            ]
+          },
+          "score": 2,
+          "pages": [
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q_reading_expression",
+      "label": "第一节 阅读表达",
+      "type": "composite",
+      "stem": "阅读下面短文，根据题目要求回答问题。\nFor millions of Facebook users, choosing which photo to use for an online profile is an important decision. According to a study by researchers at the UT Dallas Center, the photos we select may reflect individual preferences, but they also appear to reflect more deeply rooted, unconscious cultural differences.\nPrevious research has shown that culture can affect not only language and custom, but also how we experience the world and process information. Western cultures, for example, condition people to think of themselves as highly independent entities (实体), whereas East Asian cultures stress collectivism and interdependence.\nDr. Denise Park, co-director of the Center at UT Dallas, and former graduate student Dr. Chih-Mao Huang of the University of Illinois, were curious about whether these patterns of cultural influence extend to cyberspace. In a paper published in the International Journal of Psychology, they examined the profile photographs of more than 500 active Facebook users from the United States and East Asia. Overall, they found that profile photos of Americans are more likely to focus on the individual’s face, while the profiles of East Asians tend to less emphasize the face and include more background features. Americans also show greater smile intensity compared to East Asian Facebook users.\nThe findings show marked cultural differences in the focus of attention among East Asian and American Facebook users. Moreover, they echo previous research on cultural influences on visual perception (感知), attention, and reasoning in the offline world.\n“We believe these findings relate to a cultural bias to be more individualistic and independent in the US and more communal and interdependent in Asia,” said Park.\nThe research also found that cultural influences over our self-presentation online can shift over time and from place to place. In one of the study samples, Americans studying in Japan and Japanese studying in the United States both showed a tendency to adjust their profile photos to the general preferences of their host country.\n“Facebook constitutes an extended social context in which personal profiles mirror various individual characteristics, private thoughts, and social behaviors,” noted Huang. “As such, the study presents a new approach to investigate cognition and behaviors across cultures by using Facebook as a data collection platform.”",
+      "pages": [
+        8
+      ],
+      "parts": [
+        {
+          "id": "q040",
+          "label": "40",
+          "type": "short_answer",
+          "stem": "What may an online profile photo reflect?",
+          "answer": {
+            "source": "question_document",
+            "content": "It may reflect individual preferences and more deeply rooted, unconscious cultural differences."
+          },
+          "score": 2,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q041",
+          "label": "41",
+          "type": "short_answer",
+          "stem": "Why do Dr. Denise Park and Dr. Chih-Mao Huang conduct their research?",
+          "answer": {
+            "source": "question_document",
+            "content": "They were curious about whether the patterns of culture differences found in real life (OR between the East and the West) can extend to cyberspace."
+          },
+          "score": 2,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q042",
+          "label": "42",
+          "type": "short_answer",
+          "stem": "Please decide which part is false in the following statement, then underline it and explain why.\n➢ In one of the study samples, Americans studying in Japan showed a tendency to adjust their profile photos to the general preferences of their host country because they want to maintain a good relationship with their Japanese friends.",
+          "answer": {
+            "source": "question_document",
+            "content": "In one of the study samples, Americans studying in Japan showed a tendency to adjust their profile photos to the general preferences of their host country because they want to maintain a good relationship with their Japanese friends.\nAmericans studying in Japan showed a tendency to adjust their profile photos to the general preferences of their host country because the culture of their host country has an influence on their self-presentation online."
+          },
+          "score": 3,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q043",
+          "label": "43",
+          "type": "short_answer",
+          "stem": "Describe the profile photo you use for your social media such as WeChat or Weibo. Why do you choose it?",
+          "answer": {
+            "source": "question_document",
+            "content": "possible version 1: I use a picture of a coffee mug as my profile photo. I use it because it is my favorite coffee mug and I want everyone to admire it. Besides, I am careful about privacy and don’t want to display my face to strangers online.\npossible version 2: I use a picture of myself as my profile photo, and in the picture I am smiling confidently. I used it because I want people to feel that I am a confident person and I am trustworthy."
+          },
+          "score": 5,
+          "pages": [
+            8
+          ]
+        }
+      ]
+    }
+  ]
+}

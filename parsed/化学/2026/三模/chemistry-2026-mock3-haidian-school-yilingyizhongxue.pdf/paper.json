@@ -1,0 +1,1175 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2026|三模|一零一中学|化学|三模",
+    "title": "2026北京一零一中高三三模化学试题及答案",
+    "year": 2026,
+    "kind": "三模",
+    "subject": "化学",
+    "district": "海淀",
+    "school": "一零一中学",
+    "variant": "三模",
+    "academic_year": "2025-2026"
+  },
+  "source": {
+    "file": "../../../../../raw/化学/2026/三模/chemistry-2026-mock3-haidian-school-yilingyizhongxue.pdf",
+    "page_count": 13,
+    "sha256": "e314b582a85df27e02d9817c7c88a004db4e37b363fa84a6a4fdb24b7e80322d"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "逐页核对第1—12页；第13页为平台简介、二维码广告，已剔除。",
+      "已剔除北京高考在线、京考一点通、bjgkzx、扫码关注等水印与页脚噪声。",
+      "选择题答案由第11页答案表拆入各题；第15—19题答案依据第11—12页参考答案转录。",
+      "复杂有机结构、晶胞、流程图、装置图及曲线图按原页图片引用；个别答案中的结构式以原参考答案图标注。",
+      "OCR 中若干上下标、电荷和化学式已按页图核对，如 $5d^{10}6s^1$、$Fe_3O_4$、$8\\times10^6\\,Pa$、$[Ag(NH_3)_2]^+$ 等。",
+      "为兼容 exam-questions/v1 校验，原卷表格内容已改写为题干中的等值文字记录，未使用 table 字段。"
+    ]
+  },
+  "assets": {},
+  "materials": {},
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "考古研究利用 $^{13}C$ 了解古代人类的主食结构，利用 $^{15}N$ 了解古代人类食用肉类的情况。下列说法不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "蛋白质含有 C、H、O、N 等元素"
+        },
+        {
+          "key": "B",
+          "content": "原子半径：$^{13}C>^{15}N$"
+        },
+        {
+          "key": "C",
+          "content": "$^{13}C$ 和 $^{15}N$ 含有的中子数的差值为 2"
+        },
+        {
+          "key": "D",
+          "content": "可用质谱法区分 $^{13}CO_2$ 和 $^{12}CO_2$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "下列说法不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "淀粉在酶的作用下水解，产物能发生银镜反应证明淀粉水解完全"
+        },
+        {
+          "key": "B",
+          "content": "苯甲醇有 3 种属于酚类的同分异构体"
+        },
+        {
+          "key": "C",
+          "content": "氨基酸形成二肽、蛋白质水解都属于取代反应"
+        },
+        {
+          "key": "D",
+          "content": "天然的核酸根据其组成中戊糖的不同，分为核糖核酸和脱氧核糖核酸"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "下列由实验现象所得结论不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "向 $NaHSO_3$ 溶液中滴加氢硫酸，产生淡黄色沉淀，证明 $HSO_3^-$ 具有氧化性"
+        },
+        {
+          "key": "B",
+          "content": "向酸性 $KMnO_4$ 溶液中加入 $Fe_3O_4$ 粉末，紫色褪去，证明 $Fe_3O_4$ 中含 $Fe(II)$"
+        },
+        {
+          "key": "C",
+          "content": "向浓 $HNO_3$ 中插入红热的炭，产生红棕色气体，证明炭可与浓 $HNO_3$ 反应生成 $NO_2$"
+        },
+        {
+          "key": "D",
+          "content": "向 $NaClO$ 溶液中滴加酚酞试剂，先变红后褪色，证明 $NaClO$ 在溶液中发生了水解反应"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "下列事实不能用平衡移动原理解释的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "用 $Na_2CO_3$ 溶液清洗油污时，加热可增强去污效果"
+        },
+        {
+          "key": "B",
+          "content": "用稀硫酸洗涤 $BaSO_4$ 沉淀，可减少沉淀损失"
+        },
+        {
+          "key": "C",
+          "content": "加入少量 $CuSO_4$ 固体，可促进锌片与稀硫酸产生 $H_2$"
+        },
+        {
+          "key": "D",
+          "content": "加入 CuO 调节溶液 pH=4，可除去 $CuSO_4$ 溶液中的 $Fe^{3+}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": "$SOCl_2$（亚硫酰氯）的结构式为 $O=S(Cl)_2$，它是有机合成中一种重要的氯代试剂，如：$RCOOH+SOCl_2\\xrightarrow{无水}RCOCl+SO_2+HCl$。下列说法不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "基态 S 原子的电子排布式为 $1s^2 2s^2 2p^6 3s^2 3p^4$"
+        },
+        {
+          "key": "B",
+          "content": "$SOCl_2$ 分子中所有原子均在同一平面"
+        },
+        {
+          "key": "C",
+          "content": "$SO_2$ 和 HCl 直接逸出反应体系，有利于产物的提纯"
+        },
+        {
+          "key": "D",
+          "content": "推测 $SOCl_2$ 与水反应生成 $SO_2$ 和 HCl"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": "下列关于晶体的说法不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "金属的延展性与金属键具有方向性和饱和性密切相关"
+        },
+        {
+          "key": "B",
+          "content": "冰晶体中每个水分子与 4 个相邻水分子形成氢键，分子间空隙大使冰的密度小于水"
+        },
+        {
+          "key": "C",
+          "content": "石墨作润滑剂的原因是其晶体为层状结构，层与层之间以范德华力结合，作用力小，易发生相对滑动"
+        },
+        {
+          "key": "D",
+          "content": "金刚石的硬度大于晶体硅的原因是二者均为共价晶体，键能：C—C>Si—Si"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": "下列实验的相应操作中，正确的是。原题表格按四列给出：从提纯后的 NaCl 溶液获得 NaCl 晶体；测定溶液的 pH；用乙醇制取乙烯；萃取碘水中的碘。相应图示依次为加热并搅拌至液体完全蒸干、用玻璃棒蘸待测液点在 pH 试纸上、乙醇和浓硫酸加热制乙烯、用分液漏斗萃取碘水中的碘。",
+      "options": [
+        {
+          "key": "A",
+          "content": "加热并用玻璃棒不断搅拌，直至液体完全蒸干"
+        },
+        {
+          "key": "B",
+          "content": "先用蒸馏水洗涤玻璃棒，再蘸取待测液，点在 pH 试纸上"
+        },
+        {
+          "key": "C",
+          "content": "先加入浓硫酸，再加入乙醇，加热使温度迅速升至 170℃"
+        },
+        {
+          "key": "D",
+          "content": "加入碘水和四氯化碳，然后使分液漏斗的上口向下倾斜，振荡"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": "依据下列事实进行的推测正确的是。原表四组“事实—推测”如下：金属性 Mg>Al，推测 $I_1(Mg)<I_1(Al)$；还原性 Fe>Cu，推测相同条件下氧化性 $Fe^{3+}<Cu^{2+}$；酸性 HCOOH>$CH_3COOH$，推测 $0.1\\,mol\\cdot L^{-1}$ 溶液 pH：HCOONa<$CH_3COONa$；溶解度 $Na_2CO_3>NaHCO_3$，推测溶解度 $MgCO_3>Mg(HCO_3)_2$。",
+      "options": [
+        {
+          "key": "A",
+          "content": "金属性：Mg>Al；推测第一电离能：$I_1(Mg)<I_1(Al)$"
+        },
+        {
+          "key": "B",
+          "content": "还原性：Fe>Cu；推测相同条件下氧化性：$Fe^{3+}<Cu^{2+}$"
+        },
+        {
+          "key": "C",
+          "content": "酸性：HCOOH>$CH_3COOH$；推测 $0.1\\,mol\\cdot L^{-1}$ 溶液 pH：HCOONa<$CH_3COONa$"
+        },
+        {
+          "key": "D",
+          "content": "溶解度：$Na_2CO_3>NaHCO_3$；推测溶解度：$MgCO_3>Mg(HCO_3)_2$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": "工业上合成氨的反应是在催化剂表面上进行的，要经历多个步骤，其中氮气的吸附与分解（过程Ⅰ）、氨的形成与脱附（过程Ⅱ）是影响合成氨速率的关键过程。两种不同催化剂上合成氨反应的能量变化示意图如下。{\"asset\":\"a_s01_p003_f01\",\"caption\":\"图a-传统催化剂，图b-新型催化剂\"}下列说法不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "合成氨是一个放热反应，催化剂不能改变反应的焓变"
+        },
+        {
+          "key": "B",
+          "content": "图a，1 个 $N_2$ 分子中存在 1 个 $\\sigma$ 键 2 个 $\\pi$ 键，其键能大是 $N_2$ 分解所需能量高的原因"
+        },
+        {
+          "key": "C",
+          "content": "催化剂可改变反应的活化能，但不能改变反应的决速步"
+        },
+        {
+          "key": "D",
+          "content": "将 $NH_3$ 及时脱附并分离出来，不仅可以空出催化剂活性中心供反应继续使用，避免反应速率降低，而且有利于提高反应物的转化率"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": "一种诱导肿瘤免疫原性细胞死亡的聚合物 P 的合成路线如下。{\"asset\":\"a_s01_p003_f02\",\"caption\":\"聚合物P的合成路线\"}下列说法正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "反应物 A 与 B 生成 E 的反应类型为缩聚反应"
+        },
+        {
+          "key": "B",
+          "content": "产物 D 的结构简式为 N-羟基丁二酰亚胺"
+        },
+        {
+          "key": "C",
+          "content": "反应物 E 与 L 的化学计量比是 m∶n"
+        },
+        {
+          "key": "D",
+          "content": "高分子 P 完全水解可得到 A 和 L"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "single_choice",
+      "stem": "常温下，用 $0.1000\\,mol/L$ 的 NaOH 溶液滴定 $20.00\\,mL$ 浓度分别为 $c_1$、$c_2$ 的一元酸（HA）、二元酸（$H_2B$）溶液，得到如图滴定曲线，其中 c、d 为两种酸恰好完全中和的化学计量点。{\"asset\":\"a_s01_p004_f01\",\"caption\":\"滴定曲线\"}下列叙述正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$H_2B$ 对应的滴定曲线为 Y 线"
+        },
+        {
+          "key": "B",
+          "content": "$HB^-$ 的电离程度大于水解程度"
+        },
+        {
+          "key": "C",
+          "content": "若 b 点的横坐标为 $8.50\\,mL$，则 b 点存在 $c(HA)+c(A^-)=c(Na^+)$"
+        },
+        {
+          "key": "D",
+          "content": "若 a 点的横坐标为 $8.40\\,mL$，则 a 点存在 $c(Na^+)>c(HB^-)>c(B^{2-})>c(H^+)$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "single_choice",
+      "stem": "二氧化碳加氢制甲醇的过程中的主要反应（忽略其他副反应）为：① $CO_2(g)+H_2(g)\\rightleftharpoons CO(g)+H_2O(g)\\quad \\Delta H_1=+41.2\\,kJ/mol$；② $CO(g)+2H_2(g)\\rightleftharpoons CH_3OH(g)\\quad \\Delta H_2$。$225℃$、$8\\times10^6\\,Pa$ 下，将一定比例 $CO_2$、$H_2$ 混合气匀速通过装有催化剂的绝热反应管。装置及 $L_1$、$L_2$、$L_3$ 位点（相邻位点距离相同）的气体温度、CO 和 $CH_3OH$ 的体积分数如图所示。{\"asset\":\"a_s01_p004_f03\",\"caption\":\"绝热反应管装置\"}{\"asset\":\"a_s01_p004_f02\",\"caption\":\"气体温度、CO和CH3OH体积分数\"}下列说法正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$L_4$ 处与 $L_5$ 处反应①的平衡常数 K 相等"
+        },
+        {
+          "key": "B",
+          "content": "反应②的焓变 $\\Delta H_2>0$"
+        },
+        {
+          "key": "C",
+          "content": "$L_6$ 处的 $H_2O$ 的体积分数大于 $L_5$ 处"
+        },
+        {
+          "key": "D",
+          "content": "混合气从起始到通过 $L_1$ 处，CO 的生成速率小于 $CH_3OH$ 的生成速率"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "single_choice",
+      "stem": "为了从海水中提取锂，某团队设计了图示的电解池。保持电源正负极不变，每运行一段时间后，将电极 1 与 4 取下互换，电极 2 与 3（Ag 电极或 AgCl 电极）取下互换，可实现锂的富集。{\"asset\":\"a_s01_p005_f02\",\"caption\":\"电解池示意图\"}下列说法正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "a 为电源的正极"
+        },
+        {
+          "key": "B",
+          "content": "装置中电极 2 应选择 Ag 电极，电极反应为 $Ag-e^-=Ag^+$"
+        },
+        {
+          "key": "C",
+          "content": "互换后电极 4 发生的反应与互换前电极 1 发生的反应不同"
+        },
+        {
+          "key": "D",
+          "content": "理论上，电路通过 $1\\,mol$ 电子时，有 $1\\,mol\\ Li^+$ 富集在右侧电解液中"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "single_choice",
+      "stem": "某研究小组用下图装置探究 NaCl 溶液对钢铁腐蚀的影响。{\"asset\":\"a_s01_p005_f01\",\"caption\":\"实验装置\"}实验Ⅰ：向烧杯 a、b 中各加入 $30\\,mL$ 3.5% 的 NaCl 溶液，闭合 K，指针未发生偏转。加热烧杯 a，指针向右偏转。取 a、b 中溶液少量，滴加 $K_3[Fe(CN)_6]$ 溶液，a 中出现蓝色沉淀，b 中无变化。继续探究，改变 NaCl 溶液的浓度，实验记录如下：实验Ⅱ，a 为 0.1%、b 为 3.5%，指针向左；实验Ⅲ，a 为 0.1%、b 为 0.01%，指针向右；实验Ⅳ，a 为 3.5%、b 为饱和溶液，指针向右。已知：在饱和 NaCl 溶液中 $O_2$ 浓度较低，钢铁不易被腐蚀。下列说法不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "实验Ⅰ未加热时指针不偏转，说明两烧杯中生铁片未发生反应"
+        },
+        {
+          "key": "B",
+          "content": "实验Ⅱ中，a 烧杯中生铁片为正极，该电极发生还原反应"
+        },
+        {
+          "key": "C",
+          "content": "实验Ⅳ中，若将饱和 NaCl 溶液换成同浓度的 $NaNO_3$ 溶液，指针偏转方向可能不变"
+        },
+        {
+          "key": "D",
+          "content": "根据上述实验，影响钢铁腐蚀的因素有温度、NaCl 溶液的浓度、$O_2$ 的浓度等"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "composite",
+      "stem": "（10分）金（Au）是一种用途广泛的贵重金属，硫脲[$CS(NH_2)_2$]是一种新型浸金试剂。",
+      "pages": [
+        6
+      ],
+      "parts": [
+        {
+          "id": "q015p1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": "基态 Au 原子的价层电子排布式为 $5d^{10}6s^1$。按核外电子排布，下列元素与金元素位于元素周期表同区的是______（填序号）。a. $_{24}Cr$　b. $_{30}Zn$　c. $_{31}Ga$",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "b"
+            ]
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q015p2",
+          "label": "（2）",
+          "type": "composite",
+          "stem": "硫脲可看作是尿素[$CO(NH_2)_2$]中的 O 原子被 S 原子取代的产物。",
+          "pages": [
+            6
+          ],
+          "parts": [
+            {
+              "id": "q015p2a",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "一个硫脲分子中的 $\\sigma$ 键数目为______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "7"
+                ]
+              },
+              "pages": [
+                6
+              ]
+            },
+            {
+              "id": "q015p2b",
+              "label": "②",
+              "type": "short_answer",
+              "stem": "$[CS(NH_2)_2]$ 结合 $H^+$ 的能力强于 $[CO(NH_2)_2]$，与 S、O 的电负性有关。比较 S 和 O 的电负性大小，并从结构角度说明理由：______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "电负性：S<O。O 和 S 为同主族元素，电子层数 S>O，原子半径 S>O，原子对键合电子的吸引能力 O>S。"
+                ]
+              },
+              "pages": [
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "id": "q015p3",
+          "label": "（3）",
+          "type": "composite",
+          "stem": "一种 Au-Cu 合金的晶胞是立方体结构，边长为 $a\\,nm$，结构示意图如下。{\"asset\":\"a_s01_p006_f01\",\"caption\":\"Au-Cu合金晶胞\"}",
+          "pages": [
+            6
+          ],
+          "parts": [
+            {
+              "id": "q015p3a",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "每个 Au 原子周围与它最近且距离相等的 Cu 原子有______个。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "12"
+                ]
+              },
+              "pages": [
+                6
+              ]
+            },
+            {
+              "id": "q015p3b",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "已知阿伏加德罗常数为 $N_A$，该晶体的密度为______$g\\cdot cm^{-3}$。（$1\\,nm=10^{-7}\\,cm$）",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "$\\dfrac{389}{N_A\\times a^3\\times10^{-21}}$"
+                ]
+              },
+              "pages": [
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "id": "q015p4",
+          "label": "（4）",
+          "type": "composite",
+          "stem": "硫脲与 $Fe^{3+}$ 联合浸金原理为：$Au+Fe^{3+}+2CS(NH_2)_2\\rightleftharpoons Fe^{2+}+\\{Au[CS(NH_2)_2]_2\\}^+$。",
+          "pages": [
+            6
+          ],
+          "parts": [
+            {
+              "id": "q015p4a",
+              "label": "①",
+              "type": "short_answer",
+              "stem": "$\\{Au[CS(NH_2)_2]_2\\}^+$ 的结构中与 $Au^+$ 配位的原子是 S 而不是 N 的原因是______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "电负性 S<N，S 更易给出电子形成配体。"
+                ]
+              },
+              "pages": [
+                6
+              ]
+            },
+            {
+              "id": "q015p4b",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "溶液 pH 对金浸出率的影响如下图所示。{\"asset\":\"a_s01_p006_f02\",\"caption\":\"溶液pH对金浸出率的影响\"}pH<1 时，金的浸出率随 pH 减小而降低，分析原因：$CS(NH_2)_2+\\square H^++\\square$ ______ $=H_2S\\uparrow+\\square$ ______ $+\\square$ ______（补全反应）。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "$CS(NH_2)_2+2H^++2H_2O=H_2S\\uparrow+CO_2\\uparrow+2NH_4^+$"
+                ]
+              },
+              "pages": [
+                6
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "stem": "（11分）一种制备高浓度 NaClO 溶液（有效氯含量可达 16.3%）的方法如下。{\"asset\":\"a_s01_p007_f01\",\"caption\":\"制备高浓度NaClO溶液流程图\"}已知：ⅰ.有效氯含量指 +1 价氯元素的质量分数。ⅱ.$I_3^-+2S_2O_3^{2-}=3I^-+S_4O_6^{2-}$；$S_2O_3^{2-}$ 和 $S_4O_6^{2-}$ 均为无色。",
+      "pages": [
+        7
+      ],
+      "parts": [
+        {
+          "id": "q016p1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": "$Cl_2$ 与 NaOH 溶液反应制得 NaClO 的化学方程式为______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$Cl_2+2NaOH=NaCl+NaClO+H_2O$"
+            ]
+          },
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "q016p2",
+          "label": "（2）",
+          "type": "composite",
+          "stem": "测定有效氯含量：量取 $5\\,mL$ 母液 2，用蒸馏水稀释至 $250\\,mL$，加入过量 KI 溶液和盐酸，立即密封、摇匀。充分反应后，用 $Na_2S_2O_3$ 标准溶液滴至淡黄色，加入淀粉指示剂，滴定至终点。",
+          "pages": [
+            7
+          ],
+          "parts": [
+            {
+              "id": "q016p2a",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "滴定终点的现象为______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "溶液由蓝色变为无色，且半分钟内不变色"
+                ]
+              },
+              "pages": [
+                7
+              ]
+            },
+            {
+              "id": "q016p2b",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "加入 KI 溶液和盐酸，发生反应的离子方程式为______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "$3I^-+ClO^-+2H^+=I_3^-+Cl^-+H_2O$"
+                ]
+              },
+              "pages": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "id": "q016p3",
+          "label": "（3）",
+          "type": "composite",
+          "stem": "探究第二次加碱的原因。实验：冰水浴条件下，直接向母液 1 中通入氯气，一段时间后，产生大量气体 a，此时停止通入氯气，测得溶液 b 的 pH=5、有效氯含量为 1.3%。",
+          "pages": [
+            7
+          ],
+          "parts": [
+            {
+              "id": "q016p3a",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "分析溶液 b 有效氯含量比母液 1 低的原因：ⅰ.$Cl_2$ 与水反应产生的 HClO 将 NaClO 氧化成 $NaClO_3$；ⅱ.______，产生 $O_2$。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "NaClO 在酸性条件转化为 HClO，HClO 易分解"
+                ]
+              },
+              "pages": [
+                7
+              ]
+            },
+            {
+              "id": "q016p3b",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "实验证实气体 a 中含有 $Cl_2$ 和 $O_2$，检验 $Cl_2$ 宜选用______（填序号）。a.澄清石灰水　b.$FeCl_2$ 溶液　c.品红溶液",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "c"
+                ]
+              },
+              "pages": [
+                7
+              ]
+            },
+            {
+              "id": "q016p3c",
+              "label": "③",
+              "type": "short_answer",
+              "stem": "结合平衡移动原理，解释母液 1 转化为母液 2 的过程析出 NaCl 固体的原因______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "加入 42% NaOH 溶液，$c(Na^+)$ 增大，通入氯气，生成 $Cl^-$，使 $NaCl(s)\\rightleftharpoons Na^+(aq)+Cl^-(aq)$ 逆向移动。"
+                ]
+              },
+              "pages": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "id": "q016p4",
+          "label": "（4）",
+          "type": "short_answer",
+          "stem": "制备时加入稍过量 NaOH 有利于 NaClO 溶液的保存。",
+          "pages": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "stem": "（13分）米非司酮是一种孕酮受体拮抗剂，其一种衍生物的前体 N 的合成路线如下（部分条件略）。{\"asset\":\"a_s01_p008_f03\",\"caption\":\"前体N的合成路线\"}已知：ⅰ.$R^1COR^2+R^3CH_2COR^4\\xrightarrow[\\Delta]{碱}R^1R^2C=CR^3COR^4+H_2O$；ⅱ.羰基与乙二醇在 $H^+$ 条件下生成缩酮并放出 $H_2O$（反应式见题图）。",
+      "pages": [
+        8
+      ],
+      "parts": [
+        {
+          "id": "q017p1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": "F 中含有的官能团有羰基、______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "羟基"
+            ]
+          },
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q017p2",
+          "label": "（2）",
+          "type": "fill_blank",
+          "stem": "F→A 的化学方程式是______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$CH_3COCH_2CH_2OH\\xrightarrow[\\Delta]{浓H_2SO_4}CH_3COCH=CH_2+H_2O$"
+            ]
+          },
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q017p3",
+          "label": "（3）",
+          "type": "short_answer",
+          "stem": "A→B 中，判断并解释二羰基结构中的羰基对 $\\alpha-H$ 的活泼性的影响______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "使 $\\alpha-H$ 的活泼性增强。羰基为吸电子基团，$\\alpha$ 位 C—H 键极性增强，易断裂。"
+            ]
+          },
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q017p4",
+          "label": "（4）",
+          "type": "fill_blank",
+          "stem": "D 的结构简式为______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "结构简式见参考答案第17（4）题图（双环烯酮二酮结构）"
+            ]
+          },
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q017p5",
+          "label": "（5）",
+          "type": "multiple_choice",
+          "stem": "下列说法正确的是______（填序号）。",
+          "options": [
+            {
+              "key": "a",
+              "content": "E 和 I 生成 J 的反应类型为取代反应"
+            },
+            {
+              "key": "b",
+              "content": "J→K 中，$H_2$ 与碳碳双键发生加成反应"
+            },
+            {
+              "key": "c",
+              "content": "L→M 的转化过程与 E→L 相似，均经历 4 步反应"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "a",
+              "b"
+            ]
+          },
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q017p6",
+          "label": "（6）",
+          "type": "fill_blank",
+          "stem": "由 N 合成米非司酮衍生物 Q 的路线如下：{\"asset\":\"a_s01_p008_f01\",\"caption\":\"由N合成米非司酮衍生物Q的路线\"}X 的分子式为 $C_8H_{13}NO_3$，含有酯基和 1 个 sp 杂化的碳原子。X 的结构简式为______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$CH_3OOC(CH_2)_5N=C=O$"
+            ]
+          },
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q017p7",
+          "label": "（7）",
+          "type": "fill_blank",
+          "stem": "F→Q 中，使用了两种保护羰基的方法，分别是：①用 $NaBH_4$、$Cl-Si(C_2H_5)_3$ 进行保护，用 TBAF、琼斯试剂脱除保护；②______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "用 $HOCH_2CH_2OH$、$H^+$ 进行保护，用 $H_2O$、$H^+$ 脱除保护"
+            ]
+          },
+          "pages": [
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "stem": "（12分）废铅酸电池含有大量的铅膏，从中回收碳酸铅（$PbCO_3$）的一种工艺流程如下。{\"asset\":\"a_s01_p009_f03\",\"caption\":\"回收碳酸铅的工艺流程图\"}已知：ⅰ.铅膏成分为 $PbSO_4$、$PbO_2$、$PbO$ 和 Pb，均难溶于水；ⅱ.物质及其 $K_{sp}$ 分别为：$PbSO_4$ 为 $1.8\\times10^{-8}$，$PbCO_3$ 为 $1.5\\times10^{-13}$，$Pb(OH)_2$ 为 $1.4\\times10^{-20}$；ⅲ.$[PbCl_3]^-\\rightleftharpoons Pb^{2+}+3Cl^-$，$K=5.9\\times10^{-4}$。",
+      "pages": [
+        9
+      ],
+      "parts": [
+        {
+          "id": "q018p1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": "“铅膏”转化为“硫化渣”过程中，能加快反应速率的操作有______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "碾碎、加热、搅拌"
+            ]
+          },
+          "pages": [
+            9
+          ]
+        },
+        {
+          "id": "q018p2",
+          "label": "（2）",
+          "type": "composite",
+          "stem": "Ⅰ.硫酸化：硫酸化试剂为硫酸和双氧水。",
+          "pages": [
+            9
+          ],
+          "parts": [
+            {
+              "id": "q018p2a",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "PbO 转化为 $PbSO_4$ 的反应的离子方程式为______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "$PbO+2H^++SO_4^{2-}=PbSO_4+H_2O$"
+                ]
+              },
+              "pages": [
+                9
+              ]
+            },
+            {
+              "id": "q018p2b",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "$H_2O_2$ 促进 $PbO_2$ 转化为 $PbSO_4$ 的过程可分为两步：a.______（填离子方程式）；b.$Pb^{2+}+SO_4^{2-}=PbSO_4$。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "$PbO_2+H_2O_2+2H^+=Pb^{2+}+O_2\\uparrow+2H_2O$"
+                ]
+              },
+              "pages": [
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "id": "q018p3",
+          "label": "（3）",
+          "type": "short_answer",
+          "stem": "相同投料、相同时间，硫化渣中 $PbSO_4$ 含量与反应温度的关系如图1所示。{\"asset\":\"a_s01_p009_f01\",\"caption\":\"图1\"}60℃后，导致 $PbSO_4$ 含量下降的主要原因是______（忽略温度对溶解性的影响）。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "60℃后，$H_2O_2$ 受热分解，$H_2O_2$ 浓度降低，反应速率减小。"
+            ]
+          },
+          "pages": [
+            9
+          ]
+        },
+        {
+          "id": "q018p4",
+          "label": "（4）",
+          "type": "short_answer",
+          "stem": "因生成的 $PbSO_4$ 包裹在铅膏表面，阻碍了反应，$PbSO_4$ 含量最高仅为 88%。相同条件下，在硫酸化试剂中加入少量 NaCl 固体，$PbSO_4$ 含量能接近 100%。从化学反应速率和限度的角度解释加入少量 NaCl 固体的作用：______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "加入 NaCl，$Pb^{2+}$ 生成 $[PbCl_3]^-$ 的速率快于生成 $PbSO_4$ 的速率，阻止了铅膏被 $PbSO_4$ 包裹；但 $Pb^{2+}$ 生成 $PbSO_4$ 的限度大于生成 $[PbCl_3]^-$ 的限度，$[PbCl_3]^-$ 又转化为 $PbSO_4$，同时释放 $Cl^-$。该过程循环往复，促使 $PbSO_4$ 含量不断升高。"
+            ]
+          },
+          "pages": [
+            9
+          ]
+        },
+        {
+          "id": "q018p5",
+          "label": "（5）",
+          "type": "fill_blank",
+          "stem": "Ⅱ.脱硫浸出：常温下，向 $PbSO_4$ 固体中加入一定量醋酸，用氨水调节 pH。溶液中主要含碳粒子的物质的量分数与 pH 的关系如图2所示（$Ac^-$ 表示 $CH_3COO^-$）。{\"asset\":\"a_s01_p009_f02\",\"caption\":\"图2\"}pH 在 3~5 时，随着 pH 增大，溶液中 $c(Pb^{2+})$ 逐渐______（填“增大”或“减小”；忽略溶液体积的变化）。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "减小"
+            ]
+          },
+          "pages": [
+            9
+          ]
+        },
+        {
+          "id": "q018p6",
+          "label": "（6）",
+          "type": "short_answer",
+          "stem": "Ⅲ.碳化：相同物质的量浓度下，优先选择 $(NH_4)_2CO_3$ 溶液而非 $Na_2CO_3$ 溶液进行碳化，可能的原因______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "相同浓度的 $Na_2CO_3$ 溶液碱性强于 $(NH_4)_2CO_3$ 溶液，可能会导致 $Pb(OH)_2$ 产生，影响 $PbCO_3$ 的纯度。"
+            ]
+          },
+          "pages": [
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "stem": "（12分）小组同学探究影响乙醛与银氨溶液反应速率的因素。",
+      "pages": [
+        10
+      ],
+      "parts": [
+        {
+          "id": "q019p1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": "$CH_3CHO$ 与 $[Ag(NH_3)_2]OH$ 反应的化学方程式是______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$CH_3CHO+2[Ag(NH_3)_2]OH\\rightarrow CH_3COONH_4+2Ag\\downarrow+3NH_3+H_2O$"
+            ]
+          },
+          "pages": [
+            10
+          ]
+        },
+        {
+          "id": "q019p2",
+          "label": "（2）",
+          "type": "fill_blank",
+          "stem": "配制银氨溶液：向试管中加入 $1\\,mL$ 2% 的“试剂a”，然后边振荡试管边逐滴滴入 2% 的“试剂b”，使最初产生的沉淀恰好溶解（如右图）。{\"asset\":\"a_s01_p010_f01\",\"caption\":\"配制银氨溶液示意图\"}试剂 a、b 分别是______、______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$AgNO_3$ 溶液",
+              "氨水"
+            ]
+          },
+          "pages": [
+            10
+          ]
+        },
+        {
+          "id": "q019p3",
+          "label": "（3）",
+          "type": "composite",
+          "stem": "小组同学认为，提高 $[Ag(NH_3)_2]^+$ 的浓度，有利于更快产生银镜，设计如下实验。装置均为热水浴中的试管，加入 $1\\,mL$ 试剂 x 和 3 滴乙醛。实验Ⅰ：试剂 x 为银氨溶液，100 s 产生银镜；实验Ⅱ：试剂 x 为银氨溶液与浓氨水，有气泡产生，100 s 无明显现象。已知：$Ag^++2NH_3\\rightleftharpoons[Ag(NH_3)_2]^+$。",
+          "pages": [
+            10
+          ],
+          "parts": [
+            {
+              "id": "q019p3a",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "实验Ⅱ中产生的气体是 $NH_3$。检出 $NH_3$ 的操作和现象是______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "将湿润的红色石蕊试纸放在试管口，试纸变蓝"
+                ]
+              },
+              "pages": [
+                10
+              ]
+            },
+            {
+              "id": "q019p3b",
+              "label": "②",
+              "type": "short_answer",
+              "stem": "实验Ⅱ中未产生 Ag。结合平衡移动原理分析原因：______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "加入浓氨水，$c(NH_3)$ 增大，$Ag^++2NH_3\\rightleftharpoons[Ag(NH_3)_2]^+$ 正向移动，$c(Ag^+)$ 减小，反应变慢。"
+                ]
+              },
+              "pages": [
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "id": "q019p4",
+          "label": "（4）",
+          "type": "composite",
+          "stem": "进一步探究实验Ⅱ中未产生银镜的原因。实验Ⅲ：将试剂 x 更换为 2% 的 $AgNO_3$ 溶液，重复实验，100 s 无明显现象。对比银氨溶液和 $AgNO_3$ 溶液的组成，推测 $OH^-$ 的浓度可能影响银镜的产生速率。实验Ⅳ：向银氨溶液中滴加不同体积的 NaOH 溶液，再加入乙醛，现象如下：加 1 滴 NaOH，立即产生少量棕黑色沉淀，加乙醛后水浴 20 s 产生银镜；加 2 滴 NaOH，立即产生较多棕黑色沉淀，加乙醛后水浴 10 s 产生银镜；加 8 滴 NaOH，立即产生大量棕黑色沉淀，加乙醛后水浴较长时间未产生银镜，试管中仍有大量棕黑色沉淀 A。",
+          "pages": [
+            10
+          ],
+          "parts": [
+            {
+              "id": "q019p4a",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "小组同学认为，$OH^-$ 有利于更快产生银镜，实验证据是______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "加入 1~2 滴 NaOH 溶液产生银镜的时间比不加 NaOH 溶液（实验Ⅰ）产生银镜的时间短（或加 2 滴 NaOH 溶液产生银镜的时间比加 1 滴 NaOH 溶液产生银镜的时间短）。"
+                ]
+              },
+              "pages": [
+                10
+              ]
+            },
+            {
+              "id": "q019p4b",
+              "label": "②",
+              "type": "short_answer",
+              "stem": "分析滴加 8 滴 NaOH 溶液未产生银镜的原因：假设1：$c(OH^-)$ 过高，反应过快，导致产生的银不能以银镜析出。假设2：$c(OH^-)$ 过高，与 $Ag^+$ 反应导致 $Ag^+$ 浓度降低，反应变慢，未产生银。设计实验方案检验棕黑色沉淀 A 的成分确认假设1正确：______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "取少量棕黑色沉淀 A，加入足量浓硝酸，产生红棕色气体，说明固体 A 含有 Ag（或取少量棕黑色沉淀 A，加入足量浓氨水，充分反应沉淀未完全溶解，说明固体 A 含有 Ag）。"
+                ]
+              },
+              "pages": [
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "id": "q019p5",
+          "label": "（5）",
+          "type": "fill_blank",
+          "stem": "查阅文献：乙醛与银氨溶液的反应可能经历如下步骤。{\"asset\":\"a_s01_p010_f02\",\"caption\":\"反应可能经历的步骤\"}由此思考实验Ⅲ中 $OH^-$ 的浓度较低，导致______的浓度较低，反应变慢。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$CH_3CH(OH)O^-$"
+            ]
+          },
+          "pages": [
+            10
+          ]
+        }
+      ]
+    }
+  ]
+}

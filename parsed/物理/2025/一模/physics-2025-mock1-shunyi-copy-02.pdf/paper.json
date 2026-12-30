@@ -1,0 +1,1377 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2025|一模|顺义|物理|copy-02",
+    "title": "2025北京顺义区高三一模物理试题及答案",
+    "year": 2025,
+    "kind": "一模",
+    "subject": "物理",
+    "district": "顺义",
+    "academic_year": "2024-2025"
+  },
+  "source": {
+    "file": "../../../../../raw/物理/2025/一模/physics-2025-mock1-shunyi-copy-02.pdf",
+    "page_count": 12,
+    "sha256": "2ce11779ef996c29cc156419ab90828cb1816ea07ca672b28c371f9198352c89"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "实际核对源1第1-12页页图与文本层；第1-10页为试题，第11-12页为本卷参考答案。",
+      "已剔除“北京高考在线/帝国学考/bjgkzx/扫码/关注”等水印与页眉页脚噪声。",
+      "参考答案第16题(3)(4)在原答案页编号顺序与题干问法错位，本题按答案内容对应到原题小问转录。",
+      "第15(2)题图像选项整体作为图引用；答案图仅登记并引用实际使用的候选图。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "c4fa6a2cfe5122d56abb960445521560f57cca9391fd155450954e425063f8a0",
+      "page": 1,
+      "bbox": [
+        353.9,
+        403.7,
+        421.4,
+        426.3
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "67f541a024de9b8c9a96413cdf31b39fc56c0649d66cea43b27f81352aa9f04d",
+      "page": 1,
+      "bbox": [
+        306.3,
+        497.9,
+        422.4,
+        552.1
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "145e1449a9ca4db5480640d5e7975b41a7d79bbb896982d3bc075fcd312e5dc0",
+      "page": 2,
+      "bbox": [
+        345.7,
+        43.9,
+        422.8,
+        110.7
+      ]
+    },
+    "a004": {
+      "path": "assets/a004.png",
+      "kind": "image",
+      "sha256": "a179ed8e47d253a1c6307a45d4be38a1451700682fb835ea171479a731d8e5ff",
+      "page": 2,
+      "bbox": [
+        217.9,
+        135.0,
+        421.7,
+        194.7
+      ]
+    },
+    "a005": {
+      "path": "assets/a005.png",
+      "kind": "image",
+      "sha256": "e5f4b540ee8f628522226e2e4a0116ee1c89be966fb61884043fbdbf225108eb",
+      "page": 2,
+      "bbox": [
+        260.4,
+        278.3,
+        422.8,
+        305.7
+      ]
+    },
+    "a006": {
+      "path": "assets/a006.png",
+      "kind": "image",
+      "sha256": "d7f3ac075b8e22322896570eb6a92eacb71ca04fe3b8e942349396c4c979522e",
+      "page": 2,
+      "bbox": [
+        245.3,
+        419.5,
+        331.6,
+        481.5
+      ]
+    },
+    "a007": {
+      "path": "assets/a007.png",
+      "kind": "image",
+      "sha256": "6037269bed5d6535de38d196631c500ce3a645e2dd5c6fb9f586d1b9346b1b4a",
+      "page": 2,
+      "bbox": [
+        339.2,
+        419.5,
+        422.1,
+        492.1
+      ]
+    },
+    "a008": {
+      "path": "assets/a008.png",
+      "kind": "image",
+      "sha256": "8fa17bb9452c5ad1d6ec0d14eab25c1ae3a518fd0b1ac07bf54f1e538da5353c",
+      "page": 3,
+      "bbox": [
+        387.8,
+        75.7,
+        420.7,
+        145.6
+      ]
+    },
+    "a009": {
+      "path": "assets/a009.png",
+      "kind": "image",
+      "sha256": "76742ef689281991389a653e2352d2c1c046b8a35d609c3ae5da0b51177cb549",
+      "page": 3,
+      "bbox": [
+        206.6,
+        189.9,
+        335.4,
+        253.9
+      ]
+    },
+    "a010": {
+      "path": "assets/a010.png",
+      "kind": "image",
+      "sha256": "58b4b08426dce9db93bedcecbb15b3d01e1e4ab8490eedbfd12c1d21e54fd4e1",
+      "page": 3,
+      "bbox": [
+        347.4,
+        188.5,
+        422.8,
+        270.4
+      ]
+    },
+    "a011": {
+      "path": "assets/a011.png",
+      "kind": "image",
+      "sha256": "ee4e4fbedfa87a62db9b5f475ba6e049529ae0a170bc57e6e41111034ad46188",
+      "page": 3,
+      "bbox": [
+        274.4,
+        451.7,
+        422.8,
+        538.0
+      ]
+    },
+    "a012": {
+      "path": "assets/a012.png",
+      "kind": "image",
+      "sha256": "869a9c4df5322f56268d0fb1bb7a52fc7307db4946adc528a5f8a3a98a2b373d",
+      "page": 5,
+      "bbox": [
+        157.6,
+        150.4,
+        288.1,
+        220.0
+      ]
+    },
+    "a013": {
+      "path": "assets/a013.png",
+      "kind": "image",
+      "sha256": "63a331d25f84da8fcc4c2a3c761f248efd165ea8460f57b78bb8ec35a21682a8",
+      "page": 5,
+      "bbox": [
+        29.1,
+        261.1,
+        416.2,
+        358.5
+      ]
+    },
+    "a014": {
+      "path": "assets/a014.png",
+      "kind": "image",
+      "sha256": "d91b3ca0e170ab0505972988d4c4440a3d25011b926f0cf3f433f00c516a082c",
+      "page": 5,
+      "bbox": [
+        180.2,
+        397.5,
+        282.6,
+        441.4
+      ]
+    },
+    "a015": {
+      "path": "assets/a015.png",
+      "kind": "image",
+      "sha256": "6e7eace9528357c475ae1e2e521e4c1b0bb8ca27b7c72f3b65710c2b839c0c16",
+      "page": 6,
+      "bbox": [
+        181.2,
+        141.5,
+        265.2,
+        223.1
+      ]
+    },
+    "a016": {
+      "path": "assets/a016.png",
+      "kind": "image",
+      "sha256": "03502f109233822762350c2e6ed55611e26e0cda8d7ab3021100fec006ad8aa8",
+      "page": 6,
+      "bbox": [
+        212.4,
+        326.6,
+        250.8,
+        418.8
+      ]
+    },
+    "a017": {
+      "path": "assets/a017.png",
+      "kind": "image",
+      "sha256": "205eea3799a9e39f832a40879c9e09ea59a639531c19f62d811bb08b10775184",
+      "page": 7,
+      "bbox": [
+        145.9,
+        159.7,
+        285.7,
+        219.3
+      ]
+    },
+    "a018": {
+      "path": "assets/a018.png",
+      "kind": "image",
+      "sha256": "06b0c9fbb7ad67df42431cae712aaff4ab7712257f80e81607bab0f7e5f4fdb9",
+      "page": 8,
+      "bbox": [
+        87.4,
+        238.5,
+        202.5,
+        301.2
+      ]
+    },
+    "a019": {
+      "path": "assets/a019.png",
+      "kind": "image",
+      "sha256": "5874b573a2edb5d3d9bc117ac9e3151f0d18ae294e344fc0447b9d6934916580",
+      "page": 8,
+      "bbox": [
+        239.8,
+        215.9,
+        343.3,
+        302.3
+      ]
+    },
+    "a020": {
+      "path": "assets/a020.png",
+      "kind": "image",
+      "sha256": "44de926bee498852703dc6045aaa1418bd3a85859052eb1841e7cf4fe7b70414",
+      "page": 11,
+      "bbox": [
+        317.6,
+        370.1,
+        394.3,
+        434.6
+      ]
+    },
+    "a021": {
+      "path": "assets/a021.png",
+      "kind": "image",
+      "sha256": "775631b691289a9998d229c54d25e305a43ca97bf31f9f7e406c3239503178ca",
+      "page": 9,
+      "bbox": [
+        330.9,
+        63.7,
+        426.2,
+        138.1
+      ]
+    },
+    "a022": {
+      "path": "assets/a022.png",
+      "kind": "image",
+      "sha256": "c86182580300d91bfdb37b95309616e32ea466d22752b4d95392b1a28f73933f",
+      "page": 10,
+      "bbox": [
+        326.1,
+        42.8,
+        411.1,
+        126.8
+      ]
+    },
+    "a023": {
+      "path": "assets/a023.png",
+      "kind": "image",
+      "sha256": "9b8249a59384105c8e7317cc824f96a5f7e387a456399be6fcd0d84eefdb8a9b",
+      "page": 10,
+      "bbox": [
+        356.3,
+        155.9,
+        411.4,
+        264.2
+      ]
+    },
+    "a024": {
+      "path": "assets/a024.png",
+      "kind": "image",
+      "sha256": "580f6c163a90e8faed1add3a75d3174df8f948b4936aebb741bba0d7313a2975",
+      "page": 12,
+      "bbox": [
+        318.7,
+        148.0,
+        356.3,
+        213.8
+      ]
+    },
+    "a025": {
+      "path": "assets/a025.png",
+      "kind": "image",
+      "sha256": "e0a39ceb1c71a3c0c17d91544b45c6b7f638e864eeade4680369613c936da261",
+      "page": 10,
+      "bbox": [
+        241.9,
+        358.8,
+        411.4,
+        429.1
+      ]
+    },
+    "a026": {
+      "path": "assets/a026.png",
+      "kind": "image",
+      "sha256": "dd890dee6c7ed1a51ba15f82c82453a87b8a9cc0bb48b64d2d455942917e3a82",
+      "page": 12,
+      "bbox": [
+        327.5,
+        253.9,
+        395.6,
+        321.5
+      ]
+    },
+    "a027": {
+      "path": "assets/a027.png",
+      "kind": "image",
+      "sha256": "02eb20bcf15fc76a7fd8ec359bafda21931e647374d41075e6efd45050e42165",
+      "page": 10,
+      "bbox": [
+        349.8,
+        491.4,
+        411.1,
+        564.4
+      ]
+    },
+    "a028": {
+      "path": "assets/a028.png",
+      "kind": "image",
+      "sha256": "92fd6988623fd6370c4071237453e91a731d96c8e135963e3b7d74d8e4f30de9",
+      "page": 12,
+      "bbox": [
+        197.0,
+        396.8,
+        299.1,
+        480.4
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "光导纤维工作原理主要基于",
+      "options": [
+        {
+          "key": "A",
+          "content": "偏振现象"
+        },
+        {
+          "key": "B",
+          "content": "衍射现象"
+        },
+        {
+          "key": "C",
+          "content": "干涉现象"
+        },
+        {
+          "key": "D",
+          "content": "全反射现象"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "下列说法正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\beta$射线是能量很高的电磁波"
+        },
+        {
+          "key": "B",
+          "content": "原子从高能级向低能级跃迁放出光子"
+        },
+        {
+          "key": "C",
+          "content": "核裂变是两个轻核结合成质量较大的核"
+        },
+        {
+          "key": "D",
+          "content": "只要有光照射到金属表面，就会有电子从金属表面逸出"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "双层玻璃广泛应用于住宅、办公楼、商业场所和公共建筑等，双层玻璃密闭的空间内会残留一些稀薄气体。与白天相比，夜晚双层玻璃间密闭的稀薄气体",
+      "options": [
+        {
+          "key": "A",
+          "content": "分子平均动能变小"
+        },
+        {
+          "key": "B",
+          "content": "单位体积内分子的个数变少"
+        },
+        {
+          "key": "C",
+          "content": "分子间距离都变小"
+        },
+        {
+          "key": "D",
+          "content": "所有分子的运动速率都变小"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": [
+        "如图所示，A、B两物体并排放在光滑水平面上，质量分别为1 kg和2 kg。在水平推力F的作用下一起向右运动，A、B之间作用力的大小为6 N，则水平推力F的大小为",
+        {
+          "asset": "a001",
+          "caption": "题4图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$F=2\\ \\mathrm{N}$"
+        },
+        {
+          "key": "B",
+          "content": "$F=4\\ \\mathrm{N}$"
+        },
+        {
+          "key": "C",
+          "content": "$F=6\\ \\mathrm{N}$"
+        },
+        {
+          "key": "D",
+          "content": "$F=9\\ \\mathrm{N}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": [
+        "如图所示，理想变压器原线圈接在正弦式交流电源上，输入电压u随时间t变化的关系式为$u=220\\sqrt{2}\\sin 100\\pi t\\ \\mathrm{V}$，副线圈接工作电压为36 V的照明灯，照明灯正常工作，原线圈匝数为1100。下列说法正确的是",
+        {
+          "asset": "a002",
+          "caption": "题5图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "副线圈匝数为18"
+        },
+        {
+          "key": "B",
+          "content": "原副线圈匝数比为$9:55$"
+        },
+        {
+          "key": "C",
+          "content": "交变电流的周期为$0.01\\ \\mathrm{s}$"
+        },
+        {
+          "key": "D",
+          "content": "副线圈输出电压的峰值为$36\\sqrt{2}\\ \\mathrm{V}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": [
+        "如图所示，铝管竖直放置在水平桌面上，把一枚小磁体从铝管上端管口放入，小磁体不与管壁接触，且无翻转，不计空气阻力。小磁体在铝管内下落的过程中，下列说法正确的是",
+        {
+          "asset": "a003",
+          "caption": "题6图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "小磁体的机械能不变"
+        },
+        {
+          "key": "B",
+          "content": "小磁体做自由落体运动"
+        },
+        {
+          "key": "C",
+          "content": "铝管对桌面的压力大于铝管的重力"
+        },
+        {
+          "key": "D",
+          "content": "小磁体动能的增加量大于重力势能的减少量"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": [
+        "利用如图所示装置做“用双缝干涉测量光的波长”实验，下列说法正确的是",
+        {
+          "asset": "a004",
+          "caption": "题7图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "向左移动光源，相邻两个亮条纹中心间距变小"
+        },
+        {
+          "key": "B",
+          "content": "减小双缝之间的距离，相邻两个亮条纹中心间距变大"
+        },
+        {
+          "key": "C",
+          "content": "红色滤光片换成绿色滤光片，相邻两个亮条纹中心间距变大"
+        },
+        {
+          "key": "D",
+          "content": "为了减小实验偶然误差，必须测量相邻两个亮条纹中心间距"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": [
+        "如图所示，真空中有两个等量异种点电荷$Q_1$、$Q_2$，分别固定在x轴坐标为0和6 cm的位置上。一带正电的点电荷在$x=1\\ \\mathrm{cm}$处由静止释放后",
+        {
+          "asset": "a005",
+          "caption": "题8图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "做匀加速直线运动"
+        },
+        {
+          "key": "B",
+          "content": "在$x=3\\ \\mathrm{cm}$处所受静电力最大"
+        },
+        {
+          "key": "C",
+          "content": "由$x=1\\ \\mathrm{cm}$处到$x=3\\ \\mathrm{cm}$处的时间等于由$x=3\\ \\mathrm{cm}$处到$x=5\\ \\mathrm{cm}$处的时间"
+        },
+        {
+          "key": "D",
+          "content": "由$x=1\\ \\mathrm{cm}$处到$x=3\\ \\mathrm{cm}$处的动能变化量等于由$x=3\\ \\mathrm{cm}$处到$x=5\\ \\mathrm{cm}$处的动能变化量"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": [
+        "某同学用电流传感器和电阻箱测量电源的电动势和内阻，电路如图甲所示。实验测得电阻R以及相对应的电流I的多组数据，得到如图乙所示的$R-\\frac{1}{I}$图线。该同学在处理实验数据时，误将电阻箱阻值作为外电路总电阻的阻值，漏算了$R_0$，下列说法正确的是",
+        {
+          "asset": "a006",
+          "caption": "图甲"
+        },
+        {
+          "asset": "a007",
+          "caption": "图乙"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "该电源的电动势为$1\\ \\mathrm{V}$"
+        },
+        {
+          "key": "B",
+          "content": "该电源的内阻为$2\\ \\Omega$"
+        },
+        {
+          "key": "C",
+          "content": "内阻的测量值偏小"
+        },
+        {
+          "key": "D",
+          "content": "电动势的测量值偏大"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": "空间站在距离地面高度为h的圆轨道上运行。航天员进行舱外巡检任务，此时航天员与空间站相对静止。已知地球的半径为R，地球表面的重力加速度为g，引力常量为G，下列说法正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "此时航天员所受合力为零"
+        },
+        {
+          "key": "B",
+          "content": "地球的质量为$\\frac{g(R+h)^2}{G}$"
+        },
+        {
+          "key": "C",
+          "content": "空间站的线速度大小为$R\\sqrt{\\frac{g}{R+h}}$"
+        },
+        {
+          "key": "D",
+          "content": "空间站的向心加速度大小为$\\frac{R}{R+h}g$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "single_choice",
+      "stem": [
+        "如图所示为用手机和轻弹簧制作的一个振动装置。手机加速度传感器记录了手机在竖直方向的振动情况，以向上为正方向，得到手机振动过程中加速度a随时间t变化的关系为$a=4\\sin(2.5\\pi t)\\ \\mathrm{m/s^2}$。下列说法正确的是",
+        {
+          "asset": "a008",
+          "caption": "题11图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "手机振动的周期$T=2.5\\ \\mathrm{s}$"
+        },
+        {
+          "key": "B",
+          "content": "$t=0.4\\ \\mathrm{s}$时，弹簧弹力为0"
+        },
+        {
+          "key": "C",
+          "content": "$t=0.2\\ \\mathrm{s}$时，手机位于平衡位置上方"
+        },
+        {
+          "key": "D",
+          "content": "从$t=0.4\\ \\mathrm{s}$至$t=0.6\\ \\mathrm{s}$，手机的动能减小"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "single_choice",
+      "stem": [
+        "某同学设计了如图甲所示电路研究电容器充放电过程中的能量转化问题，通过传感器得到的数据做出电容器两端电压U随电荷量Q变化的图像如图乙所示，电容器的电容为C，电源的电动势为E，R为定值电阻。下列说法正确的是",
+        {
+          "asset": "a009",
+          "caption": "图甲"
+        },
+        {
+          "asset": "a010",
+          "caption": "图乙"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "当电容器两端电压为U时，电容器存储的电能为$CU$"
+        },
+        {
+          "key": "B",
+          "content": "充电过程电源非静电力做功为$\\frac{1}{2}CE^2$"
+        },
+        {
+          "key": "C",
+          "content": "充电过程中，电压传感器的示数迅速增大后趋于稳定"
+        },
+        {
+          "key": "D",
+          "content": "放电过程中，电流传感器的示数均匀减小至零"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "single_choice",
+      "stem": [
+        "如图所示为某种光电式烟雾报警器的原理图。在无烟雾时，光源发出的光沿直线传播，光电管接收不到光，报警器处于静默状态；当烟雾通过烟雾入口时，烟雾颗粒会散射光源发出的光，散射的光被光电管接收，从而产生光电流。干簧管是一个磁控开关，用于控制报警电路的通断。当通过烟雾入口的烟雾达到一定浓度时，报警电路被激活，蜂鸣器就会发出报警声。电键S处于闭合状态，下列说法正确的是",
+        {
+          "asset": "a011",
+          "caption": "题13图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "干簧管是否导通与$E_1$的电动势大小有关"
+        },
+        {
+          "key": "B",
+          "content": "减小$R_1$的阻值可以提高该报警器的灵敏度"
+        },
+        {
+          "key": "C",
+          "content": "增加干簧管外缠绕线圈的匝数可以降低该报警器的灵敏度"
+        },
+        {
+          "key": "D",
+          "content": "烟雾达到报警浓度时，干簧管外缠绕的线圈中一定无电流"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "single_choice",
+      "stem": "量子隧穿效应是当电子或者其它微观粒子（例如质子和中子等）从势垒（可以理解为是一种能量壁障）的一边入射时，即使它们不具有足够的动能从势垒顶部翻越过势垒，它们仍然有一定概率能够在入射的一边消失而在势垒的另一边出现的现象。粒子的隧穿概率$P=e^{-2kL}$，$k=\\sqrt{\\frac{8\\pi^2m(\\Phi-E)}{h^2}}$，其中$m$为粒子质量，$h$为普朗克常量，$\\Phi$为势垒的高度（单位是能量单位），$E$为粒子的能量，$L$为势垒的宽度（单位是长度单位）。\n扫描隧道显微镜是根据量子力学原理中的隧穿效应而设计成的，当原子尺度的探针针尖在不到一个纳米的高度上扫描样品时，在针尖与样品之间加一大小为$U$的电压，针尖与样品之间产生隧穿效应而有电子逸出，形成隧穿电流。当探针沿样品表面按给定高度匀速扫描时，因样品表面原子的凹凸不平，使探针与样品表面间的距离不断发生改变，从而引起隧穿电流随时间不断发生改变，这种变化便反映了样品表面原子水平的凹凸形态。设电子的电荷量为$e$，下列说法正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "扫描隧道显微镜可以探测样品的深层信息"
+        },
+        {
+          "key": "B",
+          "content": "量子隧穿效应是宏观物体也能表现出的常见现象"
+        },
+        {
+          "key": "C",
+          "content": "改变探针和样品之间的电压U可以改变电子的能量E"
+        },
+        {
+          "key": "D",
+          "content": "扫描隧道显微镜系统中产生隧穿效应的电子应满足$\\Phi-E=eU$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "composite",
+      "stem": "（8分）",
+      "parts": [
+        {
+          "id": "q015_1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": [
+            "用如图所示的装置做“探究影响感应电流方向的因素”实验。线圈A通过滑动变阻器和开关连接到电源上，线圈B的两端连接到电流表上，把线圈A放入线圈B中。开关闭合瞬间，电流表指针向左偏转。电路稳定后，将线圈A向上拔出，电流表指针向______偏转。",
+            {
+              "asset": "a012",
+              "caption": "题15(1)图"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "右"
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q015_2",
+          "label": "（2）",
+          "type": "single_choice",
+          "stem": [
+            "利用如图所示的装置完成“验证机械能守恒定律”的实验。得到重锤下落速度的平方$v^2$与下落高度h之间关系的$v^2-h$图像，下列图像中可能正确的是______。",
+            {
+              "asset": "a013",
+              "caption": "题15(2)图（含选项A～D）"
+            }
+          ],
+          "options": [
+            {
+              "key": "A",
+              "content": "图A"
+            },
+            {
+              "key": "B",
+              "content": "图B"
+            },
+            {
+              "key": "C",
+              "content": "图C"
+            },
+            {
+              "key": "D",
+              "content": "图D"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "B"
+            ]
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q015_3",
+          "label": "（3）",
+          "type": "fill_blank",
+          "stem": [
+            "利用如图所示装置做“验证动量守恒定律”实验，在导轨上，小车A以初速度$v_1$撞击静止的小车B。碰撞前：小车A上的遮光条通过光电门1的时间为$t_1$。碰撞后：小车A与小车B粘在一起，小车B上的遮光条通过光电门2的时间为$t_2$。已知：小车A与遮光条的总质量为$m_1$，小车B与遮光条的总质量为$m_2$，遮光条的宽度为d。则碰撞前小车A的速度$v_1=$______；碰撞后系统的总动量$P'=$______。",
+            {
+              "asset": "a014",
+              "caption": "题15(3)图"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$\\frac{d}{t_1}$",
+              "$\\frac{(m_1+m_2)d}{t_2}$"
+            ]
+          },
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "stem": "（10分）用单摆测量重力加速度的实验中",
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": "在测量周期时，为了减小测量周期的误差，应在摆球经过最______（选填“高”或“低”）点的位置时开始计时。",
+          "answer": {
+            "source": "question_document",
+            "content": "低"
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q016_2",
+          "label": "（2）",
+          "type": "fill_blank",
+          "stem": "用秒表记录单摆n次全振动所用时间为t，则单摆的周期$T=$______。",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{t}{n}$"
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q016_3",
+          "label": "（3）",
+          "type": "fill_blank",
+          "stem": [
+            "多次改变摆线长度，并测出相应的周期T，绘制摆长L随周期的平方$T^2$变化的图像如图所示。由图像求$g=$______（用$L_1$、$L_2$、$T_1$、$T_2$表示）。",
+            {
+              "asset": "a015",
+              "caption": "题16(3)图"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{4\\pi^2(L_2-L_1)}{T_2^2-T_1^2}$"
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q016_4",
+          "label": "（4）",
+          "type": "fill_blank",
+          "stem": "在摆球和细线相同的情况下，单摆小角度摆动的周期______（选填“大于”“小于”或“等于”）圆锥摆（摆球在水平面做匀速圆周运动）的周期。",
+          "answer": {
+            "source": "question_document",
+            "content": "大于"
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q016_5",
+          "label": "（5）",
+          "type": "short_answer",
+          "stem": [
+            "如图所示，单摆摆长为L，摆球质量为m。将摆球拉离平衡位置后释放，摆球沿圆弧做往复运动。摆线与竖直方向夹角（摆角）为$\\theta$，试说明单摆在“摆角很小”的情况下做简谐运动。",
+            {
+              "asset": "a016",
+              "caption": "题16(5)图"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "重力沿圆弧切线方向的分力$F=mg\\sin\\theta$，当摆角$\\theta$很小时，摆球运动的圆弧可以看成直线，圆弧OP的长度可认为与摆球的位移x大小相等，即$\\sin\\theta\\approx\\theta=\\frac{x}{L}$，单摆振动的回复力F可表示为$F=-\\frac{mg}{L}x$，式中负号表示回复力与位移的方向相反。摆球质量m和摆长L一定，$\\frac{mg}{L}$可以用一个常量k表示，于是上式可以写成$F=-kx$。"
+          },
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "stem": [
+        "（9分）如图所示，竖直面内的光滑轨道ABCD，AB段为曲面，BC段水平，CD段是半径$R=0.2\\ \\mathrm{m}$的半圆形轨道，BC段与CD段在C点相切。在A点由静止释放一质量为$m=0.2\\ \\mathrm{kg}$的小球，小球沿轨道运动至D点后，沿水平方向飞出，最终落到水平轨道BC段上的E点，A点距水平面的高度$h=0.8\\ \\mathrm{m}$，重力加速度g取$10\\ \\mathrm{m/s^2}$，求：",
+        {
+          "asset": "a017",
+          "caption": "题17图"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "小球运动到B点时的速度大小$v_B$；",
+          "answer": {
+            "source": "question_document",
+            "content": "$mgh=\\frac{1}{2}mv_B^2$，$v_B=4\\ \\mathrm{m/s}$"
+          },
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "q017_2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "小球运动到D点时轨道对小球的弹力大小$F_N$；",
+          "answer": {
+            "source": "question_document",
+            "content": "$mg(h-2R)=\\frac{1}{2}mv_D^2$，$F_N+mg=\\frac{mv_D^2}{R}$，$F_N=6\\ \\mathrm{N}$"
+          },
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "q017_3",
+          "label": "（3）",
+          "type": "calculation",
+          "stem": "C、E两点的距离x。",
+          "answer": {
+            "source": "question_document",
+            "content": "$x=v_Dt$，$2R=\\frac{1}{2}gt^2$，$x=0.8\\ \\mathrm{m}$"
+          },
+          "pages": [
+            7
+          ]
+        }
+      ],
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "stem": [
+        "（9分）如图1所示，MN、PQ为两根水平放置相距$L=1.0\\ \\mathrm{m}$平行且光滑的金属导轨，PM两点间接阻值$R=2.0\\ \\Omega$的定值电阻，一导体棒放置在导轨上，与导轨垂直且接触良好。$t=0$时刻给导体棒施加$F=2.0\\ \\mathrm{N}$水平向右的恒力，导体棒从静止开始运动，$t=2.0\\ \\mathrm{s}$时导体棒的速度$v=2.0\\ \\mathrm{m/s}$。已知匀强磁场的磁感应强度$B=1.0\\ \\mathrm{T}$，方向竖直向上，导体棒的质量$m=0.2\\ \\mathrm{kg}$，不计导轨、导体棒的电阻，重力加速度g取$10\\ \\mathrm{m/s^2}$。则在导体棒向右运动的过程中，求：",
+        {
+          "asset": "a018",
+          "caption": "图1"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "$t=2.0\\ \\mathrm{s}$时导体棒切割磁感线产生的感应电动势的大小E；",
+          "answer": {
+            "source": "question_document",
+            "content": "$E=BLv$，$E=2\\ \\mathrm{V}$"
+          },
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q018_2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": [
+            "$t=2.0\\ \\mathrm{s}$时导体棒的加速度大小a，并在图2中定性画出导体棒运动过程的速度v随时间t变化的图像；",
+            {
+              "asset": "a019",
+              "caption": "图2"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$I=\\frac{E}{R}$，$F_{\\text{安}}=BIL$，$F-F_{\\text{安}}=ma$，∴$a=5\\ \\mathrm{m/s^2}$；速度—时间图像如答案图2所示。",
+              {
+                "asset": "a020",
+                "caption": "答案图2"
+              }
+            ]
+          },
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q018_3",
+          "label": "（3）",
+          "type": "calculation",
+          "stem": "0至$2.0\\ \\mathrm{s}$时间内导体棒通过的位移大小x。",
+          "answer": {
+            "source": "question_document",
+            "content": "$(F-\\frac{B^2L^2\\bar v}{R})t=mv$，$x=\\bar vt$，解得$x=7.2\\ \\mathrm{m}$"
+          },
+          "pages": [
+            8
+          ]
+        }
+      ],
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "stem": "（10分）双星系统是指由两颗恒星组成的引力束缚系统，它们在相互的引力作用下围绕共同的质心（质量中心）做轨道运动。",
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": [
+            "如图所示为某双星系统，恒星A、B绕其连线的中点O做角速度相等的匀速圆周运动，A、B的质量均为$M_0$，恒星A、B中心之间的距离为L，引力常量为G，求恒星A绕O点做圆周运动的角速度$\\omega$。",
+            {
+              "asset": "a021",
+              "caption": "题19(1)图"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "$G\\frac{M_0^2}{L^2}=M_0\\omega^2\\frac{L}{2}$，∴$\\omega=\\sqrt{\\frac{2GM_0}{L^3}}$"
+          },
+          "pages": [
+            9
+          ]
+        },
+        {
+          "id": "q019_2",
+          "label": "（2）",
+          "type": "composite",
+          "stem": "宇宙中某双黑洞系统可以看成双星模型，随着时间推移，系统会通过引力波辐射能量，导致轨道逐渐收缩，最终合并成一个黑洞。假设该双黑洞系统中，两个黑洞的质量均为M，中心之间的距离为r，已知此时这个系统辐射引力波的功率$P=\\frac{32G^4M^5}{5c^5r^4}$，其中G为引力常量，c为光在真空中的传播速度。",
+          "parts": [
+            {
+              "id": "q019_2_a",
+              "label": "a",
+              "type": "calculation",
+              "stem": "该双黑洞系统到地球的距离为D（D远大于r），不计传播过程中引力波能量的损失，求地球表面接收到该系统此时刻辐射引力波的能流密度S（能流密度是指单位时间内通过垂直于能量传播方向上单位面积的能量，单位为$\\mathrm{W/m^2}$）。",
+              "answer": {
+                "source": "question_document",
+                "content": "$S=\\frac{P}{4\\pi D^2}=\\frac{32G^4M^5}{5c^5r^4}\\cdot\\frac{1}{4\\pi D^2}=\\frac{8G^4M^5}{5\\pi c^5r^4D^2}$"
+              },
+              "pages": [
+                9
+              ]
+            },
+            {
+              "id": "q019_2_b",
+              "label": "b",
+              "type": "calculation",
+              "stem": "已知质量为$m_1$和$m_2$，距离为R的两个质点间的引力势能$E_p=-G\\frac{m_1m_2}{R}$。设黑洞合并过程中系统的机械能全部转化为引力波的能量，在t时间内该双黑洞之间的距离由r收缩为$\\frac{r}{2}$，求此过程中该双黑洞系统辐射引力波的平均功率。",
+              "answer": {
+                "source": "question_document",
+                "content": "系统增加的动能$\\Delta E_k=\\frac{GM^2}{2r}\\times2-\\frac{GM^2}{4r}\\times2=\\frac{GM^2}{2r}$；系统减小的机械能$\\Delta E=\\Delta E_p-\\Delta E_k=\\frac{GM^2}{2r}$。根据能量守恒：$\\Delta E=\\bar Pt$，∴$\\bar P=\\frac{GM^2}{2rt}$。"
+              },
+              "pages": [
+                9
+              ]
+            }
+          ],
+          "pages": [
+            9
+          ]
+        }
+      ],
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "stem": "（12分）通过电场和磁场我们可以控制微观带电粒子的运动（不计重力影响）。",
+      "parts": [
+        {
+          "id": "q020_1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": [
+            "控制带电粒子的轨迹。如图1所示，空间中存在方向指向圆心$O_1$的径向电场，质量为m，电荷量为$+q$的粒子，垂直于电场方向射入电场，刚好做半径为R的匀速圆周运动，所经圆弧电场强度大小均为E。求该粒子的速度大小$v_1$。",
+            {
+              "asset": "a022",
+              "caption": "图1"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "$Eq=m\\frac{v_1^2}{R}$，联立可得$v_1=\\sqrt{\\frac{EqR}{m}}$"
+          },
+          "pages": [
+            10
+          ]
+        },
+        {
+          "id": "q020_2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": [
+            "约束带电粒子的运动范围。如图2所示，某粒子源通过小孔$O_2$沿纸面向右侧各方向以速度$v_2$射出带电粒子，射出的带电粒子进入宽度为H的有界匀强磁场区域，该区域内磁感应强度方向垂直纸面向里，若所有带电粒子均不能从磁场右边界射出。已知带电粒子的质量为m，带电量为q，不考虑粒子间的相互作用，求该匀强磁场磁感应强度的最小值$B_{\\min}$。",
+            {
+              "asset": "a023",
+              "caption": "图2"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "由题意可知，所有粒子在磁场中运动的半径相同，若沿左边界向下射入磁场的粒子不能从右边界射出，则所有粒子均不能从右边界射出，临界情况如图所示。由几何关系：$H=2R$；由牛顿第二定律：$B_{\\min}qv_2=m\\frac{v_2^2}{R}$；解得$B_{\\min}=\\frac{2mv_2}{qH}$。",
+              {
+                "asset": "a024",
+                "caption": "答案临界情况图"
+              }
+            ]
+          },
+          "pages": [
+            10
+          ]
+        },
+        {
+          "id": "q020_3",
+          "label": "（3）",
+          "type": "composite",
+          "stem": [
+            "控制带电粒子运动位置。如图3所示，一束电子（电子的电荷量为e，质量为m）从水平放置的两极板中心轴线上的$O_3$位置以水平向右的初速度$v_3$射入两极板间电压为u的匀强电场，电子能全部通过极板，随后电子进入极板右侧的磁感应强度为$B_0$方向水平向右的匀强磁场区域（磁场区域足够大），最终打到荧光屏上。当$u=0$时，电子打在荧光屏上的$O_4$点，以$O_4$为坐标原点，沿水平方向和竖直方向建立x轴和y轴。已知两极板长度为L，两板间距离为d，极板右端到荧光屏的水平距离为$Z=\\frac{5\\pi mv_3}{2B_0e}$。",
+            {
+              "asset": "a025",
+              "caption": "图3"
+            }
+          ],
+          "parts": [
+            {
+              "id": "q020_3_a",
+              "label": "a",
+              "type": "calculation",
+              "stem": "当两极板间电压$u=U_0$（$U_0$为一定值），电场强度方向竖直向下时，求电子打在荧光屏上的位置坐标。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "电子在两极板间运动时：$L=v_3t$；$Ee=ma$，$E=\\frac{U_0}{d}$，$y=\\frac{1}{2}at^2$；射出电场时$v_y=at$。在磁场中运动的时间$t'=\\frac{Z}{v_3}$。在垂直磁场平面上做匀速圆周运动：$B_0ev_y=\\frac{mv_y^2}{R}$，$T=\\frac{2\\pi R}{v_y}$。以上各式联立可得：$y=\\frac{U_0eL^2}{2dmv_3^2}$，$R=\\frac{U_0L}{B_0dv_3}$，$t'=\\frac{5\\pi m}{2B_0e}=\\frac{5}{4}T$。所以位置坐标为$(\\frac{U_0L}{B_0dv_3},\\frac{U_0eL^2}{2dmv_3^2}+\\frac{U_0L}{B_0dv_3})$。",
+                  {
+                    "asset": "a026",
+                    "caption": "答案图（圆周运动分析）"
+                  }
+                ]
+              },
+              "pages": [
+                10
+              ]
+            },
+            {
+              "id": "q020_3_b",
+              "label": "b",
+              "type": "short_answer",
+              "stem": [
+                "当两极板间电压$u=U\\sin\\omega t$（交变电压）时，电子在两极板间发生不同程度的偏转。初速度$v_3$极大（可以认为电子穿过电场时，两极板间电压不变），随着电子不断打在荧光屏上，在图4中画出电子打在荧光屏上位置连线的大致形状，并简要说明理由。",
+                {
+                  "asset": "a027",
+                  "caption": "图4"
+                }
+              ],
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "电子在磁场中沿$O_3O_4$方向做匀速运动；垂直$O_3O_4$方向以$v_y$的速度做匀速圆周运动，所有电子到达屏幕所用的时间相同，转过的角度也相同，又如图所示，$\\tan\\theta=\\frac{R}{y}=\\frac{2mv_3}{B_0eL}$可知$\\theta$为定值，即不同位置出射的电子的圆心在同一条线上，所以所有电子在屏幕上位置在一条直线上，图形如图所示。推导函数表达式为$y=\\frac{eB_0L+2mv_3}{2mv_3}x$。",
+                  {
+                    "asset": "a028",
+                    "caption": "答案轨迹分析图"
+                  }
+                ]
+              },
+              "pages": [
+                10
+              ]
+            }
+          ],
+          "pages": [
+            10
+          ]
+        }
+      ],
+      "pages": [
+        10
+      ]
+    }
+  ]
+}

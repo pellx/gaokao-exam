@@ -1,0 +1,1175 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2026|一模|顺义|地理|",
+    "title": "2026北京顺义高三一模地理试题及答案",
+    "year": 2026,
+    "kind": "一模",
+    "subject": "地理",
+    "district": "顺义",
+    "academic_year": "2025-2026"
+  },
+  "source": {
+    "file": "../../../../../raw/地理/2026/一模/geography-2026-mock1-shunyi.pdf",
+    "page_count": 13,
+    "sha256": "70f0b0968e91bc86841082bf26258e1cd5db18b7084353ae09e51f92097bf63e"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "已核对源PDF第1—12页的文本层/OCR与页图；第13页为“北京高考在线平台简介”广告页，未转录。",
+      "第11—12页为参考答案，选择题答案已按题拆分；第16题第（3）问为框图答案，已按原图框线与箭头关系转录。",
+      "扫描水印、页脚及“关注北京高考在线……”等广告噪声未写入正文。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "bfcd2571f7a44217beee3170774493ee0bdfdc24b98feb6d1d2f395aad36d3e6",
+      "page": 1,
+      "bbox": [
+        46.6,
+        273.2,
+        290.6,
+        577.9
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "82197ec5a5c2f4ea2463411f7b88ed5e74666c62bc8a3a102d2b3597ae6d2bc1",
+      "page": 2,
+      "bbox": [
+        115.2,
+        73.0,
+        480.5,
+        346.6
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "c13321ee49b379f344a537781ae0f9ec759fd458eb8c3fbfdca554d33501d873",
+      "page": 2,
+      "bbox": [
+        120.3,
+        574.2,
+        471.6,
+        753.8
+      ]
+    },
+    "a004": {
+      "path": "assets/a004.png",
+      "kind": "image",
+      "sha256": "f6649bfdc768e72319d66f9000329428d9066f8a139ff9d0037802a62dc557be",
+      "page": 3,
+      "bbox": [
+        52.4,
+        342.8,
+        303.0,
+        587.9
+      ]
+    },
+    "a005": {
+      "path": "assets/a005.png",
+      "kind": "image",
+      "sha256": "f7dc3cd1961a4859c886607ddfd2c866be8f4f90483bddcdae9176c4b5f566f1",
+      "page": 3,
+      "bbox": [
+        332.4,
+        457.6,
+        539.8,
+        579.3
+      ]
+    },
+    "a006": {
+      "path": "assets/a006.png",
+      "kind": "image",
+      "sha256": "f490bea05b1acdf40a7ad1033f281227f4bb134642779b363f033e4255f09fdb",
+      "page": 4,
+      "bbox": [
+        55.2,
+        89.1,
+        540.5,
+        350.3
+      ]
+    },
+    "a007": {
+      "path": "assets/a007.png",
+      "kind": "image",
+      "sha256": "9d1fe7e78e94895b5efc035b8ec5fb3be36a62fb438644d667a3a4d7425441fc",
+      "page": 4,
+      "bbox": [
+        120.0,
+        500.8,
+        475.7,
+        671.9
+      ]
+    },
+    "a008": {
+      "path": "assets/a008.png",
+      "kind": "image",
+      "sha256": "460d1ab3d3fd4f07cd339b0839a14dff3e7c1027d0eb46f1ba5bd16a6604d699",
+      "page": 5,
+      "bbox": [
+        120.6,
+        79.2,
+        474.7,
+        349.3
+      ]
+    },
+    "a009": {
+      "path": "assets/a009.png",
+      "kind": "image",
+      "sha256": "becf6c5b557e14524e7b4b09a085f656560093c5a847ec79369f5787d3204dce",
+      "page": 6,
+      "bbox": [
+        95.6,
+        171.4,
+        277.3,
+        418.9
+      ]
+    },
+    "a010": {
+      "path": "assets/a010.png",
+      "kind": "image",
+      "sha256": "eeba5934237ec19b983aafaa861b2a08bf3d92d51b6c8e0d3a3ba4f5fdb5e1df",
+      "page": 6,
+      "bbox": [
+        285.8,
+        185.8,
+        516.1,
+        415.5
+      ]
+    },
+    "a011": {
+      "path": "assets/a011.png",
+      "kind": "image",
+      "sha256": "b90f07df42bf89192b479271ebd18ed3e7e91841c2a1ad4e01dfe7c18b8587bd",
+      "page": 7,
+      "bbox": [
+        61.7,
+        111.4,
+        551.4,
+        359.2
+      ]
+    },
+    "a012": {
+      "path": "assets/a012.png",
+      "kind": "image",
+      "sha256": "058773b57b5f27f7fd66c1e653070dc98ad7c79a88c8d4b09e3625c8e9164988",
+      "page": 8,
+      "bbox": [
+        57.6,
+        130.9,
+        539.4,
+        331.8
+      ]
+    },
+    "a013": {
+      "path": "assets/a013.png",
+      "kind": "image",
+      "sha256": "5ff75afc67cbacc5d9994b9a164ca5863dffc481807f6e41554b93a21b6986d4",
+      "page": 9,
+      "bbox": [
+        148.1,
+        91.2,
+        443.5,
+        405.2
+      ]
+    },
+    "a014": {
+      "path": "assets/a014.png",
+      "kind": "image",
+      "sha256": "6af0d9a1ce1b4f04f3fe05a30fae6404badcb93957092146a847ed3ed58cb8d0",
+      "page": 10,
+      "bbox": [
+        48.0,
+        72.0,
+        537.0,
+        389.1
+      ]
+    }
+  },
+  "materials": {
+    "m01": {
+      "kind": "data",
+      "content": [
+        "某研学小组围绕“北粮南运”开展主题探究。图1为该小组制作的资料卡片。读图，回答第1-3题。",
+        "“北粮南运”知识窗",
+        "东北地区是我国主要的粮食产区和供给区，松嫩平原是我国玉米主产区。",
+        "营口港作为国家“北粮南运”的枢纽港，上承东北地区广袤粮仓，下接华东、华南广阔市场。",
+        "营口港通常在1月中旬至2月中旬开展破冰作业，全力保障粮食运输。",
+        {
+          "asset": "a001",
+          "caption": "图1 东北地区主要粮食作物分布图"
+        }
+      ]
+    },
+    "m02": {
+      "kind": "data",
+      "content": [
+        "图2为云南省某市局部地区示意图。读图，回答第4、5题。",
+        {
+          "asset": "a002",
+          "caption": "图2"
+        }
+      ]
+    },
+    "m03": {
+      "kind": "data",
+      "content": [
+        "图3为山西省某地地质剖面示意图，①②③由不同时期的松散沉积物组成。读图，回答第6、7题。",
+        {
+          "asset": "a003",
+          "caption": "图3"
+        }
+      ]
+    },
+    "m04": {
+      "kind": "data",
+      "content": [
+        "图4（a）为北京时间2026年2月21日08时亚洲局部地区海平面气压分布图，图4（b）为北京市某气象站当日记录的空气质量指数变化情况。读图，回答第8、9题。",
+        {
+          "asset": "a004",
+          "caption": "图4(a)"
+        },
+        {
+          "asset": "a005",
+          "caption": "图4(b)"
+        }
+      ]
+    },
+    "m05": {
+      "kind": "data",
+      "content": [
+        "图5(a)为江西省主体功能区分布图，图5(b)示意该省某城市内部空间结构。读图，回答第10、11题。",
+        {
+          "asset": "a006",
+          "caption": "图5(a)、图5(b)"
+        }
+      ]
+    },
+    "m06": {
+      "kind": "data",
+      "content": [
+        "图6为某地2006年和2020年的土地利用状况统计图。读图，回答第12、13题。",
+        {
+          "asset": "a007",
+          "caption": "图6"
+        }
+      ]
+    },
+    "m07": {
+      "kind": "data",
+      "content": [
+        "图7为毛里求斯岛地图，该岛玄武岩广布。读图，回答第14、15题。",
+        {
+          "asset": "a008",
+          "caption": "图7"
+        }
+      ]
+    },
+    "m08": {
+      "kind": "data",
+      "content": [
+        "近年来，黑水河流域植被覆盖呈现整体向好趋势。某校中学生到该流域进行野外研学。图8(a)为黑水河流域示意图，图8(b)为土壤侵蚀监测系统相关模块。",
+        {
+          "asset": "a009",
+          "caption": "图8(a)"
+        },
+        {
+          "asset": "a010",
+          "caption": "图8(b)"
+        }
+      ]
+    },
+    "m09": {
+      "kind": "data",
+      "content": [
+        "任务一 走访宁南水文站",
+        "学生走访宁南水文站获取相关数据，如表1所示。",
+        {
+          "table": {
+            "caption": "表1",
+            "header": [
+              "年份",
+              "1981—1990",
+              "1991—2000",
+              "2001—2010",
+              "2011—2020"
+            ],
+            "rows": [
+              [
+                "年降水量（mm）",
+                "913",
+                "930",
+                "900",
+                "925"
+              ],
+              [
+                "年径流量（亿m³）",
+                "20.6",
+                "21.9",
+                "20.6",
+                "21.4"
+              ],
+              [
+                "年输沙量（万t）",
+                "586",
+                "654",
+                "398",
+                "415"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    "m10": {
+      "kind": "data",
+      "content": [
+        "任务二 调查宁南蚕桑产业",
+        "桑树喜光、喜温、喜湿。宁南县有“中国蚕桑之乡”之称。该地年平均气温19.3℃，年日照时数2257小时。近年来，宁南县以科技创新为支撑，探索蚕桑产业转型，推动乡村振兴。"
+      ]
+    },
+    "m11": {
+      "kind": "data",
+      "content": [
+        "任务三 探索水土流失治理",
+        "针对黑水河流域水土流失现状，同学们拟运用地理信息技术对该流域的土壤侵蚀情况进行动态监测。"
+      ]
+    },
+    "m12": {
+      "kind": "data",
+      "content": [
+        "图9(a)为爱尔兰及其周边区域示意图，图9(b)为该国两个城市的气温、降水量图。",
+        {
+          "asset": "a011",
+          "caption": "图9(a)、图9(b)"
+        }
+      ]
+    },
+    "m13": {
+      "kind": "data",
+      "content": [
+        "图中保护区是位于首都核心区的联合国教科文组织生物圈保护区，保护区内有滩涂、盐沼、潟湖、河口等湿地，是北极候鸟的重要越冬地。"
+      ]
+    },
+    "m14": {
+      "kind": "data",
+      "content": [
+        "泥炭具有固碳功能，爱尔兰湿地泥炭分布广泛，传统利用方式以家庭取暖、发电为主，泥炭燃烧过程中产生大量烟尘。2021年，爱尔兰关停全部泥炭发电站，重点发展风电、太阳能。近年来，生态修复取得成效，百年泥炭开采遗址公园已成为科研、教育、旅游的重要场所。"
+      ]
+    },
+    "m15": {
+      "kind": "data",
+      "content": [
+        "2025年10月，全球首个“海底数据中心+海上风电”示范项目在上海临港正式落成。项目位于平均水深6米的大陆架近海海域，采用海上风电供能，利用海水散热。",
+        {
+          "asset": "a012",
+          "caption": "图10"
+        }
+      ]
+    },
+    "m16": {
+      "kind": "data",
+      "content": [
+        "图11为梁子湖流域示意图。",
+        {
+          "asset": "a013",
+          "caption": "图11"
+        }
+      ]
+    },
+    "m17": {
+      "kind": "data",
+      "content": [
+        "老余是梁子湖区磨刀矶村的老渔民，世代以捕鱼为生。2018年他响应流域生态保护的号召，亲手拆除了自家30亩养鱼围网。2021年，该村启动“以草净水”工程，推广水草种植技术，水草不仅能吸磷净水，还能卖钱。如今，该村兴起“水草+螃蟹”、“水草+研学”、“水草+文旅”等新产业。"
+      ]
+    },
+    "m18": {
+      "kind": "data",
+      "content": [
+        "湖北省把梁子湖生态保护摆在突出位置，协调武汉、鄂州、黄石、咸宁四市力量建立流域联治机制，通过制定生态保护规划、签订保护协议、联合执法、横向补偿等措施，实现从“一湖之治”到“流域共治”。"
+      ]
+    },
+    "m19": {
+      "kind": "data",
+      "content": [
+        "某校学生前往梵净山开展研究性学习。图12为学生制作的海报。",
+        {
+          "asset": "a014",
+          "caption": "图12"
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "营口港开展破冰作业期间",
+      "options": [
+        {
+          "key": "A",
+          "content": "临近小雪节气，长春日出方位北移"
+        },
+        {
+          "key": "B",
+          "content": "辽东湾海水盐度比夏季高"
+        },
+        {
+          "key": "C",
+          "content": "沈阳昼短夜长，日落时间逐渐提前"
+        },
+        {
+          "key": "D",
+          "content": "东北地区的小麦易受冻害"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "营口港",
+      "options": [
+        {
+          "key": "A",
+          "content": "是黄海海域重要的港口"
+        },
+        {
+          "key": "B",
+          "content": "比大连港的冰封时间更短"
+        },
+        {
+          "key": "C",
+          "content": "主要采取铁海联运方式"
+        },
+        {
+          "key": "D",
+          "content": "较大连港距玉米主产区远"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "“北粮南运”对东北地区的影响是",
+      "options": [
+        {
+          "key": "A",
+          "content": "提高耕地复种指数"
+        },
+        {
+          "key": "B",
+          "content": "促进农业规模化发展"
+        },
+        {
+          "key": "C",
+          "content": "增加粮食作物种类"
+        },
+        {
+          "key": "D",
+          "content": "提高资源环境承载力"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "图中\n①野象谷站距机场约60千米　②北部地区人口比较稠密\n③工业区适宜发展橡胶加工业　④区域生物多样性较丰富",
+      "options": [
+        {
+          "key": "A",
+          "content": "①②"
+        },
+        {
+          "key": "B",
+          "content": "①③"
+        },
+        {
+          "key": "C",
+          "content": "②④"
+        },
+        {
+          "key": "D",
+          "content": "③④"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": "该地建立自然保护区和森林公园的意义有\n①预防和治理土地沙化　②保护濒危野生动物\n③监测红树林生态系统　④提供科学研究基地",
+      "options": [
+        {
+          "key": "A",
+          "content": "①②"
+        },
+        {
+          "key": "B",
+          "content": "①③"
+        },
+        {
+          "key": "C",
+          "content": "②④"
+        },
+        {
+          "key": "D",
+          "content": "③④"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": "图中",
+      "options": [
+        {
+          "key": "A",
+          "content": "大部分河流的流向为自西向东"
+        },
+        {
+          "key": "B",
+          "content": "沉积物颗粒从南向北逐渐增大"
+        },
+        {
+          "key": "C",
+          "content": "河流主要补给类型为冰雪融水"
+        },
+        {
+          "key": "D",
+          "content": "断层在水平张力的作用下形成"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": "据图推断",
+      "options": [
+        {
+          "key": "A",
+          "content": "甲处岩石经历了变质作用"
+        },
+        {
+          "key": "B",
+          "content": "山脉的形成受到背斜影响"
+        },
+        {
+          "key": "C",
+          "content": "①的沉积时间早于③"
+        },
+        {
+          "key": "D",
+          "content": "②中有可能含有化石"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": "图4(a)中",
+      "options": [
+        {
+          "key": "A",
+          "content": "甲地位于冷锋锋后，天气晴朗"
+        },
+        {
+          "key": "B",
+          "content": "乙地风力较大，风向为偏北风"
+        },
+        {
+          "key": "C",
+          "content": "丙地受气旋的影响，气流辐合"
+        },
+        {
+          "key": "D",
+          "content": "丁地受冷气团控制，气温较低"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": "推测16时北京空气质量指数明显升高的主要原因是",
+      "options": [
+        {
+          "key": "A",
+          "content": "气温升高"
+        },
+        {
+          "key": "B",
+          "content": "对流增强"
+        },
+        {
+          "key": "C",
+          "content": "风力增大"
+        },
+        {
+          "key": "D",
+          "content": "降水增多"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": "图5(a)中主体功能区",
+      "options": [
+        {
+          "key": "A",
+          "content": "Ⅰ区河湖众多，提供生态产品"
+        },
+        {
+          "key": "B",
+          "content": "Ⅱ区重点开发，主要提供工业品"
+        },
+        {
+          "key": "C",
+          "content": "Ⅲ区限制工业化，提供农产品"
+        },
+        {
+          "key": "D",
+          "content": "主体功能与其他功能相互排斥"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "single_choice",
+      "stem": "图5(b)中，甲、乙、丙、丁四种功能区分别是",
+      "options": [
+        {
+          "key": "A",
+          "content": "商业区、居住区、工业区、仓储物流区"
+        },
+        {
+          "key": "B",
+          "content": "居住区、商业区、仓储物流区、工业区"
+        },
+        {
+          "key": "C",
+          "content": "商业区、工业区、居住区、仓储物流区"
+        },
+        {
+          "key": "D",
+          "content": "商业区、工业区、仓储物流区、居住区"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "single_choice",
+      "stem": "该地可能是",
+      "options": [
+        {
+          "key": "A",
+          "content": "大兴安岭"
+        },
+        {
+          "key": "B",
+          "content": "成都平原"
+        },
+        {
+          "key": "C",
+          "content": "长江三角洲"
+        },
+        {
+          "key": "D",
+          "content": "河套平原"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "single_choice",
+      "stem": "该地的主要生态环境问题是",
+      "options": [
+        {
+          "key": "A",
+          "content": "土地退化"
+        },
+        {
+          "key": "B",
+          "content": "森林减少"
+        },
+        {
+          "key": "C",
+          "content": "旱灾频发"
+        },
+        {
+          "key": "D",
+          "content": "土壤污染"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "single_choice",
+      "stem": "该岛",
+      "options": [
+        {
+          "key": "A",
+          "content": "由火山爆发形成"
+        },
+        {
+          "key": "B",
+          "content": "地处北半球低纬地区"
+        },
+        {
+          "key": "C",
+          "content": "河流航运价值高"
+        },
+        {
+          "key": "D",
+          "content": "对外交通以公路为主"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "single_choice",
+      "stem": "图中城市多集中在",
+      "options": [
+        {
+          "key": "A",
+          "content": "沿海地区"
+        },
+        {
+          "key": "B",
+          "content": "中部海拔较高的地区"
+        },
+        {
+          "key": "C",
+          "content": "河谷地区"
+        },
+        {
+          "key": "D",
+          "content": "机场和海港周边地区"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "stem": "读图，回答下列问题。",
+      "score": 12,
+      "pages": [
+        6
+      ],
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "（1）",
+          "type": "short_answer",
+          "stem": "说出宁南水文站输沙量变化特点及其影响因素。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "波动下降，年降水量、年径流量、植被覆盖率提升。"
+            ]
+          },
+          "score": 4,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q016_2",
+          "label": "（2）",
+          "type": "short_answer",
+          "stem": "概述宁南发展蚕桑产业的优势区位。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "气候温暖、光照时间长，桑树生长好，蚕食食物充足；蚕桑养殖历史悠久，产业基础好；国家乡村振兴政策与产业发展优惠政策；有利的科技创新环境等。"
+            ]
+          },
+          "score": 4,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q016_3",
+          "label": "（3）",
+          "type": "short_answer",
+          "stem": "结合图8(b)，绘制流域内土壤侵蚀监测系统结构框图。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "流域内遥感影像→土地利用解译→土地利用数据；流域内遥感影像→植被覆盖解译→植被覆盖数据；土地利用数据、坡度数据、降水量数据、植被覆盖数据→空间查询与叠加分析→划分土壤侵蚀风险等级→输出土壤侵蚀监测报告。"
+            ]
+          },
+          "score": 4,
+          "pages": [
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "stem": "读图，回答下列问题。",
+      "score": 14,
+      "pages": [
+        7
+      ],
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "（1）",
+          "type": "short_answer",
+          "stem": "与都柏林相比，说出戈尔韦降水特点，并分析原因。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "戈尔韦各月降水量比都柏林大，季节变化大/冬季降水更多；戈尔韦地处岛屿西（迎风）海岸，盛行西风影响大，沿岸暖流增湿，冬季西风更强劲。"
+            ]
+          },
+          "score": 5,
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "q017_2",
+          "label": "（2）",
+          "type": "short_answer",
+          "stem": "说明该地成为北极候鸟越冬地的原因。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "离北极地区近；温带海洋性气候/北大西洋暖流影响，冬季温和，海水不结冰；滩涂、盐沼、潟湖、河口等湿地多样，水生生物充足，为候鸟提供栖息环境和丰富的食物；保护区严格的保护政策，受人类活动影响小。"
+            ]
+          },
+          "score": 4,
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "q017_3",
+          "label": "（3）",
+          "type": "short_answer",
+          "stem": "概述泥炭利用方式的变化及其产生的有利影响。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "从能源/燃料到教育资源/生态资源/旅游资源。减少烟尘排放，提高大气环境质量；减少碳排放，增加碳汇，减缓全球变暖趋势；恢复湿地，保护湿地生态系统；促进清洁、可再生能源产业发展，电力工业转型升级，促进旅游业发展；提高居民科学素养和环保意识等。"
+            ]
+          },
+          "score": 5,
+          "pages": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "stem": "读图10，回答下列问题。",
+      "score": 12,
+      "pages": [
+        8
+      ],
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "（1）",
+          "type": "short_answer",
+          "stem": "简述该地建设海底数据中心的有利条件。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "位于近岸，离陆上监控中心近，需铺设电缆较短；地处避航区，避开主要航道，减少航船影响；建在临港风电场，风电供应充足；不在生态保护区内，对生态环境影响小；依托上海市，资金、技术/高素质劳动力和市场条件好；用海水冷却，能耗低。"
+            ]
+          },
+          "score": 5,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q018_2",
+          "label": "（2）",
+          "type": "short_answer",
+          "stem": "评价采用海上风电为海底数据中心供能的优势与不足。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "优势：海上风能丰富；不占用陆地空间；风能清洁、可再生；距离近，电力输送过程能耗低。不足：风能不稳定，维护成本高。"
+            ]
+          },
+          "score": 4,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q018_3",
+          "label": "（3）",
+          "type": "short_answer",
+          "stem": "运用海洋权益相关知识，简述建设“海底数据中心+海上风电”示范项目的意义。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "地处我国近海大陆架，属我国领海；开发利用海洋空间，体现行使海洋主权，维护国家海洋权益；充分利用海洋能源，保障能源安全。"
+            ]
+          },
+          "score": 3,
+          "pages": [
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "stem": "读图，回答下列问题。",
+      "score": 10,
+      "pages": [
+        9
+      ],
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "（1）",
+          "type": "short_answer",
+          "stem": "说明该村产业转型的过程。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "利用梁子湖水域资源，发展渔业（水产养殖）；到依托生态保护政策，发展水草种植；再到依托市场需求，发展高附加值的生态农业和旅游业，产业融合发展。"
+            ]
+          },
+          "score": 6,
+          "pages": [
+            9
+          ]
+        },
+        {
+          "id": "q019_2",
+          "label": "（2）",
+          "type": "short_answer",
+          "stem": "阐述湖北省建立梁子湖流域联治机制的合理性。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "梁子湖流域具有整体性和关联性，流域地跨四市；联治机制有利于打破行政壁垒（加强行政管理），统筹流域内资金、技术，建立生态补偿机制；促进流域内经济、生态协调发展。"
+            ]
+          },
+          "score": 4,
+          "pages": [
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "short_answer",
+      "stem": "读图，回答问题。结合梵净山地理环境的形成、演变过程，论述梵净山资源保护的意义。",
+      "answer": {
+        "source": "question_document",
+        "rubric": [
+          {
+            "content": "水平4：视角丰富，实例恰当，逻辑严谨，条理清晰，准确运用地理术语"
+          },
+          {
+            "content": "水平3：视角较丰富，实例恰当，逻辑较严谨，条理较清晰，运用地理术语"
+          },
+          {
+            "content": "水平2：视角单一，有实例，缺乏逻辑，无条理，无地理术语"
+          },
+          {
+            "content": "水平1：作答与试题无关，或重复试题内容，或没有作答"
+          }
+        ]
+      },
+      "score": 7,
+      "pages": [
+        10
+      ]
+    }
+  ]
+}

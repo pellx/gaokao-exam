@@ -1,0 +1,1594 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2024|一模|海淀|英语|copy-01",
+    "title": "2024北京海淀高三一模英语试题及答案",
+    "year": 2024,
+    "kind": "一模",
+    "subject": "英语",
+    "district": "海淀",
+    "academic_year": "2023-2024"
+  },
+  "source": {
+    "file": "../../../../../raw/英语/2024/一模/english-2024-mock1-haidian-copy-01.pdf",
+    "page_count": 11,
+    "sha256": "0ee8ad77164df6f6fc15090e677376663289a2c0afa4724a21173ed930309dc5"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "核对源PDF第1—10页；第11页为“北京各区高三一模试题下载”公众号推广及二维码，整页未转录。",
+      "删除各页页眉页脚及“北京高考在线/京考一点通/bjgkzx/gaokzx”等水印噪声。",
+      "保留第5页“brain-computer interfaces”与第7页“a flounder”配图引用。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "428be186a5f1aa88588e994d7a90c75f0d89e4905ea4fa97aa3b5be21d47a3bf",
+      "page": 5,
+      "bbox": [
+        405.6,
+        44.9,
+        568.4,
+        125.5
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "5374848fcd4e726b850cd59137a17962cd902bad33ab51c5c43d8ab8de34272d",
+      "page": 7,
+      "bbox": [
+        425.5,
+        639.0,
+        538.9,
+        725.0
+      ]
+    }
+  },
+  "materials": {
+    "m_cloze": {
+      "kind": "data",
+      "pages": [
+        1
+      ],
+      "content": [
+        "It was 4:30 pm. As I was packing up, I noticed my colleague had left his laptop bag in the office. So I decided to bring it to him. It took me about 15 minutes to get to his house, where I __1__ the bag and got right back on the road.",
+        "Suddenly a snowstorm came and within minutes I was in a whiteout. I stopped because I was afraid of driving into a farmer's field, or worse. I kept the car __2__ to stay warm and called 911. They told me to sit tight and wait things out for the night.",
+        "Those seconds after the call were __3__. Breathe, I told myself. Panicking won't help.",
+        "I texted my colleague, joking about my good deed ending in __4__. He suggested I share a satellite view of my __5__ on my social media. And I did so, praying that anyone who knew the residents of the nearby farms could get me rescued.",
+        "Waiting in the car, I doubted whether __6__ would be able to come. Soon enough, though, I got a message from someone who was going to put me in touch with them.",
+        "At 8 pm, I saw a tall figure in a yellow raincoat striding toward me in the dark, carrying a flashlight. I'd never been more __7__ to see someone in my life. It was André Bouvier, who'd walked about 550 yards to come get me, fighting the wind and snow each step of the way.",
+        "He turned around and started to trudge through the snow, sure of the direction. I drove behind him, feeling my heart begin to beat more __8__. When we reached his house, I burst into tears, all my fears turning into relief and __9__.",
+        "The experience has been a game changer for me. I now __10__ challenges with a sense of calm I'd not known before. But best of all, it brought André into my life."
+      ]
+    },
+    "m_grammar_A": {
+      "kind": "data",
+      "pages": [
+        2
+      ],
+      "content": [
+        "A parent's nightmare turned to relief in Florida as policemen swiftly rescued a missing five-year-old girl with autism. The local police launched a desperate search, __11__ (use) air and ground efforts. Thermal imaging（热成像）__12__ (lead) to the discovery of her in a swampy area. A body-worn camera captured the heroic moment of her rescue. __13__ policemen's quick response, she was found unharmed. The public praised the team's efficiency in turning __14__ could have been a tragedy into a heartwarming reunion."
+      ]
+    },
+    "m_grammar_B": {
+      "kind": "data",
+      "pages": [
+        2
+      ],
+      "content": [
+        "Li-ion batteries store a lot of energy in a small amount of space. When that energy is released in an uncontrolled manner, it generates heat, __15__ can transform certain internal battery components into burnable gases. Consumers should purchase batteries that are only listed by a nationally __16__ (recognize) testing laboratory and stop using the device if the battery shows signs of damage, such as an unusual smell, excessive heat, popping sounds or change in color. Among all the places to charge these devices, __17__ (safe) one is outdoors away from any structure and not in direct sunlight."
+      ]
+    },
+    "m_grammar_C": {
+      "kind": "data",
+      "pages": [
+        2
+      ],
+      "content": [
+        "For brands to succeed, they must grasp and adapt to evolving consumer taste. Over the past decade, China __18__ (witness) a shift in consumer behavior marked by the rise of guochao, a trend emphasizing nationalistic branding. Chinese consumers displayed a strong __19__ (prefer) for locally-made products. Therefore, it's crucial for brands to genuinely comprehend and honor local customs, traditions, and values. While integrating Chinese elements into marketing strategies can be effective, it should be handled thoughtfully __20__ (avoid) cultural insensitivity."
+      ]
+    },
+    "m_read_A": {
+      "kind": "data",
+      "pages": [
+        2,
+        3
+      ],
+      "content": [
+        "With all the dietary information online, it can be hard to know what tips to follow. Watch out for these words and expressions.",
+        "Fat Is Good",
+        "It doesn't matter if you are part of the fat is GOOD for you or BAD for you group, the important question to ask is the source of the fat. If it comes from a land-based animal, and is likely to be solid at room temperature, then it is saturated（饱和的）fat whereas if it comes from fish or plants, and it is likely to be liquid at room temperature, then it is unsaturated fat. All the evidence indicates that eating more unsaturated fat than saturated fat lowers your risk of dying early.",
+        "Natural Sugar Is Better",
+        "The vast majority of sugar we consume is sucrose（蔗糖）. It is the white powdered stuff we cook with and is made up of glucose and fructose. How about sugar from honey? It is often marketed as natural and better for you. Actually, it just has its own distinct flavour, but is as sweet because of glucose and fructose.",
+        "High-pH Water",
+        "Some people think we need to eat alkali（碱）food to maintain our blood at a pH of 7.4. But everything we eat or drink passes through the stomach, which, at a pH of 1.5, is the most acidic part of the body. It is then neutralised to a pH of 7. So, nothing we eat will change the pH of our blood.",
+        "Don't Eat Anything That You Can't Pronounce",
+        "Whether foods are natural or highly processed, they are all full of chemicals. Are you supposed to fear \"phenylthiocarbamide\", because you can't pronounce it? This is simply the chemical responsible for the bitter taste found in brassicas, the plants in the cabbage and mustard family.",
+        "Don't Eat Food With More Than Five Ingredients（佐料）",
+        "Simple foods are not necessarily healthier for you. If I, for instance, use Chinese five spice powder in a recipe, that would count as one of the five ingredients. However, what if I added the typical components of five spice powder separately into a dish? Does that mean my recipe suddenly becomes bad because it has more than five ingredients?"
+      ]
+    },
+    "m_read_B": {
+      "kind": "data",
+      "pages": [
+        3,
+        4
+      ],
+      "content": [
+        "At my first lesson in Chinese calligraphy, my teacher told me plainly: \"Now I will teach you how to write your name. And to make it beautiful.\" I felt my breath catch. I was curious.",
+        "Growing up in Singapore, I had an unusual relationship with my Chinese name. My parents are ethnically Chinese, so they asked fortune tellers to decide my name, aiming for maximum luck. As a result, I ended up with a nonsense and embarrassing name: Chen Yiwen, meaning, roughly, \"old\", \"barley（薏米）\" and \"warm\".",
+        "When I arrived in America for college at 18, I put on an American accent and abandoned my Chinese name. When I moved to Hong Kong in 2021, after 14 years in the States, I decided to learn calligraphy. Why not get back in touch with my heritage? I thought.",
+        "In calligraphy, the idea is to copy the old masters' techniques, thereby refining your own. Every week, though, my teacher would give uncomfortably on-the-nose assessments of my person. \"You need to be braver,\" he once observed. \"Have confidence. Try to produce a bold stroke（笔画）.\" For years, I had prided myself on presenting an image of confidence, but my writing betrayed me.",
+        "I was trying to make sense of this practice. You must visualize the word as it is to be written and leave a trace of yourself in it. As a bodily practice, calligraphy could go beyond its own cultural restrictions. Could it help me go beyond mine? My teacher once said to me, \"When you look at the word, you see the body. Though a word on the page is two-dimensional, it contains multitudes, conveying the force you've applied, the energy of your grip, the arch of your spine.\" I had been learning calligraphy to get in touch with my cultural roots, but what I was really seeking was a return to myself. Now I have sensed that the pleasure out of calligraphy allows me to know myself more fully.",
+        "During a recent lesson, my teacher pointed at the word I had just finished, telling me: \"This word is much better. I can see the choices you made, your calculations, your flow. Trust yourself. This word is yours.\" He might as well have said, \"This word is you.\""
+      ]
+    },
+    "m_read_C": {
+      "kind": "data",
+      "pages": [
+        4,
+        5
+      ],
+      "content": [
+        "Researchers hope brain implants will one day help people with aphasia（失语症）to get their voice back—and maybe even to sing. Now, for the first time, scientists have demonstrated that the brain's electrical activity can be decoded and used to reconstruct music.",
+        "A new study analyzed data from 29 people monitored for epileptic seizures（癫痫发作）, using electrodes（电极）on the surface of their brain. As participants listened to a selected song, electrodes captured brain activity related to musical elements, such as tone, rhythm, and lyrics. Employing machine learning, Robert Knight from UC Berkeley and his colleagues reconstructed what the participants were hearing and published their study results. The paper is the first to suggest that scientists can \"listen secretly to\" the brain to synthesize（合成）music.",
+        "To turn brain activity data into musical sound, researchers trained an artificial intelligence（AI）model to decode data captured from thousands of electrodes that were attached to the participants as they listened to the song while undergoing surgery. Once the brain data were fed through the model, the music returned. The model also revealed some brain parts responding to different musical features of the song.",
+        "Although the findings focused on music, the researchers expect their results to be most useful for translating brain waves into human speech. Ludovic Bellier, the study's lead author, explains that speech, regardless of language, has small melodic differences—tempo, stress, accents, and intonation—known as prosody（韵律）. These elements carry meaning that we can't communicate with words alone. He hopes the model will improve brain-computer interfaces（BCI）, assistive devices that record speech-associated brain waves and use algorithms to reconstruct intended messages. This technology, still in its infancy, could help people who have lost the ability to speak because of aphasia.",
+        {
+          "asset": "a001",
+          "caption": "brain-computer interfaces"
+        },
+        "Future research should investigate whether these models can be expanded from music that participants have heard to imagined internal speech. If a brain-computer interface could recreate someone's speech with the prosody and emotional weight found in music, it could offer a richer communication experience beyond mere words.",
+        "Several barriers remain before we can put this technology in the hands—or brains—of patients. The current model relies on surgical implants. As recording techniques improve, the hope is to gather data non-invasively, possibly using ultrasensitive electrodes. However, under current technologies, this approach might result in a lower speed of decoding into natural speech. The researchers also hope to improve the playback clarity by packing the electrodes closer together on the brain's surface, enabling an even more detailed look at the electrical symphony the brain produces."
+      ]
+    },
+    "m_read_D": {
+      "kind": "data",
+      "pages": [
+        5,
+        6
+      ],
+      "content": [
+        "\"Assume you are wrong.\" The advice came from Brian Nosek, a psychology professor, who was offering a strategy for pursuing better science.",
+        "To understand the context for Nosek's advice, we need to take a step back to the nature of science itself. You see, despite what many of us learned in elementary school, there is no single scientific method. Just as scientific theories become elaborated and change, so do scientific methods.",
+        "But methodological reform hasn't come without some fretting and friction. Nasty things have been said by and about methodological reformers. Few people like having the value of their life's work called into question. On the other side, few people are good at voicing criticisms in kind and constructive ways. So, part of the challenge is figuring out how to bake critical self-reflection into the culture of science itself, so it unfolds as a welcome and integrated part of the process, and not an embarrassing sideshow.",
+        "What Nosek recommended was a strategy for changing the way we offer and respond to critique. Assuming you are right might be a motivating force, sustaining the enormous effort that conducting scientific work requires. But it also makes it easy to interpret criticisms as personal attacks. Beginning, instead, from the assumption you are wrong, a criticism is easier to interpret as a constructive suggestion for how to be less wrong—a goal that your critic presumably shares.",
+        "One worry about this approach is that it could be demoralizing for scientists. Striving to be less wrong might be a less effective motivation than the promise of being right. Another concern is that a strategy that works well within science could backfire when it comes to communicating science with the public. Without an appreciation for how science works, it's easy to take uncertainty or disagreements as marks against science, when in fact they reflect some of the very features of science that make it our best approach to reaching reliable conclusions about the world. Science is reliable because it responds to evidence: as the quantity and quality of our evidence improves, our theories can and should change, too.",
+        "Despite these worries, I like Nosek's suggestion because it builds in cognitive humility along with a sense that we can do better. It also builds in a sense of community—we're all in the same boat when it comes to falling short of getting things right.",
+        "Unfortunately, this still leaves us with an untested hypothesis（假说）: that assuming one is wrong can change community norms for the better, and ultimately support better science and even, perhaps, better decisions in life. I don't know if that's true. In fact, I should probably assume that it's wrong. But with the benefit of the scientific community and our best methodological tools, I hope we can get it less wrong, together."
+      ]
+    },
+    "m_seven_five": {
+      "kind": "data",
+      "pages": [
+        6,
+        7
+      ],
+      "content": [
+        "When you get in a car, you expect it will have functioning brakes. When you pick up medicine at the drugstore, you expect it won't be polluted. But it wasn't always like this. The safety of these products was terrible when they first came to market. It took much research and regulation to figure out how users can enjoy the benefits of these products without getting harmed. __35__",
+        "Social media risks are everywhere. The dangers that algorithms designed to maximize attention represent to teens have become impossible to ignore. Other product design elements, often called \"dark patterns,\" designed to keep people using for longer, also appear to tip young users into social media overuse. __36__ They say it's their users' fault for engaging with harmful content in the first place, even if those users are children or the content is financial trickery. They also claim to be defending free speech.",
+        "__37__ Under the Digital Services Act, which came into effect in Europe this year, platforms are required to take action to stop the spread of illegal content and can be fined up to 6 percent of their global incomes if they don't do so. If this law is enforced, maintaining the safety of their algorithms and networks will be the most financially sound decision for platforms to make.",
+        "Despite these efforts, two things are clear. First, online safety problems are leading to real, offline suffering. Second, social media companies can't, or won't, solve these safety problems on their own. __38__ Even safety issues like cyberbullying that we thought were solved can pop right back up. As our society moves online to an ever-greater degree, the idea that anyone, even teens, can just \"stay off social media\" becomes less and less realistic. __39__"
+      ]
+    },
+    "m_read_answer": {
+      "kind": "data",
+      "pages": [
+        7,
+        8
+      ],
+      "content": [
+        "As a kid, I dreamed of becoming a marine biologist and I lived out this fantasy by setting up aquariums（鱼缸）at home. Then, at 20, I was introduced to photographer David Liittschwager, who hired me to help him with a magazine assignment on marine life.",
+        "David's assignment was to document the amazing biodiversity found in the ocean. My role was to collect species for him to photograph. Every night, I would cast a floating lamp. Like moths drawn to a flame, mysterious creatures would emerge from the depths in search of this light. I'd then set up aquariums to house them as they waited for David to take their shot.",
+        "Those evenings made me feel as if I were on another planet. I had never imagined such strange life-forms could exist in our oceans. But I didn't grasp the true magic of what was in front of me until I saw the photographs David took.",
+        "The biggest surprise was his image of a baby flounder. I caught this fish by accident. Only later did I notice its two tiny eyeballs staring back at me. But David's photograph of this flounder revealed a universe of detail that even my eager eyes had missed. His macro lens magnified its ribs. The lightning-fast exposure froze its motion. A precisely aimed light released the rainbow hidden in its skin. And the black background removed all distractions to focus our attention on the quiet beauty at hand.",
+        {
+          "asset": "a002",
+          "caption": "a flounder"
+        },
+        "Years after that project, I was snorkeling（潜水）on a shallow reef. Out of the darkness, another baby flounder emerged and settled on my mask. This time I knew what to look for. Before working for David, I had assumed the goal of photography was simply to reproduce an observation so that others could share the same experience. It had never occurred to me that photography could expand our visual perception and therefore teach us to see the world anew."
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "where I __1__ the bag and got right back on the road",
+      "options": [
+        {
+          "key": "A",
+          "content": "dropped off"
+        },
+        {
+          "key": "B",
+          "content": "filled up"
+        },
+        {
+          "key": "C",
+          "content": "set aside"
+        },
+        {
+          "key": "D",
+          "content": "put away"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 1.5,
+      "pages": [
+        1
+      ],
+      "materials": [
+        "m_cloze"
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "I kept the car __2__ to stay warm and called 911.",
+      "options": [
+        {
+          "key": "A",
+          "content": "locked"
+        },
+        {
+          "key": "B",
+          "content": "parked"
+        },
+        {
+          "key": "C",
+          "content": "signaling"
+        },
+        {
+          "key": "D",
+          "content": "running"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 1.5,
+      "pages": [
+        1
+      ],
+      "materials": [
+        "m_cloze"
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "Those seconds after the call were __3__.",
+      "options": [
+        {
+          "key": "A",
+          "content": "painful"
+        },
+        {
+          "key": "B",
+          "content": "critical"
+        },
+        {
+          "key": "C",
+          "content": "disappointing"
+        },
+        {
+          "key": "D",
+          "content": "impressive"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 1.5,
+      "pages": [
+        1
+      ],
+      "materials": [
+        "m_cloze"
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "I texted my colleague, joking about my good deed ending in __4__.",
+      "options": [
+        {
+          "key": "A",
+          "content": "failure"
+        },
+        {
+          "key": "B",
+          "content": "smoke"
+        },
+        {
+          "key": "C",
+          "content": "disaster"
+        },
+        {
+          "key": "D",
+          "content": "mystery"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 1.5,
+      "pages": [
+        1
+      ],
+      "materials": [
+        "m_cloze"
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": "He suggested I share a satellite view of my __5__ on my social media.",
+      "options": [
+        {
+          "key": "A",
+          "content": "route"
+        },
+        {
+          "key": "B",
+          "content": "location"
+        },
+        {
+          "key": "C",
+          "content": "direction"
+        },
+        {
+          "key": "D",
+          "content": "destination"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 1.5,
+      "pages": [
+        1
+      ],
+      "materials": [
+        "m_cloze"
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": "Waiting in the car, I doubted whether __6__ would be able to come.",
+      "options": [
+        {
+          "key": "A",
+          "content": "news"
+        },
+        {
+          "key": "B",
+          "content": "help"
+        },
+        {
+          "key": "C",
+          "content": "hope"
+        },
+        {
+          "key": "D",
+          "content": "faith"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 1.5,
+      "pages": [
+        1
+      ],
+      "materials": [
+        "m_cloze"
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": "I'd never been more __7__ to see someone in my life.",
+      "options": [
+        {
+          "key": "A",
+          "content": "satisfied"
+        },
+        {
+          "key": "B",
+          "content": "surprised"
+        },
+        {
+          "key": "C",
+          "content": "relieved"
+        },
+        {
+          "key": "D",
+          "content": "worried"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 1.5,
+      "pages": [
+        1
+      ],
+      "materials": [
+        "m_cloze"
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": "I drove behind him, feeling my heart begin to beat more __8__.",
+      "options": [
+        {
+          "key": "A",
+          "content": "slowly"
+        },
+        {
+          "key": "B",
+          "content": "excitedly"
+        },
+        {
+          "key": "C",
+          "content": "nervously"
+        },
+        {
+          "key": "D",
+          "content": "strongly"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 1.5,
+      "pages": [
+        1
+      ],
+      "materials": [
+        "m_cloze"
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": "all my fears turning into relief and __9__.",
+      "options": [
+        {
+          "key": "A",
+          "content": "recognition"
+        },
+        {
+          "key": "B",
+          "content": "admiration"
+        },
+        {
+          "key": "C",
+          "content": "satisfaction"
+        },
+        {
+          "key": "D",
+          "content": "appreciation"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 1.5,
+      "pages": [
+        2
+      ],
+      "materials": [
+        "m_cloze"
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": "I now __10__ challenges with a sense of calm I'd not known before.",
+      "options": [
+        {
+          "key": "A",
+          "content": "identify"
+        },
+        {
+          "key": "B",
+          "content": "present"
+        },
+        {
+          "key": "C",
+          "content": "approach"
+        },
+        {
+          "key": "D",
+          "content": "anticipate"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 1.5,
+      "pages": [
+        2
+      ],
+      "materials": [
+        "m_cloze"
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "stem": "The local police launched a desperate search, __11__ (use) air and ground efforts.",
+      "answer": {
+        "source": "question_document",
+        "content": "using"
+      },
+      "score": 1.5,
+      "pages": [
+        2
+      ],
+      "materials": [
+        "m_grammar_A"
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "stem": "Thermal imaging（热成像）__12__ (lead) to the discovery of her in a swampy area.",
+      "answer": {
+        "source": "question_document",
+        "content": "led"
+      },
+      "score": 1.5,
+      "pages": [
+        2
+      ],
+      "materials": [
+        "m_grammar_A"
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "stem": "__13__ policemen's quick response, she was found unharmed.",
+      "answer": {
+        "source": "question_document",
+        "content": "With"
+      },
+      "score": 1.5,
+      "pages": [
+        2
+      ],
+      "materials": [
+        "m_grammar_A"
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "stem": "The public praised the team's efficiency in turning __14__ could have been a tragedy into a heartwarming reunion.",
+      "answer": {
+        "source": "question_document",
+        "content": "what"
+      },
+      "score": 1.5,
+      "pages": [
+        2
+      ],
+      "materials": [
+        "m_grammar_A"
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "stem": "When that energy is released in an uncontrolled manner, it generates heat, __15__ can transform certain internal battery components into burnable gases.",
+      "answer": {
+        "source": "question_document",
+        "content": "which"
+      },
+      "score": 1.5,
+      "pages": [
+        2
+      ],
+      "materials": [
+        "m_grammar_B"
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "fill_blank",
+      "stem": "Consumers should purchase batteries that are only listed by a nationally __16__ (recognize) testing laboratory and stop using the device if the battery shows signs of damage, such as an unusual smell, excessive heat, popping sounds or change in color.",
+      "answer": {
+        "source": "question_document",
+        "content": "recognized"
+      },
+      "score": 1.5,
+      "pages": [
+        2
+      ],
+      "materials": [
+        "m_grammar_B"
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "fill_blank",
+      "stem": "Among all the places to charge these devices, __17__ (safe) one is outdoors away from any structure and not in direct sunlight.",
+      "answer": {
+        "source": "question_document",
+        "content": "the safest"
+      },
+      "score": 1.5,
+      "pages": [
+        2
+      ],
+      "materials": [
+        "m_grammar_B"
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "fill_blank",
+      "stem": "Over the past decade, China __18__ (witness) a shift in consumer behavior marked by the rise of guochao, a trend emphasizing nationalistic branding.",
+      "answer": {
+        "source": "question_document",
+        "content": "has witnessed"
+      },
+      "score": 1.5,
+      "pages": [
+        2
+      ],
+      "materials": [
+        "m_grammar_C"
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "fill_blank",
+      "stem": "Chinese consumers displayed a strong __19__ (prefer) for locally-made products.",
+      "answer": {
+        "source": "question_document",
+        "content": "preference"
+      },
+      "score": 1.5,
+      "pages": [
+        2
+      ],
+      "materials": [
+        "m_grammar_C"
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "fill_blank",
+      "stem": "While integrating Chinese elements into marketing strategies can be effective, it should be handled thoughtfully __20__ (avoid) cultural insensitivity.",
+      "answer": {
+        "source": "question_document",
+        "content": "to avoid"
+      },
+      "score": 1.5,
+      "pages": [
+        2
+      ],
+      "materials": [
+        "m_grammar_C"
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "single_choice",
+      "stem": "According to the passage, healthier fat ______.",
+      "options": [
+        {
+          "key": "A",
+          "content": "can be found in fish and plants"
+        },
+        {
+          "key": "B",
+          "content": "comes from land-based animals"
+        },
+        {
+          "key": "C",
+          "content": "remains solid at room temperature"
+        },
+        {
+          "key": "D",
+          "content": "can lower the death rate of elders"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 2,
+      "pages": [
+        3
+      ],
+      "materials": [
+        "m_read_A"
+      ]
+    },
+    {
+      "id": "q022",
+      "label": "22",
+      "type": "single_choice",
+      "stem": "The passage suggests that ______.",
+      "options": [
+        {
+          "key": "A",
+          "content": "diets can help adjust the pH of our blood"
+        },
+        {
+          "key": "B",
+          "content": "honey sugar can do more good than sucrose"
+        },
+        {
+          "key": "C",
+          "content": "foods with more ingredients may be as healthy"
+        },
+        {
+          "key": "D",
+          "content": "chemicals we can recognize are safer to take in"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 2,
+      "pages": [
+        3
+      ],
+      "materials": [
+        "m_read_A"
+      ]
+    },
+    {
+      "id": "q023",
+      "label": "23",
+      "type": "single_choice",
+      "stem": "What is the main purpose of the passage?",
+      "options": [
+        {
+          "key": "A",
+          "content": "To compare tips on food choices."
+        },
+        {
+          "key": "B",
+          "content": "To introduce different health concepts."
+        },
+        {
+          "key": "C",
+          "content": "To recommend fitness recipes to readers."
+        },
+        {
+          "key": "D",
+          "content": "To warn us of some dietary misunderstandings."
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 2,
+      "pages": [
+        3
+      ],
+      "materials": [
+        "m_read_A"
+      ]
+    },
+    {
+      "id": "q024",
+      "label": "24",
+      "type": "single_choice",
+      "stem": "What did the author initially think of her name \"Chen Yiwen\"?",
+      "options": [
+        {
+          "key": "A",
+          "content": "It was lucky so she gladly accepted it."
+        },
+        {
+          "key": "B",
+          "content": "She felt proud of its symbolic meaning."
+        },
+        {
+          "key": "C",
+          "content": "She understood the intention but still disliked it."
+        },
+        {
+          "key": "D",
+          "content": "Its strange pronunciation made her embarrassed."
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 2,
+      "pages": [
+        4
+      ],
+      "materials": [
+        "m_read_B"
+      ]
+    },
+    {
+      "id": "q025",
+      "label": "25",
+      "type": "single_choice",
+      "stem": "The author decided to learn calligraphy to ______.",
+      "options": [
+        {
+          "key": "A",
+          "content": "pick up a new hobby"
+        },
+        {
+          "key": "B",
+          "content": "reconnect with her origin"
+        },
+        {
+          "key": "C",
+          "content": "gain insights into a new culture"
+        },
+        {
+          "key": "D",
+          "content": "fit in with local community"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 2,
+      "pages": [
+        4
+      ],
+      "materials": [
+        "m_read_B"
+      ]
+    },
+    {
+      "id": "q026",
+      "label": "26",
+      "type": "single_choice",
+      "stem": "From the teacher's words, the author learns that calligraphy ______.",
+      "options": [
+        {
+          "key": "A",
+          "content": "reflects the creator's spirits"
+        },
+        {
+          "key": "B",
+          "content": "comes from creative energy"
+        },
+        {
+          "key": "C",
+          "content": "highlights the design of strokes"
+        },
+        {
+          "key": "D",
+          "content": "depends on continuous practice"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 2,
+      "pages": [
+        4
+      ],
+      "materials": [
+        "m_read_B"
+      ]
+    },
+    {
+      "id": "q027",
+      "label": "27",
+      "type": "single_choice",
+      "stem": "What does the author intend to tell us?",
+      "options": [
+        {
+          "key": "A",
+          "content": "Appreciate what our culture offers."
+        },
+        {
+          "key": "B",
+          "content": "Find beauty from your inner self."
+        },
+        {
+          "key": "C",
+          "content": "A great teacher leads you to truth."
+        },
+        {
+          "key": "D",
+          "content": "We are the sum of what we create."
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 2,
+      "pages": [
+        4
+      ],
+      "materials": [
+        "m_read_B"
+      ]
+    },
+    {
+      "id": "q028",
+      "label": "28",
+      "type": "single_choice",
+      "stem": "What can we learn from the study?",
+      "options": [
+        {
+          "key": "A",
+          "content": "Electrodes can analyze musical elements."
+        },
+        {
+          "key": "B",
+          "content": "The decoding of brain data helps recreate music."
+        },
+        {
+          "key": "C",
+          "content": "Machine learning greatly enhances brain activity."
+        },
+        {
+          "key": "D",
+          "content": "The AI model monitors music-responsive brain regions."
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 2,
+      "pages": [
+        5
+      ],
+      "materials": [
+        "m_read_C"
+      ]
+    },
+    {
+      "id": "q029",
+      "label": "29",
+      "type": "single_choice",
+      "stem": "What hopefully makes it possible to expand the model to speech?",
+      "options": [
+        {
+          "key": "A",
+          "content": "The prosody of speech."
+        },
+        {
+          "key": "B",
+          "content": "The collection of brain waves."
+        },
+        {
+          "key": "C",
+          "content": "The emotional weight of music."
+        },
+        {
+          "key": "D",
+          "content": "The reconstruction of information."
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 2,
+      "pages": [
+        5
+      ],
+      "materials": [
+        "m_read_C"
+      ]
+    },
+    {
+      "id": "q030",
+      "label": "30",
+      "type": "single_choice",
+      "stem": "Which of the following would be the best title for the passage?",
+      "options": [
+        {
+          "key": "A",
+          "content": "Unlocking the Secrets of Melodic Mind"
+        },
+        {
+          "key": "B",
+          "content": "Brain Symphony: Synthesized Human Speech"
+        },
+        {
+          "key": "C",
+          "content": "BCI Brings Hope to People with Aphasia"
+        },
+        {
+          "key": "D",
+          "content": "Remarkable Journey: Decoding Brain with AI"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 2,
+      "pages": [
+        5
+      ],
+      "materials": [
+        "m_read_C"
+      ]
+    },
+    {
+      "id": "q031",
+      "label": "31",
+      "type": "single_choice",
+      "stem": "What can we learn from Paragraph 3?",
+      "options": [
+        {
+          "key": "A",
+          "content": "Reformers tend to devalue researchers' work."
+        },
+        {
+          "key": "B",
+          "content": "Scientists are unwilling to express kind criticisms."
+        },
+        {
+          "key": "C",
+          "content": "People hold wrong assumptions about the culture of science."
+        },
+        {
+          "key": "D",
+          "content": "The scientific community should practice critical self-reflection."
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 2,
+      "pages": [
+        6
+      ],
+      "materials": [
+        "m_read_D"
+      ]
+    },
+    {
+      "id": "q032",
+      "label": "32",
+      "type": "single_choice",
+      "stem": "The strategy of \"assuming you are wrong\" may contribute to ______.",
+      "options": [
+        {
+          "key": "A",
+          "content": "the enormous efforts of scientists at work"
+        },
+        {
+          "key": "B",
+          "content": "the reliability of potential research results"
+        },
+        {
+          "key": "C",
+          "content": "the public's passion for scientific findings"
+        },
+        {
+          "key": "D",
+          "content": "the improvement in the quality of evidence"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 2,
+      "pages": [
+        6
+      ],
+      "materials": [
+        "m_read_D"
+      ]
+    },
+    {
+      "id": "q033",
+      "label": "33",
+      "type": "single_choice",
+      "stem": "The underlined word \"demoralizing\" in Paragraph 5 means ______.",
+      "options": [
+        {
+          "key": "A",
+          "content": "discouraging"
+        },
+        {
+          "key": "B",
+          "content": "ineffective"
+        },
+        {
+          "key": "C",
+          "content": "unfair"
+        },
+        {
+          "key": "D",
+          "content": "misleading"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 2,
+      "pages": [
+        6
+      ],
+      "materials": [
+        "m_read_D"
+      ]
+    },
+    {
+      "id": "q034",
+      "label": "34",
+      "type": "single_choice",
+      "stem": "The tone the author uses in talking about the untested hypothesis is ______.",
+      "options": [
+        {
+          "key": "A",
+          "content": "doubtful but sincere"
+        },
+        {
+          "key": "B",
+          "content": "disapproving but soft"
+        },
+        {
+          "key": "C",
+          "content": "authoritative and direct"
+        },
+        {
+          "key": "D",
+          "content": "reflective and humorous"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 2,
+      "pages": [
+        6
+      ],
+      "materials": [
+        "m_read_D"
+      ]
+    },
+    {
+      "id": "q035",
+      "label": "35",
+      "type": "single_choice",
+      "stem": "__35__",
+      "options": [
+        {
+          "key": "A",
+          "content": "And those problems aren't going away."
+        },
+        {
+          "key": "B",
+          "content": "The current issues aren't really about offline suffering."
+        },
+        {
+          "key": "C",
+          "content": "Platforms already have systems to remove violent or harmful content."
+        },
+        {
+          "key": "D",
+          "content": "Similarly, social media needs product safety standards to keep users safe."
+        },
+        {
+          "key": "E",
+          "content": "It's time we should require social media to take safety seriously, for everyone's sake."
+        },
+        {
+          "key": "F",
+          "content": "Internet platforms, however, have shifted blame on the consumers whenever criticized."
+        },
+        {
+          "key": "G",
+          "content": "Some authorities are taking steps to hold social media platforms accountable for the content."
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 2,
+      "pages": [
+        6
+      ],
+      "materials": [
+        "m_seven_five"
+      ]
+    },
+    {
+      "id": "q036",
+      "label": "36",
+      "type": "single_choice",
+      "stem": "__36__",
+      "options": [
+        {
+          "key": "A",
+          "content": "And those problems aren't going away."
+        },
+        {
+          "key": "B",
+          "content": "The current issues aren't really about offline suffering."
+        },
+        {
+          "key": "C",
+          "content": "Platforms already have systems to remove violent or harmful content."
+        },
+        {
+          "key": "D",
+          "content": "Similarly, social media needs product safety standards to keep users safe."
+        },
+        {
+          "key": "E",
+          "content": "It's time we should require social media to take safety seriously, for everyone's sake."
+        },
+        {
+          "key": "F",
+          "content": "Internet platforms, however, have shifted blame on the consumers whenever criticized."
+        },
+        {
+          "key": "G",
+          "content": "Some authorities are taking steps to hold social media platforms accountable for the content."
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "F"
+        ]
+      },
+      "score": 2,
+      "pages": [
+        7
+      ],
+      "materials": [
+        "m_seven_five"
+      ]
+    },
+    {
+      "id": "q037",
+      "label": "37",
+      "type": "single_choice",
+      "stem": "__37__",
+      "options": [
+        {
+          "key": "A",
+          "content": "And those problems aren't going away."
+        },
+        {
+          "key": "B",
+          "content": "The current issues aren't really about offline suffering."
+        },
+        {
+          "key": "C",
+          "content": "Platforms already have systems to remove violent or harmful content."
+        },
+        {
+          "key": "D",
+          "content": "Similarly, social media needs product safety standards to keep users safe."
+        },
+        {
+          "key": "E",
+          "content": "It's time we should require social media to take safety seriously, for everyone's sake."
+        },
+        {
+          "key": "F",
+          "content": "Internet platforms, however, have shifted blame on the consumers whenever criticized."
+        },
+        {
+          "key": "G",
+          "content": "Some authorities are taking steps to hold social media platforms accountable for the content."
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "G"
+        ]
+      },
+      "score": 2,
+      "pages": [
+        7
+      ],
+      "materials": [
+        "m_seven_five"
+      ]
+    },
+    {
+      "id": "q038",
+      "label": "38",
+      "type": "single_choice",
+      "stem": "__38__",
+      "options": [
+        {
+          "key": "A",
+          "content": "And those problems aren't going away."
+        },
+        {
+          "key": "B",
+          "content": "The current issues aren't really about offline suffering."
+        },
+        {
+          "key": "C",
+          "content": "Platforms already have systems to remove violent or harmful content."
+        },
+        {
+          "key": "D",
+          "content": "Similarly, social media needs product safety standards to keep users safe."
+        },
+        {
+          "key": "E",
+          "content": "It's time we should require social media to take safety seriously, for everyone's sake."
+        },
+        {
+          "key": "F",
+          "content": "Internet platforms, however, have shifted blame on the consumers whenever criticized."
+        },
+        {
+          "key": "G",
+          "content": "Some authorities are taking steps to hold social media platforms accountable for the content."
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 2,
+      "pages": [
+        7
+      ],
+      "materials": [
+        "m_seven_five"
+      ]
+    },
+    {
+      "id": "q039",
+      "label": "39",
+      "type": "single_choice",
+      "stem": "__39__",
+      "options": [
+        {
+          "key": "A",
+          "content": "And those problems aren't going away."
+        },
+        {
+          "key": "B",
+          "content": "The current issues aren't really about offline suffering."
+        },
+        {
+          "key": "C",
+          "content": "Platforms already have systems to remove violent or harmful content."
+        },
+        {
+          "key": "D",
+          "content": "Similarly, social media needs product safety standards to keep users safe."
+        },
+        {
+          "key": "E",
+          "content": "It's time we should require social media to take safety seriously, for everyone's sake."
+        },
+        {
+          "key": "F",
+          "content": "Internet platforms, however, have shifted blame on the consumers whenever criticized."
+        },
+        {
+          "key": "G",
+          "content": "Some authorities are taking steps to hold social media platforms accountable for the content."
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "E"
+        ]
+      },
+      "score": 2,
+      "pages": [
+        7
+      ],
+      "materials": [
+        "m_seven_five"
+      ]
+    },
+    {
+      "id": "q040",
+      "label": "40",
+      "type": "short_answer",
+      "stem": "What was the author's responsibility in David's assignment?",
+      "answer": {
+        "source": "question_document",
+        "content": "The author's responsibility was to collect species for David to photograph."
+      },
+      "score": 2,
+      "pages": [
+        8
+      ],
+      "materials": [
+        "m_read_answer"
+      ]
+    },
+    {
+      "id": "q041",
+      "label": "41",
+      "type": "short_answer",
+      "stem": "Why was David's image of a baby flounder the biggest surprise to the author?",
+      "answer": {
+        "source": "question_document",
+        "content": "Because it revealed a universe of detail that even his/the author's eager eyes had missed."
+      },
+      "score": 2,
+      "pages": [
+        8
+      ],
+      "materials": [
+        "m_read_answer"
+      ]
+    },
+    {
+      "id": "q042",
+      "label": "42",
+      "type": "short_answer",
+      "stem": "Please decide which part is false in the following statement, then underline it and explain why.\n➢ Encountering a baby flounder while snorkeling deepened the author's understanding that photography could reproduce an observation.",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "reproduce an observation",
+          "expand our/one's visual perception (and therefore teach us/him to see the world anew)."
+        ]
+      },
+      "score": 3,
+      "pages": [
+        8
+      ],
+      "materials": [
+        "m_read_answer"
+      ]
+    },
+    {
+      "id": "q043",
+      "label": "43",
+      "type": "short_answer",
+      "stem": "What can help you see the world anew? (In about 40 words)",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "Possible Version 1: Reading can help me see the world anew. Books provide a window into different cultures, perspectives, and experiences, expanding my understanding of the world. Through literature, I can immerse myself in diverse narratives and gain insights that challenge my preconceptions and broaden my outlook.",
+          "Possible Version 2: Learning a new language helps me see the world anew. Different from my mother tongue, a new language opens a window to a world significantly different from the one I grew up in. With a fresh perspective, I activate half dormant areas in my brain, thus unlocking possibilities otherwise ignored."
+        ]
+      },
+      "score": 5,
+      "pages": [
+        8
+      ],
+      "materials": [
+        "m_read_answer"
+      ]
+    },
+    {
+      "id": "q044",
+      "label": "第二节",
+      "type": "essay",
+      "stem": "假设你是红星中学高三学生李华。六月十四日是世界献血者日（World Blood Donor Day），你在京学习的英国好友Jim决定当天去献血，并询问你的意愿。请你用英文给他回复一封电子邮件，内容包括：\n1. 你的答复及理由；\n2. 提醒注意事项。\n注意：1. 词数100左右；\n2. 开头和结尾已给出，不计入总词数。\n\n9 April 2024\nDear Jim,\n\nYours,\nLi Hua",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "Possible Version 1:\n9 April 2024\nDear Jim,\nProud of you for the voluntary decision. It's a pity that I can't join you in this kind act because only in July will I reach 18, the legal age required for blood donation in China. But trust me. It's already on my to-do list for the upcoming summer vacation.\nIn fact, I have some knowledge about helping save life in this way. It's important to have nutritious foods rich in iron and protein to increase blood quality. Also, don't forget to exercise regularly and manage stress levels effectively to support your overall health.\nAlthough I can't join you this time, I'd love to provide any assistance you find necessary. Write back if you need help.\nYours,\nLi Hua",
+          "Possible Version 2:\n9 April 2024\nDear Jim,\nYour letter came as a nice surprise. I'll be glad to make my first blood donation with you.\nI've dreamed of becoming a voluntary blood donor since my grandfather's near-death experience. He often says he owes his life to those who offered to help. As a fit young man turning 18 next month, I'm ready to give back to society by doing my bit. It will be the best coming-of-age gift for myself.\nTo get better prepared, we should follow a balanced diet rich in iron, get enough sleep, and do moderate exercise to stay healthy. Keeping a good mood is also important, for it boosts blood regeneration.\nPlease let me know if you think of other things to note.\nYours,\nLi Hua"
+        ]
+      },
+      "score": 20,
+      "pages": [
+        8
+      ]
+    }
+  ]
+}

@@ -1,0 +1,811 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2026|三模|十一学校顺义学校|数学|三模",
+    "title": "2026北京十一学校顺义学校高三三模数学试题及答案",
+    "year": 2026,
+    "kind": "三模",
+    "subject": "数学",
+    "district": "顺义",
+    "variant": "三模",
+    "academic_year": "2025-2026"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2026/三模/math-2026-mock3-shunyi-school-shiyixuexiaoshunyixuexiao.pdf",
+    "page_count": 16,
+    "sha256": "ba74a9c805779e014ad1b2dd3db105a714ab31d1a0598d9027fb048b786c8253"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "已对照源 PDF 第1—15页页图与同卷参考答案核对；第16页为平台广告页，未转录。",
+      "第5页仅含第21题（2）（3）问，第6—15页为同卷参考答案及详解，答案来源均标记为 question_document。",
+      "选择题答案已由第6页集中答案表拆分到各题；第13题第1空按参考答案页图识别为 $\\frac{13\\pi}{6}$。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "5c99461512f8f8b88736f5702510c0ff129933054f92c20372ef67264b061799",
+      "page": 2,
+      "bbox": [
+        49.4,
+        670.2,
+        188.5,
+        763.4
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "928e248d87cb9a8d9753ca7c0c87ec009a221a4c02b46586d2246c27d4d0c75b",
+      "page": 3,
+      "bbox": [
+        53.9,
+        102.4,
+        179.1,
+        223.9
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "e22e51611a267f81d7041e661d8637619bb79813a08cb391d8a25122e1f72fd2",
+      "page": 3,
+      "bbox": [
+        53.9,
+        408.3,
+        176.8,
+        494.5
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "已知集合 $A=\\{-2,0,2,4\\}$，$B=\\{x\\mid x^2\\leq 4\\}$，则 $A\\cap B=$（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\{-2,0,2\\}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\{0,2\\}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\{-2,2\\}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\{0,2,4\\}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "复数 $\\frac{\\mathrm{i}}{3+\\mathrm{i}}$ 在复平面内对应的点位于（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "第一象限"
+        },
+        {
+          "key": "B",
+          "content": "第二象限"
+        },
+        {
+          "key": "C",
+          "content": "第三象限"
+        },
+        {
+          "key": "D",
+          "content": "第四象限"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "已知 $(x+m)^4=a_4x^4+a_3x^3+a_2x^2+a_1x+a_0$，若 $a_0+a_1+a_2+a_3+a_4=81$，则 $m$ 的取值可以为（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$2$"
+        },
+        {
+          "key": "B",
+          "content": "$1$"
+        },
+        {
+          "key": "C",
+          "content": "$-1$"
+        },
+        {
+          "key": "D",
+          "content": "$-2$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "已知直线 $x-\\sqrt3y+6=0$ 和圆 $x^2+y^2=r^2(r>0)$ 相交于 $A$，$B$ 两点．若 $|AB|=6$，则 $r=$（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$2$"
+        },
+        {
+          "key": "B",
+          "content": "$2\\sqrt3$"
+        },
+        {
+          "key": "C",
+          "content": "$4$"
+        },
+        {
+          "key": "D",
+          "content": "$3\\sqrt2$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": "已知 $a,b\\in\\mathbb{R}$，$ab\\neq 0$，且 $a<b$，则（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac1a>\\frac1b$"
+        },
+        {
+          "key": "B",
+          "content": "$ab<b^2$"
+        },
+        {
+          "key": "C",
+          "content": "$a^3<b^3$"
+        },
+        {
+          "key": "D",
+          "content": "$\\lg|a|<\\lg|b|$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": "若双曲线 $\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$ 上的一点到焦点 $(-\\sqrt5,0)$ 的距离比到焦点 $(\\sqrt5,0)$ 的距离大 $b$，则该双曲线的方程为（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{x^2}{4}-y^2=1$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{x^2}{2}-y^2=1$"
+        },
+        {
+          "key": "C",
+          "content": "$x^2-\\frac{y^2}{2}=1$"
+        },
+        {
+          "key": "D",
+          "content": "$x^2-\\frac{y^2}{4}=1$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": "经研究表明，糖块的溶解过程可以用指数型函数 $S=ae^{-kt}$（$a,k$ 为常数）来描述，其中 $S$（单位：克）代表 $t$ 分钟末未溶解糖块的质量．现将一块质量为 $7$ 克的糖块放入到一定量的水中，在第 $5$ 分钟末测得未溶解糖块的质量为 $3.5$ 克，则 $k=$（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{\\ln2}{5}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{\\ln3}{5}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\ln2$"
+        },
+        {
+          "key": "D",
+          "content": "$\\ln3$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": "设函数 $f(x)=\\sin(\\omega x+\\varphi)(\\omega>0,0<\\varphi<\\pi)$．已知 $f(1)=\\frac{\\sqrt3}{2}$，且当 $f(x_1)f(x_2)=1(x_1\\neq x_2)$ 时，$|x_1-x_2|$ 的最小值为 $4$，则（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\omega=\\frac{\\pi}{4}$，$\\varphi=\\frac{\\pi}{12}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\omega=\\frac{\\pi}{4}$，$\\varphi=\\frac{7\\pi}{12}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\omega=\\frac{\\pi}{2}$，$\\varphi=\\frac{\\pi}{6}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\omega=\\frac{\\pi}{2}$，$\\varphi=\\frac{\\pi}{3}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": "设数列 $\\{a_n\\}$ 是公比不为 $1$ 的无穷等比数列，则“数列 $\\{a_n\\}$ 为递减数列”是“对任意的正整数 $n$，$a_{n+2}<a_n$”的（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": "在数列 $\\{a_n\\}$ 中，$a_{n+1}=a_n^2-2a_n(n=1,2,\\cdots)$，则（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "当 $a_1=3$ 时，对于任意的正整数 $n$，$a_{n+1}>a_n$"
+        },
+        {
+          "key": "B",
+          "content": "当 $a_1=1$ 时，存在正整数 $N$，当 $n>N$ 时，$a_{n+1}>a_n$"
+        },
+        {
+          "key": "C",
+          "content": "当 $a_1\\in(2,3)$ 时，对于任意的正整数 $n$，$a_n\\leq 3$"
+        },
+        {
+          "key": "D",
+          "content": "当 $a_1\\in(3,4)$ 时，存在正整数 $N$，当 $n>N$ 时，$a_n<3$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "stem": "若抛物线 $y^2=2px$ 上任意一点到点 $(1,0)$ 的距离与到直线 $x=-1$ 的距离相等，则 $p=$______．",
+      "answer": {
+        "source": "question_document",
+        "content": "$2$"
+      },
+      "analysis": "由抛物线的定义可得 $\\frac p2=1$，解得 $p=2$．故答案为：$2$．",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "stem": "设向量 $\\vec a=(1,0)$，$\\vec b=(-1,m)$，若 $\\vec a\\perp(m\\vec a-\\vec b)$，则 $m=$______．",
+      "answer": {
+        "source": "question_document",
+        "content": "$-1$"
+      },
+      "analysis": "$\\because\\vec a=(1,0)$，$\\vec b=(-1,m)$，$\\therefore m\\vec a-\\vec b=(m,0)-(-1,m)=(m+1,-m)$．由 $\\vec a\\perp(m\\vec a-\\vec b)$ 得 $\\vec a\\cdot(m\\vec a-\\vec b)=0$，$\\therefore\\vec a\\cdot(m\\vec a-\\vec b)=m+1=0$，即 $m=-1$．",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "stem": "已知命题 $p$：若 $\\alpha,\\beta$ 为第一象限角，且 $\\alpha>\\beta$，则 $\\cos\\alpha<\\cos\\beta$，能说明命题 $p$ 为假命题的一组 $\\alpha,\\beta$ 的值可以是 $\\alpha=$______，$\\beta=$______．",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$\\frac{13\\pi}{6}$（答案不唯一）",
+          "$\\frac{\\pi}{3}$（答案不唯一）"
+        ]
+      },
+      "analysis": "因为 $\\alpha,\\beta$ 为第一象限角，且 $\\alpha>\\beta$，取 $\\alpha=\\frac{13\\pi}{6}$，$\\beta=\\frac{\\pi}{3}$，则 $\\alpha>\\beta$ 且 $\\alpha,\\beta$ 在第一象限，此时 $\\cos\\alpha=\\frac{\\sqrt3}{2}>\\frac12=\\cos\\beta$，故命题 $p$ 为假命题，满足题意．所以 $\\alpha,\\beta$ 的值可以是 $\\alpha=\\frac{13\\pi}{6}$，$\\beta=\\frac{\\pi}{3}$．",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "stem": [
+        "如图，在棱台 $ABCD-A'B'C'D'$ 中，底面 $ABCD$ 和 $A'B'C'D'$ 为正方形，$AB=3$，$A'B'=1$，侧面均为等腰梯形，且侧面与底面 $ABCD$ 的夹角均为 $45^\\circ$，则该棱台的表面积为______．",
+        {
+          "asset": "a001",
+          "caption": "图"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "$10+8\\sqrt2$"
+      },
+      "analysis": "设棱台上下底面的中心分别为 $O',O$，取 $BC$ 的中点 $E$，$B'C'$ 的中点 $E'$，连接 $OE,O'E',EE'$．由正棱台的性质可知，$O'O\\perp$ 平面 $ABCD$，$OE\\perp BC$，$O'E'\\perp B'C'$，且 $O,O',E',E$ 四点共面．过 $E'$ 作 $E'H\\perp OE$ 于点 $H$，则 $E'H\\perp$ 平面 $ABCD$，且 $E'H\\parallel O'O$．因为 $BC\\perp OE$，$BC\\perp E'H$，$OE\\cap E'H=H$，所以 $BC\\perp$ 平面 $OEE'O'$．又 $EE'\\subset$ 平面 $OEE'O'$，所以 $BC\\perp EE'$．同理 $BC\\perp HE$．所以 $\\angle E'EH$ 即为侧面 $BCC'B'$ 与底面 $ABCD$ 所成二面角的平面角，由题意可知 $\\angle E'EH=45^\\circ$．因为 $AB=3,A'B'=1$，所以 $OE=\\frac12AB=\\frac32$，$O'E'=\\frac12A'B'=\\frac12$，又四边形 $OHE'O'$ 为矩形，所以 $OH=O'E'=\\frac12$．所以 $HE=OE-OH=\\frac32-\\frac12=1$．在 $\\mathrm{Rt}\\triangle E'HE$ 中，$EE'=\\frac{HE}{\\cos45^\\circ}=\\frac1{\\frac{\\sqrt2}{2}}=\\sqrt2$，即侧面等腰梯形的高为 $\\sqrt2$．上底面面积为 $S_1=1^2=1$，下底面面积为 $S_2=3^2=9$，侧面积为 $S_3=4\\times\\frac{1+3}{2}\\times\\sqrt2=8\\sqrt2$，所以该棱台的表面积 $S=S_1+S_2+S_3=1+9+8\\sqrt2=10+8\\sqrt2$．",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "stem": [
+        "数学中的数形结合可以组成世间万物的绚丽画面，优美的曲线是数学形象美、对称美、和谐美的产物，曲线 $C:(x^2+y^2)^3=4x^2y^2$ 为四叶玫瑰线，下列结论正确的是______．",
+        {
+          "asset": "a002",
+          "caption": "图"
+        },
+        "①方程 $(x^2+y^2)^3=4x^2y^2(xy<0)$，表示的曲线在第一和第三象限；②曲线 $C$ 上任一点到坐标原点 $O$ 的距离都不超过 $1$；③曲线 $C$ 构成的四叶玫瑰线面积小于 $\\pi$；④曲线 $C$ 上有 $5$ 个整点（横、纵坐标均为整数的点）．"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "②③"
+      },
+      "analysis": "对于①，方程 $C:(x^2+y^2)^3=4x^2y^2(xy<0)$ 中，$xy<0$ 表示 $x,y$ 异号，对应第二、四象限，第一、三象限满足 $xy>0$，因此①错误．对于②，设点 $P(x,y)$ 在曲线 $C$ 上，到原点的距离 $r=\\sqrt{x^2+y^2}$，即 $r^2=x^2+y^2$，由基本不等式：$x^2y^2\\leq\\left(\\frac{x^2+y^2}{2}\\right)^2=\\frac{r^4}{4}$，代入曲线方程：$(r^2)^3=4x^2y^2\\leq 4\\cdot\\frac{r^4}{4}=r^4$，即 $r^6\\leq r^4$．因 $r^2\\geq 0$，两边除以 $r^4(r\\neq0)$ 得 $r^2\\leq1$，即 $r\\leq1$，当且仅当 $x^2=y^2$ 时取等号，因此②正确．对于③，由②知，曲线 $C$ 上所有点都在以原点为圆心，半径为 $1$ 的圆内（含边界），单位圆的面积为 $\\pi\\times1^2=\\pi$，而玫瑰线仅由四片花瓣组成，未填满整个圆，因此其面积小于 $\\pi$，③正确．对于④，整点即 $x,y\\in\\mathbb{Z}$，且 $x^2+y^2\\leq1$（由②），可能的点为 $(0,0)$，将其代入方程 $C$ 得到 $0=0$ 成立；将 $(\\pm1,0)$ 代入方程 $C$，左边为 $1^3=1$，右边为 $0$，不成立；将 $(0,\\pm1)$ 代入方程 $C$，左边为 $1$，右边为 $0$，不成立；因此仅 $(0,0)$ 1个整点，④错误．结论：正确的是②③．",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "stem": [
+        "如图，在多面体 $ABCDPQ$ 中，$AB\\perp$ 平面 $PAD$，平面 $PDC\\cap$ 平面 $PAB=PQ$，$AB\\parallel CD$，$PO\\perp AD$ 于点 $O$．",
+        {
+          "asset": "a003",
+          "caption": "图"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "（1）",
+          "type": "proof",
+          "stem": "求证：$CD\\parallel PQ$；",
+          "answer": {
+            "source": "question_document",
+            "content": "证明见解析"
+          },
+          "analysis": "如图，因为 $AB\\parallel CD$，$CD\\not\\subset$ 平面 $ABQP$，$AB\\subset$ 平面 $ABQP$，所以 $CD\\parallel$ 平面 $ABQP$．又因为 $CD\\subset$ 平面 $CDPQ$，平面 $CDPQ\\cap$ 平面 $ABQP=PQ$，所以 $CD\\parallel PQ$．",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q016_2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "设 $AB=DO=4OA=4$，$CD=PQ=PO=2$，求直线 $PA$ 与平面 $QBC$ 所成角的正弦值．",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac23$"
+          },
+          "analysis": "在平面 $ABCD$ 内过点 $O$ 作 $Oy\\parallel AB$．因为 $AB\\perp$ 平面 $PAD$，所以 $Oy\\perp$ 平面 $PAD$，因 $OP\\subset$ 平面 $PAD$，$OD\\subset$ 平面 $PAD$，所以 $Oy\\perp OP$，$Oy\\perp OD$．因 $AB\\perp$ 平面 $PAD$，$AB\\subset$ 平面 $ABCD$，则平面 $PAD\\perp$ 平面 $ABCD$，又因为 $PO\\perp AD$，平面 $PAD\\cap$ 平面 $ABCD=AD$，则 $PO\\perp$ 平面 $ABCD$，所以 $OD,Oy,OP$ 两两互相垂直．以 $O$ 为原点，$OD,Oy,OP$ 所在直线为 $x$ 轴、$y$ 轴、$z$ 轴建立空间直角坐标系 $O-xyz$，则 $O(0,0,0)$，$A(-1,0,0)$，$D(4,0,0)$，$C(4,2,0)$，$B(-1,4,0)$，$P(0,0,2)$，$\\overrightarrow{BC}=(5,-2,0)$，$\\overrightarrow{AP}=(1,0,2)$．由题意，得 $\\overrightarrow{CQ}=\\overrightarrow{DP}=(-4,0,2)$．设平面 $QBC$ 的法向量为 $\\vec m=(x,y,z)$，则 $\\begin{cases}\\vec m\\cdot\\overrightarrow{CQ}=0,\\\\\\vec m\\cdot\\overrightarrow{BC}=0,\\end{cases}$ 即 $\\begin{cases}-4x+2z=0,\\\\5x-2y=0,\\end{cases}$ 令 $x=2$，则 $y=5$，$z=4$，于是 $\\vec m=(2,5,4)$．所以 $\\cos\\langle\\vec m,\\overrightarrow{AP}\\rangle=\\frac{\\vec m\\cdot\\overrightarrow{AP}}{|\\vec m||\\overrightarrow{AP}|}=\\frac{2+8}{\\sqrt{45}\\times\\sqrt5}=\\frac23$，故直线 $PA$ 与平面 $QBC$ 所成角的正弦值为 $\\frac23$．",
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "stem": "在 $\\triangle ABC$ 中，$a\\cos B+b\\cos A=4c\\cos A$．",
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "求 $\\cos A$ 的值；",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\cos A=\\frac14$"
+          },
+          "analysis": "由正弦定理 $\\frac a{\\sin A}=\\frac b{\\sin B}=\\frac c{\\sin C}$，且 $a\\cos B+b\\cos A=4c\\cos A$，得 $\\sin A\\cos B+\\sin B\\cos A=4\\sin C\\cos A$，即 $\\sin(A+B)=4\\sin C\\cos A$．由 $A+B+C=\\pi$，得 $\\sin(A+B)=\\sin C$．所以 $\\sin C=4\\sin C\\cos A$．由 $0<C<\\pi$，得 $\\sin C\\neq0$，所以 $\\cos A=\\frac14$．",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q017_2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "若 $a=2\\sqrt{10}$，再从条件①、条件②、条件③这三个条件中选择一个作为已知，使得 $\\triangle ABC$ 存在，求 $BC$ 边上的高．条件①：$B=\\frac{3\\pi}{4}$；条件②：$b=6$；条件③：$\\cos C=\\frac{\\sqrt{10}}{4}$．注：如果选择的条件不符合要求，第（2）问得 $0$ 分；如果选择多个符合要求的条件分别解答，按第一个解答计分．",
+          "answer": {
+            "source": "question_document",
+            "content": "条件选择见解析，答案见解析"
+          },
+          "analysis": "选择条件①：因为 $0<\\cos A=\\frac14<\\frac{\\sqrt2}{2}=\\cos\\frac{\\pi}{4}$，且余弦函数 $y=\\cos x$ 在 $(0,\\pi)$ 上单调递减，故 $\\frac{\\pi}{4}<A<\\frac{\\pi}{2}$，又因为 $B=\\frac{3\\pi}{4}$，从而可得 $A+B>\\pi$，与三角形的内角和定理矛盾，故①不成立．选择条件②：由 $A\\in(0,\\pi)$，且 $\\cos A=\\frac14$，得 $\\sin A=\\sqrt{1-\\cos^2A}=\\frac{\\sqrt{15}}4$．由余弦定理 $a^2=b^2+c^2-2bc\\cos A$，得 $(2\\sqrt{10})^2=6^2+c^2-2\\times6\\times c\\times\\frac14$，解得 $c=4$ 或 $c=-1$（舍）．设边 $BC$ 上的高为 $h$，则三角形面积 $S=\\frac12bc\\sin A=\\frac12ah$，所以 $h=\\frac{bc\\sin A}{a}=\\frac{4\\times6\\times\\frac{\\sqrt{15}}4}{2\\sqrt{10}}=\\frac{3\\sqrt6}{2}$．选择条件③：由 $A\\in(0,\\pi)$，且 $\\cos A=\\frac14$，得 $\\sin A=\\sqrt{1-\\cos^2A}=\\frac{\\sqrt{15}}4$．由 $C\\in(0,\\pi)$，且 $\\cos C=\\frac{\\sqrt{10}}4$，得 $\\sin C=\\sqrt{1-\\cos^2C}=\\frac{\\sqrt6}{4}$．所以 $\\sin B=\\sin(A+C)=\\frac{\\sqrt{15}}4\\times\\frac{\\sqrt{10}}4+\\frac14\\times\\frac{\\sqrt6}{4}=\\frac{3\\sqrt6}{8}$．由正弦定理，得 $b=\\frac{a\\sin B}{\\sin A}=6$，所以边 $BC$ 上的高 $h=b\\sin C=6\\times\\frac{\\sqrt6}{4}=\\frac{3\\sqrt6}{2}$．",
+          "pages": [
+            3,
+            4
+          ]
+        }
+      ],
+      "pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "stem": [
+        "$10$ 米气步枪是国际射击联合会的比赛项目之一，资格赛比赛规则如下：每位选手采用立姿射击 $60$ 发子弹，总环数排名前 $8$ 的选手进入决赛．三位选手甲、乙、丙的资格赛成绩如下：",
+        {
+          "table": {
+            "caption": "甲、乙、丙的资格赛成绩",
+            "header": [
+              "环数",
+              "6环",
+              "7环",
+              "8环",
+              "9环",
+              "10环"
+            ],
+            "rows": [
+              [
+                "甲的射击频数",
+                "1",
+                "1",
+                "10",
+                "24",
+                "24"
+              ],
+              [
+                "乙的射击频数",
+                "3",
+                "2",
+                "10",
+                "30",
+                "15"
+              ],
+              [
+                "丙的射击频数",
+                "2",
+                "4",
+                "10",
+                "18",
+                "26"
+              ]
+            ]
+          }
+        },
+        "假设用频率估计概率，且甲、乙、丙的射击成绩相互独立．"
+      ],
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "（1）",
+          "type": "short_answer",
+          "stem": "若丙进入决赛，试判断甲是否进入决赛，并说明理由；",
+          "answer": {
+            "source": "question_document",
+            "content": "甲进入决赛"
+          },
+          "analysis": "分别计算甲、丙的资格赛总环数：丙的总环数：$2\\times6+4\\times7+10\\times8+18\\times9+26\\times10=542$，甲的总环数：$1\\times6+1\\times7+10\\times8+24\\times9+24\\times10=549$，可得 $549>542$，即甲总环数高于丙，因此甲排名也在前 $8$，甲进入决赛．",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q018_2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "若甲、乙各射击 $2$ 次，估计这 $4$ 次射击中出现 $2$ 个“9环”和 $2$ 个“10环”的概率；",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{13}{100}$"
+          },
+          "analysis": "用频率估计概率，可得：甲命中9环的概率 $P_{\\text{甲}9}=\\frac{24}{60}=\\frac25$，甲命中10环的概率 $P_{\\text{甲}10}=\\frac{24}{60}=\\frac25$；乙命中9环的概率 $P_{\\text{乙}9}=\\frac{30}{60}=\\frac12$，乙命中10环的概率 $P_{\\text{乙}10}=\\frac{15}{60}=\\frac14$．4次射击共2个9环、2个10环包含三类互斥事件：①甲2次均为9环，乙2次均为10环，概率为 $\\left(\\frac25\\right)^2\\times\\left(\\frac14\\right)^2=\\frac{1}{100}$；②甲2次均为10环，乙2次均为9环，概率为 $\\left(\\frac25\\right)^2\\times\\left(\\frac12\\right)^2=\\frac{4}{100}$；③甲命中1次9环、1次10环，乙命中1次9环、1次10环，概率为 $\\mathrm{C}_2^1\\times\\frac25\\times\\frac25\\times\\mathrm{C}_2^1\\times\\frac12\\times\\frac14=\\frac8{100}$．由互斥事件概率加法公式，总概率为 $\\frac1{100}+\\frac4{100}+\\frac8{100}=\\frac{13}{100}$．",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q018_3",
+          "label": "（3）",
+          "type": "short_answer",
+          "stem": "甲、乙、丙各射击 $10$ 次，用 $X_i(i=1,2,3)$ 分别表示甲、乙、丙的 $10$ 次射击中大于 $a$ 环的次数，其中 $a\\in\\{6,7,8,9\\}$，写出一个 $a$ 的值，使 $D(X_3)>D(X_2)>D(X_1)$．（结论不要求证明）",
+          "answer": {
+            "source": "question_document",
+            "content": "$a=7$（或 $a=8$，任选其一即可）"
+          },
+          "analysis": "取 $a=7$，验证如下：当 $a=7$ 时，每次射击中：甲命中大于7环的概率 $p_1=\\frac{10+24+24}{60}=\\frac{29}{30}$，$X_1\\sim B\\left(10,\\frac{29}{30}\\right)$，方差 $D(X_1)=10\\times\\frac{29}{30}\\times\\frac1{30}=\\frac{29}{90}\\approx0.32$；乙命中大于7环的概率 $p_2=\\frac{10+30+15}{60}=\\frac{11}{12}$，$X_2\\sim B\\left(10,\\frac{11}{12}\\right)$，方差 $D(X_2)=10\\times\\frac{11}{12}\\times\\frac1{12}=\\frac{55}{72}\\approx0.76$；丙命中大于7环的概率 $p_3=\\frac{10+18+26}{60}=\\frac9{10}$，$X_3\\sim B\\left(10,\\frac9{10}\\right)$，方差 $D(X_3)=10\\times\\frac9{10}\\times\\frac1{10}=0.9$；显然 $D(X_3)>D(X_2)>D(X_1)$，满足要求．（若取 $a=8$，同理计算可得 $D(X_1)=\\frac85=1.6$，$D(X_2)=\\frac{15}{8}=1.875$，$D(X_3)=\\frac{88}{45}\\approx1.96$，也满足条件．）",
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "stem": "已知椭圆 $C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$ 的离心率为 $\\frac{\\sqrt6}{3}$，其长轴的两个端点分别为 $A(-3,0)$，$B(3,0)$．",
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "求椭圆 $C$ 的标准方程；",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{x^2}{9}+\\frac{y^2}{3}=1$"
+          },
+          "analysis": "由题意，$a=3$，又 $e=\\frac ca=\\frac{\\sqrt6}{3}$，$\\therefore c=\\sqrt6$，则 $b=\\sqrt{a^2-c^2}=\\sqrt3$．$\\therefore$ 椭圆 $C$ 的方程为 $\\frac{x^2}{9}+\\frac{y^2}{3}=1$．",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q019_2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "点 $P$ 为椭圆上除 $A$，$B$ 外的任意一点，直线 $AP$ 交直线 $x=4$ 于点 $E$，点 $O$ 为坐标原点，过点 $O$ 且与直线 $BE$ 垂直的直线记为 $l$，直线 $BP$ 交 $y$ 轴于点 $M$，交直线 $l$ 于点 $N$，求 $\\triangle BMO$ 与 $\\triangle NMO$ 的面积之比．",
+          "answer": {
+            "source": "question_document",
+            "content": "$4:7$"
+          },
+          "analysis": "设 $P(x_0,y_0)(y_0\\neq0)$，则 $\\frac{x_0^2}{9}+\\frac{y_0^2}{3}=1$．$\\therefore$ 直线 $AP$ 的方程为 $y=\\frac{y_0}{x_0+3}(x+3)$，取 $x=4$，可得点 $E\\left(4,\\frac{7y_0}{x_0+3}\\right)$．$\\because$ 直线 $BE$ 的斜率为 $\\frac{\\frac{7y_0}{x_0+3}}{4-3}=\\frac{7y_0}{x_0+3}$，$\\therefore$ 直线 $l$ 的方程为 $y=-\\frac{x_0+3}{7y_0}x$．又直线 $PB$ 的方程为 $y=\\frac{y_0}{x_0-3}(x-3)$，联立直线 $l$ 与 $PB$ 的方程，消去 $y$ 得 $-\\frac{x_0+3}{7y_0}x=\\frac{y_0}{x_0-3}(x-3)$，$\\therefore\\frac{7y_0^2+x_0^2-9}{7y_0(x_0-3)}\\cdot x=\\frac{3y_0}{x_0-3}$ ①．$\\because\\frac{x_0^2}{9}+\\frac{y_0^2}{3}=1$，$\\therefore x_0^2-9=-3y_0^2$，代入①解得点 $N$ 的横坐标 $x_N=\\frac{21}{4}$．$\\therefore\\frac{S_{\\triangle BMO}}{S_{\\triangle NMO}}=\\frac{\\frac12|OM|\\cdot|x_B|}{\\frac12|OM|\\cdot|x_N|}=\\frac{|x_B|}{|x_N|}=\\frac{3}{\\frac{21}{4}}=\\frac47$．故 $\\triangle BMO$ 与 $\\triangle NMO$ 的面积之比为 $4:7$．",
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "stem": "已知函数 $f(x)=e^x(\\ln x-a)$．",
+      "parts": [
+        {
+          "id": "q020_1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "若 $a=1$，求曲线 $y=f(x)$ 在点 $(1,f(1))$ 处的切线方程；",
+          "answer": {
+            "source": "question_document",
+            "content": "$y=-e$"
+          },
+          "analysis": "当 $a=1$ 时，$f(x)=e^x(\\ln x-1)$，所以 $f'(x)=e^x(\\ln x-1)+e^x\\cdot\\frac1x=e^x\\left(\\ln x+\\frac1x-1\\right)$．所以 $f(1)=-e$，$f'(1)=0$．曲线 $y=f(x)$ 在点 $(1,f(1))$ 处的切线方程为 $y=-e$．",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q020_2",
+          "label": "（2）",
+          "type": "proof",
+          "stem": "若 $a>1$，求证：函数 $f(x)$ 存在极小值；",
+          "answer": {
+            "source": "question_document",
+            "content": "证明见解析"
+          },
+          "analysis": "由 $f(x)=e^x(\\ln x-a)$，得 $f'(x)=e^x\\left(\\ln x+\\frac1x-a\\right)$．令 $h(x)=\\ln x+\\frac1x-a$，则 $h'(x)=\\frac1x-\\frac1{x^2}=\\frac{x-1}{x^2}$．当 $0<x<1$ 时，$h'(x)<0$；当 $x>1$ 时，$h'(x)>0$，所以 $h(x)$ 在区间 $(0,1)$ 上是减函数，在区间 $(1,+\\infty)$ 上是增函数．所以 $h(x)$ 的最小值为 $h(1)=1-a$．当 $a>1$ 时，$h(1)=1-a<0$，$h(e^a)=\\frac1{e^a}>0$．又 $h(x)$ 在 $(1,+\\infty)$ 单调递增，故存在 $x_0\\in(1,e^a)$，使得 $h(x_0)=0$，在区间 $(1,x_0)$ 上 $h(x)<0$，在区间 $(x_0,+\\infty)$ 上 $h(x)>0$．所以，在区间 $(1,x_0)$ 上 $f'(x)<0$，在区间 $(x_0,+\\infty)$ 上 $f'(x)>0$，所以，在区间 $(1,x_0)$ 上 $f(x)$ 单调递减，在区间 $(x_0,+\\infty)$ 上 $f(x)$ 单调递增，故函数 $f(x)$ 存在极小值．",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q020_3",
+          "label": "（3）",
+          "type": "calculation",
+          "stem": "若对任意的实数 $x\\in[1,+\\infty)$，$f(x)\\geq-1$ 恒成立，求实数 $a$ 的取值范围．",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\left(-\\infty,\\frac1e\\right]$"
+          },
+          "analysis": "对任意的实数 $x\\in[1,+\\infty)$，$f(x)\\geq-1$ 恒成立，等价于 $f(x)$ 的最小值大于或等于 $-1$．①当 $a\\leq1$ 时，$h(1)=1-a\\geq0$，由（2）得 $h(x)\\geq0$，所以 $f'(x)\\geq0$．所以 $f(x)$ 在 $[1,+\\infty)$ 上单调递增，所以 $f(x)$ 的最小值为 $f(1)=-ae$．由 $-ae\\geq-1$，得 $a\\leq\\frac1e$，满足题意．②当 $a>1$ 时，由（2）知，$f(x)$ 在 $(1,x_0)$ 上单调递减，所以在 $(1,x_0)$ 上 $f(x)\\leq f(1)=-ae<-e$，不满足题意．综上所述，实数 $a$ 的取值范围是 $\\left(-\\infty,\\frac1e\\right]$．",
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "stem": "给定正整数 $n(n\\geq3)$，记集合 $S_n=\\{(x_1,x_2,\\cdots,x_n)\\mid x_i=0$ 或 $1(i=1,2,\\cdots,n)$ 且 $x_1^2+x_2^2+\\cdots+x_n^2\\neq0\\}$．对于由 $S_n$ 中的三个元素组成的子集 $\\{(a_1,a_2,\\cdots,a_n),(b_1,b_2,\\cdots,b_n),(c_1,c_2,\\cdots,c_n)\\}$，若满足对于任意 $i\\in\\{1,2,\\cdots,n\\}$，$a_i+b_i+c_i$ 均为偶数，则称该三元子集具有性质 $T$．",
+      "parts": [
+        {
+          "id": "q021_1",
+          "label": "（1）",
+          "type": "short_answer",
+          "stem": "在 $S_3$ 的子集中，写出一个具有性质 $T$ 的三元子集；（结论不要求证明）",
+          "answer": {
+            "source": "question_document",
+            "content": "答案不唯一，如 $\\{(1,0,0),(0,1,0),(1,1,0)\\}$"
+          },
+          "analysis": "由题意，$S_n=\\{(x_1,x_2,\\cdots,x_n)\\mid x_i=0$ 或 $1(i=1,2,\\cdots,n)$ 且 $x_1^2+x_2^2+\\cdots+x_n^2\\neq0\\}$，即 $S_3=\\{(1,0,0),(0,1,0),(0,0,1),(1,1,0),(1,0,1),(0,1,1),(1,1,1)\\}$，则满足性质 $T$ 的三元子集不唯一，如 $\\{(1,0,0),(0,1,0),(1,1,0)\\}$．",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q021_2",
+          "label": "（2）",
+          "type": "proof",
+          "stem": "证明：在 $S_5$ 的子集中，不可能选出 $10$ 个两两交集为空集，且具有性质 $T$ 的三元子集；",
+          "answer": {
+            "source": "question_document",
+            "content": "证明见解析"
+          },
+          "analysis": "由题意，$S_5$ 中共有 $2^5-1=31$ 个元素，故最多能选出 $\\left[\\frac{31}{3}\\right]=10$ 个两两交集为空集的三元子集．将 $S_5$ 中所有元素的第一个分量求和（一个元素可以看成一个数组，第一个数字称为第一个分量，以此类推），知其和等于 $2^4=16$；同理，所有第二个分量、第三个分量、……的和均等于 $16$．假设能选出10个符合题意的三元子集，由题意，这10个三元子集覆盖了 $S_5$ 中的30个元素，且每个三元子集的所有元素的每一个分量数字之和均为偶数．故 $S_5$ 中余下的一个元素的每一个分量都是偶数，即只能为 $(0,0,0,0,0)$．这与 $(0,0,0,0,0)\\notin S_5$ 矛盾．所以在 $S_5$ 的子集中，不可能选出10个两两交集为空集，且具有性质 $T$ 的三元子集．",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q021_3",
+          "label": "（3）",
+          "type": "proof",
+          "stem": "在 $S_{2026}$ 的子集中，最多能选出多少个两两交集为空集，且具有性质 $T$ 的三元子集？说明理由．",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{2^{2026}-1}{3}$，理由见解析"
+          },
+          "analysis": "记 $t_n=\\frac{2^n-1}{3}$，其中 $n$ 为偶数．不妨假设 $n=2$ 时 $S_n$ 有意义．当 $n=2$ 时，$S_2$ 的三元子集只有一个 $\\{(0,1),(1,0),(1,1)\\}$，且具有性质 $T$，所以在 $S_2$ 中最多能选出 $t_2=1$ 个两两交集为空集，且具有性质 $T$ 的三元子集．记 $S_2$ 中具有性质 $T$ 的三元子集为 $\\{(a_1,a_2),(b_1,b_2),(c_1,c_2)\\}$．当 $n=4$ 时，$S_4$ 中有 $2^4-1$ 个元素，故最多有 $\\frac{2^4-1}{3}=5$ 个两两交集为空集的三元子集．因为 $S_4$ 的子集 $\\{(0,1,a_1,a_2),(1,0,b_1,b_2),(1,1,c_1,c_2)\\}$，$\\{(1,0,a_1,a_2),(1,1,b_1,b_2),(0,1,c_1,c_2)\\}$，$\\{(1,1,a_1,a_2),(0,1,b_1,b_2),(1,0,c_1,c_2)\\}$，$\\{(0,0,a_1,a_2),(0,0,b_1,b_2),(0,0,c_1,c_2)\\}$ 和 $\\{(1,0,0,0),(0,1,0,0),(1,1,0,0)\\}$ 为两两交集为空集，且具有性质 $T$ 的三元子集（共5个），所以在 $S_4$ 的子集中，最多能选出 $t_4=\\frac{2^4-1}{3}=5$ 个两两交集为空集，且具有性质 $T$ 的三元子集．设 $\\{(d_1,d_2,d_3,d_4),(e_1,e_2,e_3,e_4),(f_1,f_2,f_3,f_4)\\}$ 为 $S_4$ 中上述具有性质 $T$ 的三元子集中的任意一个，同理，得 $S_6$ 中有 $2^6-1$ 个元素，即最多能有 $\\frac{2^6-1}{3}$ 个两两交集为空集的三元子集，且对于 $S_6$，可以对应构造出4个两两交集为空集，且具有性质 $T$ 的三元子集，即 $\\{(0,1,d_1,d_2,d_3,d_4),(1,0,e_1,e_2,e_3,e_4),(1,1,f_1,f_2,f_3,f_4)\\}$，$\\{(1,0,d_1,d_2,d_3,d_4),(1,1,e_1,e_2,e_3,e_4),(0,1,f_1,f_2,f_3,f_4)\\}$，$\\{(1,1,d_1,d_2,d_3,d_4),(0,1,e_1,e_2,e_3,e_4),(1,0,f_1,f_2,f_3,f_4)\\}$，$\\{(0,0,d_1,d_2,d_3,d_4),(0,0,e_1,e_2,e_3,e_4),(0,0,f_1,f_2,f_3,f_4)\\}$．又因为 $\\{(1,0,0,0,0,0),(0,1,0,0,0,0),(1,1,0,0,0,0)\\}$ 为 $S_6$ 中具有性质 $T$ 的三元子集，且与上述集合的交集为空集，所以在 $S_6$ 的子集中，最多能选出 $4t_4+1=\\frac{2^6-1}{3}=t_6$ 个两两交集为空集，且具有性质 $T$ 的三元子集．以此类推，得在 $S_{2026}$ 的子集中，最多能选出 $4t_{2024}+1=\\frac{2^{2026}-1}{3}=t_{2026}$ 个两两交集为空集，且具有性质 $T$ 的三元子集．",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        4,
+        5
+      ]
+    }
+  ]
+}

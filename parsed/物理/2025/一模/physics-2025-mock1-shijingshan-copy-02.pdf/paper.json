@@ -1,0 +1,1524 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2025|一模|石景山|物理|copy-02",
+    "title": "2025北京石景山区高三一模物理试题及答案",
+    "year": 2025,
+    "kind": "一模",
+    "subject": "物理",
+    "district": "石景山",
+    "academic_year": "2024-2025"
+  },
+  "source": {
+    "file": "../../../../../raw/物理/2025/一模/physics-2025-mock1-shijingshan-copy-02.pdf",
+    "page_count": 10,
+    "sha256": "f789725806c0028c515291f880d4229ab0c5568ebd894bbae99334d143fffd47"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "已按源PDF第1—8页核对试题，第9—10页核对集中答案及评分参考；源PDF共10页，其中正文页脚标注试卷共8页。",
+      "第9页集中答案表已拆分到第1—14题；第9—10页的分步评分与答图说明已并入对应题目。",
+      "已剔除页脚及扫描噪声；公式、上下标、选项与图中文字按页图校正。",
+      "第8题D项后半公式在原图中较细，按可辨内容转录为Q=4q。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "8dd780bb70b1f8d8d82223aee65d71019afdb21b615c025f26c8cfac30117ec7",
+      "page": 1,
+      "bbox": [
+        426.7,
+        365.5,
+        518.2,
+        429.6
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "abdb1794cab98145d9b112fb55c6cc4b2359c14b22c633431c6e6d32b8ed2dd5",
+      "page": 1,
+      "bbox": [
+        344.8,
+        518.0,
+        424.0,
+        552.3
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "f3075de95bcca16b850f31646f9affe4da8a255615598629a51c53501b861ad6",
+      "page": 1,
+      "bbox": [
+        443.2,
+        519.4,
+        521.0,
+        552.6
+      ]
+    },
+    "a004": {
+      "path": "assets/a004.png",
+      "kind": "image",
+      "sha256": "43298f5a1277a72d839976f92476d395007f6f3d2389f877f9ca58cf2ae84813",
+      "page": 1,
+      "bbox": [
+        90.8,
+        658.2,
+        523.7,
+        713.1
+      ]
+    },
+    "a005": {
+      "path": "assets/a005.png",
+      "kind": "image",
+      "sha256": "303d79d895e2bf6ffa58619cf386164b7bf030c447c9536aa3b4606c2e41e811",
+      "page": 2,
+      "bbox": [
+        360.2,
+        127.5,
+        527.8,
+        181.4
+      ]
+    },
+    "a006": {
+      "path": "assets/a006.png",
+      "kind": "image",
+      "sha256": "a9e4645cf2c7a81e73931faab7145ff48cbfaa2f244dbe73c2b6ea99005958b2",
+      "page": 2,
+      "bbox": [
+        354.4,
+        206.7,
+        434.9,
+        285.6
+      ]
+    },
+    "a007": {
+      "path": "assets/a007.png",
+      "kind": "image",
+      "sha256": "fd859fda6b245e3d854354fca12caf4476981879f3586db1f8f502739cb5b0cf",
+      "page": 2,
+      "bbox": [
+        439.4,
+        204.3,
+        530.2,
+        288.0
+      ]
+    },
+    "a008": {
+      "path": "assets/a008.png",
+      "kind": "image",
+      "sha256": "490e4dccee3990e7f4f2f4f94c76dca8ccc87df71cf97bb5c12c4d6115d2a1bd",
+      "page": 2,
+      "bbox": [
+        397.9,
+        338.4,
+        528.2,
+        422.7
+      ]
+    },
+    "a009": {
+      "path": "assets/a009.png",
+      "kind": "image",
+      "sha256": "dc75beb5b08190b3fc20bd9b5a418dce32079eb61c58cc47de4b4b55461737fb",
+      "page": 2,
+      "bbox": [
+        407.5,
+        478.6,
+        522.0,
+        551.6
+      ]
+    },
+    "a010": {
+      "path": "assets/a010.png",
+      "kind": "image",
+      "sha256": "be068f6b34af7f641305d7e767e48b0680f1a3d72be13425bdae2c6003e0b3c2",
+      "page": 2,
+      "bbox": [
+        417.1,
+        607.8,
+        521.0,
+        708.3
+      ]
+    },
+    "a011": {
+      "path": "assets/a011.png",
+      "kind": "image",
+      "sha256": "a5bb5cc8246212a6767d0eda9c7812996d1fa100b68da8432b1d27450c5b262c",
+      "page": 3,
+      "bbox": [
+        398.3,
+        233.5,
+        529.9,
+        315.1
+      ]
+    },
+    "a012": {
+      "path": "assets/a012.png",
+      "kind": "image",
+      "sha256": "0101e52a0a7296e388f2557a70e6c2481de990b4a5c39c054229d118b16960f6",
+      "page": 3,
+      "bbox": [
+        400.0,
+        334.3,
+        476.1,
+        420.7
+      ]
+    },
+    "a013": {
+      "path": "assets/a013.png",
+      "kind": "image",
+      "sha256": "272318ff053719aae9fda74d0a1a666aafa3007eadd919430150ba40452f3232",
+      "page": 3,
+      "bbox": [
+        389.0,
+        445.0,
+        547.0,
+        585.2
+      ]
+    },
+    "a014": {
+      "path": "assets/a014.png",
+      "kind": "image",
+      "sha256": "899d23c153e7d56bf143f4dc69a584c140d67fed5f2d3771a1c6818004ed31b0",
+      "page": 3,
+      "bbox": [
+        421.2,
+        607.2,
+        530.9,
+        689.8
+      ]
+    },
+    "a015": {
+      "path": "assets/a015.png",
+      "kind": "image",
+      "sha256": "8487d23eb1206e668acb91deb4fab16bde6d37cab6cfa43ec14f6dd4340b7729",
+      "page": 4,
+      "bbox": [
+        395.5,
+        248.9,
+        534.0,
+        324.7
+      ]
+    },
+    "a016": {
+      "path": "assets/a016.png",
+      "kind": "image",
+      "sha256": "e23f6f58c456791a4f67dd8e20ecf0be6f7fa77ba0da9c322b03d78cb25d9f6d",
+      "page": 4,
+      "bbox": [
+        341.0,
+        471.4,
+        531.9,
+        588.0
+      ]
+    },
+    "a017": {
+      "path": "assets/a017.png",
+      "kind": "image",
+      "sha256": "19ff81864ceb5981bd7cb95f2f03ee5eec749161043e7332b6644a5e4daaaf9a",
+      "page": 5,
+      "bbox": [
+        356.1,
+        82.6,
+        535.7,
+        217.7
+      ]
+    },
+    "a018": {
+      "path": "assets/a018.png",
+      "kind": "image",
+      "sha256": "9fb0c3015cccddf499385aae48ef4b611dea10f088c93238394b8384c8f31112",
+      "page": 5,
+      "bbox": [
+        314.6,
+        270.8,
+        540.2,
+        342.1
+      ]
+    },
+    "a019": {
+      "path": "assets/a019.png",
+      "kind": "image",
+      "sha256": "90c225d5054250ff53357d08862ef15da20cda7ecbf3c729aaf172bee981096c",
+      "page": 5,
+      "bbox": [
+        272.8,
+        480.7,
+        529.5,
+        676.8
+      ]
+    },
+    "a020": {
+      "path": "assets/a020.png",
+      "kind": "image",
+      "sha256": "5ef4f2fed9ff98e39c070332e4a57722a9a37bae1f02d5f570784e59977d0975",
+      "page": 6,
+      "bbox": [
+        422.3,
+        74.4,
+        521.0,
+        151.9
+      ]
+    },
+    "a021": {
+      "path": "assets/a021.png",
+      "kind": "image",
+      "sha256": "47cdbb40d249294e8a27262d00501581ba671e0fba7fceddc54cbf0402eeb7b1",
+      "page": 6,
+      "bbox": [
+        126.5,
+        268.8,
+        533.0,
+        360.3
+      ]
+    },
+    "a022": {
+      "path": "assets/a022.png",
+      "kind": "image",
+      "sha256": "a636e86a8dff68045f6b13efd9e15080baf29261c964dbf74185f6d2ca102f53",
+      "page": 6,
+      "bbox": [
+        427.7,
+        406.9,
+        533.6,
+        477.2
+      ]
+    },
+    "a023": {
+      "path": "assets/a023.png",
+      "kind": "image",
+      "sha256": "aebe259611355e2b2b562a36ba921b0ee8ab6e514aff177ec09e36d9d548c7bb",
+      "page": 6,
+      "bbox": [
+        450.7,
+        522.1,
+        536.0,
+        607.8
+      ]
+    },
+    "a024": {
+      "path": "assets/a024.png",
+      "kind": "image",
+      "sha256": "c37f53949f382b09950b098448f756ad3123c9b134791c36e3e5f6643cd752b4",
+      "page": 7,
+      "bbox": [
+        320.5,
+        179.6,
+        523.4,
+        267.4
+      ]
+    },
+    "a025": {
+      "path": "assets/a025.png",
+      "kind": "image",
+      "sha256": "daf57b273c535db939e653f6e82af753ff6f80bfb3f46d36fc6cba4ca8fcf96f",
+      "page": 7,
+      "bbox": [
+        349.3,
+        466.6,
+        520.6,
+        626.0
+      ]
+    }
+  },
+  "materials": {},
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "score": 3,
+      "stem": "2025年1月20日，我国“人造太阳”核聚变实验装置（EAST）首次完成1亿摄氏度一千秒“高质量燃烧”，创造了新的世界纪录。下列方程属于核聚变反应的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$^{14}_{7}\\mathrm{N}+{}^{4}_{2}\\mathrm{He}\\rightarrow{}^{17}_{8}\\mathrm{O}+{}^{1}_{1}\\mathrm{H}$"
+        },
+        {
+          "key": "B",
+          "content": "$^{2}_{1}\\mathrm{H}+{}^{3}_{1}\\mathrm{H}\\rightarrow{}^{4}_{2}\\mathrm{He}+{}^{1}_{0}\\mathrm{n}$"
+        },
+        {
+          "key": "C",
+          "content": "$^{238}_{92}\\mathrm{U}\\rightarrow{}^{234}_{90}\\mathrm{Th}+{}^{4}_{2}\\mathrm{He}$"
+        },
+        {
+          "key": "D",
+          "content": "$^{235}_{92}\\mathrm{U}+{}^{1}_{0}\\mathrm{n}\\rightarrow{}^{90}_{38}\\mathrm{Sr}+{}^{136}_{54}\\mathrm{Xe}+10{}^{1}_{0}\\mathrm{n}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "score": 3,
+      "stem": [
+        "如图1所示，拔火罐时，用点燃的酒精棉球加热小罐内的空气，随后迅速把小罐倒扣在身体表面，冷却后小罐便紧贴在皮肤上。若在逐渐冷却过程中，罐中气体质量和体积均视为不变。下列说法正确的是",
+        {
+          "asset": "a001",
+          "caption": "图1"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "冷却过程中罐内气体对外做功"
+        },
+        {
+          "key": "B",
+          "content": "冷却过程中罐内气体内能减小"
+        },
+        {
+          "key": "C",
+          "content": "冷却后罐内每个气体分子的动能都减小"
+        },
+        {
+          "key": "D",
+          "content": "冷却后罐内单位体积的气体分子数减少"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "score": 3,
+      "stem": [
+        "氢原子核外电子在能级间跃迁时发出a、b两种频率的光，经同一双缝干涉装置在同样实验条件下得到的干涉图样分别如图2、图3所示。若a光是氢原子核外电子从$n=3$能级向$n=1$能级跃迁时释放的，则b光可能是",
+        {
+          "asset": "a002",
+          "caption": "图2"
+        },
+        {
+          "asset": "a003",
+          "caption": "图3"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "从$n=4$能级向$n=3$能级跃迁时释放的"
+        },
+        {
+          "key": "B",
+          "content": "从$n=3$能级向$n=2$能级跃迁时释放的"
+        },
+        {
+          "key": "C",
+          "content": "从$n=2$能级向$n=1$能级跃迁时释放的"
+        },
+        {
+          "key": "D",
+          "content": "从$n=4$能级向$n=1$能级跃迁时释放的"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "score": 3,
+      "stem": [
+        "有一种光导纤维沿径向折射率的变化是连续的，称为连续型光导纤维。其折射率中心最大，沿径向逐渐减小，外表面附近的折射率最小。关于光在连续型光导纤维中的传播，下列四个图中能正确表示其传播路径的是",
+        {
+          "asset": "a004",
+          "caption": "第4题选项图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "（见选项图A）"
+        },
+        {
+          "key": "B",
+          "content": "（见选项图B）"
+        },
+        {
+          "key": "C",
+          "content": "（见选项图C）"
+        },
+        {
+          "key": "D",
+          "content": "（见选项图D）"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "score": 3,
+      "stem": [
+        "如图4所示，木块A置于光滑水平面上，水平轻质弹簧左端固定于竖直墙壁上，右端与木块A相连接，弹簧处于原长状态。子弹B沿水平方向射入木块后留在木块内，将弹簧压缩到最短。现将子弹、木块和弹簧一起作为研究对象（系统），在从子弹开始射入木块到弹簧压缩至最短的整个过程中，该系统",
+        {
+          "asset": "a005",
+          "caption": "图4"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "动量守恒，机械能守恒"
+        },
+        {
+          "key": "B",
+          "content": "动量不守恒，机械能不守恒"
+        },
+        {
+          "key": "C",
+          "content": "动量守恒，机械能不守恒"
+        },
+        {
+          "key": "D",
+          "content": "动量不守恒，机械能守恒"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "score": 3,
+      "stem": [
+        "如图5所示，在绘制单摆做简谐运动的图像时，甲、乙两同学用不同摆长的沙摆和同样长的纸带，分别作出如图6和图7所示实验结果。已知实验中图6、图7纸带运动的平均速度大小相等，则甲、乙同学所用沙摆的摆长$L_{甲}:L_{乙}$为",
+        {
+          "asset": "a006",
+          "caption": "图5"
+        },
+        {
+          "asset": "a007",
+          "caption": "图6、图7"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$9:16$"
+        },
+        {
+          "key": "B",
+          "content": "$16:9$"
+        },
+        {
+          "key": "C",
+          "content": "$3:4$"
+        },
+        {
+          "key": "D",
+          "content": "$4:3$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "score": 3,
+      "stem": [
+        "如图8所示为模拟街头变压器通过降压给用户供电的示意图。变压器输入的交流电压可视为不变，变压器输出的低压交流电通过输电线输送给用户，定值电阻$R_0$表示输电线的电阻，变阻器$R$表示用户用电器的总电阻。若变压器为理想变压器，电表为理想电表，当接入电路的家用电器个数增加时",
+        {
+          "asset": "a008",
+          "caption": "图8"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$V_2$示数变大"
+        },
+        {
+          "key": "B",
+          "content": "$V_1$示数变小"
+        },
+        {
+          "key": "C",
+          "content": "$A_1$示数变大"
+        },
+        {
+          "key": "D",
+          "content": "$A_2$示数变小"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "score": 3,
+      "stem": [
+        "如图9所示，所带电荷量分别为$+Q$和$+q$（$Q>q$）的两个正点电荷位于同一直线上的M、N两点，P、Q是MN连线上的两点，且$MP=PQ=QN$。E、F是MN连线中垂线上关于MN连线对称的两点。则",
+        {
+          "asset": "a009",
+          "caption": "图9"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "E、F两点电场强度大小相等，方向相反"
+        },
+        {
+          "key": "B",
+          "content": "P、Q两点电势相等"
+        },
+        {
+          "key": "C",
+          "content": "若两点电荷的电荷量都变为原来的2倍，P、Q两点间电势差将变为原来的4倍"
+        },
+        {
+          "key": "D",
+          "content": "若$Q$点电场强度为零，则$Q=4q$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "score": 3,
+      "stem": [
+        "近场通信（NFC）器件应用电磁感应原理进行通讯，其天线类似一个压平的线圈。设每匝线圈面积为$S$，共有$n$匝。若磁场垂直纸面向里通过此线圈且均匀增加，磁感应强度随时间的变化率为$k$，则线圈中产生感应电动势的大小和感应电流的方向分别为",
+        {
+          "asset": "a010",
+          "caption": "图10"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$nkS$，顺时针"
+        },
+        {
+          "key": "B",
+          "content": "$kS$，顺时针"
+        },
+        {
+          "key": "C",
+          "content": "$nkS$，逆时针"
+        },
+        {
+          "key": "D",
+          "content": "$kS$，逆时针"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "score": 3,
+      "stem": "蹦极运动中，长弹性绳一端固定，另一端绑在游客身上，游客从几十米高处跳下，经过一段时间绳子绷直。将蹦极过程简化为游客沿竖直方向的运动。从绳恰好伸直至游客第一次下降至最低点的过程中，若不计空气阻力，下列分析正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "绳对游客拉力的冲量大小等于重力对游客的冲量大小"
+        },
+        {
+          "key": "B",
+          "content": "绳对游客的拉力始终做负功，游客的动能一直减小"
+        },
+        {
+          "key": "C",
+          "content": "游客的加速度一直变大"
+        },
+        {
+          "key": "D",
+          "content": "游客的动能最大时，绳对游客的拉力等于游客所受的重力"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "single_choice",
+      "score": 3,
+      "stem": [
+        "如图11所示，游乐场里有一种空中飞椅游戏，可以将之简化成如图12所示的结构装置，装置可绕竖直轴匀速转动，绳子与竖直方向夹角为$\\theta$，绳子长$L$，水平杆长$L_0$，小球的质量为$m$。不计绳子重力和空气阻力，重力加速度为$g$，下列说法正确的是",
+        {
+          "asset": "a011",
+          "caption": "图11"
+        },
+        {
+          "asset": "a012",
+          "caption": "图12"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "装置中绳子的拉力为$mg\\tan\\theta$"
+        },
+        {
+          "key": "B",
+          "content": "装置转动的角速度为$\\sqrt{\\frac{g\\tan\\theta}{L_0+L\\sin\\theta}}$"
+        },
+        {
+          "key": "C",
+          "content": "装置转动的周期为$2\\pi\\sqrt{\\frac{L\\cos\\theta}{g}}$"
+        },
+        {
+          "key": "D",
+          "content": "装置旋转一周，小球的动量变化为0"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "single_choice",
+      "score": 3,
+      "stem": [
+        "如图13所示，将一弹簧振子竖直悬挂，以小球的平衡位置为坐标原点O，竖直向上为正方向建立$x$轴。若将小球从弹簧原长处由静止释放，其在地球表面与某球状天体表面（不考虑自转影响）做简谐运动的$x-t$图像如图14所示，则地球表面与该天体表面的重力加速度之比为",
+        {
+          "asset": "a013",
+          "caption": "图13、图14"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$2:1$"
+        },
+        {
+          "key": "B",
+          "content": "$1:2$"
+        },
+        {
+          "key": "C",
+          "content": "$1:4$"
+        },
+        {
+          "key": "D",
+          "content": "$4:1$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "single_choice",
+      "score": 3,
+      "stem": [
+        "如图15所示为某同学设计的电子秤原理图。轻质托盘与竖直放置的轻弹簧相连。$R_0$为定值电阻，滑动变阻器$R$的滑片与弹簧上端连接。当盘中没有放物体时，滑片刚好位于滑动变阻器的最上端。该小组用理想电压表的示数$U$反映待测物体的质量$m$；用单位质量变化引起电压表示数变化量的绝对值$\\left|\\frac{\\Delta U}{\\Delta m}\\right|$描述电子秤的灵敏度。不计一切摩擦，弹簧始终处于弹性限度内，下列说法正确的是",
+        {
+          "asset": "a014",
+          "caption": "图15"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "仅更换阻值更小的定值电阻$R_0$，电子秤灵敏度减小"
+        },
+        {
+          "key": "B",
+          "content": "电子秤的灵敏度随待测物体质量的增大而减小"
+        },
+        {
+          "key": "C",
+          "content": "弹簧的劲度系数越小，电子秤的灵敏度越大"
+        },
+        {
+          "key": "D",
+          "content": "电压表示数与待测物体质量是非线性关系"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "single_choice",
+      "score": 3,
+      "stem": [
+        "如图16所示，一充好电的平行板电容器放在光滑绝缘水平面上，两极板垂直于水平面，相距为$L$，匀强磁场方向垂直水平面向下，磁感应强度大小为$B$。$t=0$时刻，将一长度为$L$的导体棒ab垂直极板放在两极板之间的水平面上，从静止释放，$t_1$时刻导体棒经过图中虚线位置时电流大小为$i$（$i\\ne0$），此时导体棒动量变化率为$k$。运动中导体棒始终与极板接触良好，不计一切摩擦。下列说法正确的是",
+        {
+          "asset": "a015",
+          "caption": "图16"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$0\\sim t_1$时间内，导体棒的动量变化量一定大于$kt_1$"
+        },
+        {
+          "key": "B",
+          "content": "$0\\sim t_1$时间内，导体棒的动量变化量一定小于$kt_1$"
+        },
+        {
+          "key": "C",
+          "content": "$k$的方向水平向左"
+        },
+        {
+          "key": "D",
+          "content": "$k$的大小为$iL$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "composite",
+      "score": 8,
+      "stem": "用实验室提供的器材测量一种金属电阻丝的电阻率。",
+      "parts": [
+        {
+          "id": "q015_p1",
+          "label": "(1)",
+          "type": "composite",
+          "stem": [
+            "先用多用电表欧姆挡粗测金属电阻丝的阻值。",
+            "①将红、黑表笔分别插入多用电表的“+”、“−”插孔，选择“×10”倍率的欧姆挡；调节欧姆调零旋钮使指针指在右侧0刻度线；",
+            {
+              "asset": "a016",
+              "caption": "图17"
+            }
+          ],
+          "parts": [
+            {
+              "id": "q015_p1_i2",
+              "label": "②",
+              "type": "fill_blank",
+              "score": 2,
+              "stem": "将红、黑表笔分别与金属电阻丝的两端相接，指针指在如图17中虚线a的位置。为了能获得更准确的测量数据，应将欧姆挡调整到______（选填“×1”或“×100”）倍率；然后进行______（选填“欧姆”或“机械”）调零。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "×1",
+                  "欧姆"
+                ],
+                "rubric": [
+                  {
+                    "content": "×1，欧姆",
+                    "score": 2
+                  }
+                ]
+              },
+              "pages": [
+                4
+              ]
+            },
+            {
+              "id": "q015_p1_i3",
+              "label": "③",
+              "type": "fill_blank",
+              "score": 2,
+              "stem": "调整后指针指在图17中虚线b的位置，则该金属电阻丝阻值的测量值是______Ω；",
+              "answer": {
+                "source": "question_document",
+                "content": "8",
+                "rubric": [
+                  {
+                    "content": "8",
+                    "score": 2
+                  }
+                ]
+              },
+              "pages": [
+                4
+              ]
+            }
+          ],
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q015_p2",
+          "label": "(2)",
+          "type": "short_answer",
+          "score": 4,
+          "stem": [
+            "现有电源（电动势$E$为3.0V，内阻不计）、开关和导线若干，以及下列器材。\nA. 电流表（量程0~0.6A，内阻约0.2Ω）\nB. 电压表（量程0~3V，内阻约3kΩ）\nC. 滑动变阻器（0~5Ω，额定电流2A）\nD. 滑动变阻器（0~200Ω，额定电流1A）\n为减小误差，电压从零开始可调，滑动变阻器应选______。图18是测量该电阻丝实验器材的实物图，图中已连接了部分导线，还有两根导线没有连接，请补充完成。",
+            {
+              "asset": "a017",
+              "caption": "图18"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "C",
+              "如答图1所示"
+            ],
+            "rubric": [
+              {
+                "content": "C",
+                "score": 2
+              },
+              {
+                "content": "如答图1所示",
+                "score": 2
+              }
+            ]
+          },
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "score": 10,
+      "stem": [
+        "用如图19所示装置做“探究加速度与力、质量的关系”实验。",
+        {
+          "asset": "a018",
+          "caption": "图19"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q016_p1",
+          "label": "(1)",
+          "type": "multiple_choice",
+          "score": 2,
+          "stem": "除了图中所给的器材以及交流电源和导线外，在下列器材中，还必须使用的两种器材是______。",
+          "options": [
+            {
+              "key": "A",
+              "content": "秒表"
+            },
+            {
+              "key": "B",
+              "content": "天平（含砝码）"
+            },
+            {
+              "key": "C",
+              "content": "弹簧测力计"
+            },
+            {
+              "key": "D",
+              "content": "刻度尺"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "B",
+              "D"
+            ]
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q016_p2",
+          "label": "(2)",
+          "type": "fill_blank",
+          "score": 2,
+          "stem": "平衡摩擦力时，按图19把实验器材安装好，将小车放在木板上，后面固定一条纸带，纸带穿过打点计时器，______（选填“挂”或“不挂”）盘和砝码。用垫块把木板一端垫高，接通打点计时器，让小车以一定初速度沿木板向下运动，不断调节木板的倾斜度，直到小车拖动纸带沿木板做______运动。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "不挂",
+              "匀速直线"
+            ],
+            "rubric": [
+              {
+                "content": "不挂，匀速直线",
+                "score": 2
+              }
+            ]
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q016_p3",
+          "label": "(3)",
+          "type": "short_answer",
+          "score": 2,
+          "stem": [
+            "甲同学利用$v-t$图像求出每条纸带对应的加速度。他在处理其中一条纸带时，求出每个计数点对应的速度，并将各点的速度都标在了如图20所示的坐标系中。请在图20坐标系中作出小车运动的$v-t$图像，并利用图像求出小车此次运动的加速度$a=$______ m/s²（保留两位有效数字）。",
+            {
+              "asset": "a019",
+              "caption": "图20"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "1.0",
+              "如答图2所示"
+            ],
+            "rubric": [
+              {
+                "content": "1.0，如答图2所示",
+                "score": 2
+              }
+            ]
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q016_p4",
+          "label": "(4)",
+          "type": "composite",
+          "stem": [
+            "乙同学在探究小车加速度$a$与所受拉力$F$的关系时，根据实验数据作出的$a-F$图像如图21所示。",
+            {
+              "asset": "a020",
+              "caption": "图21"
+            }
+          ],
+          "parts": [
+            {
+              "id": "q016_p4_i1",
+              "label": "①",
+              "type": "single_choice",
+              "score": 2,
+              "stem": "发现图线不过原点，原因可能是______。",
+              "options": [
+                {
+                  "key": "A",
+                  "content": "木板一端垫得过高"
+                },
+                {
+                  "key": "B",
+                  "content": "木板一端垫得过低"
+                },
+                {
+                  "key": "C",
+                  "content": "盘和砝码的总质量太大"
+                },
+                {
+                  "key": "D",
+                  "content": "盘和砝码的总质量太小"
+                }
+              ],
+              "answer": {
+                "source": "question_document",
+                "choices": [
+                  "A"
+                ]
+              },
+              "pages": [
+                6
+              ]
+            },
+            {
+              "id": "q016_p4_i2",
+              "label": "②",
+              "type": "single_choice",
+              "score": 2,
+              "stem": [
+                "发现图线发生了弯曲。经过思考，图线弯曲的原因在于实验中认为细线对小车的拉力$F$等于盘和砝码的总重力$mg$，而实际上$F$与$mg$并不相等。将$\\frac{mg-F}{F}\\times100\\%$记为相对误差$\\delta$，若小车质量为$M$，则相对误差$\\delta$与$\\frac{m}{M}$的关系图线应为______。",
+                {
+                  "asset": "a021",
+                  "caption": "第②题选项图"
+                }
+              ],
+              "options": [
+                {
+                  "key": "A",
+                  "content": "（见选项图A）"
+                },
+                {
+                  "key": "B",
+                  "content": "（见选项图B）"
+                },
+                {
+                  "key": "C",
+                  "content": "（见选项图C）"
+                },
+                {
+                  "key": "D",
+                  "content": "（见选项图D）"
+                }
+              ],
+              "answer": {
+                "source": "question_document",
+                "choices": [
+                  "D"
+                ]
+              },
+              "pages": [
+                6
+              ]
+            }
+          ],
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "pages": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "score": 9,
+      "stem": [
+        "如图22所示，导体棒MN放在光滑水平金属导轨上，并垂直导轨。导轨间距为$L$，左端固定阻值为$R$的电阻，导体棒MN与导轨其它部分电阻不计，导体棒MN质量为$m$。匀强磁场的方向垂直于导轨平面向里，磁感应强度大小为$B$。现给导体棒MN一水平向右平行于金属导轨的初速度$v_0$，运动过程中导体棒MN与金属导轨始终保持良好接触并与QP平行。",
+        {
+          "asset": "a022",
+          "caption": "图22"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q017_p1",
+          "label": "(1)",
+          "type": "short_answer",
+          "score": 4,
+          "stem": [
+            "在图23中定性画出导体棒MN向右运动过程中的$v-t$图像，并求速度为$v$时导体棒MN的加速度大小$a$；",
+            {
+              "asset": "a023",
+              "caption": "图23"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "图像如答图3所示",
+              "电动势$E=BLv$，感应电流$I=\\frac{E}{R}$，棒MN受力$F_{安}=BIL$，由牛顿第二定律$F_{安}=ma$，解得$a=\\frac{B^2L^2v}{R}$"
+            ],
+            "rubric": [
+              {
+                "content": "图像如答图3所示；$a=\\frac{B^2L^2v}{R}$",
+                "score": 4
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q017_p2",
+          "label": "(2)",
+          "type": "short_answer",
+          "score": 2,
+          "stem": "求从导体棒MN开始运动到停止全过程中，在左端电阻$R$上产生的热量$Q$；",
+          "answer": {
+            "source": "question_document",
+            "content": "由能量守恒定律，$Q=\\frac{1}{2}mv_0^2$",
+            "rubric": [
+              {
+                "content": "$Q=\\frac{1}{2}mv_0^2$",
+                "score": 2
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q017_p3",
+          "label": "(3)",
+          "type": "short_answer",
+          "score": 3,
+          "stem": "求从导体棒MN开始运动到停止全过程中，通过左端电阻$R$的电荷量$q$。",
+          "answer": {
+            "source": "question_document",
+            "content": "对导体棒MN，由动量定理$-\\overline{F}_{安}t=0-mv_0$，即$-B\\overline{I}Lt=0-mv_0$，由$q=\\overline{I}t$，解得$q=\\frac{mv_0}{BL}$",
+            "rubric": [
+              {
+                "content": "$q=\\frac{mv_0}{BL}$",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "score": 9,
+      "stem": [
+        "如图24所示，某同学从离水平地面高度为$h$处将铅球投出，铅球运动的最高点O距地面高度为$H$，距抛出点水平距离为$x_1$，铅球质量为$m$，重力加速度为$g$，忽略空气阻力。求：",
+        {
+          "asset": "a024",
+          "caption": "图24"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q018_p1",
+          "label": "(1)",
+          "type": "short_answer",
+          "score": 3,
+          "stem": "铅球运动到最高点O时的速度大小$v_1$；",
+          "answer": {
+            "source": "question_document",
+            "content": "铅球运动到最高点O时竖直分速度为0，速度$v_1$沿水平方向，由平抛运动规律$H-h=\\frac{1}{2}gt^2$，$x_1=v_1t$，解得$v_1=x_1\\sqrt{\\frac{g}{2(H-h)}}$",
+            "rubric": [
+              {
+                "content": "$v_1=x_1\\sqrt{\\frac{g}{2(H-h)}}$",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "q018_p2",
+          "label": "(2)",
+          "type": "short_answer",
+          "score": 3,
+          "stem": "铅球从被抛出到落地的过程中所受重力冲量的大小$I$；",
+          "answer": {
+            "source": "question_document",
+            "content": "铅球运动至最高点O后做平抛运动，由平抛运动规律$H=\\frac{1}{2}gt'^2$，全过程重力冲量$I=mg(t+t')$，解得$I=mg\\left(\\sqrt{\\frac{2H}{g}}+\\sqrt{\\frac{2(H-h)}{g}}\\right)$",
+            "rubric": [
+              {
+                "content": "$I=mg\\left(\\sqrt{\\frac{2H}{g}}+\\sqrt{\\frac{2(H-h)}{g}}\\right)$",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "q018_p3",
+          "label": "(3)",
+          "type": "short_answer",
+          "score": 3,
+          "stem": "该同学将铅球投出时铅球的动能$E_k$。",
+          "answer": {
+            "source": "question_document",
+            "content": "由能量守恒，$E_k+mgh=mgH+\\frac{1}{2}mv_1^2$，解得$E_k=mg\\frac{4(H-h)^2+x_1^2}{4(H-h)}$",
+            "rubric": [
+              {
+                "content": "$E_k=mg\\frac{4(H-h)^2+x_1^2}{4(H-h)}$",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            7
+          ]
+        }
+      ],
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "score": 10,
+      "stem": [
+        "当金属的温度升高到一定程度时会向四周发射电子，这种电子称为热电子。如图25所示，相距为$L$的两块平行正对的金属板M、N接在输出电压恒为$U$的高压电源$E_1$上，M、N之间的电场视为匀强电场，K是与M板距离很近的灯丝，电源$E_2$给K加热从而产生热电子。开关S闭合后，稳定时，电流表的示数为$I$。已知电子质量为$m$、电荷量为$e$，热电子的初速度可以忽略不计。求：",
+        {
+          "asset": "a025",
+          "caption": "图25"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q019_p1",
+          "label": "(1)",
+          "type": "short_answer",
+          "score": 3,
+          "stem": "电子从灯丝K出发到达N板所经历的时间；",
+          "answer": {
+            "source": "question_document",
+            "content": "电子从速度为0开始作匀加速直线运动，由$L=\\frac{1}{2}at^2$，$eE=ma$，$E=\\frac{U}{L}$，解得$t=L\\sqrt{\\frac{2m}{eU}}$",
+            "rubric": [
+              {
+                "content": "$t=L\\sqrt{\\frac{2m}{eU}}$",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "q019_p2",
+          "label": "(2)",
+          "type": "short_answer",
+          "score": 3,
+          "stem": "电路稳定的某时刻，MN之间左半部分空间与右半部分空间的电子数之比；",
+          "answer": {
+            "source": "question_document",
+            "content": "设左半部分运动时间$t_1$，右半部分运动时间$t_2$，由$L=\\frac{1}{2}a(t_1+t_2)^2$，$\\frac{L}{2}=\\frac{1}{2}at_1^2$，解得$\\frac{t_1}{t_2}=\\frac{1}{\\sqrt{2}-1}$，稳定时，电子均匀发射，左半部分电子数量与右半部分电子数量比$\\frac{N_1}{N_2}=\\frac{t_1}{t_2}=\\frac{1}{\\sqrt{2}-1}$",
+            "rubric": [
+              {
+                "content": "$\\frac{N_1}{N_2}=\\frac{1}{\\sqrt{2}-1}$",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "q019_p3",
+          "label": "(3)",
+          "type": "short_answer",
+          "score": 4,
+          "stem": "距离M板为$x$的空间范围内的电子数$N$。",
+          "answer": {
+            "source": "question_document",
+            "content": "由$x=\\frac{1}{2}at^2$，$N=\\frac{It}{e}$，解得$N=\\frac{I}{e}\\sqrt{\\frac{2mLx}{eU}}$",
+            "rubric": [
+              {
+                "content": "$N=\\frac{I}{e}\\sqrt{\\frac{2mLx}{eU}}$",
+                "score": 4
+              }
+            ]
+          },
+          "pages": [
+            7
+          ]
+        }
+      ],
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "score": 12,
+      "stem": "神秘宇宙散发着无尽魅力，吸引着人们不断追寻和探索。",
+      "parts": [
+        {
+          "id": "q020_p1",
+          "label": "(1)",
+          "type": "short_answer",
+          "score": 4,
+          "stem": "某深空探测器在远离星球的宇宙深处航行时，由于宇宙中的星体对飞船的万有引力作用很微弱，可忽略不计，此时飞船将不受外力作用而做匀速直线运动。当探测器驶入一片分布均匀、静止的宇宙尘埃区域时，为了保持原有的速率$v$，必须开启发动机。若该区域单位体积内有质量为$m_0$的尘埃，尘埃碰到探测器后立即吸附在上面，探测器可视为半径为$R$的球体。求发动机的推力大小$F$；",
+          "answer": {
+            "source": "question_document",
+            "content": "探测器$t$时间内撞上的尘埃总质量$\\Delta m=m_0\\pi R^2vt$，由动量定理$Ft=\\Delta mv$，解得$F=\\pi R^2m_0v^2$",
+            "rubric": [
+              {
+                "content": "$F=\\pi R^2m_0v^2$",
+                "score": 4
+              }
+            ]
+          },
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q020_p2",
+          "label": "(2)",
+          "type": "composite",
+          "stem": "科学家用天文望远镜在宇宙中发现许多双星系统。双星系统由两个星体构成，其中每个星体的线度都远小于两星体之间的距离。某双星系统中每个星体的质量都是$M$，相距$2L$。它们围绕两者连线的中点做相同周期的圆周运动。已知引力常量为$G$。",
+          "parts": [
+            {
+              "id": "q020_p2_a",
+              "label": "a",
+              "type": "short_answer",
+              "score": 4,
+              "stem": "求该双星系统的运动周期$T_1$；",
+              "answer": {
+                "source": "question_document",
+                "content": "由万有引力定律$G\\frac{MM}{(2L)^2}=ML\\frac{4\\pi^2}{T_1^2}$，解得$T_1=4\\pi L\\sqrt{\\frac{L}{GM}}$",
+                "rubric": [
+                  {
+                    "content": "$T_1=4\\pi L\\sqrt{\\frac{L}{GM}}$",
+                    "score": 4
+                  }
+                ]
+              },
+              "pages": [
+                8
+              ]
+            },
+            {
+              "id": "q020_p2_b",
+              "label": "b",
+              "type": "short_answer",
+              "score": 4,
+              "stem": "若实际观测到该双星系统的运动周期为$T_2$，且$T_2:T_1=1:\\sqrt{N}$（$N>1$）。为了解释$T_2$与$T_1$的差异，科学家预言双星系统之间存在一种望远镜观测不到的特殊物质，称之为暗物质。暗物质与通常的物质有引力相互作用，并遵循万有引力定律。可以建立一种简化模型，假定在这两个星体连线为直径的球体内均匀分布着暗物质，球体内的暗物质对双星系统有引力相互作用，不考虑其它暗物质对双星系统的影响。请根据这一模型和观测结果推测双星系统间暗物质的密度。",
+              "answer": {
+                "source": "question_document",
+                "content": "设暗物质的质量为$M'$，由万有引力定律$G\\frac{MM}{(2L)^2}+G\\frac{MM'}{L^2}=ML\\frac{4\\pi^2}{T_2^2}$，又$T_2:T_1=1:\\sqrt{N}$，解得$M'=\\frac{(N-1)M}{4}$。暗物质的密度$\\rho=\\frac{M'}{\\frac{4}{3}\\pi L^3}$，解得$\\rho=\\frac{3(N-1)M}{16\\pi L^3}$",
+                "rubric": [
+                  {
+                    "content": "$\\rho=\\frac{3(N-1)M}{16\\pi L^3}$",
+                    "score": 4
+                  }
+                ]
+              },
+              "pages": [
+                8
+              ]
+            }
+          ],
+          "pages": [
+            8
+          ]
+        }
+      ],
+      "pages": [
+        8
+      ]
+    }
+  ]
+}

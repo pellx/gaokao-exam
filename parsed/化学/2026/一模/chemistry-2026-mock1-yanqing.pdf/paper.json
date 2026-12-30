@@ -1,0 +1,1750 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2026|一模|延庆|化学|",
+    "title": "2026北京延庆高三一模化学试题及答案",
+    "year": 2026,
+    "kind": "一模",
+    "subject": "化学",
+    "district": "延庆",
+    "academic_year": "2025-2026"
+  },
+  "source": {
+    "file": "../../../../../raw/化学/2026/一模/chemistry-2026-mock1-yanqing.pdf",
+    "page_count": 13,
+    "sha256": "86d6070adcf098faba9c36c56776c56998e45b3f511f447ff1c96d282d0f2a92"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "核对第1—12页题目与参考答案；第13页为平台简介广告页，未转录。",
+      "选择题答案取自第11页集中答案表并拆分到对应题目；第15—19题答案取自第11—12页参考答案。",
+      "第1页第2题乙炔球棍模型、第2页第4题电子式、第2页第7题实验操作表图、第10页第19题实验3装置图使用新增裁剪；第17题(4)答案中的M、X结构简式引用第12页答案图裁剪。",
+      "原卷第17题(5)评分表述含并列给分说明，已按原答案保留。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "3b54510fa5a2f1a1017d123e24792b1ef21b2be34181db6d4063b630890ff084",
+      "page": 1,
+      "bbox": [
+        225.0,
+        360.0,
+        290.0,
+        395.0
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "88fa53b7049cce3c3515af9697b3518da7c5ebcf21f9dcf28918563551a5684f",
+      "page": 2,
+      "bbox": [
+        105.0,
+        78.0,
+        230.0,
+        130.0
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "b2a2a3a7851e3ebd5225b93552525491bfb11b5de78ecd5f23606a2f7dfff8b4",
+      "page": 2,
+      "bbox": [
+        60.0,
+        335.0,
+        540.0,
+        615.0
+      ]
+    },
+    "a004": {
+      "path": "assets/a004.png",
+      "kind": "image",
+      "sha256": "355fc1e5bad85b26b3648fe4a987d3e3790820c0df4c18ace51fdae408eb2abb",
+      "page": 3,
+      "bbox": [
+        535.8,
+        150.8,
+        639.3,
+        238.2
+      ]
+    },
+    "a005": {
+      "path": "assets/a005.png",
+      "kind": "image",
+      "sha256": "ad24750f89fe5a49f155dfddfe1cb60fc6611e524fdcfb2e36dd4799678f7ca9",
+      "page": 3,
+      "bbox": [
+        108.0,
+        332.1,
+        683.9,
+        442.2
+      ]
+    },
+    "a006": {
+      "path": "assets/a006.png",
+      "kind": "image",
+      "sha256": "7051afad362a6eef5a6e01b881953fc5090b8a33074260bb6f8fcbd1e200c07e",
+      "page": 3,
+      "bbox": [
+        351.0,
+        752.4,
+        657.1,
+        858.3
+      ]
+    },
+    "a007": {
+      "path": "assets/a007.png",
+      "kind": "image",
+      "sha256": "b049087f3fbd103d5b8091268331d53bb6a5192e538ae1b4d67d0bd00c97ceb9",
+      "page": 4,
+      "bbox": [
+        180.7,
+        123.1,
+        673.6,
+        309.9
+      ]
+    },
+    "a008": {
+      "path": "assets/a008.png",
+      "kind": "image",
+      "sha256": "879bbfc341386de1886bc16fae83ffcd6e552ff79c150e47aa59370b0e87d4f3",
+      "page": 4,
+      "bbox": [
+        109.3,
+        569.7,
+        663.6,
+        709.9
+      ]
+    },
+    "a009": {
+      "path": "assets/a009.png",
+      "kind": "image",
+      "sha256": "0b59295bf5d0dd29a15c796875fbf36cc853d0549ef0ef719a638ab11907bf46",
+      "page": 5,
+      "bbox": [
+        429.5,
+        126.1,
+        682.2,
+        254.0
+      ]
+    },
+    "a010": {
+      "path": "assets/a010.png",
+      "kind": "image",
+      "sha256": "fc3a0a7c0f824b5ac0fec0b6372c2230ff920d286ce7fe69313e16efc8735cf0",
+      "page": 5,
+      "bbox": [
+        119.3,
+        511.4,
+        383.2,
+        686.9
+      ]
+    },
+    "a011": {
+      "path": "assets/a011.png",
+      "kind": "image",
+      "sha256": "3809ba6d3a5c32b04c5f1354ad369f930b23da9979695aa35f62773217a92ba1",
+      "page": 5,
+      "bbox": [
+        416.8,
+        513.8,
+        649.6,
+        686.6
+      ]
+    },
+    "a012": {
+      "path": "assets/a012.png",
+      "kind": "image",
+      "sha256": "4b92a0decb0690e10e0c9dfc8c7ed98817e1c27713e7d85bba40b81ea5938eb5",
+      "page": 6,
+      "bbox": [
+        464.1,
+        374.7,
+        704.1,
+        515.2
+      ]
+    },
+    "a013": {
+      "path": "assets/a013.png",
+      "kind": "image",
+      "sha256": "a1df6fff50b34e090a7be5c2804b8b2ce966ec9861baf808c049acd13aeb3137",
+      "page": 7,
+      "bbox": [
+        138.8,
+        584.8,
+        634.2,
+        687.3
+      ]
+    },
+    "a014": {
+      "path": "assets/a014.png",
+      "kind": "image",
+      "sha256": "649be3a13bd3fa0d28176794fd2c46b5a9ec5767e264a155fd9d70f89c25d785",
+      "page": 8,
+      "bbox": [
+        80.9,
+        125.5,
+        686.6,
+        316.7
+      ]
+    },
+    "a015": {
+      "path": "assets/a015.png",
+      "kind": "image",
+      "sha256": "cb4b0afc13ebc2418eeeaa8108f395837c937ae8ec4aa9fe17b681423d5cb60c",
+      "page": 8,
+      "bbox": [
+        264.6,
+        431.2,
+        433.6,
+        477.5
+      ]
+    },
+    "a016": {
+      "path": "assets/a016.png",
+      "kind": "image",
+      "sha256": "03cb47cf979a16ee9ec66510f5fe629c673b6086798070bd9f11040af92b944d",
+      "page": 8,
+      "bbox": [
+        148.4,
+        738.3,
+        523.8,
+        874.8
+      ]
+    },
+    "a017": {
+      "path": "assets/a017.png",
+      "kind": "image",
+      "sha256": "843c9f773c2589bf9e347615b972e68e53a981500a102d5041baad8a0b536fff",
+      "page": 8,
+      "bbox": [
+        524.8,
+        785.0,
+        675.0,
+        875.8
+      ]
+    },
+    "a018": {
+      "path": "assets/a018.png",
+      "kind": "image",
+      "sha256": "1da07ba924bad84b39fd527716ce59dfa104d8e20769c32e2c17bd3d73ba249f",
+      "page": 12,
+      "bbox": [
+        100.0,
+        135.0,
+        200.0,
+        200.0
+      ]
+    },
+    "a019": {
+      "path": "assets/a019.png",
+      "kind": "image",
+      "sha256": "f051d08ad2a038938370dcd19594858b37e365ec5aaa6bd5a4f0b3c1287ab625",
+      "page": 12,
+      "bbox": [
+        220.0,
+        120.0,
+        340.0,
+        200.0
+      ]
+    },
+    "a020": {
+      "path": "assets/a020.png",
+      "kind": "image",
+      "sha256": "a68b5b1279987089d1f5965112a8c72fcdd01b9bd2e9831766f8d18e8574baee",
+      "page": 9,
+      "bbox": [
+        121.0,
+        141.2,
+        662.6,
+        259.1
+      ]
+    },
+    "a021": {
+      "path": "assets/a021.png",
+      "kind": "image",
+      "sha256": "676a889bbf50ae042fd97dd180212954a8c50619a774d32da4fa061e74404ce0",
+      "page": 10,
+      "bbox": [
+        195.4,
+        125.1,
+        600.2,
+        252.3
+      ]
+    },
+    "a022": {
+      "path": "assets/a022.png",
+      "kind": "image",
+      "sha256": "a50637991c09316161810ede5fd18a113ec75843f150b042bbc3ab414cffe75e",
+      "page": 10,
+      "bbox": [
+        85.0,
+        350.0,
+        250.0,
+        480.0
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "score": 3,
+      "stem": "我国科研团队通过高温高压技术成功合成新型超导材料 MgB₂，其临界温度远高于传统超导材料，在新能源、医疗设备等领域具有广阔应用前景。下列说法正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "MgB₂中镁元素的化合价为+2价，硼元素为−3价"
+        },
+        {
+          "key": "B",
+          "content": "合成 MgB₂ 的过程中，原子的种类和数目均发生改变"
+        },
+        {
+          "key": "C",
+          "content": "MgB₂ 的超导性属于物质的化学性质"
+        },
+        {
+          "key": "D",
+          "content": "镁原子的结构示意图中，最外层电子数为2"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "score": 3,
+      "stem": "下列化学用语或图示表达正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": [
+            "乙炔的球棍模型：",
+            {
+              "asset": "a001",
+              "caption": "乙炔的球棍模型"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "content": "SO₃²⁻的 VSEPR 模型：平面三角形"
+        },
+        {
+          "key": "C",
+          "content": "基态 24Cr 原子的价层电子排布式：3d⁵4s¹"
+        },
+        {
+          "key": "D",
+          "content": "次氯酸的结构式：H−Cl−O"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "score": 3,
+      "stem": "下列说法不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "淀粉、纤维素和蛋白质均属于天然有机高分子"
+        },
+        {
+          "key": "B",
+          "content": "麦芽糖在稀硫酸催化下发生水解反应，产物能与新制氢氧化铜悬浊液反应生成砖红色沉淀"
+        },
+        {
+          "key": "C",
+          "content": "油脂在碱性条件下的水解反应称为皂化反应，可用于生产肥皂"
+        },
+        {
+          "key": "D",
+          "content": "向蛋白质溶液中加入饱和硫酸铵溶液，蛋白质发生变性，出现白色沉淀"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "score": 3,
+      "stem": "物质的微观结构决定其宏观性质。乙胺（CH₃CH₂NH₂）是一种无色、有强烈氨味的液体，能与水、乙醇、乙醚等有机溶剂混溶。下列说法不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": [
+            "乙胺的电子式：",
+            {
+              "asset": "a002",
+              "caption": "乙胺的电子式"
+            }
+          ]
+        },
+        {
+          "key": "B",
+          "content": "乙胺分子中，乙基中的碳原子和氨基中的氮原子均为 sp³ 杂化"
+        },
+        {
+          "key": "C",
+          "content": "乙胺分子中的氨基可与水形成氢键"
+        },
+        {
+          "key": "D",
+          "content": "乙胺可与盐酸发生反应，生成 CH₃CH₂NH₃Cl"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "score": 3,
+      "stem": "下列叙述对应的反应中，能体现 SO₃²⁻还原性的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "向亚硫酸钠溶液中加入稀盐酸，产生能使澄清石灰水变浑浊的气体"
+        },
+        {
+          "key": "B",
+          "content": "向酸性高锰酸钾溶液中滴加亚硫酸钠溶液，溶液紫红色逐渐褪去"
+        },
+        {
+          "key": "C",
+          "content": "向亚硫酸钠溶液中通入二氧化碳，无明显实验现象"
+        },
+        {
+          "key": "D",
+          "content": "向氯化钡溶液中滴加亚硫酸钠溶液，生成白色沉淀"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "score": 3,
+      "stem": "下列化学方程式或离子方程式与所给事实不相符的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "实验室用大理石与稀盐酸制取二氧化碳：CaCO₃+2H⁺===Ca²⁺+CO₂↑+H₂O"
+        },
+        {
+          "key": "B",
+          "content": "铜与浓硫酸在加热条件下反应：Cu+2H₂SO₄(浓) $\\xrightarrow{\\Delta}$ CuSO₄+SO₂↑+2H₂O"
+        },
+        {
+          "key": "C",
+          "content": "向溴化亚铁溶液中通入过量氯气：2Fe²⁺+Cl₂===2Fe³⁺+2Cl⁻"
+        },
+        {
+          "key": "D",
+          "content": "用 CuSO₄ 溶液除去乙炔中的 H₂S：Cu²⁺+H₂S===CuS↓+2H⁺"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "score": 3,
+      "stem": [
+        "下列实验的相应操作中，不正确的是",
+        {
+          "asset": "a003",
+          "caption": "第7题实验操作图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "用 NaOH 标准溶液滴定 HCl 溶液"
+        },
+        {
+          "key": "B",
+          "content": "向容量瓶中转移溶液"
+        },
+        {
+          "key": "C",
+          "content": "冷却水从冷凝管②口通入，①口流出"
+        },
+        {
+          "key": "D",
+          "content": "为防止有害气体逸出，先放置浸 NaOH 溶液的棉团，再加热"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "score": 3,
+      "stem": [
+        "二溴甲烷是无色透明液体，微溶于水，可溶于乙醇、乙醚等有机溶剂，在工业、医药等领域应用广泛，其结构如下图所示。下列关于二溴甲烷的说法不正确的是",
+        {
+          "asset": "a004",
+          "caption": "二溴甲烷"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "分子中不含手性碳原子"
+        },
+        {
+          "key": "B",
+          "content": "是非极性分子"
+        },
+        {
+          "key": "C",
+          "content": "电负性：Br > C > H"
+        },
+        {
+          "key": "D",
+          "content": "一定条件下能与 NaOH 溶液发生反应"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "score": 3,
+      "stem": [
+        "实验室利用印刷电路板腐蚀废液（主要成分为 FeCl₂、FeCl₃、CuCl₂）制备 FeCl₃ 晶体的流程如图所示。下列说法正确的是",
+        {
+          "asset": "a005",
+          "caption": "制备 FeCl₃ 晶体流程"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "“还原”时，若腐蚀废液中 n(Fe³⁺):n(Cu²⁺)=2:1，加入足量 Fe 粉后，溶液中 n(Fe²⁺) 与原废液中 n(Fe²⁺) 的比为 2:1"
+        },
+        {
+          "key": "B",
+          "content": "“过滤”后，向滤液中滴加 KSCN 溶液无明显现象，再通入少量 Cl₂ 后溶液变红，说明还原后的滤液中仍含极少量 Fe³⁺"
+        },
+        {
+          "key": "C",
+          "content": "制备 FeCl₃ 晶体时，可在 HCl 气流中蒸发 FeCl₃ 溶液，且 HCl 的浓度需随温度升高适当增大，以抑制 Fe³⁺ 水解"
+        },
+        {
+          "key": "D",
+          "content": "“氧化”时，若通入 Cl₂ 过量，会导致后续 FeCl₃ 晶体中混入 Fe(ClO)₃ 杂质，原因是 Cl₂ 与水反应生成的 HClO 将 FeCl₃ 氧化"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "score": 3,
+      "stem": [
+        "可采用 Deacon 催化氧化法将工业副产物 HCl 制成 Cl₂，实现氯资源的再利用。反应的热化学方程式：4HCl(g)+O₂(g) $\\xlongequal{\\mathrm{CuO}}$ 2Cl₂(g)+2H₂O(g)　ΔH=−114.4 kJ·mol⁻¹。下图所示为该法的一种催化机理：",
+        {
+          "asset": "a006",
+          "caption": "Deacon 催化氧化机理"
+        },
+        "下列说法不正确的是"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "转化过程中，Cu 元素的化合价变化有：+2→+1、+1→+2"
+        },
+        {
+          "key": "B",
+          "content": "图中“Cu(OH)Cl → CuO”的转化中，原子利用率为 100%"
+        },
+        {
+          "key": "C",
+          "content": "生成 1 mol Cl₂ 时，催化循环中消耗的 HCl 与 O₂ 的物质的量之比为 4:1"
+        },
+        {
+          "key": "D",
+          "content": "若将反应物改为“HCl(g)+O₂(g)+H₂O(g)”，平衡时 HCl 的转化率会降低"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "single_choice",
+      "score": 3,
+      "stem": [
+        "为研究三价铁配合物性质进行如下实验（忽略溶液体积变化）",
+        {
+          "asset": "a007",
+          "caption": "三价铁配合物性质实验"
+        },
+        "已知：[FeCl₄]⁻为黄色、[Fe(SCN)]²⁺为红色、[FeF₆]³⁻为无色。下列说法不正确的是"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "①中增大 c(Cl⁻) 使 Fe³⁺+4Cl⁻ ⇌ [FeCl₄]⁻ 的平衡常数增大"
+        },
+        {
+          "key": "B",
+          "content": "若向②的红色溶液中继续滴加1滴浓 KSCN 溶液，溶液红色会加深"
+        },
+        {
+          "key": "C",
+          "content": "②→③说明 F⁻对 Fe³⁺的配位能力强于 SCN⁻对 Fe³⁺的配位能力"
+        },
+        {
+          "key": "D",
+          "content": "④中无色溶液未见明显变化，是因为 [FeF₆]³⁻不能氧化 I⁻"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "single_choice",
+      "score": 3,
+      "stem": [
+        "一种生物基可降解高分子 P 合成路线如下。",
+        {
+          "asset": "a008",
+          "caption": "高分子 P 合成路线"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "化合物 A 的同分异构体中，能与 FeCl₃ 溶液显色的芳香族化合物至少有3种"
+        },
+        {
+          "key": "B",
+          "content": "D 分子中不含手性碳原子"
+        },
+        {
+          "key": "C",
+          "content": "D 与 E 生成 P 的过程中，有肽键的形成"
+        },
+        {
+          "key": "D",
+          "content": "高分子 P 在碱性条件下降解，会生成甲酸盐"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "single_choice",
+      "score": 3,
+      "stem": [
+        "依据图示关系，下列说法不正确的是",
+        {
+          "asset": "a009",
+          "caption": "反应与能量关系图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "石墨燃烧是放热反应"
+        },
+        {
+          "key": "B",
+          "content": "C(石墨)+CO₂(g)===2CO(g)　ΔH=ΔH₁−ΔH₂"
+        },
+        {
+          "key": "C",
+          "content": "1 mol C(石墨)和2 mol CO分别在足量 O₂ 中燃烧，全部转化为 CO₂，前者放热多"
+        },
+        {
+          "key": "D",
+          "content": "化学反应的ΔH，只与反应体系的始态和终态有关，与反应途径无关"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "single_choice",
+      "score": 3,
+      "stem": [
+        "利用平衡移动原理，分析一定温度下 Mg²⁺在不同 pH 的 Na₂CO₃ 体系中的可能产物。",
+        "已知：①图1中曲线表示 Na₂CO₃ 体系中各含碳粒子的物质的量分数与 pH 的关系。",
+        "②图2中曲线 I 的离子浓度关系符合 c(Mg²⁺)·c²(OH⁻)=Ksp[Mg(OH)₂]；曲线 II 的离子浓度关系符合 c(Mg²⁺)·c(CO₃²⁻)=Ksp(MgCO₃)[注：起始 c(Na₂CO₃)=0.1 mol·L⁻¹，不同 pH 下 c(CO₃²⁻)由图1得到]。",
+        {
+          "asset": "a010",
+          "caption": "图1"
+        },
+        {
+          "asset": "a011",
+          "caption": "图2"
+        },
+        "下列说法不正确的是"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "由图1，pH=6.37时，c(HCO₃⁻)=c(H₂CO₃)"
+        },
+        {
+          "key": "B",
+          "content": "由图2，初始状态 pH=10、lg[c(Mg²⁺)]=−5，体系中优先析出 MgCO₃ 沉淀"
+        },
+        {
+          "key": "C",
+          "content": "由图2，初始状态 pH=12、lg[c(Mg²⁺)]=−6，平衡时 c(Mg²⁺)由 Mg(OH)₂的溶度积决定"
+        },
+        {
+          "key": "D",
+          "content": "由图1和图2，初始状态 pH=8、lg[c(Mg²⁺)]=0，反应后溶液中 c(HCO₃⁻)会显著降低"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15.",
+      "type": "composite",
+      "score": 12,
+      "stem": "通过 MgCl₂ 和 [Mg(NH₃)₆]Cl₂ 的相互转化可实现 NH₃ 的高效存储和利用。",
+      "pages": [
+        6
+      ],
+      "parts": [
+        {
+          "id": "q015_1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": "将 Mg 的基态原子核外电子排布式补充完整：[Ne]______；其最外层 3s 轨道的电子云形状为______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "3s²",
+              "球形"
+            ],
+            "rubric": [
+              {
+                "content": "3s²",
+                "score": 1
+              },
+              {
+                "content": "球形",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q015_2",
+          "label": "（2）",
+          "type": "short_answer",
+          "stem": "[Mg(NH₃)₆]Cl₂ 中 H—N—H 键角比游离 NH₃ 分子 H—N—H 的键角大，从结构角度解释原因：______。",
+          "answer": {
+            "source": "question_document",
+            "content": "NH₃ 与 Mg²⁺形成配位键时，孤电子对参与成键，孤电子对与成键电子对的斥力减弱，成键电子对之间的斥力相对增大，故键角变大",
+            "rubric": [
+              {
+                "content": "NH₃ 与 Mg²⁺形成配位键时，孤电子对参与成键，孤电子对与成键电子对的斥力减弱，成键电子对之间的斥力相对增大，故键角变大",
+                "score": 2
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q015_3",
+          "label": "（3）",
+          "type": "composite",
+          "stem": [
+            "[Mg(NH₃)₆]Cl₂ 的晶胞是立方体结构，边长为 a nm，结构示意图如下所示。",
+            {
+              "asset": "a012",
+              "caption": "晶胞结构示意图"
+            }
+          ],
+          "pages": [
+            6
+          ],
+          "parts": [
+            {
+              "id": "q015_3_1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "[Mg(NH₃)₆]Cl₂ 中，Mg²⁺的配位数为______；该配合物中存在的化学键类型有______（填序号）。\na. 离子键　b. 配位键　c. 极性共价键　d. 非极性共价键",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "6",
+                  "abc"
+                ],
+                "rubric": [
+                  {
+                    "content": "6",
+                    "score": 1
+                  },
+                  {
+                    "content": "abc（填对2个得1分，填对3个得2分，有错不得分）",
+                    "score": 2
+                  }
+                ]
+              },
+              "pages": [
+                6
+              ]
+            },
+            {
+              "id": "q015_3_2",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "该晶胞中 [Mg(NH₃)₆]²⁺位于顶点和面心，Cl⁻构成棱长 a/2 nm 的小立方体位于晶胞的中央，则 [Mg(NH₃)₆]²⁺周围最近等距的 Cl⁻有______个。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "8"
+                ],
+                "rubric": [
+                  {
+                    "content": "8",
+                    "score": 1
+                  }
+                ]
+              },
+              "pages": [
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "id": "q015_4",
+          "label": "（4）",
+          "type": "composite",
+          "stem": "镁氨配合物 [Mg(NH₃)₆]Cl₂和[Mg(NH₃)]Cl₂在冶金、储氨领域应用广泛，其热解反应涉及分步脱氨过程，是研究反应调控的典型体系。已知热化学方程式：\nI. [Mg(NH₃)₆]Cl₂(s) === [Mg(NH₃)₅]Cl₂(s)+NH₃(g)　ΔH₁=+a kJ·mol⁻¹\nII. [Mg(NH₃)]Cl₂(s) === MgCl₂(s)+NH₃(g)　ΔH₂=+b kJ·mol⁻¹\nIII. [Mg(NH₃)₆]Cl₂(s) === MgCl₂(s)+6NH₃(g)　ΔH₃=+c kJ·mol⁻¹\n请回答下列问题：",
+          "pages": [
+            6
+          ],
+          "parts": [
+            {
+              "id": "q015_4_1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "写出 [Mg(NH₃)₆]Cl₂ 转化成 [Mg(NH₃)]Cl₂ 的热化学方程式______。",
+              "answer": {
+                "source": "question_document",
+                "content": "[Mg(NH₃)₆]Cl₂(s) === [Mg(NH₃)]Cl₂(s)+5NH₃(g)　ΔH₁=+(c−b) kJ·mol⁻¹",
+                "rubric": [
+                  {
+                    "content": "[Mg(NH₃)₆]Cl₂(s) === [Mg(NH₃)]Cl₂(s)+5NH₃(g)　ΔH₁=+(c−b) kJ·mol⁻¹（数值对1分，共2分）",
+                    "score": 2
+                  }
+                ]
+              },
+              "pages": [
+                6
+              ]
+            },
+            {
+              "id": "q015_4_2",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "工业上通过调控温度实现 [Mg(NH₃)₆]Cl₂ 分步脱氨制备高纯 [Mg(NH₃)]Cl₂，不宜直接高温加热的原因是______；欲获得较纯的 [Mg(NH₃)]Cl₂，应控制温度略______（填“高于”或“低于”）反应 II 的脱氨温度。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "[Mg(NH₃)₆]Cl₂直接高温加热会导致进一步分解为MgCl₂，无法得到目标产物",
+                  "低于"
+                ],
+                "rubric": [
+                  {
+                    "content": "[Mg(NH₃)₆]Cl₂直接高温加热会导致进一步分解为MgCl₂，无法得到目标产物",
+                    "score": 1
+                  },
+                  {
+                    "content": "低于",
+                    "score": 1
+                  }
+                ]
+              },
+              "pages": [
+                6
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16.",
+      "type": "composite",
+      "score": 13,
+      "stem": "铅酸电池是用途广泛并不断发展的化学电源。",
+      "pages": [
+        7
+      ],
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "（1）",
+          "type": "composite",
+          "stem": "十九世纪，铅酸电池工作原理初步形成并延续至今。\n铅酸电池工作原理：\nPbO₂+Pb+2H₂SO₄ $\\xrightleftharpoons[\\text{充电}]{\\text{放电}}$ 2PbSO₄+2H₂O",
+          "pages": [
+            7
+          ],
+          "parts": [
+            {
+              "id": "q016_1_1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "放电时，当外电路通过2 mol电子时，理论上电解质溶液中H⁺的物质的量______（填“增加”或“减少”）______mol。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "减少",
+                  "4"
+                ],
+                "rubric": [
+                  {
+                    "content": "减少4",
+                    "score": 2
+                  }
+                ]
+              },
+              "pages": [
+                7
+              ]
+            },
+            {
+              "id": "q016_1_2",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "充电时，若将铅酸电池与外接电源连接，正极应与外接电源的______极相连，充电时阳极发生的电极反应为______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "正",
+                  "PbSO₄−2e⁻+2H₂O===PbO₂+SO₄²⁻+4H⁺"
+                ],
+                "rubric": [
+                  {
+                    "content": "正",
+                    "score": 1
+                  },
+                  {
+                    "content": "PbSO₄−2e⁻+2H₂O===PbO₂+SO₄²⁻+4H⁺（物质对1分，共2分）",
+                    "score": 2
+                  }
+                ]
+              },
+              "pages": [
+                7
+              ]
+            },
+            {
+              "id": "q016_1_3",
+              "label": "③",
+              "type": "fill_blank",
+              "stem": "SO₄²⁻参与电极反应并有利于保持电压稳定，SO₄²⁻的VSEPR模型名称为______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "正四面体"
+                ],
+                "rubric": [
+                  {
+                    "content": "正四面体",
+                    "score": 1
+                  }
+                ]
+              },
+              "pages": [
+                7
+              ]
+            },
+            {
+              "id": "q016_1_4",
+              "label": "④",
+              "type": "fill_blank",
+              "stem": "铅酸电池储存过程中，存在化学能的缓慢消耗：PbO₂电极在H₂SO₄作用下产生的O₂可将Pb电极氧化。若储存过程中消耗标准状况下2.24 L O₂，则理论上被氧化的Pb的质量为______g。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "41.4"
+                ],
+                "rubric": [
+                  {
+                    "content": "41.4",
+                    "score": 2
+                  }
+                ]
+              },
+              "pages": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "id": "q016_2",
+          "label": "（2）",
+          "type": "composite",
+          "stem": [
+            "废旧铅酸电池回收过程中主要物质的转化示意图如下。",
+            {
+              "asset": "a013",
+              "caption": "废旧铅酸电池回收转化示意图"
+            }
+          ],
+          "pages": [
+            7
+          ],
+          "parts": [
+            {
+              "id": "q016_2_1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "步骤 I 中，PbSO₄转化为Pb(OH)₂的离子方程式为______。",
+              "answer": {
+                "source": "question_document",
+                "content": "PbSO₄+2OH⁻===Pb(OH)₂+SO₄²⁻",
+                "rubric": [
+                  {
+                    "content": "PbSO₄+2OH⁻===Pb(OH)₂+SO₄²⁻（1分，有错不得分）",
+                    "score": 1
+                  }
+                ]
+              },
+              "pages": [
+                7
+              ]
+            },
+            {
+              "id": "q016_2_2",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "步骤 II 中，H₂O₂的作用是将PbO₂还原为Pb²⁺，写出该反应的离子方程式：______。",
+              "answer": {
+                "source": "question_document",
+                "content": "PbO₂+H₂O₂+2H⁺===Pb²⁺+O₂+2H₂O",
+                "rubric": [
+                  {
+                    "content": "PbO₂+H₂O₂+2H⁺===Pb²⁺+O₂+2H₂O（物质1分，2分）",
+                    "score": 2
+                  }
+                ]
+              },
+              "pages": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "id": "q016_3",
+          "label": "（3）",
+          "type": "short_answer",
+          "stem": "铅酸电池的电压（E）与电解质中浓度密切相关，根据能斯特方程：\n$$E=E^\\circ-\\frac{RT}{nF}\\ln\\frac{1}{c^4(\\mathrm{H^+})\\cdot c^2(\\mathrm{SO_4^{2-}})}$$\n分析“放电过程中电池电压逐渐下降”的原因：______。",
+          "answer": {
+            "source": "question_document",
+            "content": "放电过程中，H₂SO₄不断被消耗，c(H⁺)、c(SO₄²⁻)降低，根据能斯特方程，$\\ln\\frac{1}{c^4(\\mathrm{H^+})\\cdot c^2(\\mathrm{SO_4^{2-}})}$的值增大，E减小，故电池电压逐渐下降。",
+            "rubric": [
+              {
+                "content": "放电过程中，H₂SO₄不断被消耗，c(H⁺)、c(SO₄²⁻)降低，根据能斯特方程，$\\ln\\frac{1}{c^4(\\mathrm{H^+})\\cdot c^2(\\mathrm{SO_4^{2-}})}$的值增大，E减小，故电池电压逐渐下降。",
+                "score": 2
+              }
+            ]
+          },
+          "pages": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17.",
+      "type": "composite",
+      "score": 11,
+      "stem": [
+        "一种受体拮抗剂中间体 P 合成路线如下。",
+        {
+          "asset": "a014",
+          "caption": "P 合成路线图"
+        },
+        "已知：①RCOOH $\\xrightarrow{\\mathrm{SOCl_2/碱}}$ RCOCl",
+        "②试剂a是",
+        {
+          "asset": "a015",
+          "caption": "试剂 a"
+        }
+      ],
+      "pages": [
+        8
+      ],
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": "L 分子中含有的官能团是氟原子和______。",
+          "answer": {
+            "source": "question_document",
+            "content": "氨基、酯基",
+            "rubric": [
+              {
+                "content": "氨基、酯基（2分，填化学式亦可）",
+                "score": 2
+              }
+            ]
+          },
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q017_2",
+          "label": "（2）",
+          "type": "fill_blank",
+          "stem": "B→D 的反应类型是______。",
+          "answer": {
+            "source": "question_document",
+            "content": "取代反应",
+            "rubric": [
+              {
+                "content": "取代反应",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q017_3",
+          "label": "（3）",
+          "type": "fill_blank",
+          "stem": "下列说法不正确的是______（填序号）。\na. 试剂 a 的结构简式为(CH₃)₃OCOOCOO(CH₃)₃\nb. J→K 的反应中，(CH₃CH₂)₃N 的作用是消耗生成的 HCl，促进反应正向进行\nc. F→G 的反应中，还原了硝基；K→L 的反应中，还原了羰基",
+          "answer": {
+            "source": "question_document",
+            "content": "ac",
+            "rubric": [
+              {
+                "content": "ac",
+                "score": 2
+              }
+            ]
+          },
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q017_4",
+          "label": "（4）",
+          "type": "composite",
+          "stem": [
+            "以 G 和 M 为原料合成 P 分为三步反应。",
+            "已知：R—NH—COO—t-Bu $\\xrightarrow[②稀碱]{①CF_3COOH}$ R—NH₂",
+            {
+              "asset": "a016",
+              "caption": "G 和 M 合成 P 路线图"
+            },
+            {
+              "asset": "a017",
+              "caption": "P 结构"
+            }
+          ],
+          "pages": [
+            8
+          ],
+          "parts": [
+            {
+              "id": "q017_4_1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "M 含 1 个 sp 杂化的碳原子，M 的结构简式为______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "M 的结构简式：",
+                  {
+                    "asset": "a018",
+                    "caption": "M 的结构简式"
+                  }
+                ],
+                "rubric": [
+                  {
+                    "content": "M 的结构简式见答案图",
+                    "score": 2
+                  }
+                ]
+              },
+              "pages": [
+                8
+              ]
+            },
+            {
+              "id": "q017_4_2",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "第一步“加成”反应中，G 与 M 的物质的量之比为 1:1，X 的结构简式为______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "X 的结构简式：",
+                  {
+                    "asset": "a019",
+                    "caption": "X 的结构简式"
+                  }
+                ],
+                "rubric": [
+                  {
+                    "content": "X 的结构简式见答案图",
+                    "score": 2
+                  }
+                ]
+              },
+              "pages": [
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "id": "q017_5",
+          "label": "（5）",
+          "type": "short_answer",
+          "stem": "P 的合成路线中，步骤 E→F 反应的意义是：______。",
+          "answer": {
+            "source": "question_document",
+            "content": "E中氨基与试剂a形成酰胺键，避免后续G与M反应中氨基全部反应，最终通过“稀碱”脱除保护基；保护氨基，防止全部与M反应",
+            "rubric": [
+              {
+                "content": "E中氨基与试剂a形成酰胺键，避免后续G与M反应中氨基全部反应，最终通过“稀碱”脱除保护基（2分）；或保护氨基（1分），防止全部与M反应（1分）",
+                "score": 2
+              }
+            ]
+          },
+          "pages": [
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18.",
+      "type": "composite",
+      "score": 10,
+      "stem": [
+        "LiFePO₄是新能源汽车电池的正极材料，其前驱体磷酸铁(FePO₄)的纯度与结构对LiFePO₄的电化学性能至关重要。以下是一种制备磷酸铁的流程：",
+        {
+          "asset": "a020",
+          "caption": "制备磷酸铁流程"
+        }
+      ],
+      "pages": [
+        9
+      ],
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": "共沉淀反应：共沉淀反应发生的主要离子反应有\ni. ______。　ii. Fe³⁺+PO₄³⁻===FePO₄↓　iii. Fe³⁺+3H₂O===Fe(OH)₃↓+3H⁺",
+          "answer": {
+            "source": "question_document",
+            "content": "2Fe²⁺+H₂O₂+2H⁺===2Fe³⁺+2H₂O",
+            "rubric": [
+              {
+                "content": "2Fe²⁺+H₂O₂+2H⁺===2Fe³⁺+2H₂O（物质对1分，共2分）",
+                "score": 2
+              }
+            ]
+          },
+          "pages": [
+            9
+          ]
+        },
+        {
+          "id": "q018_2",
+          "label": "（2）",
+          "type": "fill_blank",
+          "stem": "溶液1中含有的主要物质为______。",
+          "answer": {
+            "source": "question_document",
+            "content": "硫酸铵或(NH₄)₂SO₄",
+            "rubric": [
+              {
+                "content": "硫酸铵或(NH₄)₂SO₄",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            9
+          ]
+        },
+        {
+          "id": "q018_3",
+          "label": "（3）",
+          "type": "composite",
+          "stem": "老化过程：Fe(OH)₃(s)+PO₄³⁻(aq) ⇌ FePO₄(s)+3OH⁻",
+          "pages": [
+            9
+          ],
+          "parts": [
+            {
+              "id": "q018_3_1",
+              "label": "①",
+              "type": "short_answer",
+              "stem": "结合平衡移动原理解释老化过程加入稀磷酸的作用______。",
+              "answer": {
+                "source": "question_document",
+                "content": "老化过程存在平衡 Fe(OH)₃(s)+PO₄³⁻(aq) ⇌ FePO₄(s)+3OH⁻，加入磷酸，H⁺与OH⁻发生中和反应同时生成PO₄³⁻，均使平衡正向移动，促使Fe(OH)₃溶解，生成FePO₄",
+                "rubric": [
+                  {
+                    "content": "老化过程存在平衡 Fe(OH)₃(s)+PO₄³⁻(aq) ⇌ FePO₄(s)+3OH⁻，加入磷酸，H⁺与OH⁻发生中和反应同时生成PO₄³⁻，均使平衡正向移动，促使Fe(OH)₃溶解，生成FePO₄",
+                    "score": 2
+                  }
+                ]
+              },
+              "pages": [
+                9
+              ]
+            },
+            {
+              "id": "q018_3_2",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": [
+                "铁磷比是衡量磷酸铁品质的关键指标，是决定LiFePO₄电池电化学性能的重要因素，最佳铁磷比区间为0.965~0.985。老化温度与铁磷比数据如下：",
+                {
+                  "table": {
+                    "caption": "老化温度与铁磷比数据",
+                    "header": [
+                      "组别",
+                      "温度/℃",
+                      "铁含量/%",
+                      "磷含量/%",
+                      "铁磷比"
+                    ],
+                    "rows": [
+                      [
+                        "1",
+                        "80",
+                        "37.15",
+                        "20.61",
+                        "1.016"
+                      ],
+                      [
+                        "2",
+                        "85",
+                        "35.75",
+                        "20.77",
+                        "0.970"
+                      ],
+                      [
+                        "3",
+                        "90",
+                        "35.76",
+                        "20.79",
+                        "0.969"
+                      ],
+                      [
+                        "4",
+                        "95",
+                        "36.24",
+                        "21.01",
+                        "0.972"
+                      ],
+                      [
+                        "5",
+                        "100",
+                        "36.42",
+                        "20.94",
+                        "0.980"
+                      ]
+                    ]
+                  }
+                },
+                "实际生产中温度选取85~95℃为宜，试解释其原因______。"
+              ],
+              "answer": {
+                "source": "question_document",
+                "content": "温度低于85℃时铁磷比偏高（超过0.985），温度高于95℃时铁磷比无明显优化，但高温会增加能耗、溶剂挥发或可能导致产物分解等，故选择85~95℃。",
+                "rubric": [
+                  {
+                    "content": "温度低于85℃时铁磷比偏高（超过0.985），温度高于95℃时铁磷比无明显优化，但高温会增加能耗、溶剂挥发或可能导致产物分解等，故选择85~95℃。",
+                    "score": 1
+                  }
+                ]
+              },
+              "pages": [
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "id": "q018_4",
+          "label": "（4）",
+          "type": "fill_blank",
+          "stem": "测定磷酸铁中的铁含量：\na. 称取 m g 的 FePO₄ 样品于锥形瓶中，加入10 mL盐酸溶液，加热至完全溶解并沸腾；\nb. 趁热滴加2~4 mL二氯化锡溶液至淡黄色，加入50 mL去离子水后冷却；加入3~5滴Na₂WO₄溶液，混匀，再滴加TiCl₃溶液令其略变蓝色；\nc. 加入20 mL硫磷混酸，3~5滴二苯胺磺酸钠，用0.008 mol/L重铬酸钾标准溶液滴定，到达滴定终点时，记下体积读数 V mL。\n已知：①重铬酸钾稍过量时，二苯胺磺酸钠溶液显紫红色；Na₂WO₄溶液是一种指示剂，可氧化Ti³⁺，被还原后呈蓝色，且氧化性：Fe³⁺>钨酸钠\n②反应原理：2Fe³⁺+Sn²⁺+6Cl⁻→SnCl₆²⁻+2Fe²⁺；Fe³⁺+Ti³⁺→Fe²⁺+Ti⁴⁺；6Fe²⁺+Cr₂O₇²⁻+14H⁺→6Fe³⁺+2Cr³⁺+7H₂O\n步骤 b 操作的实验目的是______，本产品中铁含量（质量分数）为______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "将Fe³⁺恰好全部转化为Fe²⁺",
+              "$\\frac{6\\times0.008V\\times56}{1000m}\\times100\\%$"
+            ],
+            "rubric": [
+              {
+                "content": "将Fe³⁺恰好全部转化为Fe²⁺",
+                "score": 2
+              },
+              {
+                "content": "$\\frac{6\\times0.008V\\times56}{1000m}\\times100\\%$",
+                "score": 2
+              }
+            ]
+          },
+          "pages": [
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19.",
+      "type": "composite",
+      "score": 12,
+      "stem": [
+        "小组同学用实验1所示方法制备含铜配合物，并探究其组成。",
+        "【实验1】",
+        {
+          "asset": "a021",
+          "caption": "实验1流程"
+        }
+      ],
+      "pages": [
+        10
+      ],
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": "i 中生成 Cu(OH)₂ 沉淀时，NH₃·H₂O 的作用是______；后续加入过量氨水，沉淀溶解生成 [Cu(NH₃)₄]²⁺，此时 NH₃·H₂O 的作用是______。（从“酸碱性”“配位性”角度分析）",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "提供OH⁻，表现碱性",
+              "提供NH₃作为配体，表现配位性"
+            ],
+            "rubric": [
+              {
+                "content": "提供OH⁻，表现碱性",
+                "score": 1
+              },
+              {
+                "content": "提供NH₃作为配体，表现配位性",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            10
+          ]
+        },
+        {
+          "id": "q019_2",
+          "label": "（2）",
+          "type": "fill_blank",
+          "stem": "【实验2】小组同学推测蓝色针状晶体可能含 [Cu(NH₃)₄]SO₄或[Cu(NH₃)₄](OH)₂。取 m g 洗净的晶体，用蒸馏水溶解后，加入足量盐酸酸化的BaCl₂溶液，过滤、洗涤、干燥，得到 n g BaSO₄沉淀。\n若晶体仅含[Cu(NH₃)₄]SO₄，则 m 与 n 的定量关系为______（用含 M[[Cu(NH₃)₄]SO₄]、M(BaSO₄)的式子表示）；若 n 值偏小，说明晶体可能含[Cu(NH₃)₄](OH)₂，理由是______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "m/M[[Cu(NH₃)₄]SO₄]=n/M(BaSO₄)",
+              "晶体中含[Cu(NH₃)₄](OH)₂时，SO₄²⁻的物质的量减少，生成的BaSO₄沉淀质量小。"
+            ],
+            "rubric": [
+              {
+                "content": "m/M[[Cu(NH₃)₄]SO₄]=n/M(BaSO₄)",
+                "score": 1
+              },
+              {
+                "content": "晶体中含[Cu(NH₃)₄](OH)₂时，SO₄²⁻的物质的量减少，生成的BaSO₄沉淀质量小。",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            10
+          ]
+        },
+        {
+          "id": "q019_3",
+          "label": "（3）",
+          "type": "composite",
+          "stem": [
+            "【实验3】",
+            {
+              "asset": "a022",
+              "caption": "实验3装置"
+            },
+            "现象：烧杯中的溶液变红，试管底部产生大量红色固体"
+          ],
+          "pages": [
+            10
+          ],
+          "parts": [
+            {
+              "id": "q019_3_1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "实验中烧杯溶液变红，说明加热时逸出的物质是______，该物质使滴有酚酞的水变红的离子方程式为______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "NH₃",
+                  "NH₃+H₂O ⇌ NH₃·H₂O ⇌ NH₄⁺+OH⁻"
+                ],
+                "rubric": [
+                  {
+                    "content": "NH₃",
+                    "score": 1
+                  },
+                  {
+                    "content": "NH₃+H₂O ⇌ NH₃·H₂O ⇌ NH₄⁺+OH⁻",
+                    "score": 1
+                  }
+                ]
+              },
+              "pages": [
+                10
+              ]
+            },
+            {
+              "id": "q019_3_2",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "甲同学推测，若蓝色针状晶体中含[Cu(NH₃)₄](OH)₂，充分加热后预期在试管底部观察到黑色固体。用化学方程式表示这样推测的理由______。",
+              "answer": {
+                "source": "question_document",
+                "content": "[Cu(NH₃)₄](OH)₂ $\\xrightarrow{\\Delta}$ CuO+4NH₃↑+H₂O",
+                "rubric": [
+                  {
+                    "content": "[Cu(NH₃)₄](OH)₂ $\\xrightarrow{\\Delta}$ CuO+4NH₃↑+H₂O（物质对1分，共2分）",
+                    "score": 2
+                  }
+                ]
+              },
+              "pages": [
+                10
+              ]
+            },
+            {
+              "id": "q019_3_3",
+              "label": "③",
+              "type": "short_answer",
+              "stem": "结合实验现象，从配合物稳定性与反应条件角度分析“未产生黑色固体”的可能原因：______。",
+              "answer": {
+                "source": "question_document",
+                "content": "分解生成的CuO与未逸出的NH₃发生反应，生成了非黑色物质（铜单质或氧化亚铜）",
+                "rubric": [
+                  {
+                    "content": "分解生成的CuO与未逸出的NH₃发生反应，生成了非黑色物质（铜单质或氧化亚铜）",
+                    "score": 1
+                  }
+                ]
+              },
+              "pages": [
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "id": "q019_4",
+          "label": "（4）",
+          "type": "short_answer",
+          "stem": "乙同学通过实验发现，按实验1的方案制备铜配合物时，若仅将 i 中的氨水换成适量NaOH溶液，只有少量蓝色沉淀溶解。从平衡移动角度说明实验1中蓝色沉淀能全部溶解的原因是______。",
+          "answer": {
+            "source": "question_document",
+            "content": "Cu(OH)₂(s) ⇌ Cu²⁺(aq)+2OH⁻(aq)，加入NH₃·H₂O后，Cu²⁺可以与NH₃形成[Cu(NH₃)₄]²⁺，且i中反应Cu²⁺+2NH₃·H₂O===Cu(OH)₂↓+2NH₄⁺产生的NH₄⁺能与溶解平衡中的OH⁻的结合生成NH₃·H₂O，均使沉淀溶解平衡正向移动。",
+            "rubric": [
+              {
+                "content": "Cu(OH)₂(s) ⇌ Cu²⁺(aq)+2OH⁻(aq)，加入NH₃·H₂O后，Cu²⁺可以与NH₃形成[Cu(NH₃)₄]²⁺，且i中反应Cu²⁺+2NH₃·H₂O===Cu(OH)₂↓+2NH₄⁺产生的NH₄⁺能与溶解平衡中的OH⁻的结合生成NH₃·H₂O，均使沉淀溶解平衡正向移动。",
+                "score": 2
+              }
+            ]
+          },
+          "pages": [
+            10
+          ]
+        },
+        {
+          "id": "q019_5",
+          "label": "（5）",
+          "type": "fill_blank",
+          "stem": "通过分析，蓝色针状晶体的主要成分为______。",
+          "answer": {
+            "source": "question_document",
+            "content": "[Cu(NH₃)₄]SO₄",
+            "rubric": [
+              {
+                "content": "[Cu(NH₃)₄]SO₄",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            10
+          ]
+        }
+      ]
+    }
+  ]
+}

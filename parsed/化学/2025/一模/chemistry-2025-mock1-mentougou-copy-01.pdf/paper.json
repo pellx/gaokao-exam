@@ -1,0 +1,1643 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2025|一模|门头沟|化学|copy-01",
+    "title": "2025北京门头沟区高三一模化学试题及答案",
+    "year": 2025,
+    "kind": "一模",
+    "subject": "化学",
+    "district": "门头沟",
+    "academic_year": "2024-2025"
+  },
+  "source": {
+    "file": "../../../../../raw/化学/2025/一模/chemistry-2025-mock1-mentougou-copy-01.pdf",
+    "page_count": 13,
+    "sha256": "bc91e65dbbe71c6dd3677d698a2d36846b5460ebd7a83a36fa45441027576175"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "核对源PDF第1—12页；第13页为广告页，已剔除。",
+      "第11—12页为卷内化学参考答案，答案来源均标为question_document。",
+      "页眉页脚及北京高考在线、京考一点通等水印噪声未转录。",
+      "第2题选项B、C中的示意图以文字描述保留，未单独裁图。",
+      "题17（6）答案结构图使用新增裁图；其余结构图按候选图登记。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "f47dca2ed2b98da170f36c9d2cbfaa902cd84d24eca8c154f8fa0fa2dd124a02",
+      "page": 1,
+      "bbox": [
+        435.6,
+        302.0,
+        513.1,
+        389.8
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "ee62f7946974b4faad631ea90b45a2f13c4d9a1b24e844ff2c460ab2c2c3bbf1",
+      "page": 2,
+      "bbox": [
+        365.7,
+        147.4,
+        521.0,
+        246.5
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "2be9696234b8e7b8ae9a4bbd03a005395f690c59f2a71415cf63c299942c46be",
+      "page": 2,
+      "bbox": [
+        66.8,
+        308.9,
+        544.3,
+        471.1
+      ]
+    },
+    "a004": {
+      "path": "assets/a004.png",
+      "kind": "image",
+      "sha256": "69cd6696b2b3903d2e0ee640c5282aafe1b6cd1daaf84705a9c6785d4d643162",
+      "page": 2,
+      "bbox": [
+        93.9,
+        532.4,
+        460.0,
+        606.5
+      ]
+    },
+    "a005": {
+      "path": "assets/a005.png",
+      "kind": "image",
+      "sha256": "58ee914e3e964de9dc231f5dec80b00bd4d0eb79e18751a0eadfa99d20b02cee",
+      "page": 3,
+      "bbox": [
+        99.7,
+        208.1,
+        394.2,
+        304.4
+      ]
+    },
+    "a006": {
+      "path": "assets/a006.png",
+      "kind": "image",
+      "sha256": "af618a8bba97be01a3691dc65c443bfc1a3409086a3376f13d3ae73149c1b72b",
+      "page": 3,
+      "bbox": [
+        102.1,
+        480.7,
+        437.7,
+        659.3
+      ]
+    },
+    "a007": {
+      "path": "assets/a007.png",
+      "kind": "image",
+      "sha256": "694ad7a6ac18425292facf013a1afe70fa636aac0b512493f38b2a968efae350",
+      "page": 4,
+      "bbox": [
+        166.9,
+        127.2,
+        358.9,
+        241.4
+      ]
+    },
+    "a008": {
+      "path": "assets/a008.png",
+      "kind": "image",
+      "sha256": "1be1aa6c3a145029ca049e2a14f57ce437eea54c6fe788a9fa2d628a0358583b",
+      "page": 4,
+      "bbox": [
+        61.4,
+        378.2,
+        547.0,
+        418.6
+      ]
+    },
+    "a009": {
+      "path": "assets/a009.png",
+      "kind": "image",
+      "sha256": "04a2f872233f20c92bb546b9e6916d020c92fb155af9e371e7b87c7ab9c26043",
+      "page": 4,
+      "bbox": [
+        267.3,
+        430.6,
+        351.0,
+        470.0
+      ]
+    },
+    "a010": {
+      "path": "assets/a010.png",
+      "kind": "image",
+      "sha256": "82880cd9973f8dcebe9fdc9c7d2a69fac506b2ad8a26ec6af596a98fbadf5ba0",
+      "page": 4,
+      "bbox": [
+        357.5,
+        537.6,
+        474.0,
+        623.6
+      ]
+    },
+    "a011": {
+      "path": "assets/a011.png",
+      "kind": "image",
+      "sha256": "3dc59d924f318251e995ae2eaa1bf13852b1fd4b2bd7d4e14315b0a8962454b4",
+      "page": 11,
+      "bbox": [
+        130.2,
+        309.5,
+        244.4,
+        344.5
+      ]
+    },
+    "a012": {
+      "path": "assets/a012.png",
+      "kind": "image",
+      "sha256": "400d17c26887cc82a9d1d1032169564bec974f7a7d4bb8d052e1e57897e3d02e",
+      "page": 6,
+      "bbox": [
+        87.1,
+        378.2,
+        445.6,
+        551.6
+      ]
+    },
+    "a013": {
+      "path": "assets/a013.png",
+      "kind": "image",
+      "sha256": "7efbb65395c36e42fab73409b4f7701988a351a4312f9368c822e809e547c71b",
+      "page": 7,
+      "bbox": [
+        100.1,
+        242.0,
+        242.3,
+        356.2
+      ]
+    },
+    "a014": {
+      "path": "assets/a014.png",
+      "kind": "image",
+      "sha256": "848f923d08fb46e08bc571a99ead96842d0103209c3de3bcf9fb5854fca72e5c",
+      "page": 7,
+      "bbox": [
+        300.2,
+        250.6,
+        522.0,
+        373.0
+      ]
+    },
+    "a015": {
+      "path": "assets/a015.png",
+      "kind": "image",
+      "sha256": "40e97c09f4e754b41058e33c410453d6424a556d0e3b3aa2b8ea0f1ea9379a9d",
+      "page": 8,
+      "bbox": [
+        63.8,
+        90.9,
+        556.3,
+        288.7
+      ]
+    },
+    "a016": {
+      "path": "assets/a016.png",
+      "kind": "image",
+      "sha256": "bfc2a739d399df7787fcbb3e7bb50b3b629a43370cb0120c5bbc61878a544f02",
+      "page": 8,
+      "bbox": [
+        110.0,
+        323.0,
+        539.8,
+        392.6
+      ]
+    },
+    "a017": {
+      "path": "assets/a017.png",
+      "kind": "image",
+      "sha256": "0680fc1073426267bd3ef69c82e826bf3b8f45143206862547c93cbe3fc17313",
+      "page": 11,
+      "bbox": [
+        122.4,
+        583.8,
+        305.7,
+        628.0
+      ]
+    },
+    "a018": {
+      "path": "assets/a018.png",
+      "kind": "image",
+      "sha256": "65b5324b87b459c332c18d17cb58d19f2e23b0c75319fa4b9a9b723a2de20e4e",
+      "page": 11,
+      "bbox": [
+        121.0,
+        656.4,
+        438.4,
+        733.9
+      ]
+    },
+    "a019": {
+      "path": "assets/a019.png",
+      "kind": "image",
+      "sha256": "9fcabae12fb8e7d7339c4886b28ca9b767873b27e4b6d745cb0b10825d10fd59",
+      "page": 12,
+      "bbox": [
+        76.8,
+        77.1,
+        217.0,
+        170.7
+      ]
+    },
+    "a020": {
+      "path": "assets/a020.png",
+      "kind": "image",
+      "sha256": "83663eab1eb66cc0af9369c61400e819d4223173f4c70aa56799da58ab97ac46",
+      "page": 8,
+      "bbox": [
+        130.2,
+        625.0,
+        456.9,
+        683.6
+      ]
+    },
+    "a021": {
+      "path": "assets/a021.png",
+      "kind": "image",
+      "sha256": "5722210f79becb95b7d7e4952a8f248250808e095ffc3a5cfa3f6010dc4e11ac",
+      "page": 12,
+      "bbox": [
+        75.4,
+        176.0,
+        269.4,
+        236.9
+      ]
+    },
+    "a022": {
+      "path": "assets/a022.png",
+      "kind": "image",
+      "sha256": "b1741e67022ef3f5aa7bbe03529ced0f01c1669ce49bae4dbe7c7ed5c498da54",
+      "page": 9,
+      "bbox": [
+        66.1,
+        99.8,
+        498.0,
+        237.6
+      ]
+    },
+    "a023": {
+      "path": "assets/a023.png",
+      "kind": "image",
+      "sha256": "cb6f0da163863ae095de60ae7f7cdcd91641d01ecabba09f60af99a182127d4b",
+      "page": 9,
+      "bbox": [
+        109.7,
+        475.5,
+        242.7,
+        581.8
+      ]
+    },
+    "a024": {
+      "path": "assets/a024.png",
+      "kind": "image",
+      "sha256": "f6c1c94b637d46fe44b2abca0eb44576fdad055266dcd27c7457aab8ba3f77ec",
+      "page": 9,
+      "bbox": [
+        330.1,
+        474.5,
+        427.7,
+        585.2
+      ]
+    },
+    "a025": {
+      "path": "assets/a025.png",
+      "kind": "image",
+      "sha256": "7f323cdf9ab5bac6a1c99c0d6fd23d99b75ce52048780cd4f5cfd2e1cad42a7b",
+      "page": 10,
+      "bbox": [
+        191.2,
+        508.8,
+        355.4,
+        591.1
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": [
+        "三星堆考古挖掘中，二号祭祀坑出土的商代铜人铜像填补了我国考古学、青铜文化、青铜艺术史上的诸多空白。下列说法不正确的是",
+        {
+          "asset": "a001",
+          "caption": "题1图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "测定出土文物年代的¹⁴C原子核内有14个质子"
+        },
+        {
+          "key": "B",
+          "content": "X射线衍射实验可以对青铜器微观晶体结构进行分析"
+        },
+        {
+          "key": "C",
+          "content": "铜像表面的铜绿[Cu₂(OH)₂CO₃]能在空气中稳定存在"
+        },
+        {
+          "key": "D",
+          "content": "青铜是铜、锡等金属的合金，属于金属材料"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "下列化学用语或图示表达不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "CO₂的电子式：$\\mathrm{:\\ddot{O}::C::\\ddot{O}:}$"
+        },
+        {
+          "key": "B",
+          "content": "K⁺的结构示意图：核内+18，电子层2、8、8"
+        },
+        {
+          "key": "C",
+          "content": "H₂O的价层电子对互斥（VSEPR）模型：中心O周围有两对孤对电子和两个H原子"
+        },
+        {
+          "key": "D",
+          "content": "基态Cr原子的简化电子排布式为：[Ar]3d⁵4s¹"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "下列说法不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "利用盐析的方法可以将蛋白质从溶液中分离出来"
+        },
+        {
+          "key": "B",
+          "content": "葡萄糖发生水解反应生成CO₂和H₂O是放热反应"
+        },
+        {
+          "key": "C",
+          "content": "核苷酸在酶的作用下发生水解反应得到核苷和磷酸"
+        },
+        {
+          "key": "D",
+          "content": "植物油经催化加氢得到的硬化油不易被空气氧化变质"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "下列方程式与所给事实不相符的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "蔗糖在酸或酶的作用下水解：C₁₂H₂₂O₁₁+H₂O $\\xrightarrow{酸或酶}$ 2C₆H₁₂O₆（蔗糖；葡萄糖）"
+        },
+        {
+          "key": "B",
+          "content": "碱性锌锰电池的负极反应：Zn+2OH⁻−2e⁻=Zn(OH)₂"
+        },
+        {
+          "key": "C",
+          "content": "海水提溴过程中，用二氧化硫还原溴：SO₂+Br₂+2H₂O=SO₄²⁻+4H⁺+2Br⁻"
+        },
+        {
+          "key": "D",
+          "content": "铁粉在高温下与水蒸气反应生成可燃气体：3Fe+4H₂O(g) $\\xrightarrow{高温}$ Fe₃O₄+4H₂"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": "下列比较不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "第一电离能：N>O"
+        },
+        {
+          "key": "B",
+          "content": "沸点：H₂O>NH₃"
+        },
+        {
+          "key": "C",
+          "content": "键角：PH₃<NH₃"
+        },
+        {
+          "key": "D",
+          "content": "键能：HF<HCl"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": [
+        "尿素[CO(NH₂)₂]是一种重要的化学肥料，利用电催化法将CO₂和含氮物质（NO₃⁻等）转化成尿素，电解原理如右图所示。下列说法不正确的是",
+        {
+          "asset": "a002",
+          "caption": "题6图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "尿素中C原子采用sp²杂化"
+        },
+        {
+          "key": "B",
+          "content": "电极b接电源的正极"
+        },
+        {
+          "key": "C",
+          "content": "标况下，b电极每生成1.12 L O₂，会有0.1 mol H⁺移向a极"
+        },
+        {
+          "key": "D",
+          "content": "a极的电极反应式为：CO₂+2NO₃⁻+18H⁺+16e⁻=CO(NH₂)₂+7H₂O"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": [
+        "下列实验中，不能达到实验目的的是",
+        {
+          "asset": "a003",
+          "caption": "题7实验装置图（A～D）"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "实验室制备氨气"
+        },
+        {
+          "key": "B",
+          "content": "分离乙醇和水"
+        },
+        {
+          "key": "C",
+          "content": "探究温度对化学平衡的影响"
+        },
+        {
+          "key": "D",
+          "content": "在铁制品上镀铜"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": [
+        "以菱镁矿（主要成分为MgCO₃，含少量SiO₂、Fe₂O₃和Al₂O₃）为原料制备高纯镁砂的工艺流程如图所示，已知浸出时产生的废渣中有SiO₂、Fe(OH)₃和Al(OH)₃。",
+        {
+          "asset": "a004",
+          "caption": "题8工艺流程图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "“浸出镁”所需的温度比“沉镁”温度高"
+        },
+        {
+          "key": "B",
+          "content": "分离Mg²⁺、Fe³⁺与Al³⁺，是利用了它们氢氧化物的Ksp大小不同"
+        },
+        {
+          "key": "C",
+          "content": "在上述流程中，用石灰乳代替氨水可以达到相同的工艺目的"
+        },
+        {
+          "key": "D",
+          "content": "氯化铵溶液浸出镁是利用氯化铵溶液显弱酸性"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": "关于Na₂SO₃和NaHSO₃的说法中不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "NaHSO₃溶液显酸性，是因为HSO₃⁻的电离程度大于其水解程度"
+        },
+        {
+          "key": "B",
+          "content": "两种物质的溶液中都存在c(Na⁺)+c(H⁺)=2c(SO₃²⁻)+c(HSO₃⁻)+c(OH⁻)"
+        },
+        {
+          "key": "C",
+          "content": "可以利用SO₂除去NaHSO₃溶液中少量的Na₂SO₃杂质"
+        },
+        {
+          "key": "D",
+          "content": "用盐酸酸化的Ba(NO₃)₂溶液，可以检验Na₂SO₃和NaHSO₃是否变质"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": [
+        "除去电石渣浆(CaO)清液中的S²⁻，并制取石膏(CaSO₄·2H₂O)的流程如图所示：",
+        {
+          "asset": "a005",
+          "caption": "题10流程图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "过程Ⅰ的方程式为：2Mn(OH)₂+O₂+4OH⁻=2MnO₃²⁻+4H₂O"
+        },
+        {
+          "key": "B",
+          "content": "除去S²⁻的过程中，Mn(OH)₂起催化剂作用"
+        },
+        {
+          "key": "C",
+          "content": "S₂O₃²⁻转化为SO₄²⁻的过程中，n(S₂O₃²⁻):n(O₂)=1:1"
+        },
+        {
+          "key": "D",
+          "content": "整个过程涉及的反应类型有氧化还原反应和复分解反应"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "single_choice",
+      "stem": [
+        "AgCN与CH₃CH₂Br可发生反应生成腈（CH₃CH₂CN）和异腈（CH₃CH₂NC）两种产物。通过量子化学计算得到的反应历程及能量变化如图所示（TS为过渡态，Ⅰ、Ⅱ为后续物）。下列说法不正确的是",
+        {
+          "asset": "a006",
+          "caption": "题11反应历程及能量变化图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "腈(CH₃CH₂CN)和异腈(CH₃CH₂NC)互为同分异构体"
+        },
+        {
+          "key": "B",
+          "content": "AgCN与CH₃CH₂Br生成腈和异腈的反应都是放热反应"
+        },
+        {
+          "key": "C",
+          "content": "Ⅰ中“N…Ag”间的作用力比Ⅱ中“C…Ag”间的作用力弱"
+        },
+        {
+          "key": "D",
+          "content": "从整个过程分析，从后续物的稳定性和反应速率的角度均有利生成后续物Ⅰ"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "single_choice",
+      "stem": [
+        "在25℃时，向两份10 mL 0.2 mol·L⁻¹的CH₃COONH₄溶液（pH=7）中分别滴加浓度均为0.2 mol·L⁻¹的盐酸和NaOH溶液。部分离子浓度随加入溶液体积的变化如图所示。下列说法不正确的是",
+        {
+          "asset": "a007",
+          "caption": "题12离子浓度变化图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "相同条件下，醋酸和一水合氨的电离平衡常数相等"
+        },
+        {
+          "key": "B",
+          "content": "b点c(Cl⁻)和d点c(Na⁺)存在的关系是2c(Cl⁻)=c(Na⁺)"
+        },
+        {
+          "key": "C",
+          "content": "水的电离程度：a>c=d"
+        },
+        {
+          "key": "D",
+          "content": "b点：c(CH₃COOH)+c(CH₃COO⁻)=2c(Cl⁻)"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "single_choice",
+      "stem": [
+        "某课题组研制了一种具有较高玻璃化转变温度的聚合物P，其合成路线如下，下列说法正确的是",
+        {
+          "asset": "a008",
+          "caption": "题13合成路线图"
+        },
+        {
+          "asset": "a009",
+          "caption": "题13已知反应"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "X的核磁共振氢谱有三个峰，峰面积比为1:2:2"
+        },
+        {
+          "key": "B",
+          "content": "Z在一定条件下完全水解生成醇与羧酸盐的物质的量比为1:1"
+        },
+        {
+          "key": "C",
+          "content": "Z通过碳碳三键的加聚反应生成的高分子容易降解为小分子"
+        },
+        {
+          "key": "D",
+          "content": [
+            "制备聚合物P的过程中还可能生成一种环状化合物",
+            {
+              "asset": "a010",
+              "caption": "题13选项D图"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "single_choice",
+      "stem": [
+        "某小组设计以下对比实验，探究亚铁盐与H₂O₂溶液的反应。下列说法不正确的是",
+        {
+          "table": {
+            "caption": "题14实验设计",
+            "header": [
+              "实验",
+              "编号",
+              "试剂",
+              "现象"
+            ],
+            "rows": [
+              [
+                "5滴试剂（滴管图）；2 mL 5% H₂O₂溶液（pH=5）",
+                "Ⅰ",
+                "经酸化的0.5 mol·L⁻¹ FeSO₄溶液（pH=0.2）",
+                "溶液立即变为棕黄色，稍后产生气泡，向反应后的溶液中加入KSCN溶液，溶液变红。测得反应后溶液pH=0.9。"
+              ],
+              [
+                "5滴试剂（滴管图）；2 mL 5% H₂O₂溶液（pH=5）",
+                "Ⅱ",
+                "0.5 mol·L⁻¹ FeSO₄溶液（pH=3）",
+                "溶液立即变为棕黄色，产生大量气泡，并放热，反应混合物颜色加深且有浑浊。测得反应后溶液pH=1.4。"
+              ],
+              [
+                "5滴试剂（滴管图）；2 mL 5% H₂O₂溶液（pH=5）",
+                "Ⅲ",
+                "0.5 mol·L⁻¹ FeCl₂溶液（pH=3）",
+                "现象与Ⅱ相同，同时生成刺激性气味气体，该气体能使湿润的蓝色石蕊试纸变红但不褪色。测得反应后溶液pH=2.0。"
+              ]
+            ]
+          }
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "实验Ⅰ中H₂O₂溶液与FeSO₄溶液反应的离子方程式为：2Fe²⁺+H₂O₂+2H⁺=2Fe³⁺+2H₂O"
+        },
+        {
+          "key": "B",
+          "content": "实验Ⅰ、Ⅱ、Ⅲ中产生气泡的原因可能为含铁物质催化H₂O₂分解产生O₂"
+        },
+        {
+          "key": "C",
+          "content": "实验Ⅱ中溶液变浑浊是由于H₂O₂溶液氧化Fe²⁺消耗H⁺导致的"
+        },
+        {
+          "key": "D",
+          "content": "实验Ⅲ中产生的刺激性气味的气体是HCl"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "composite",
+      "score": 9,
+      "stem": "硅、锗(Ge)及其化合物广泛应用于光电材料领域。",
+      "parts": [
+        {
+          "id": "q015_p1",
+          "label": "(1)",
+          "type": "composite",
+          "stem": "“中国芯”的主要原材料是高纯单晶硅，制备纯硅的反应原理：SiCl₄(g)+2H₂(g) $\\xrightarrow{高温}$ Si(s)+4HCl(g)",
+          "parts": [
+            {
+              "id": "q015_p1_1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "SiCl₄的分子结构类似CCl₄，SiCl₄中Si-Cl键是由硅的______轨道与氯的3p轨道重叠形成σ键。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "1个sp³杂化"
+                ]
+              },
+              "pages": [
+                6,
+                11
+              ]
+            },
+            {
+              "id": "q015_p1_2",
+              "label": "②",
+              "type": "short_answer",
+              "stem": "Si晶体熔点（800.7℃）明显高于SiCl₄（-68.7℃），原因是______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "晶体硅是共价晶体，熔化破坏共价键，SiCl₄是分子晶体，熔化破坏分子间作用力，由于共价键的作用比分子间作用力强，所以共价晶体熔化需要吸收能量大，熔点高。"
+                ]
+              },
+              "pages": [
+                6,
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "id": "q015_p2",
+          "label": "(2)",
+          "type": "fill_blank",
+          "stem": "Ge在元素周期表第4周期第IVA族。基态Ge原子的价层电子轨道表示式是______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              {
+                "asset": "a011",
+                "caption": "基态Ge原子的价层电子轨道表示式"
+              }
+            ]
+          },
+          "pages": [
+            6,
+            11
+          ]
+        },
+        {
+          "id": "q015_p3",
+          "label": "(3)",
+          "type": "composite",
+          "stem": [
+            "由汞（Hg）、锗（Ge）、锑（Sb）形成的一种新物质M，是一种潜在的拓扑绝缘体材料。M晶体可视为Ge晶体（晶胞如图a所示）中部分Ge原子被Hg和Sb取代后形成。",
+            {
+              "asset": "a012",
+              "caption": "Ge晶胞及M晶胞图（a、b、c）"
+            }
+          ],
+          "parts": [
+            {
+              "id": "q015_p3_1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "图a中与Ge距离最近的Ge的数目为______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "4"
+                ]
+              },
+              "pages": [
+                6,
+                11
+              ]
+            },
+            {
+              "id": "q015_p3_2",
+              "label": "②",
+              "type": "short_answer",
+              "stem": "图b为Ge晶胞中部分Ge原子被Hg和Sb取代后形成的一种单元结构，它不是晶胞单元，理由是______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "8个顶点不同，三套各4根平行棱不相同，三套各2个平行面不同，不可以无隙并置。"
+                ]
+              },
+              "pages": [
+                6,
+                11
+              ]
+            },
+            {
+              "id": "q015_p3_3",
+              "label": "③",
+              "type": "fill_blank",
+              "stem": "图c为M的晶胞，已知M晶体的密度为ρ g·cm⁻³，阿伏加德罗常数为N_A，则M的摩尔质量为______g·mol⁻¹（列出表达式，已知：1 nm=10⁻⁷ cm）",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "$\\frac{\\rho N_A x^2 y}{4\\times10^{21}}$"
+                ]
+              },
+              "pages": [
+                6,
+                11
+              ]
+            }
+          ]
+        }
+      ],
+      "pages": [
+        6,
+        11
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "score": 10,
+      "stem": "“双碳”背景下，CO₂的资源化利用成为全世界的研究热点。",
+      "parts": [
+        {
+          "id": "q016_p1",
+          "label": "(1)",
+          "type": "fill_blank",
+          "stem": "将CO₂和H₂的混合气体充入某密闭容器中制备甲酸（HCOOH），同时有副反应发生。已知：CO₂(g)+H₂(g)⇌HCOOH(g) ΔH₂<0；CO₂(g)+H₂(g)⇌CO(g)+H₂O(g) ΔH₁>0。为了提高HCOOH产率、降低CO的生成量，可采取的措施是______（写出两种）。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "降温、增压"
+            ]
+          },
+          "pages": [
+            7,
+            11
+          ]
+        },
+        {
+          "id": "q016_p2",
+          "label": "(2)",
+          "type": "composite",
+          "stem": [
+            "电催化还原CO₂也可以制备甲酸，原理如图甲所示，电解质溶液为KOH。",
+            {
+              "asset": "a013",
+              "caption": "图甲"
+            }
+          ],
+          "parts": [
+            {
+              "id": "q016_p2_1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "电极b是电解池的______极，电极反应式为______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "阳",
+                  "4OH⁻−4e⁻=O₂↑+2H₂O"
+                ]
+              },
+              "pages": [
+                7,
+                11
+              ]
+            },
+            {
+              "id": "q016_p2_2",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "2024年，我国研究人员为降低系统能耗，对图甲装置改进，搭建“（阴阳极）共产甲酸耦合系统”，将KOH电解液更换为KOH+CH₃OH混合溶液，应将______极区（填“a”或“b”）电解液更换。此时，该电极的电极反应式为______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "b",
+                  "CH₃OH−4e⁻+5OH⁻=HCOO⁻+4H₂O"
+                ]
+              },
+              "pages": [
+                7,
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "id": "q016_p3",
+          "label": "(3)",
+          "type": "composite",
+          "stem": [
+            "CO₂的电化学还原过程比较复杂，在相同条件下，恒定通过电解池的电量，电解得到的部分还原产物的法拉第效率（FE%）随电解电压的变化如图乙所示。",
+            {
+              "asset": "a014",
+              "caption": "图乙"
+            },
+            "已知：$$FE\\%=\\frac{Q_X(\\text{生成还原产物X所需要的电量})}{Q_{\\text{总}}(\\text{电解过程中通过的总电量})}\\times100\\%$$ 其中，Q_X=nF，n表示电解生成还原产物X所转移电子的物质的量，F表示法拉第常数。"
+          ],
+          "parts": [
+            {
+              "id": "q016_p3_1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "当电解电压为U₁ V时，电解过程中含碳还原产物的FE%为0，阴极主要还原产物是______（填化学式）。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "H₂"
+                ]
+              },
+              "pages": [
+                7,
+                11
+              ]
+            },
+            {
+              "id": "q016_p3_2",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "当电解电压为U₃ V时，电解生成的C₂H₄和HCOO⁻的物质的量之比为______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "1:2"
+                ]
+              },
+              "pages": [
+                7,
+                11
+              ]
+            }
+          ]
+        }
+      ],
+      "pages": [
+        7,
+        11
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "score": 13,
+      "stem": [
+        "某研究小组按下列路线合成抗炎镇痛药“消炎痛”（部分反应条件已简化）。",
+        {
+          "asset": "a015",
+          "caption": "题17合成路线图及已知i"
+        },
+        {
+          "asset": "a016",
+          "caption": "题17已知反应ii、iii"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q017_p1",
+          "label": "(1)",
+          "type": "fill_blank",
+          "stem": "化合物D中官能团的名称是______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "羧基、氯原子（碳氯键）"
+            ]
+          },
+          "pages": [
+            8,
+            11
+          ]
+        },
+        {
+          "id": "q017_p2",
+          "label": "(2)",
+          "type": "fill_blank",
+          "stem": "A为芳香族化合物，A→B的化学方程式是______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              {
+                "asset": "a017",
+                "caption": "A→B的化学方程式"
+              }
+            ]
+          },
+          "pages": [
+            8,
+            11
+          ]
+        },
+        {
+          "id": "q017_p3",
+          "label": "(3)",
+          "type": "multiple_choice",
+          "stem": "下列说法正确的是______（填序号）。",
+          "options": [
+            {
+              "key": "a",
+              "content": "F中氮原子的杂化方式均为sp²"
+            },
+            {
+              "key": "b",
+              "content": "B→D的反应类型为氧化反应"
+            },
+            {
+              "key": "c",
+              "content": "E的芳香醛类同分异构体共有6种"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "b",
+              "c"
+            ]
+          },
+          "pages": [
+            8,
+            11
+          ]
+        },
+        {
+          "id": "q017_p4",
+          "label": "(4)",
+          "type": "fill_blank",
+          "stem": "F→G的化学方程式是______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              {
+                "asset": "a018",
+                "caption": "F→G的化学方程式"
+              }
+            ]
+          },
+          "pages": [
+            8,
+            11
+          ]
+        },
+        {
+          "id": "q017_p5",
+          "label": "(5)",
+          "type": "fill_blank",
+          "stem": "Ⅰ的结构简式是______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              {
+                "asset": "a019",
+                "caption": "Ⅰ的结构简式"
+              }
+            ]
+          },
+          "pages": [
+            8,
+            12
+          ]
+        },
+        {
+          "id": "q017_p6",
+          "label": "(6)",
+          "type": "fill_blank",
+          "stem": [
+            "由F可制备物质K，转化过程如下图：",
+            {
+              "asset": "a020",
+              "caption": "题17（6）转化过程图"
+            },
+            "写出试剂a和中间产物Q的结构简式：______、______。"
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": [
+              {
+                "asset": "a021",
+                "caption": "依次为试剂a、Q的结构简式"
+              }
+            ]
+          },
+          "pages": [
+            8,
+            12
+          ]
+        }
+      ],
+      "pages": [
+        8,
+        11,
+        12
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "score": 12,
+      "stem": [
+        "用废催化剂（主要成份为V₂O₅、WO₃、TiO₂、Fe₃O₄、Al₂O₃、SiO₂）回收金属元素，制备光学材料WO₃、陶瓷材料TiO₂、媒染剂偏钒酸铵。",
+        {
+          "asset": "a022",
+          "caption": "题18工艺流程图"
+        },
+        "资料：溶液中金属离子开始沉淀和完全沉淀的pH如下表所示。",
+        {
+          "table": {
+            "caption": "溶液中金属离子开始沉淀和完全沉淀的pH",
+            "header": [
+              "金属离子",
+              "Fe³⁺",
+              "Al³⁺",
+              "Fe²⁺"
+            ],
+            "rows": [
+              [
+                "开始沉淀pH",
+                "1.9",
+                "3.7",
+                "6.8"
+              ],
+              [
+                "完全沉淀pH",
+                "3.2",
+                "4.7",
+                "8.3"
+              ]
+            ]
+          }
+        }
+      ],
+      "parts": [
+        {
+          "id": "q018_p1",
+          "label": "(1)",
+          "type": "fill_blank",
+          "stem": "为了提高“酸浸”速率，可采取的措施是______（写一点即可）。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "粉碎，增大盐酸浓度等"
+            ]
+          },
+          "pages": [
+            9,
+            12
+          ]
+        },
+        {
+          "id": "q018_p2",
+          "label": "(2)",
+          "type": "fill_blank",
+          "stem": "滤渣2主要为______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "Al(OH)₃、Fe(OH)₃"
+            ]
+          },
+          "pages": [
+            9,
+            12
+          ]
+        },
+        {
+          "id": "q018_p3",
+          "label": "(3)",
+          "type": "fill_blank",
+          "stem": "双氧水“氧化”时，反应的离子方程式是______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "H₂O₂+2Fe²⁺+2H₂O=2FeOOH+4H⁺"
+            ]
+          },
+          "pages": [
+            9,
+            12
+          ]
+        },
+        {
+          "id": "q018_p4",
+          "label": "(4)",
+          "type": "short_answer",
+          "stem": "检验TiO₂沉淀是否洗涤干净的方法是______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "取最后一次水洗液于试管中，加入BaCl₂溶液，无沉淀产生，说明已经洗涤干净"
+            ]
+          },
+          "pages": [
+            9,
+            12
+          ]
+        },
+        {
+          "id": "q018_p5",
+          "label": "(5)",
+          "type": "short_answer",
+          "stem": [
+            "以TiO₂为原料制备纳米铁，用纳米铁可以去除废水中的Cu²⁺。常温下，选择Cu²⁺初始浓度为2×10⁻⁴ mol·L⁻¹的废水，控制纳米铁用量相同，测得Cu²⁺去除率随初始pH的变化如图所示。初始pH在3~6内Cu²⁺去除率随初始pH增大缓慢上升，而初始pH在6~7内Cu²⁺去除率随初始pH增大快速上升的原因是______。",
+            {
+              "asset": "a023",
+              "caption": "第（5）题图"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "初始pH在3~6范围内，pH上升，c(H⁺)减小，与H⁺反应的铁减少，更多的铁与Cu²⁺反应，Cu²⁺去除率缓升；初始pH在6~7范围内，除了铁与Cu²⁺反应外，pH上升，c(OH⁻)增大，Cu²⁺沉淀生成Cu(OH)₂，Cu²⁺去除率迅速上升。"
+            ]
+          },
+          "pages": [
+            9,
+            12
+          ]
+        },
+        {
+          "id": "q018_p6",
+          "label": "(6)",
+          "type": "short_answer",
+          "stem": [
+            "含钒溶液的进一步处理，会用到萃取剂(C₄H₉O)₃PO，结构如图所示，与钒离子配位的能力：1号O<2号O，可能的原因是______。",
+            {
+              "asset": "a024",
+              "caption": "第（6）题图"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "1号O所连丁基体积较大，空间位阻大，不易配位"
+            ]
+          },
+          "pages": [
+            9,
+            12
+          ]
+        },
+        {
+          "id": "q018_p7",
+          "label": "(7)",
+          "type": "fill_blank",
+          "stem": "偏钒酸铵（NH₄VO₃）在空气中灼烧得到V₂O₅。称取1.60 g灼烧后的产物，加入稀硫酸溶解后，向其中加入0.20 mol·L⁻¹的H₂C₂O₄溶液50 mL，再用0.10 mol·L⁻¹的KMnO₄溶液滴定过量的H₂C₂O₄溶液至终点，消耗KMnO₄溶液的体积为8.00 mL，则产物中V₂O₅的质量分数为______。（已知：V₂O₅的相对分子质量为182，V₂O₅+2H⁺=2VO₂⁺+H₂O，2VO₂⁺+H₂C₂O₄=2VO²⁺+2CO₂↑+2H⁺）",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "91%"
+            ]
+          },
+          "pages": [
+            9,
+            12
+          ]
+        }
+      ],
+      "pages": [
+        9,
+        12
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "score": 14,
+      "stem": [
+        "某小组发现金属与铜盐溶液的反应具有多样性，进行如下探究。",
+        {
+          "table": {
+            "caption": "题19实验探究",
+            "header": [
+              "仪器",
+              "编号",
+              "金属",
+              "溶液（4 mL 0.2 mol·L⁻¹）",
+              "现象"
+            ],
+            "rows": [
+              [
+                "光亮金属片（试管图）",
+                "Ⅰ",
+                "Mg",
+                "CuSO₄溶液（pH≈3.4）",
+                "剧烈反应，温度升高，产生大量气体，析出较多紫红色固体，且不断增多；体系颜色变化：淡蓝色溶液→几乎无色，溶液中生成蓝色沉淀。"
+              ],
+              [
+                "光亮金属片（试管图）",
+                "Ⅱ",
+                "Mg",
+                "CuCl₂溶液（pH≈3.4）",
+                "剧烈反应，温度迅速升高，产生大量气体，析出较多紫红色固体；体系颜色变化：浅蓝色溶液→橙色浑浊物，溶液pH升高至9.5左右，镁条上紫红色的固体几乎不见。"
+              ],
+              [
+                "光亮金属片（试管图）",
+                "Ⅲ",
+                "Al",
+                "CuCl₂溶液（pH≈3.4）",
+                "产生大量气体，光亮铝条表面出现“海绵状”紫红色固体；溶液pH下降至2左右，铝表面仍有紫红色固体。"
+              ]
+            ]
+          }
+        },
+        "已知：i. CuCl为白色沉淀，能溶解在Cl⁻浓度较大的溶液中，生成络离子[CuCl₂]⁻；ii. CuOH为黄色沉淀且易分解；iii. 25℃时，Ksp[Mg(OH)₂]=1.8×10⁻¹¹，Ksp[Cu(OH)₂]=2.2×10⁻²⁰，Ksp(CuOH)=1.2×10⁻¹⁴，Ksp(CuCl)=1.2×10⁻⁶。"
+      ],
+      "parts": [
+        {
+          "id": "q019_p1",
+          "label": "(1)",
+          "type": "fill_blank",
+          "stem": "写出实验Ⅰ、Ⅱ中生成紫红色固体的离子方程式______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "Mg+Cu²⁺=Cu+Mg²⁺"
+            ]
+          },
+          "pages": [
+            10,
+            12
+          ]
+        },
+        {
+          "id": "q019_p2",
+          "label": "(2)",
+          "type": "short_answer",
+          "stem": "结合化学用语解释实验Ⅰ中出现蓝色沉淀的原因______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "Cu²⁺+2H₂O⇌Cu(OH)₂+2H⁺；Mg+2H⁺=Mg²⁺+H₂↑，随着反应的进行，溶液酸性减弱和温度上升，同时促进Cu²⁺水解，且Ksp[Cu(OH)₂]<Ksp[Mg(OH)₂]，所以生成蓝色的Cu(OH)₂沉淀。"
+            ]
+          },
+          "pages": [
+            10,
+            12
+          ]
+        },
+        {
+          "id": "q019_p3",
+          "label": "(3)",
+          "type": "composite",
+          "stem": "探究实验Ⅱ中橙色沉淀的成分",
+          "parts": [
+            {
+              "id": "q019_p3_1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": [
+                "甲同学推测实验Ⅱ中的沉淀中含有CuCl，因为可能发生Cu+CuCl₂=2CuCl的反应，甲同学用下图装置进行实验，证实了其推测，现象是______。",
+                {
+                  "asset": "a025",
+                  "caption": "题19（3）①装置图"
+                }
+              ],
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "电流计的指针偏转，两极均有白色沉淀生成"
+                ]
+              },
+              "pages": [
+                10,
+                12
+              ]
+            },
+            {
+              "id": "q019_p3_2",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "查阅资料，实验Ⅱ中的橙色浑浊物中主要成分为Cu₂O，进行以下实验：向实验Ⅱ反应后的溶液中加入足量盐酸，沉淀迅速溶解，溶液呈绿色，底部出现红色铜。反应的离子方程式______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "Cu₂O+2H⁺=Cu²⁺+Cu+H₂O"
+                ]
+              },
+              "pages": [
+                10,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "q019_p4",
+          "label": "(4)",
+          "type": "short_answer",
+          "stem": "对比实验Ⅰ和Ⅱ，解释镁与氯化铜反应时会有Cu⁺生成，而镁与硫酸铜反应则没有的原因______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "在还原剂镁的作用下Cu²⁺→Cu⁺，与溶液中的Cl⁻生成CuCl沉淀，继而转化为[CuCl₂]⁻，随着反应发生，体系碱性增强，转化为CuOH和Cu₂O。"
+            ]
+          },
+          "pages": [
+            10,
+            12
+          ]
+        },
+        {
+          "id": "q019_p5",
+          "label": "(5)",
+          "type": "short_answer",
+          "stem": "实验Ⅲ中pH下降至2左右的原因是______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "2Al+3Cu²⁺=3Cu+2Al³⁺ 且Al³⁺水解程度大于Cu²⁺"
+            ]
+          },
+          "pages": [
+            10,
+            12
+          ]
+        },
+        {
+          "id": "q019_p6",
+          "label": "(6)",
+          "type": "fill_blank",
+          "stem": "综合上述实验，金属与铜盐溶液反应的多样性与______等有关。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "阴离子、金属种类、体系酸碱性"
+            ]
+          },
+          "pages": [
+            10,
+            12
+          ]
+        }
+      ],
+      "pages": [
+        10,
+        12
+      ]
+    }
+  ]
+}

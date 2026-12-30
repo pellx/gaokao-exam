@@ -1,0 +1,767 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2026|三模|北师大二附中|数学|三模",
+    "title": "2026北京北师大二附中高三三模数学试题及答案",
+    "year": 2026,
+    "kind": "三模",
+    "subject": "数学",
+    "district": "西城",
+    "school": "北师大二附中",
+    "variant": "三模",
+    "academic_year": "2025-2026"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2026/三模/math-2026-mock3-xicheng-school-beishidaerfuzhong.pdf",
+    "page_count": 20,
+    "sha256": "41a33ccd42a5d4261c1ba05b7a30567e14ab481e221c380afac26888ac0b5e38"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "已核对源PDF第1—9页题面、第10—19页答案与解析；第20页为平台简介及二维码，未转录。",
+      "源卷第2题答案页标注为C，按原卷保留，不作修正。",
+      "第4页三棱柱图用于第16题题干；答案页中的重复图及解析示意图未重复登记。",
+      "第13题答案为非唯一值，按答案页记作π/2、π/3。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "bf288ad72edd31dd1259d323d1856b97e00d3c2b9f07baae142c6713513e51e3",
+      "page": 4,
+      "bbox": [
+        60.8,
+        97.6,
+        174.2,
+        212.5
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "已知集合 $A=\\{x\\mid -1<x\\le1\\}$，$B=\\{x\\mid 0<x<2\\}$，则 $A\\cup B=$（ ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\{x\\mid 0<x\\le1\\}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\{x\\mid -1<x<2\\}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\{x\\mid 0<x<1\\}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\{x\\mid -1<x<0\\}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "已知复数 $z=3+4i$，则 $|z|=$（ ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$5$"
+        },
+        {
+          "key": "B",
+          "content": "$3$"
+        },
+        {
+          "key": "C",
+          "content": "$\\sqrt{5}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\sqrt{2}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "已知抛物线 $C:y^2=2px(p>0)$ 的焦点为圆 $x^2-3x+y^2-1=0$ 的圆心，则 $p=$（ ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$3$"
+        },
+        {
+          "key": "B",
+          "content": "$2$"
+        },
+        {
+          "key": "C",
+          "content": "$1$"
+        },
+        {
+          "key": "D",
+          "content": "$\\frac{1}{2}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "$(x-\\sqrt{x})^6$ 的展开式中，$x^4$ 的系数为（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-15$"
+        },
+        {
+          "key": "B",
+          "content": "$-6$"
+        },
+        {
+          "key": "C",
+          "content": "$6$"
+        },
+        {
+          "key": "D",
+          "content": "$15$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": "已知无穷等比数列 $\\{a_n\\}$ 的公比为 $q$，则“$a_1>0$ 且 $q>1$”是“数列 $\\{a_n\\}$ 为递增数列”的（ ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充分必要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": "已知正实数 $a,b$ 满足 $a+b=1$，则（ ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$ab\\le\\frac{1}{4}$"
+        },
+        {
+          "key": "B",
+          "content": "$a^2+b^2\\le\\frac{1}{2}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac{1}{a}+\\frac{1}{b}\\le4$"
+        },
+        {
+          "key": "D",
+          "content": "$\\sqrt{a}+\\sqrt{b}\\ge\\sqrt{2}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": "已知函数 $f(x)=\\frac{1-e^x}{1+e^x}$，则 $f(x)$ 是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "偶函数，且在 $(0,+\\infty)$ 上是增函数"
+        },
+        {
+          "key": "B",
+          "content": "奇函数，且在 $\\mathbf{R}$ 上是增函数"
+        },
+        {
+          "key": "C",
+          "content": "偶函数，且在 $(0,+\\infty)$ 上是减函数"
+        },
+        {
+          "key": "D",
+          "content": "奇函数，且在 $\\mathbf{R}$ 上是减函数"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": "某工厂的产量 $Q$（单位：件）与资本投入 $K$（单位：万元）、劳动投入 $L$（单位：人）满足柯布－道格拉斯生产函数 $Q=A_0\\cdot K^\\alpha\\cdot L^\\beta$（其中 $A_0,\\alpha,\\beta$ 为常数）。在劳动投入不变的前提下，要使该工厂的产量提升 $20\\%$，资本投入需增加 $60\\%$，则该工厂资本产出的弹性系数 $\\alpha$ 约为（ ）（参考数据：$\\lg2\\approx0.30,\\lg3\\approx0.48$）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$0.3$"
+        },
+        {
+          "key": "B",
+          "content": "$0.4$"
+        },
+        {
+          "key": "C",
+          "content": "$0.5$"
+        },
+        {
+          "key": "D",
+          "content": "$0.6$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": "设函数 $f(x)=\\sqrt{3}\\sin\\omega x-\\cos\\omega x(\\omega>0)$，若 $f(x)=f(x+2\\pi)$，且 $y=f(x)$ 的图象在 $[0,\\frac{\\pi}{4}]$ 上存在对称轴，则 $\\omega$ 的最小值为（ ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{2}{3}$"
+        },
+        {
+          "key": "B",
+          "content": "$1$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac{8}{3}$"
+        },
+        {
+          "key": "D",
+          "content": "$3$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": "已知非零平面向量 $\\vec{a},\\vec{b},\\vec{c}$，满足 $|\\vec{a}|=4$，$|\\vec{b}-\\vec{c}|=2$，若 $\\vec{a}$ 与 $\\vec{b}$ 的夹角为 $\\frac{\\pi}{3}$，则 $|\\vec{a}-\\vec{c}|$ 的最小值为（ ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$2\\sqrt{3}-2$"
+        },
+        {
+          "key": "B",
+          "content": "$\\sqrt{3}$"
+        },
+        {
+          "key": "C",
+          "content": "$2\\sqrt{3}+2$"
+        },
+        {
+          "key": "D",
+          "content": "$\\frac{\\sqrt{3}}{2}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "stem": "已知角 $\\alpha$ 的顶点在坐标原点，始边为 $x$ 轴正半轴，终边经过点 $P(2,-1)$，则 $\\sin\\alpha=$______。",
+      "answer": {
+        "source": "question_document",
+        "content": "$-\\frac{\\sqrt{5}}{5}$"
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "stem": "已知双曲线 $C:\\frac{x^2}{4}-\\frac{y^2}{5}=1$ 的左、右焦点分别为 $F_1,F_2$。若 $C$ 上一点 $P$ 满足 $|PF_1|=3$，则 $|PF_2|=$______。",
+      "answer": {
+        "source": "question_document",
+        "content": "$7$"
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "stem": "已知 $\\alpha,\\beta\\in[0,2\\pi]$，且 $\\sin\\beta\\cos\\alpha=0$，$\\sin\\alpha\\sin\\beta\\ne0$。写出满足条件的一组 $\\alpha,\\beta$ 的值 $\\alpha=$______，$\\beta=$______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$\\frac{\\pi}{2}$（答案不唯一）",
+          "$\\frac{\\pi}{3}$（答案不唯一）"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "stem": "已知函数 $f(x)=\\begin{cases}x^2+2x-3,&x\\le0,\\\\-2+\\ln x,&x>0,\\end{cases}$ 令 $h(x)=f(x)-k$，当 $k=-2$ 时，$h(x)$ 的所有零点之和为______，$h(x)$ 有 $3$ 个零点则 $k$ 的取值范围为______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$-\\sqrt{2}$",
+          "$k\\in(-4,-3]$"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "stem": "已知无穷数列 $\\{a_n\\}$ 满足下列三个性质：(i) $a_1=0$，$a_2\\ne0$；(ii) 对任意的 $n\\in\\mathbf{N}^*$，$a_n\\in\\mathbf{Z}$；(iii) 对任意的 $n\\ge2$，都有 $a_{n+2}-a_n=a_n-a_{n-1}$。则下列说法正确的是______。①当 $a_2=1,a_3=2$ 时，$a_6=2$；②当 $a_2=2$ 时，存在单调递增的数列 $\\{a_n\\}$ 满足上述条件；③当 $a_2>a_3>0$ 时，$a_{2k}>0$ 对任意的 $k\\in\\mathbf{N}^*$ 成立；④对于任意数列 $\\{a_n\\}$，总存在 $m\\in\\mathbf{N}^*$，使得对任意的 $n>m$，都有 $a_{n+1}a_n<0$。",
+      "answer": {
+        "source": "question_document",
+        "content": "①③④"
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "stem": [
+        "如图，在三棱柱 $ABC-A_1B_1C_1$ 中，$AB\\perp$ 平面 $BB_1C_1C$，$AB=BB_1=2BC=2$，$BC_1=\\sqrt{3}$，点 $E$ 为 $A_1C_1$ 的中点。",
+        {
+          "asset": "a001",
+          "caption": "图1"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "(I)",
+          "type": "proof",
+          "stem": "求证：$C_1B\\perp$ 平面 $ABC$；",
+          "answer": {
+            "source": "question_document",
+            "content": "证明见解析"
+          },
+          "analysis": "$\\because AB\\perp$ 平面 $BB_1C_1C$，$C_1B\\subset$ 平面 $CBB_1C_1$，$\\therefore AB\\perp C_1B$。在 $\\triangle CBC_1$ 中，$CC_1=BB_1=2$，$BC=1$，$BC_1=\\sqrt{3}$，故 $BC^2+BC_1^2=CC_1^2$，所以 $BC\\perp C_1B$。又 $AB\\cap BC=B$，故 $C_1B\\perp$ 平面 $ABC$。",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q016_2",
+          "label": "(II)",
+          "type": "calculation",
+          "stem": "求二面角 $A-BC-E$ 的大小。",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{\\pi}{3}$"
+          },
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "stem": "在 $\\triangle ABC$ 中，$a\\cos B+\\frac{\\sqrt{3}}{2}b=c$。",
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "(1)",
+          "type": "calculation",
+          "stem": "求 $A$ 的大小；",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{\\pi}{6}$"
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q017_2",
+          "label": "(2)",
+          "type": "calculation",
+          "stem": "再从条件①、条件②、条件③这三个条件选择一个作为已知，使得 $\\triangle ABC$ 存在且唯一确定，求 $BC$ 边上高线的长。条件①：$\\cos B=\\frac{3\\sqrt{21}}{14},b=1$；条件②：$a=2,c=2\\sqrt{3}$；条件③：$b=3,c=\\sqrt{3}$。注：如果选择多个符合要求的条件分别解答，按第一个解答给分。",
+          "answer": {
+            "source": "question_document",
+            "content": "条件①：$\\frac{\\sqrt{21}}{7}$；条件③：$\\frac{3}{2}$"
+          },
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "stem": [
+        "为了解某地中学生使用 $M$、$N$ 两款大语言模型辅助日常学习的情况，对该地的 $80$ 名初中生和 $120$ 名高中生进行简单随机抽样，获得数据如下表：",
+        {
+          "table": {
+            "caption": "中学生使用M、N两款大语言模型情况抽样数据",
+            "header": [
+              " ",
+              "初中生使用",
+              "初中生不使用",
+              "高中生使用",
+              "高中生不使用"
+            ],
+            "rows": [
+              [
+                "M款",
+                "30人",
+                "50人",
+                "70人",
+                "50人"
+              ],
+              [
+                "N款",
+                "60人",
+                "20人",
+                "40人",
+                "80人"
+              ]
+            ]
+          }
+        },
+        "假设所有学生对 $M$、$N$ 两款模型是否使用互相独立。用频率估计概率。"
+      ],
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "(1)",
+          "type": "calculation",
+          "stem": "从该地全体中学生中随机抽取 $1$ 人，估计此人使用 $M$ 款模型的概率 $P$；",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{1}{2}$"
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q018_2",
+          "label": "(2)",
+          "type": "calculation",
+          "stem": "从该地全体初中生中随机抽取 $1$ 人，全体高中生中随机抽取 $2$ 人，记这 $3$ 人中使用 $N$ 款模型的人数为 $X$，估计 $X$ 的分布列；",
+          "answer": {
+            "source": "question_document",
+            "content": "答案见解析"
+          },
+          "analysis": [
+            "根据题中数据，$P(A)$ 估计为 $\\frac{60}{80}=\\frac{3}{4}$，$P(B)$ 估计为 $\\frac{40}{120}=\\frac{1}{3}$。根据题意，随机变量 $X$ 的所有可能取值为 $0,1,2,3$。",
+            "$P(X=0)$ 可估计为 $\\left(1-\\frac{3}{4}\\right)\\left(1-\\frac{1}{3}\\right)^2=\\frac{1}{9}$；$P(X=1)$ 可估计为 $\\left(1-\\frac{3}{4}\\right)C_2^1\\left(1-\\frac{1}{3}\\right)\\frac{1}{3}+\\frac{3}{4}\\left(1-\\frac{1}{3}\\right)^2=\\frac{4}{9}$；$P(X=2)$ 可估计为 $\\frac{3}{4}C_2^1\\left(1-\\frac{1}{3}\\right)\\frac{1}{3}+\\left(1-\\frac{3}{4}\\right)\\frac{1}{3}\\cdot\\frac{1}{3}=\\frac{13}{36}$；$P(X=3)$ 可估计为 $\\frac{3}{4}\\cdot\\frac{1}{3}\\cdot\\frac{1}{3}=\\frac{1}{12}$。",
+            {
+              "table": {
+                "caption": "$X$ 的分布列",
+                "header": [
+                  "X",
+                  "0",
+                  "1",
+                  "2",
+                  "3"
+                ],
+                "rows": [
+                  [
+                    "P",
+                    "$\\frac{1}{9}$",
+                    "$\\frac{4}{9}$",
+                    "$\\frac{13}{36}$",
+                    "$\\frac{1}{12}$"
+                  ]
+                ]
+              }
+            }
+          ],
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q018_3",
+          "label": "(3)",
+          "type": "calculation",
+          "stem": "假设该地某校初中生和高中生人数比为 $3:1$，从该校全体中学生中随机抽取 $1$ 人，记其使用 $M$ 款模型的概率估计值为 $P_1$，比较 $P_1$ 与 (1) 中 $P$ 的大小。（结论不要求证明）",
+          "answer": {
+            "source": "question_document",
+            "content": "$p_1<p$"
+          },
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "stem": "已知 $F_1,F_2$ 分别为椭圆 $C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的左、右焦点，$M$ 为 $C$ 上的动点，其中 $M$ 到 $F_1$ 的最短距离为 $1$，且当 $\\triangle MF_1F_2$ 的面积最大时，$\\triangle MF_1F_2$ 恰好为等边三角形。",
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "(1)",
+          "type": "calculation",
+          "stem": "求椭圆 $C$ 的标准方程；",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{x^2}{4}+\\frac{y^2}{3}=1$"
+          },
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "q019_2",
+          "label": "(2)",
+          "type": "proof",
+          "stem": "斜率为 $k$ 的动直线 $l$ 过点 $F_2$，且与椭圆 $C$ 交于 $A,B$ 两点，线段 $AB$ 的垂直平分线交 $x$ 轴于点 $P$，那么，$\\frac{|PF_2|}{|AB|}$ 是否为定值？若是，请证明你的结论；若不是，请说明理由。",
+          "answer": {
+            "source": "question_document",
+            "content": "为定值，证明见解析"
+          },
+          "pages": [
+            7
+          ]
+        }
+      ],
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "stem": "已知函数 $f(x)$ 的定义域为 $\\mathbf{R}$，$f(x)$ 的导函数为 $f'(x)$，设直线 $l_t$ 是曲线 $y=f(x)$ 在点 $(t,f(t))$ 处的切线，对任意的 $t\\in\\mathbf{R}$，直线 $l_t$ 与 $x$ 轴都有唯一的交点，记交点的横坐标为 $g(t)$，且满足 $g(0)=0$，$g'(t)=e^t-at$。",
+      "parts": [
+        {
+          "id": "q020_1",
+          "label": "(I)",
+          "type": "calculation",
+          "stem": "讨论函数 $g'(t)$ 的单调性；",
+          "answer": {
+            "source": "question_document",
+            "content": "当 $a\\le0$ 时，$g'(t)$ 在 $\\mathbf{R}$ 上单调递增；当 $a>0$ 时，$g'(t)$ 在 $(-\\infty,\\ln a)$ 上单调递减，在 $(\\ln a,+\\infty)$ 上单调递增。"
+          },
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q020_2",
+          "label": "(II)",
+          "type": "calculation",
+          "stem": "若函数 $g(t)$ 在 $\\mathbf{R}$ 上单调递增，求 $a$ 的取值范围；",
+          "answer": {
+            "source": "question_document",
+            "content": "$[0,e]$"
+          },
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q020_3",
+          "label": "(III)",
+          "type": "proof",
+          "stem": "当 $a=1$ 时，求证：$xf(x)f'(x)\\le0$。",
+          "pages": [
+            8
+          ]
+        }
+      ],
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "stem": "已知 $A=\\begin{pmatrix}a_{1,1}&a_{1,2}&\\cdots&a_{1,n}\\\\a_{2,1}&a_{2,2}&\\cdots&a_{2,n}\\\\\\vdots&\\vdots&\\ddots&\\vdots\\\\a_{m,1}&a_{m,2}&\\cdots&a_{m,n}\\end{pmatrix}$ 是一个 $m$ 行 $n$ 列的数表，其中 $m,n\\in\\mathbf{N}^*$ 且 $n\\ge2$，且对任意 $i\\in\\{1,2,\\cdots,m\\}$，$j\\in\\{1,2,\\cdots,n\\}$，都有 $a_{i,j}\\in\\{0,1\\}$。对于 $1\\le p<q\\le n$ 且 $p,q\\in\\mathbf{N}^*$，定义 $S(p,q)=|\\{i\\in\\mathbf{Z}\\mid a_{i,p}=a_{i,q},1\\le i\\le m\\}|$，$|X|$ 表示有限集合 $X$ 的元素个数。",
+      "parts": [
+        {
+          "id": "q021_1",
+          "label": "(1)",
+          "type": "calculation",
+          "stem": "若 $A=\\begin{pmatrix}1&1&1&1\\\\0&1&1&1\\\\0&0&1&1\\\\0&0&0&1\\end{pmatrix}$，写出 $S(1,2),S(2,4)$ 的值；",
+          "answer": {
+            "source": "question_document",
+            "content": "$S(1,2)=3$，$S(2,4)=2$"
+          },
+          "pages": [
+            9
+          ]
+        },
+        {
+          "id": "q021_2",
+          "label": "(2)",
+          "type": "proof",
+          "stem": "当 $n=3$ 时，若 $S(p,q)\\le k$ 恒成立，求证：$k\\ge\\frac{m}{3}$；",
+          "answer": {
+            "source": "question_document",
+            "content": "证明见解析"
+          },
+          "analysis": "考虑 $A$ 的任意一行 $\\{a_{i,1},a_{i,2},a_{i,3}\\}$。由于每个元素只能是 $0$ 或 $1$，则这三个元素中至少有两个是相等的，即在 $(p,q)$ 的三个组合 $(1,2),(1,3),(2,3)$ 中，至少有一个组合满足 $a_{i,p}=a_{i,q}$。按行统计即可得 $A$ 中所有相等元素的对数和至少为 $m$，等价于所有 $(p,q)$ 组合的 $S(p,q)$ 之和满足 $S(1,2)+S(1,3)+S(2,3)\\ge m$。结合条件 $S(p,q)\\le k$，得 $3k\\ge S(1,2)+S(1,3)+S(2,3)\\ge m$，即 $k\\ge\\frac{m}{3}$。",
+          "pages": [
+            9
+          ]
+        },
+        {
+          "id": "q021_3",
+          "label": "(3)",
+          "type": "calculation",
+          "stem": "对给定的 $n$，设 $S(p,q)$ 的最大值为 $k$，求 $\\frac{k}{m}$ 的最大值和最小值。",
+          "answer": {
+            "source": "question_document",
+            "content": "最大值为 $1$；最小值为：当 $n$ 为偶数时 $\\frac{n-2}{2(n-1)}$，当 $n$ 为奇数时 $\\frac{n-1}{2n}$。"
+          },
+          "pages": [
+            9
+          ]
+        }
+      ],
+      "pages": [
+        9
+      ]
+    }
+  ]
+}

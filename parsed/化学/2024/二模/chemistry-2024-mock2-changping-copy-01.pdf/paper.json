@@ -1,0 +1,1076 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2024|二模|昌平|化学|copy-01",
+    "title": "2024北京高三昌平二模化学试题及答案",
+    "year": 2024,
+    "kind": "二模",
+    "subject": "化学",
+    "district": "昌平",
+    "academic_year": "2023-2024"
+  },
+  "source": {
+    "file": "../../../../../raw/化学/2024/二模/chemistry-2024-mock2-changping-copy-01.pdf",
+    "page_count": 13,
+    "sha256": "a94ae7486a79098d28e52e14f71d5c16d223cda6bdb029b3ab40333f4f4b4065"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "已核对第1—12页页图；第13页为广告/下载页，未转录；水印、页脚关注语等噪声已剔除。",
+      "答案位于第11—12页，来源为同一试卷文档，故 answer.source 均标为 question_document；选择题答案表已拆分到各题。",
+      "第17题数据表和第18题合并单元格内容按原卷重复值展开填写。",
+      "部分结构式、装置图、流程图按页图裁剪引用；OCR 中的化学式与上下标已按页图校正。",
+      "已按独立复核意见对照原页返修：q001 other"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "db7e766ea5b6461c6e2d74db4101cf26c80fcd40b1609709c008b636dc219b09",
+      "page": 11,
+      "bbox": [
+        98.4,
+        471.1,
+        466.2,
+        530.0
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "f8dab7348712ef79b009d54e27ab394529468e2cdba8c11263f0319cff0c0fe2",
+      "page": 11,
+      "bbox": [
+        96.3,
+        550.6,
+        270.5,
+        645.2
+      ]
+    }
+  },
+  "materials": {},
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "某光致变色材料主要成分的结构简式如图所示，关于该物质的说法不正确的是 {\"asset\":\"a_s01_p001_f01\",\"caption\":\"题1结构简式\"}",
+      "options": [
+        {
+          "key": "A",
+          "content": "含羰基官能团"
+        },
+        {
+          "key": "B",
+          "content": "含手性碳原子"
+        },
+        {
+          "key": "C",
+          "content": "可与盐酸反应"
+        },
+        {
+          "key": "D",
+          "content": "可发生加成反应"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "下列表述正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "基态 Ti 原子的核外电子排布式：$1s^2 2s^2 2p^6 3s^2 3p^6 4s^2 4p^2$"
+        },
+        {
+          "key": "B",
+          "content": "正丁烷的球棍模型：{\"asset\":\"a_s01_p001_q2_model\",\"caption\":\"正丁烷球棍模型\"}"
+        },
+        {
+          "key": "C",
+          "content": "乙烯中 $\\sigma$ 键与 $\\pi$ 键的数量比为 4:1"
+        },
+        {
+          "key": "D",
+          "content": "$\\mathrm{FeCl_3}$ 溶液中含有的微粒：$\\mathrm{Fe^{3+}}$、$\\mathrm{Cl^-}$、$\\mathrm{Fe(OH)_3}$、$\\mathrm{HCl}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "下列事实中涉及的反应与氧化还原无关的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "用 $\\mathrm{NaOH}$ 溶液吸收 $\\mathrm{CO_2}$"
+        },
+        {
+          "key": "B",
+          "content": "利用铜与浓硫酸加热反应制取 $\\mathrm{SO_2}$"
+        },
+        {
+          "key": "C",
+          "content": "乙醇使紫色酸性 $\\mathrm{KMnO_4}$ 溶液褪色"
+        },
+        {
+          "key": "D",
+          "content": "在船体上镶嵌锌块，可以减缓船体被海水腐蚀"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "下列解释事实的离子方程式不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "氧化钙溶于稀硝酸：$\\mathrm{CaO+2H^+=Ca^{2+}+H_2O}$"
+        },
+        {
+          "key": "B",
+          "content": "向氢氧化镁悬浊液中滴加氯化铵溶液，沉淀溶解：$\\mathrm{Mg(OH)_2+2NH_4^+=Mg^{2+}+2NH_3\\cdot H_2O}$"
+        },
+        {
+          "key": "C",
+          "content": "硫酸铜溶液中加少量的铁粉，溶液蓝色变浅：$\\mathrm{3Cu^{2+}+2Fe=2Fe^{3+}+3Cu}$"
+        },
+        {
+          "key": "D",
+          "content": "向酸性的淀粉-碘化钾溶液中滴加适量双氧水，溶液变蓝：$\\mathrm{2I^-+2H^++H_2O_2=I_2+2H_2O}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": "下列实验中，不能达到实验目的的是 {\"asset\":\"a_s01_p001_q5_fig\",\"caption\":\"题5实验装置图\"}",
+      "options": [
+        {
+          "key": "A",
+          "content": "验证氨气极易溶于水"
+        },
+        {
+          "key": "B",
+          "content": "用四氯化碳萃取碘水中的碘"
+        },
+        {
+          "key": "C",
+          "content": "验证氯气与水反应后的产物具有漂白性"
+        },
+        {
+          "key": "D",
+          "content": "在铁片上获得理想的铜镀层"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": "$\\mathrm{H_2O_2}$ 的一种制备方法如图所示，下列说法不正确的是 {\"asset\":\"a_s01_p002_f01\",\"caption\":\"题6制备方法示意图\"}",
+      "options": [
+        {
+          "key": "A",
+          "content": "反应Ⅰ中乙基蒽醌被氧化为乙基蒽醇"
+        },
+        {
+          "key": "B",
+          "content": "催化剂镍改变了反应速率，未改变反应焓变"
+        },
+        {
+          "key": "C",
+          "content": "制备原理是 $\\mathrm{H_2+O_2\\xlongequal{条件}H_2O_2}$"
+        },
+        {
+          "key": "D",
+          "content": "乙基蒽醌是总反应的催化剂"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": "已知 S、Cl、Se、Br 在元素周期表中的位置如右下图所示。下列对事实解释正确的是 {\"asset\":\"a_s01_p002_q7_fig\",\"caption\":\"题7元素周期表位置图\"}",
+      "options": [
+        {
+          "key": "A",
+          "content": "常温下，$\\mathrm{Cl_2}$ 为气体，$\\mathrm{Br_2}$ 为液体；键能：$\\mathrm{Cl_2>Br_2}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\mathrm{BrCl}$ 中 $\\mathrm{Br}$ 显正价；电负性：$\\mathrm{Cl>Br}$"
+        },
+        {
+          "key": "C",
+          "content": "原子半径：$\\mathrm{S>Cl}$；最外层电子数：$\\mathrm{S<Cl}$"
+        },
+        {
+          "key": "D",
+          "content": "稳定性：$\\mathrm{H_2S>H_2Se}$；$\\mathrm{H_2S}$ 中有氢键"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": "已知 $N_A$ 是阿伏加德罗常数的值，下列说法中正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "标准状况下，22.4 L $\\mathrm{N_2}$ 中含有 $7N_A$ 个中子"
+        },
+        {
+          "key": "B",
+          "content": "60 g 富勒烯（$\\mathrm{C_{60}}$）中含有 $N_A$ 个碳原子"
+        },
+        {
+          "key": "C",
+          "content": "1 mol $\\mathrm{K_2Cr_2O_7}$ 被还原为 $\\mathrm{Cr^{3+}}$ 转移的电子数为 $6N_A$"
+        },
+        {
+          "key": "D",
+          "content": "密闭容器中，2 mol $\\mathrm{SO_2}$ 和 1 mol $\\mathrm{O_2}$ 催化反应后分子总数为 $2N_A$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": "下述实验中均有红棕色气体产生，对比分析所得结论不正确的是 {\"asset\":\"a_s01_p002_q9_fig\",\"caption\":\"题9实验图\"}",
+      "options": [
+        {
+          "key": "A",
+          "content": "①中发生了反应 $\\mathrm{4HNO_3=4NO_2\\uparrow+O_2\\uparrow+2H_2O}$"
+        },
+        {
+          "key": "B",
+          "content": "由②中产生红棕色气体可推测木炭与浓硝酸发生了反应"
+        },
+        {
+          "key": "C",
+          "content": "由③中有红棕色可推测出浓硝酸可能具有挥发性"
+        },
+        {
+          "key": "D",
+          "content": "③的气体产物中检测出 $\\mathrm{CO_2}$，不能得出木炭与浓硝酸发生反应的结论"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": "一种 Zn/CuSe 混合离子软包二次电池装置示意图如右图所示（其中一极产物为 $\\mathrm{Cu_2Se}$ 固体），下列说法正确的是 {\"asset\":\"a_s01_p002_f02\",\"caption\":\"题10电池装置图\"}",
+      "options": [
+        {
+          "key": "A",
+          "content": "放电时：CuSe 为正极反应物，其中 Se 得电子"
+        },
+        {
+          "key": "B",
+          "content": "无论放电或充电，均应选用阳离子交换膜"
+        },
+        {
+          "key": "C",
+          "content": "无论放电或充电，电路中每转移 2 mol 电子就有 2 mol 离子通过离子交换膜"
+        },
+        {
+          "key": "D",
+          "content": "由该装置不能推测出还原性：$\\mathrm{Zn>Cu^+}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "single_choice",
+      "stem": "下列关于常温下的 NaClO 溶液说法不正确的是。资料：25℃时，$K_a(\\mathrm{HClO})=4.0\\times10^{-8}$，$K_{a1}(\\mathrm{H_2CO_3})=4.5\\times10^{-7}$，$K_{a2}(\\mathrm{H_2CO_3})=4.7\\times10^{-11}$",
+      "options": [
+        {
+          "key": "A",
+          "content": "NaClO 溶液显碱性"
+        },
+        {
+          "key": "B",
+          "content": "pH=9.0 的 NaClO 和 HClO 的混合溶液中，$c(\\mathrm{ClO^-})<c(\\mathrm{Na^+})<c(\\mathrm{HClO})$"
+        },
+        {
+          "key": "C",
+          "content": "在酸性条件下可能与 NaCl 溶液反应产生氯气"
+        },
+        {
+          "key": "D",
+          "content": "与少量 $\\mathrm{CO_2}$ 反应的离子方程式为 $\\mathrm{CO_2+ClO^-+H_2O=HClO+HCO_3^-}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "single_choice",
+      "stem": "光电活性共轭高分子在有机发光二极管、聚合物太阳电池领域具备独特优点，是高分子科学的前沿研究方向。一种梯形共轭光电高分子合成如下图：{\"asset\":\"a_s01_p003_f03\",\"caption\":\"题12合成路线\"} 已知：{\"asset\":\"a_s01_p003_f02\",\"caption\":\"题12已知反应\"} 下列说法不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "J 中碳原子有两种杂化方式"
+        },
+        {
+          "key": "B",
+          "content": "生成 $P_S$ 的反应为缩聚反应"
+        },
+        {
+          "key": "C",
+          "content": "$P_S$ 可以和 NaOH 或 HCl 溶液反应"
+        },
+        {
+          "key": "D",
+          "content": "$P_S\\to P_L$ 过程中 $P_L$ 和产物小分子的系数比为 $1:n$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "single_choice",
+      "stem": "常温下，用 $0.01\\,\\mathrm{mol\\cdot L^{-1}}$ NaOH 溶液滴定 $20.00\\,\\mathrm{mL}\\,0.01\\,\\mathrm{mol\\cdot L^{-1}}$ 的某一元酸 HA 溶液，滴定过程中溶液的 pH 随 NaOH 溶液体积变化的曲线如图所示，其中 a 点对应的纵坐标 pH=3.38。下列说法正确的是（忽略稀溶液混合时引起的体积变化） {\"asset\":\"a_s01_p003_f01\",\"caption\":\"题13滴定曲线\"}",
+      "options": [
+        {
+          "key": "A",
+          "content": "HA 的电离常数 $K_a(\\mathrm{HA})=1\\times10^{-6.76}$"
+        },
+        {
+          "key": "B",
+          "content": "b 点对应溶液中存在：$c(\\mathrm{A^-})<c(\\mathrm{HA})$"
+        },
+        {
+          "key": "C",
+          "content": "d 点对应溶液中存在：$c(\\mathrm{A^-})+c(\\mathrm{HA})=0.005\\,\\mathrm{mol\\cdot L^{-1}}$"
+        },
+        {
+          "key": "D",
+          "content": "滴定过程中由水电离产生的 $c(\\mathrm{OH^-})$：$a<b<c<d<e$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "single_choice",
+      "stem": "某小组对 $\\mathrm{CoCl_2}$ 的性质进行探究，实验操作及现象如下，下列说法不正确的是。资料：{\"table\":{\"caption\":\"题14资料\",\"header\":[\"物质\",\"[Co(H₂O)₆]²⁺\",\"[CoCl₄]²⁻\",\"[ZnCl₄]²⁻\"],\"rows\":[[\"溶液中颜色\",\"粉红色\",\"蓝色\",\"无色\"]]}} 实验操作及现象：{\"asset\":\"a_s01_p004_q14_fig\",\"caption\":\"题14实验操作及现象\"}",
+      "options": [
+        {
+          "key": "A",
+          "content": "试管 a 中存在平衡：$\\mathrm{[Co(H_2O)_6]^{2+}+4Cl^-\\rightleftharpoons[CoCl_4]^{2-}+6H_2O}$"
+        },
+        {
+          "key": "B",
+          "content": "由 $b_1$ 中现象可推测稳定性：$\\mathrm{[ZnCl_4]^{2-}<[CoCl_4]^{2-}}$"
+        },
+        {
+          "key": "C",
+          "content": "$b_2$ 中现象可能为产生白色沉淀"
+        },
+        {
+          "key": "D",
+          "content": "推测 $b_3$ 中现象为溶液变为粉红色，因为加入水使各组分离子浓度变化，平衡移动"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "composite",
+      "stem": "（10分）含锂化合物如 $\\mathrm{LiAlH_4}$、$\\mathrm{Li_2O}$ 等有重要的应用。Ⅰ. $\\mathrm{LiAlH_4}$ 是有机合成中常用的还原剂。Ⅱ. 高纯度氧化锂可用于锂电池。一种制备方法是：ⅰ. 向磨细的 $\\mathrm{LiOH\\cdot H_2O}$ 粉末中加入定量的过氧化氢，加热，一定条件下回收得到 $\\mathrm{Li_2O_2\\cdot H_2O_2\\cdot H_2O}$；ⅱ. 真空下焙烧 $\\mathrm{Li_2O_2\\cdot H_2O_2\\cdot H_2O}$，得到 $\\mathrm{Li_2O}$。",
+      "parts": [
+        {
+          "id": "q015_1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": "$\\mathrm{LiAlH_4}$ 中 $\\mathrm{Li^+}$ 与 $[\\mathrm{AlH_4}]^-$ 之间的作用力类型是______。$[\\mathrm{AlH_4}]^-$ 的空间构型是______，中心原子的杂化类型为______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "离子键；正四面体；$\\mathrm{sp^3}$"
+            ]
+          }
+        },
+        {
+          "id": "q015_2",
+          "label": "（2）",
+          "type": "fill_blank",
+          "stem": "$\\mathrm{Li^+}$ 与 $\\mathrm{H^-}$ 具有相同的电子构型，比较 $r(\\mathrm{Li^+})$ 与 $r(\\mathrm{H^-})$ 的大小（其中 $r$ 代表半径），并从原子结构角度说明原因______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$r(\\mathrm{Li^+})<r(\\mathrm{H^-})$；$\\mathrm{Li^+}$ 核电荷数较大，原子核对核外电子的吸引力较大，因此半径较小"
+            ]
+          }
+        },
+        {
+          "id": "q015_3",
+          "label": "（3）",
+          "type": "fill_blank",
+          "stem": "从化合价角度说明 $\\mathrm{LiAlH_4}$ 具有还原性的原因______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "H 为 $-1$ 价，易升高，因此 $\\mathrm{LiAlH_4}$ 具有还原性"
+            ]
+          }
+        },
+        {
+          "id": "q015_4",
+          "label": "（4）",
+          "type": "fill_blank",
+          "stem": "{\"asset\":\"a_s01_p005_q15_4\",\"caption\":\"题15（4）反应物结构\"} 被 $\\mathrm{LiAlH_4}$ 还原后得到产物的名称是______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "3-甲基-1-丁醇"
+            ]
+          }
+        },
+        {
+          "id": "q015_5",
+          "label": "（5）",
+          "type": "fill_blank",
+          "stem": "ⅰ中反应分为2步，写出第一步反应的化学方程式。第一步：______。第二步：$\\mathrm{2LiOOH\\cdot H_2O=Li_2O_2\\cdot H_2O_2\\cdot 2H_2O}$",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$\\mathrm{LiOH\\cdot H_2O+H_2O_2=LiOOH\\cdot H_2O+H_2O}$"
+            ]
+          }
+        },
+        {
+          "id": "q015_6",
+          "label": "（6）",
+          "type": "fill_blank",
+          "stem": "$\\mathrm{Li_2O}$ 晶胞如图所示。已知晶胞参数为 0.4665 nm，阿伏加德罗常数的值为 $N_A$，则 $\\mathrm{Li_2O}$ 的密度为______$\\mathrm{g\\cdot cm^{-3}}$。（$1\\,\\mathrm{nm}=10^{-7}\\,\\mathrm{cm}$） {\"asset\":\"a_s01_p005_f01\",\"caption\":\"$\\mathrm{Li_2O}$ 晶胞\"}",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$\\dfrac{8\\times7+4\\times16}{N_A(0.4665\\times10^{-7})^3}$"
+            ]
+          }
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "stem": "（11分）M在印染、制药等领域有广泛应用，一种合成路线如下。{\"asset\":\"a_s01_p006_f01\",\"caption\":\"题16合成路线\"} 已知：① $\\mathrm{RCl\\xrightarrow{NaCN}RCN\\xrightarrow{H^+}RCOOH}$；② $\\mathrm{R_1COOR_2+R_3^{18}OH\\xrightarrow{一定条件}R_1CO^{18}OR_3+R_2OH}$；③ $\\mathrm{R_1COOR_2\\xrightarrow[②H_2O]{①KBH_4}R_1CH_2OH+R_2OH}$。",
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": "A→B 的反应类型是______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "取代"
+            ]
+          }
+        },
+        {
+          "id": "q016_2",
+          "label": "（2）",
+          "type": "fill_blank",
+          "stem": "B 中含羧基，D 的结构简式是______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$\\mathrm{NC-CH_2-COONa}$"
+            ]
+          }
+        },
+        {
+          "id": "q016_3",
+          "label": "（3）",
+          "type": "fill_blank",
+          "stem": "F 中所含官能团的名称是______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "酯基"
+            ]
+          }
+        },
+        {
+          "id": "q016_4",
+          "label": "（4）",
+          "type": "fill_blank",
+          "stem": "写出 J→K 的化学方程式______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              {
+                "asset": "a001",
+                "caption": "题16（4）答案图"
+              }
+            ]
+          }
+        },
+        {
+          "id": "q016_5",
+          "label": "（5）",
+          "type": "multiple_choice",
+          "stem": "下列说法中正确的是______。",
+          "options": [
+            {
+              "key": "a",
+              "content": "A、E 均能与碳酸氢钠溶液反应"
+            },
+            {
+              "key": "b",
+              "content": "F 中有 3 种化学环境不同的 H 原子"
+            },
+            {
+              "key": "c",
+              "content": "G 为非极性分子"
+            },
+            {
+              "key": "d",
+              "content": "L 与甲醇是同系物"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "a",
+              "b"
+            ]
+          }
+        },
+        {
+          "id": "q016_6",
+          "label": "（6）",
+          "type": "fill_blank",
+          "stem": "G 的同分异构体乙醛与 F 反应得到 J 的一种同分异构体 J′，J′ 的结构简式是______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              {
+                "asset": "a002",
+                "caption": "题16（6）答案图"
+              }
+            ]
+          }
+        }
+      ],
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "stem": "（9分）以 $\\mathrm{CO_2}$ 和 $\\mathrm{H_2}$ 为原料制备甲醇是实现 $\\mathrm{CO_2}$ 资源化利用的方式之一。反应原理为 反应Ⅰ：$\\mathrm{CO_2(g)+3H_2(g)\\rightleftharpoons CH_3OH(g)+H_2O(g)}\\quad \\Delta H_1=-49.0\\,\\mathrm{kJ\\cdot mol^{-1}}$；除生成甲醇外，还会生成副产物 CO：反应Ⅱ：$\\mathrm{CO_2(g)+H_2(g)\\rightleftharpoons CO(g)+H_2O(g)}\\quad \\Delta H_2=+41.2\\,\\mathrm{kJ\\cdot mol^{-1}}$。",
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": "右图中，曲线______（选填 i、ii 或 iii）能表示反应Ⅰ的平衡常数 $K$ 与温度 $T$ 的关系。{\"asset\":\"a_s01_p007_f02\",\"caption\":\"题17（1）图\"}",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "iii"
+            ]
+          }
+        },
+        {
+          "id": "q017_2",
+          "label": "（2）",
+          "type": "fill_blank",
+          "stem": "某温度下，向容积为 2.0 L 的恒容密闭容器中充入 1.0 mol $\\mathrm{CO_2(g)}$ 和 2.0 mol $\\mathrm{H_2(g)}$ 模拟反应Ⅰ（即控制条件使只发生反应Ⅰ）。反应达到平衡状态时，测得 $c(\\mathrm{CH_3OH})=0.25\\,\\mathrm{mol/L}$。计算该温度下的平衡常数 $K=$______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "16"
+            ]
+          }
+        },
+        {
+          "id": "q017_3",
+          "label": "（3）",
+          "type": "composite",
+          "stem": "在不同温度下，向等容积的反应器中，分别通入等量、相同比例的 $\\mathrm{CO_2}$ 和 $\\mathrm{H_2}$ 的混合气体，反应相同时间后，测得甲醇产率与催化剂活性、温度关系如右图所示。{\"asset\":\"a_s01_p007_f03\",\"caption\":\"题17（3）图\"}",
+          "parts": [
+            {
+              "id": "q017_3_1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "图中一定不处于化学平衡状态的点是______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "AB"
+                ]
+              }
+            },
+            {
+              "id": "q017_3_2",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "解释产率 A<B 的可能原因______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "温度升高，反应速率快，因此甲醇产率 B 比 A 高"
+                ]
+              }
+            },
+            {
+              "id": "q017_3_3",
+              "label": "③",
+              "type": "fill_blank",
+              "stem": "已知催化剂对副反应没有影响。解释当温度高于 500 K，甲醇产率逐渐下降的原因可能是______、______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "若此时反应已平衡，因为主反应是放热反应，温度升高，主反应平衡逆移，甲醇产率降低；副反应是吸热反应，温度升高，副反应平衡正移，使 $\\mathrm{CO_2}$ 和 $\\mathrm{H_2}$ 浓度减小，使主反应逆向移动，甲醇产率降低；若此时反应未平衡，因为升高温度，催化剂活性降低，主反应速率降低，相同时间内，甲醇产率降低；若此时反应未平衡，因为升高温度，副反应速率增大，使 $\\mathrm{CO_2}$ 和 $\\mathrm{H_2}$ 浓度减小，主反应速率降低，相同时间内，甲醇产率降低。（答出任意两点即可）"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "q017_4",
+          "label": "（4）",
+          "type": "fill_blank",
+          "stem": "中国科学家研制出了一种具有反应和分离“双功能分子筛催化膜”反应器，使用该反应器制甲醇时，能大幅度提高二氧化碳转化率，其原理如下图所示：{\"asset\":\"a_s01_p007_f01\",\"caption\":\"题17（4）双功能分子筛催化膜反应器原理\"} 在不同反应器中，$\\mathrm{CO_2}$ 转化率和甲醇选择性[$\\dfrac{n(\\text{转化为甲醇的二氧化碳})}{n(\\text{消耗的二氧化碳})}\\times100\\%$]的相关实验数据如下表所示：{\"table\":{\"caption\":\"题17（4）实验数据\",\"header\":[\"实验组\",\"反应器\",\"压强/MPa\",\"温度/K\",\"n(H₂)/n(CO₂)\",\"CO₂的平衡转化率/%\",\"甲醇选择性/%\"],\"rows\":[[\"①\",\"普通催化反应器\",\"3\",\"533\",\"3\",\"21.9\",\"67.3\"],[\"②\",\"双功能分子筛催化膜反应器\",\"3\",\"533\",\"3\",\"36.1\",\"100\"]]}} 分析该双功能分子筛催化膜反应器的优点有：CO₂ 的平衡转化率明显升高；①______；②______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "甲醇的选择性达到 100%",
+              "可以将产物甲醇和 H₂O 分离"
+            ]
+          }
+        }
+      ],
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "stem": "（13分）电镀污泥（主要成分是 CuO，含有 $\\mathrm{Fe_2O_3}$ 等）是电镀废水处理过程中产生的废弃物，其无害化处理和资源化回收技术一直是研究热点。一种综合回收的工艺路线如下：{\"asset\":\"a_s01_p008_f03\",\"caption\":\"题18工艺路线\"} 资料：ⅰ. 萃取剂由 N902（可用 HR 表示）溶解在煤油中制得，萃取金属离子的反应如下：$\\mathrm{M^{n+}(aq)+nHR(org)\\rightleftharpoons MR_n(org)+nH^+(aq)}$（$\\mathrm{M^{n+}}$：$\\mathrm{Cu^{2+}}$、$\\mathrm{Fe^{3+}}$；org：有机相；aq：水相）。ⅱ. 常用分配系数表示萃取达到平衡时溶质 X 在两溶剂中的浓度之比，常用萃取率表示有机相中溶质 X 的物质的量与初始总物质的量之比。即：分配系数$=\\dfrac{c_{\\mathrm{org}}(X)}{c_{\\mathrm{aq}}(X)}$，萃取率$=\\dfrac{n_{\\mathrm{org}}(X)}{n_{\\text{总}}(X)}\\times100\\%$。",
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": "浸出时，反应的离子方程式主要是：______、$\\mathrm{CuO+2H^+=Cu^{2+}+H_2O}$。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$\\mathrm{Fe_2O_3+6H^+=2Fe^{3+}+3H_2O}$"
+            ]
+          }
+        },
+        {
+          "id": "q018_2",
+          "label": "（2）",
+          "type": "fill_blank",
+          "stem": "操作ⅰ是______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "萃取分液"
+            ]
+          }
+        },
+        {
+          "id": "q018_3",
+          "label": "（3）",
+          "type": "fill_blank",
+          "stem": "操作ⅱ中发生反应的离子方程式为______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$\\mathrm{Fe^{3+}+3NH_3\\cdot H_2O=Fe(OH)_3\\downarrow+3NH_4^+}$"
+            ]
+          }
+        },
+        {
+          "id": "q018_4",
+          "label": "（4）",
+          "type": "composite",
+          "stem": "本实验中 $\\mathrm{Cu^{2+}}$ 的分配系数为 50。",
+          "parts": [
+            {
+              "id": "q018_4_1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "一次性取用 20 mL 萃取剂与 100 mL 浸出液充分振荡。$\\mathrm{Cu^{2+}}$ 的萃取率为______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "90.9%"
+                ]
+              }
+            },
+            {
+              "id": "q018_4_2",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "相关研究认为可采用多级萃取获得更高的萃取率。一种三级萃取的设计示意图及模拟实验得到的数据表如下：{\"asset\":\"a_s01_p008_f01\",\"caption\":\"题18（4）三级萃取示意图\"} {\"table\":{\"caption\":\"题18（4）三级萃取数据\",\"header\":[\"萃取处理\",\"总萃取率%\"],\"rows\":[[\"1级\",\"83.3%\"],[\"2级\",\"97.2%\"],[\"3级\",\"99.9%\"]]}} 通过比较①和②中______（填“1级”、“2级”或“3级”）中 $\\mathrm{Cu^{2+}}$ 的萃取率，可分析得到结论：多级萃取的效果好于一次性萃取。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "2级"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "q018_5",
+          "label": "（5）",
+          "type": "composite",
+          "stem": "实验表明，有机相中的铜离子可被硫酸反萃，所用硫酸浓度不同，会影响铜反萃率，经过足够长的时间后，实验结果如图所示。{\"asset\":\"a_s01_p008_f02\",\"caption\":\"题18（5）铜反萃率曲线\"}",
+          "parts": [
+            {
+              "id": "q018_5_1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "结合化学用语解释随硫酸浓度增大，铜反萃率提升的原因：______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "$\\mathrm{Cu^{2+}(aq)+2HR(org)\\rightleftharpoons CuR_2(org)+2H^+(aq)}$，$c(\\mathrm{H^+})$ 增大，平衡逆移，$c(\\mathrm{Cu^{2+}})$ 增大，铜反萃率提升"
+                ]
+              }
+            },
+            {
+              "id": "q018_5_2",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "在硫酸浓度为 $2\\,\\mathrm{mol\\cdot L^{-1}}$ 时，其他条件不变，只升高温度，______（“能”、“不能”、“无法判断”）提升反萃率，理由是______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "无法判断；没有萃取反应的热效应（$\\Delta H$）数据，因此无法判断当温度升高时，反萃平衡的移动方向"
+                ]
+              }
+            },
+            {
+              "id": "q018_5_3",
+              "label": "③",
+              "type": "multiple_choice",
+              "stem": "下列说法正确的是______。",
+              "options": [
+                {
+                  "key": "a",
+                  "content": "一般选用 $4\\,\\mathrm{mol\\cdot L^{-1}}$ 硫酸进行本步操作"
+                },
+                {
+                  "key": "b",
+                  "content": "反萃后得到 $\\mathrm{CuSO_4}$ 晶体的操作是：蒸发浓缩、趁热过滤、洗涤干燥"
+                },
+                {
+                  "key": "c",
+                  "content": "操作后 HR 可循环利用"
+                }
+              ],
+              "answer": {
+                "source": "question_document",
+                "choices": [
+                  "a",
+                  "c"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "stem": "（15分）探究配制不同金属离子-氨配体溶液的差异性，实验操作及现象如下：{\"table\":{\"caption\":\"题19实验操作及现象\",\"header\":[\"实验序号\",\"操作\",\"现象\"],\"rows\":[[\"实验 i：[Cu(NH₃)₄]²⁺ 的配制；实验 i-a\",\"在试管内混合 CuSO₄ 溶液和 NaOH 溶液，再加入过量的 2 mol·L⁻¹ NH₃·H₂O\",\"产生蓝色沉淀，加入 NH₃·H₂O 后沉淀少部分溶解，溶液变浑浊，静置后上层为深蓝色溶液。\"],[\"实验 i：[Cu(NH₃)₄]²⁺ 的配制；实验 i-b\",\"在试管内混合 CuSO₄ 溶液和 NaOH 溶液，再加入过量的 6 mol·L⁻¹ NH₃·H₂O\",\"产生蓝色沉淀，加入 NH₃·H₂O 后沉淀大部分溶解，溶液变浑浊，静置后上层为深蓝色溶液。\"],[\"实验 i：[Cu(NH₃)₄]²⁺ 的配制；实验 i-c\",\"在试管内混合 CuSO₄ 溶液和 NH₃·H₂O 溶液，再加入过量的 2 mol·L⁻¹ NH₃·H₂O\",\"产生蓝色沉淀，加入 NH₃·H₂O 后沉淀完全溶解，得到澄清的深蓝色溶液。\"],[\"实验 ii：[Co(NH₃)₆]²⁺ 的配制；实验 ii-a\",\"在试管内混合 CoCl₂ 溶液和过量 6 mol·L⁻¹ NH₃·H₂O\",\"得到浅青色沉淀，沉淀未见明显溶解。\"],[\"实验 ii：[Co(NH₃)₆]²⁺ 的配制；实验 ii-b\",\"在试管内混合 CoCl₂ 溶液和过量 14 mol·L⁻¹ NH₃·H₂O\",\"得到浅青色沉淀，沉淀未见明显溶解。\"],[\"实验 iii：[Ag(NH₃)₂]⁺ 的配制；实验 iii\",\"在试管内混合 AgNO₃ 溶液和 NaOH 溶液，再加入过量的 2 mol·L⁻¹ NH₃·H₂O\",\"产生白色沉淀，加入 NH₃·H₂O 后沉淀完全溶解，得到无色溶液。\"]]}} 资料：①饱和氨水的浓度约为 $14\\,\\mathrm{mol\\cdot L^{-1}}$；②$\\mathrm{Co(OH)_2}$ 为浅青色沉淀；③$[\\mathrm{Co(NH_3)_6}]^{2+}$ 溶液为红色，在活性炭催化下转化为橙黄色的 $[\\mathrm{Co(NH_3)_6}]^{3+}$ 溶液。",
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": "实验 i-a 中生成蓝色沉淀的离子方程式为______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$\\mathrm{Cu^{2+}+2OH^-=Cu(OH)_2\\downarrow}$"
+            ]
+          }
+        },
+        {
+          "id": "q019_2",
+          "label": "（2）",
+          "type": "fill_blank",
+          "stem": "有研究认为蓝色沉淀中还有 $\\mathrm{Cu_2(OH)_2SO_4}$ 成分，其可以溶于稀酸。检验蓝色沉淀中不止含 $\\mathrm{Cu(OH)_2}$ 的实验操作为：将蓝色沉淀过滤，充分洗涤后，______（填后续操作和现象）。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "加入足量稀 HCl，固体全部溶解后再加入 BaCl₂ 溶液，产生白色沉淀"
+            ]
+          }
+        },
+        {
+          "id": "q019_3",
+          "label": "（3）",
+          "type": "fill_blank",
+          "stem": "对比实验 i-a 和实验 i-b，从平衡移动角度，结合化学用语解释 $\\mathrm{NH_3\\cdot H_2O}$ 对 $[\\mathrm{Cu(NH_3)_4}]^{2+}$ 生成有一定促进作用的原因______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$\\mathrm{Cu(OH)_2(s)\\rightleftharpoons Cu^{2+}(aq)+2OH^-(aq)}$，$c(\\mathrm{NH_3\\cdot H_2O})$ 增大，$\\mathrm{Cu^{2+}+4NH_3\\cdot H_2O\\rightleftharpoons[Cu(NH_3)_4]^{2+}+4H_2O}$，使沉淀溶解平衡正移，$\\mathrm{Cu(OH)_2}$ 更多地转化为 $[\\mathrm{Cu(NH_3)_4}]^{2+}$"
+            ]
+          }
+        },
+        {
+          "id": "q019_4",
+          "label": "（4）",
+          "type": "composite",
+          "stem": "对比实验 i-a 和实验 i-c 中再加入过量氨水前的反应，推测 $\\mathrm{NH_4^+}$ 对 $[\\mathrm{Cu(NH_3)_4}]^{2+}$ 生成有一定促进作用。设计下图所示实验：在 1、2 试管内分别完成对实验 i-a 的重复，再分别加入不同试剂。实验现象证实了预测。{\"asset\":\"a_s01_p009_f01\",\"caption\":\"题19（4）实验装置\"}",
+          "parts": [
+            {
+              "id": "q019_4_1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "x 的化学式是______；$c=$______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "Na₂SO₄；1"
+                ]
+              }
+            },
+            {
+              "id": "q019_4_2",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "实验现象是______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "试管 1 中沉淀溶解，2 中不溶解"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "q019_5",
+          "label": "（5）",
+          "type": "fill_blank",
+          "stem": "从平衡移动角度，结合化学用语，解释 $\\mathrm{NH_4^+}$ 对 $[\\mathrm{Cu(NH_3)_4}]^{2+}$ 生成有一定促进作用的原因______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$\\mathrm{Cu(OH)_2(s)\\rightleftharpoons Cu^{2+}(aq)+2OH^-(aq)}$，$c(\\mathrm{NH_4^+})$ 增大时，$\\mathrm{NH_4^+}$ 与 $\\mathrm{OH^-}$ 反应产生 $\\mathrm{NH_3\\cdot H_2O}$，增大了 $c(\\mathrm{NH_3\\cdot H_2O})$，同时减少了 $c(\\mathrm{OH^-})$，使沉淀溶解平衡正移，$c(\\mathrm{Cu^{2+}})$ 增加，促进 $\\mathrm{Cu^{2+}+4NH_3\\cdot H_2O\\rightleftharpoons[Cu(NH_3)_4]^{2+}+4H_2O}$ 平衡正移。"
+            ]
+          }
+        },
+        {
+          "id": "q019_6",
+          "label": "（6）",
+          "type": "composite",
+          "stem": "针对实验 ii 未能成功配制 $[\\mathrm{Co(NH_3)_6}]^{2+}$ 溶液，结合以上分析，提出改进方案：",
+          "parts": [
+            {
+              "id": "q019_6_1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "在实验 ii-a 的基础上继续加入______，即可成功配制。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "10滴 1 mol/L (NH₄)₂SO₄ 溶液"
+                ]
+              }
+            },
+            {
+              "id": "q019_6_2",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "验证配制成功的操作及实验现象是：取①的上层红色清液，加入少许活性炭振荡试管，溶液转为橙黄色，反应的离子方程式为：______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "$\\mathrm{4[Co(NH_3)_6]^{2+}+O_2+4NH_4^++2H_2O\\xrightarrow{\\text{活性炭}}4[Co(NH_3)_6]^{3+}+4NH_3\\cdot H_2O}$"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "q019_7",
+          "label": "（7）",
+          "type": "fill_blank",
+          "stem": "综合以上分析，配制不同金属离子-氨配体溶液的难易程度存在差异性，推测可能与以下因素有关：配位数、______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "氢氧化物提供金属阳离子的难易程度、金属阳离子和 NH₃ 配位的难易程度"
+            ]
+          }
+        }
+      ],
+      "pages": [
+        9,
+        10
+      ]
+    }
+  ]
+}

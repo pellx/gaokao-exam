@@ -1,0 +1,1111 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2024|一模|门头沟|数学|copy-02",
+    "title": "2024北京门头沟高三一模数学试题及答案",
+    "year": 2024,
+    "kind": "一模",
+    "subject": "数学",
+    "district": "门头沟",
+    "academic_year": "2023-2024"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2024/一模/math-2024-mock1-mentougou-copy-02.pdf",
+    "page_count": 12,
+    "sha256": "cb599c9778bf27ca0e2b27d42cbf5b87502e41f74f18360ad8fa05a0f528d097"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "实际核对了源PDF第1—12页；第1—4页为试题，第5—12页为参考答案。",
+      "第12页第21（Ⅲ）的证明在源文件中止于“②”，后续结论未出现。",
+      "第3页统计表第三行按题干与参考答案核为“探亲”。",
+      "仅登记并引用题10、题16的试题配图；答案页中的辅助图未登记。",
+      "已剔除页眉页脚及扫描噪声。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "5fce1215b03ba3ffce2aec50518490616247c96e8cab9d2960d5736af532718d",
+      "page": 2,
+      "bbox": [
+        407.2,
+        44.2,
+        539.8,
+        177.6
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "6d7f0a0e98d27eeed1112a78768b097a1b2986f076875ad44a69365d9ee1ac3d",
+      "page": 2,
+      "bbox": [
+        409.6,
+        616.7,
+        542.2,
+        764.8
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知集合$A=\\{0,1,2,3\\}$，集合$B=\\{x|1<x<4\\}$，则$A\\cap B=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\{2,3\\}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\{0,1,2\\}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\{1,2\\}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\{1,2,3\\}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "在复平面内，复数$z$满足$iz=3-4i$，则$z$的虚部为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$3i$"
+        },
+        {
+          "key": "B",
+          "content": "$-3i$"
+        },
+        {
+          "key": "C",
+          "content": "$3$"
+        },
+        {
+          "key": "D",
+          "content": "$-3$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "下列函数中，既是奇函数又在$(0,+\\infty)$上单调递增的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$y=x^{\\frac{1}{2}}$"
+        },
+        {
+          "key": "B",
+          "content": "$y=\\frac{1}{x}$"
+        },
+        {
+          "key": "C",
+          "content": "$y=\\tan x$"
+        },
+        {
+          "key": "D",
+          "content": "$y=x|x|$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知双曲线$C$经过点$(0,1)$，离心率为$2$，则$C$的标准方程为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$x^2-\\frac{y^2}{3}=1$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{x^2}{3}-y^2=1$"
+        },
+        {
+          "key": "C",
+          "content": "$y^2-\\frac{x^2}{3}=1$"
+        },
+        {
+          "key": "D",
+          "content": "$\\frac{y^2}{3}-x^2=1$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知等差数列$\\{a_n\\}$的前$n$项和为$S_n$，若$S_3=30$，$a_8=4$，则$S_9=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$54$"
+        },
+        {
+          "key": "B",
+          "content": "$63$"
+        },
+        {
+          "key": "C",
+          "content": "$72$"
+        },
+        {
+          "key": "D",
+          "content": "$135$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "设$a>0$，$b>0$，则“$\\lg(a+b)>0$”是“$\\lg(ab)>0$”的",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分而不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要而不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充分必要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "在$\\triangle ABC$中，$\\angle A=120^\\circ$，$a=\\sqrt{19}$，$b-c=1$，则$\\triangle ABC$的面积为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{3\\sqrt{3}}{2}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{3}{2}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac{3\\sqrt{3}}{4}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\frac{3}{4}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "在$\\triangle ABC$中，$AB=4$，$AC=3$，且$|\\overrightarrow{AB}+\\overrightarrow{AC}|=|\\overrightarrow{AB}-\\overrightarrow{AC}|$，则$\\overrightarrow{AB}\\cdot\\overrightarrow{BC}=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$16$"
+        },
+        {
+          "key": "B",
+          "content": "$-16$"
+        },
+        {
+          "key": "C",
+          "content": "$20$"
+        },
+        {
+          "key": "D",
+          "content": "$-20$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "在平面直角坐标系中，记$d$为点$P(\\cos\\theta,\\sin\\theta)$到直线$kx-y-3k+4=0$的距离，则当$\\theta,k$变化时，$d$的最大值与最小值之差为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$2$"
+        },
+        {
+          "key": "B",
+          "content": "$3$"
+        },
+        {
+          "key": "C",
+          "content": "$4$"
+        },
+        {
+          "key": "D",
+          "content": "$6$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "score": 4,
+      "stem": [
+        "如图，正方体$ABCD-A_1B_1C_1D_1$中，点$P$为线段$BC_1$上的动点，则下列结论正确的个数是",
+        {
+          "asset": "a001",
+          "caption": "图10"
+        },
+        "①三棱锥$A-D_1PC$的体积为定值；",
+        "②直线$AP$与平面$ACD_1$所成的角的大小不变；",
+        "③直线$AP$与$A_1D$所成的角的大小不变；",
+        "④$A_1C\\perp DP$."
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$1$"
+        },
+        {
+          "key": "B",
+          "content": "$2$"
+        },
+        {
+          "key": "C",
+          "content": "$3$"
+        },
+        {
+          "key": "D",
+          "content": "$4$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "$\\left(\\frac{1}{x}-2x\\right)^6$的展开式中常数项为______。（用数字作答）",
+      "answer": {
+        "source": "question_document",
+        "content": "-160"
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "已知抛物线$C:y^2=4x$的焦点为$F$，点$M$在$C$上，若$|MF|=3$，则$M$到直线$x=-2$的距离为______。",
+      "answer": {
+        "source": "question_document",
+        "content": "4"
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "若函数$f(x)=2\\sin\\frac{x}{2}\\cos\\frac{x}{2}+A\\cos x(A>0)$的最大值为$\\sqrt{2}$，则$A=$______，$f\\left(\\frac{\\pi}{12}\\right)=$______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "1",
+          "$\\frac{\\sqrt{6}}{2}$"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "已知数列$\\{a_n\\}$是各项均为正数的等比数列，$S_n$为其前$n$项和，$a_1a_3=16$，$S_3=14$，则$a_2=$______；记$T_n=a_1a_2\\cdots a_n(n=1,2,\\cdots)$，若存在$n_0\\in\\mathbf{N}^*$使得$T_n$最大，则$n_0$的值为______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "4",
+          "3或4"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": [
+        "设$a\\in\\mathbf{R}$，函数$f(x)=\\begin{cases}2^x-a,&x<1,\\\\x^2-3ax+2a^2,&x\\ge1\\end{cases}$，给出下列四个结论：",
+        "①当$a=1$时，$f(x)$的最小值为$-\\frac{1}{4}$；",
+        "②存在$a>0$，使得$f(x)$只有一个零点；",
+        "③存在$a>0$，使得$f(x)$有三个不同零点；",
+        "④$\\forall a\\in(-\\infty,0)$，$f(x)$在$\\mathbf{R}$上是单调递增函数。",
+        "其中所有正确结论的序号是______。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "②③"
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "score": 13,
+      "stem": [
+        "如图，在四棱锥$P-ABCD$中，$PA\\perp$平面$ABCD$，$AB\\perp AD$，$AD\\parallel BC$，$BC=\\frac{1}{2}AD$，$PA=AB=2$，$E$为棱$PD$的中点。",
+        {
+          "asset": "a002",
+          "caption": "图16"
+        }
+      ],
+      "pages": [
+        2
+      ],
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "（Ⅰ）",
+          "type": "proof",
+          "stem": "求证：$EC\\parallel$平面$PAB$；",
+          "answer": {
+            "source": "question_document",
+            "content": "$EC\\parallel$平面$PAB$。",
+            "rubric": [
+              {
+                "content": "取$PA$中点$F$，连接$BF,EF$。在$\\triangle PAD$中，$E,F$分别为$PD,PA$的中点，所以$EF\\parallel AD$，$EF=\\frac{1}{2}AD$。",
+                "score": 1
+              },
+              {
+                "content": "因为$AD\\parallel BC$，$BC=\\frac{1}{2}AD$，所以$BC\\parallel EF$，$BC=EF$。",
+                "score": 1
+              },
+              {
+                "content": "所以四边形$BCEF$为平行四边形，因此$EC\\parallel BF$。",
+                "score": 1
+              },
+              {
+                "content": "又因为$EC\\not\\subset$平面$PAB$，$BF\\subset$平面$PAB$。",
+                "score": 1
+              },
+              {
+                "content": "所以$EC\\parallel$平面$PAB$。",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            2
+          ]
+        },
+        {
+          "id": "q016_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "当$PC=3$时，求直线$PC$与平面$BCE$所成角的正弦值。",
+          "answer": {
+            "source": "question_document",
+            "content": "直线$PC$与平面$BCE$所成角的正弦值为$\\frac{2\\sqrt{5}}{15}$。",
+            "rubric": [
+              {
+                "content": "因为$PA\\perp$平面$ABCD$，$AD,AB\\subset$平面$ABCD$，所以$PA\\perp AD$，$PA\\perp AB$。又因为$AD\\perp AB$，所以建立空间直角坐标系$A-xyz$。",
+                "score": 1
+              },
+              {
+                "content": "由$BC\\perp$平面$PAB$，得$BC\\perp PB$。",
+                "score": 1
+              },
+              {
+                "content": "在$\\mathrm{Rt}\\triangle PBC$中，$PB=2\\sqrt{2}$，$PC=3$，可得$BC=1$；又$BC=\\frac{1}{2}AD$，所以$AD=2$。",
+                "score": 1
+              },
+              {
+                "content": "$B(2,0,0),C(2,1,0),P(0,0,2),E(0,1,1)$，$\\overrightarrow{PC}=(2,1,-2)$，$\\overrightarrow{BC}=(0,1,0)$，$\\overrightarrow{BE}=(-2,1,1)$。",
+                "score": 1
+              },
+              {
+                "content": "设平面$BCE$的法向量为$\\mathbf{n}=(x,y,z)$，则$\\mathbf{n}\\cdot\\overrightarrow{BC}=0$，$\\mathbf{n}\\cdot\\overrightarrow{BE}=0$，即$y=0$，$-2x+y+z=0$。令$x=1$，则$z=2$，可取$\\mathbf{n}=(1,0,2)$。",
+                "score": 2
+              },
+              {
+                "content": "$\\cos\\langle\\mathbf{n},\\overrightarrow{PC}\\rangle=\\frac{2-4}{\\sqrt{9}\\cdot\\sqrt{5}}=-\\frac{2\\sqrt{5}}{15}$。",
+                "score": 1
+              },
+              {
+                "content": "设直线$PC$与平面$BCE$所成角为$\\theta$，则$\\sin\\theta=|\\cos\\langle\\mathbf{n},\\overrightarrow{PC}\\rangle|=\\frac{2\\sqrt{5}}{15}$。",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "score": 14,
+      "stem": [
+        "设函数$f(x)=2\\sin(\\omega x+\\varphi)\\left(\\omega>0,|\\varphi|<\\frac{\\pi}{2}\\right)$，已知$\\forall x\\in\\mathbf{R}$，$f(x)\\le f\\left(\\frac{\\pi}{12}\\right)$，$f(x)$在区间$\\left[\\frac{\\pi}{12},\\frac{7\\pi}{12}\\right]$上单调，再从条件①、条件②、条件③这三个条件中选择一个作为已知，使函数$f(x)$存在。",
+        "条件①：$\\left(\\frac{\\pi}{3},0\\right)$为函数$y=f(x)$的图象的一个对称中心；",
+        "条件②：直线$x=\\frac{7\\pi}{12}$为函数$y=f(x)$的图象的一条对称轴；",
+        "条件③：函数$f(x)$的图象可由$y=\\sin 2x$的图象平移得到。",
+        "注：如果选择的条件不符合要求，得$0$分；如果选择多个符合要求的条件分别解答，按第一个解答计分。"
+      ],
+      "pages": [
+        3
+      ],
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求$\\omega,\\varphi$的值；",
+          "answer": {
+            "source": "question_document",
+            "content": "选择条件①或条件②，均有$\\omega=2$，$\\varphi=\\frac{\\pi}{3}$。",
+            "rubric": [
+              {
+                "content": "因为$f(x)=2\\sin(\\omega x+\\varphi)$，所以$f(x)$的最大值为$2$。又$\\forall x\\in\\mathbf{R}$，$f(x)\\le f\\left(\\frac{\\pi}{12}\\right)$，所以$f\\left(\\frac{\\pi}{12}\\right)=2$。",
+                "score": 2
+              },
+              {
+                "content": "选择条件①：由$f(x)$在$\\left[\\frac{\\pi}{12},\\frac{7\\pi}{12}\\right]$上单调，且$\\left(\\frac{\\pi}{3},0\\right)$为图象的一个对称中心，得$\\frac{T}{4}=\\frac{\\pi}{3}-\\frac{\\pi}{12}=\\frac{\\pi}{4}$，故$T=\\pi$。",
+                "score": 1
+              },
+              {
+                "content": "因为$\\omega>0$，所以$\\omega=\\frac{2\\pi}{T}=2$。",
+                "score": 1
+              },
+              {
+                "content": "此时$f(x)=2\\sin(2x+\\varphi)$。",
+                "score": 1
+              },
+              {
+                "content": "当$x=\\frac{\\pi}{3}$时，$2\\times\\frac{\\pi}{3}+\\varphi=\\pi+2k\\pi,k\\in\\mathbf{Z}$。",
+                "score": 1
+              },
+              {
+                "content": "即$\\varphi=\\frac{\\pi}{3}+2k\\pi,k\\in\\mathbf{Z}$。",
+                "score": 1
+              },
+              {
+                "content": "因为$|\\varphi|<\\frac{\\pi}{2}$，所以$\\varphi=\\frac{\\pi}{3}$，此时$k=0$。",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q017_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "当$x\\in\\left[-\\frac{\\pi}{4},\\frac{\\pi}{4}\\right]$时，若曲线$y=f(x)$与直线$y=m$恰有一个公共点，求$m$的取值范围。",
+          "answer": {
+            "source": "question_document",
+            "content": "$m$的取值范围是$[-1,1)\\cup\\{2\\}$。",
+            "rubric": [
+              {
+                "content": "由（Ⅰ）得$f(x)=2\\sin\\left(2x+\\frac{\\pi}{3}\\right)$。因为$-\\frac{\\pi}{4}\\le x\\le\\frac{\\pi}{4}$，所以$-\\frac{\\pi}{6}\\le2x+\\frac{\\pi}{3}\\le\\frac{5\\pi}{6}$。",
+                "score": 1
+              },
+              {
+                "content": "当且仅当$2x+\\frac{\\pi}{3}=\\frac{\\pi}{2}$，即$x=\\frac{\\pi}{12}$时，$f(x)$取得最大值$2$。",
+                "score": 1
+              },
+              {
+                "content": "当且仅当$2x+\\frac{\\pi}{3}=-\\frac{\\pi}{6}$，即$x=-\\frac{\\pi}{4}$时，$f(x)$取得最小值$-1$。",
+                "score": 1
+              },
+              {
+                "content": "又当$2x+\\frac{\\pi}{3}=\\frac{5\\pi}{6}$，即$x=\\frac{\\pi}{4}$时，$f\\left(\\frac{\\pi}{4}\\right)=2\\sin\\frac{5\\pi}{6}=1$。",
+                "score": 1
+              },
+              {
+                "content": "结合图象可得$m$的取值范围是$[-1,1)\\cup\\{2\\}$。",
+                "score": 2
+              }
+            ]
+          },
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "score": 13,
+      "stem": [
+        "2024年1月11日，记者从门头沟区两会上获悉，目前国道109新线高速公路（简称新高速）全线35座桥梁主体结构已全部完成，项目整体进度已达到95%，预计今年上半年开始通车，通车后从西六环到门头沟区清水镇车程将缩短到40分钟。新高速全线设置主线收费站两处（分别位于安家庄和西台子）和匝道收费站四处（分别位于雁翅、火村、清水和斋堂）。新高速的建成为市民出行带来了很大便利，为此有关部门特意从门头沟区某居民小区中随机抽取了200位打算利用新高速出行的居民，对其出行的原因和下高速的出口进行了问卷调查（问卷中每位居民只填写一种出行原因和对应的一个下高速的出口），具体情况如下：",
+        "（假设该小区所有打算利用新高速出行的居民的出行相对独立，且均选择上表中的一个高速出口下高速）。",
+        {
+          "table": {
+            "caption": "居民出行原因和下高速出口调查表",
+            "header": [
+              "项目",
+              "斋堂出口",
+              "清水出口",
+              "安家庄出口",
+              "雁翅出口",
+              "火村出口",
+              "西台子出口"
+            ],
+            "rows": [
+              [
+                "上班",
+                "40",
+                "8",
+                "2",
+                "5",
+                "3",
+                "2"
+              ],
+              [
+                "旅游",
+                "30",
+                "20",
+                "10",
+                "10",
+                "12",
+                "8"
+              ],
+              [
+                "探亲",
+                "16",
+                "10",
+                "10",
+                "5",
+                "5",
+                "4"
+              ]
+            ]
+          }
+        }
+      ],
+      "pages": [
+        3
+      ],
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "从被调查的居民中随机选1人，求该居民利用新高速出行探亲且在清水出口下高速的概率；",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{1}{20}$",
+            "rubric": [
+              {
+                "content": "样本中被调查的居民人数为200，其中利用新高速出行探亲且在清水出口下高速的人数为10，所以所求概率为$\\frac{10}{200}=\\frac{1}{20}$。",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q018_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "用上表样本的频率估计概率，从该小区所有打算利用新高速出行上班的人中随机抽取2人，从出行旅游的人中随机抽取1人，这三人中从斋堂出口下高速的人数记为$X$，求$X$的分布列和数学期望；",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$X$的所有可能取值为$0,1,2,3$。",
+              {
+                "table": {
+                  "caption": "$X$的分布列",
+                  "header": [
+                    "X",
+                    "0",
+                    "1",
+                    "2",
+                    "3"
+                  ],
+                  "rows": [
+                    [
+                      "P",
+                      "$\\frac{2}{27}$",
+                      "$\\frac{9}{27}$",
+                      "$\\frac{12}{27}$",
+                      "$\\frac{4}{27}$"
+                    ]
+                  ]
+                }
+              },
+              "$E(X)=\\frac{5}{3}$。"
+            ],
+            "rubric": [
+              {
+                "content": "从打算利用新高速出行上班的人中随机抽取1人，从斋堂出口下高速的概率为$\\frac{2}{3}$；从打算利用新高速出行旅游的人中随机抽取1人，从斋堂出口下高速的概率为$\\frac{1}{3}$。$X$的所有可能取值为$0,1,2,3$。",
+                "score": 1
+              },
+              {
+                "content": "$P(X=0)=\\left(\\frac{1}{3}\\right)^2\\times\\frac{2}{3}=\\frac{2}{27}$；$P(X=1)=\\mathrm{C}_2^1\\times\\frac{2}{3}\\times\\frac{1}{3}\\times\\frac{2}{3}+\\left(\\frac{1}{3}\\right)^2\\times\\frac{1}{3}=\\frac{9}{27}$；$P(X=2)=\\mathrm{C}_2^1\\times\\frac{2}{3}\\times\\frac{1}{3}\\times\\frac{1}{3}+\\left(\\frac{2}{3}\\right)^2\\times\\frac{2}{3}=\\frac{12}{27}$；$P(X=3)=\\left(\\frac{2}{3}\\right)^2\\times\\frac{1}{3}=\\frac{4}{27}$。",
+                "score": 4
+              },
+              {
+                "content": "写出随机变量$X$的分布列。",
+                "score": 1
+              },
+              {
+                "content": "$E(X)=0\\times\\frac{2}{27}+1\\times\\frac{9}{27}+2\\times\\frac{12}{27}+3\\times\\frac{4}{27}=\\frac{45}{27}=\\frac{5}{3}$。",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q018_3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "用上表样本的频率估计概率，从该小区所有打算利用新高速出行上班的人中随机抽取1人，用“$\\xi_1=1$”表示此人从斋堂出口下高速，“$\\xi_1=0$”表示此人不从斋堂出口下高速；从该小区所有打算利用新高速出行旅游的人中随机抽取1人，用“$\\xi_2=1$”表示此人从斋堂出口下高速，“$\\xi_2=0$”表示此人不从斋堂出口下高速，写出方差$D\\xi_1,D\\xi_2$的大小关系。（结论不要求证明）",
+          "answer": {
+            "source": "question_document",
+            "content": "$D\\xi_1=D\\xi_2$。",
+            "rubric": [
+              {
+                "content": "$D\\xi_1=D\\xi_2$。",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知椭圆$E:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$的离心率为$\\frac{\\sqrt{3}}{2}$，椭圆$E$的上顶点为$A$，右顶点为$B$，点$O$为坐标原点，$\\triangle AOB$的面积为$2$。",
+      "pages": [
+        4
+      ],
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求椭圆$E$的方程；",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{x^2}{8}+\\frac{y^2}{2}=1$。",
+            "rubric": [
+              {
+                "content": "由题意可得$\\frac{1}{2}ab=2$，$a^2=b^2+c^2$，$\\frac{c}{a}=\\frac{\\sqrt{3}}{2}$。",
+                "score": 3
+              },
+              {
+                "content": "解得$a=2\\sqrt{2}$，$b=\\sqrt{2}$，$c=\\sqrt{6}$。",
+                "score": 1
+              },
+              {
+                "content": "所以椭圆$E$的方程为$\\frac{x^2}{8}+\\frac{y^2}{2}=1$。",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q019_2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "若过点$P(2,0)$且不过点$Q(3,1)$的直线$l$与椭圆$E$交于$M,N$两点，直线$MQ$与直线$x=4$交于点$C$，试判断直线$CN$的斜率是否为定值？若是，求出该定值；若不是，请说明理由。",
+          "answer": {
+            "source": "question_document",
+            "content": "直线$CN$的斜率为定值$1$。",
+            "rubric": [
+              {
+                "content": "当直线$l$的斜率不存在时，$l:x=2$，代入椭圆方程得$y=\\pm1$。不妨设$M(2,1),N(2,-1)$，则$C(4,1)$，直线$NC$的斜率$k_{CN}=\\frac{1-(-1)}{4-2}=1$。",
+                "score": 1
+              },
+              {
+                "content": "当直线$l$的斜率存在时，设其方程为$y=k(x-2)(k\\ne1)$，设$M(x_1,y_1),N(x_2,y_2)$。",
+                "score": 1
+              },
+              {
+                "content": "联立$\\begin{cases}x^2+4y^2=8,\\\\y=k(x-2)\\end{cases}$，消去$y$得$(1+4k^2)x^2-16k^2x+16k^2-8=0$，且$\\Delta>0$。",
+                "score": 1
+              },
+              {
+                "content": "$x_1+x_2=\\frac{16k^2}{1+4k^2}$，$x_1x_2=\\frac{16k^2-8}{1+4k^2}$。",
+                "score": 1
+              },
+              {
+                "content": "直线$MQ$的方程为$y-1=\\frac{y_1-1}{x_1-3}(x-3)$，令$x=4$，得$C\\left(4,\\frac{y_1+x_1-4}{x_1-3}\\right)$。",
+                "score": 1
+              },
+              {
+                "content": "$k_{CN}=\\frac{\\frac{y_1+x_1-4}{x_1-3}-y_2}{4-x_2}$。",
+                "score": 1
+              },
+              {
+                "content": "化简得$k_{CN}-1=\\frac{(k-1)[3(x_1+x_2)-x_1x_2-8]}{(4-x_2)(x_1-3)}$，代入根与系数的关系可化为$\\frac{k-1}{(4-x_2)(x_1-3)}\\times0$。",
+                "score": 2
+              },
+              {
+                "content": "因此$k_{CN}=1$。",
+                "score": 1
+              },
+              {
+                "content": "综上，直线$CN$的斜率为$1$。",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知函数$f(x)=a\\ln x-\\frac{1}{2}x^2+(1-a)x$。",
+      "pages": [
+        4
+      ],
+      "parts": [
+        {
+          "id": "q020_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "当$a=1$时，求曲线$y=f(x)$在点$(1,f(1))$处的切线方程；",
+          "answer": {
+            "source": "question_document",
+            "content": "$y+\\frac{1}{2}=0$。",
+            "rubric": [
+              {
+                "content": "当$a=1$时，$f(x)=x\\ln x-\\frac{1}{2}x^2$，所以$f'(x)=\\ln x+1-x$。",
+                "score": 1
+              },
+              {
+                "content": "$f(1)=-\\frac{1}{2}$。",
+                "score": 1
+              },
+              {
+                "content": "$f'(1)=0$。",
+                "score": 1
+              },
+              {
+                "content": "所以曲线$y=f(x)$在点$(1,f(1))$处的切线方程为$y+\\frac{1}{2}=0$。",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q020_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "当$a<0$时，求$f(x)$的极值；",
+          "answer": {
+            "source": "question_document",
+            "content": "$f(x)$的极大值为$f(1)=\\frac{1}{2}-a$，无极小值。",
+            "rubric": [
+              {
+                "content": "$f(x)$的定义域为$(0,+\\infty)$，且$f'(x)=a\\ln x-x+1$。",
+                "score": 1
+              },
+              {
+                "content": "令$g(x)=f'(x)=a\\ln x-x+1$，则$g'(x)=\\frac{a}{x}-1$。",
+                "score": 1
+              },
+              {
+                "content": "因为$a<0,x>0$，所以$g'(x)<0$，所以$g(x)$即$f'(x)$在$(0,+\\infty)$上单调递减。",
+                "score": 1
+              },
+              {
+                "content": "令$f'(x)=0$，可得$x=1$。",
+                "score": 1
+              },
+              {
+                "content": "列出$f'(x),f(x)$的变化表：当$x\\in(0,1)$时$f'(x)>0$；当$x=1$时$f'(x)=0$；当$x\\in(1,+\\infty)$时$f'(x)<0$。",
+                "score": 1
+              },
+              {
+                "content": "故函数$f(x)$的极大值为$f(1)=\\frac{1}{2}-a$，无极小值。",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q020_3",
+          "label": "（Ⅲ）",
+          "type": "proof",
+          "stem": "当$\\frac{1}{2}\\le a\\le1$时，判断$f(x)$零点个数，并说明理由。",
+          "answer": {
+            "source": "question_document",
+            "content": "当$a=\\frac{1}{2}$时，$f(x)$有一个零点；当$\\frac{1}{2}<a\\le1$时，$f(x)$无零点。",
+            "rubric": [
+              {
+                "content": "令$f(x)=0$。因为$x>0$，即$a\\ln x-\\frac{1}{2}x+(1-a)=0$。",
+                "score": 1
+              },
+              {
+                "content": "令$F(x)=a\\ln x-\\frac{1}{2}x+(1-a)$，判断$f(x)$零点个数即判断$F(x)$零点个数。$F'(x)=\\frac{a}{x}-\\frac{1}{2}=\\frac{2a-x}{2x}$。",
+                "score": 1
+              },
+              {
+                "content": "由$\\frac{1}{2}\\le a\\le1$，令$F'(x)=0$得$x=2a$，可得$F(x)$的最大值为$F(2a)=a\\ln 2a-2a+1$。",
+                "score": 1
+              },
+              {
+                "content": "设$2a=x$，令$H(x)=\\frac{x}{2}\\ln x-x+1,x\\in[1,2]$，则$H'(x)=\\frac{1}{2}\\ln x-\\frac{1}{2}<0$，所以$H(x)$在$[1,2]$上单调递减。",
+                "score": 1
+              },
+              {
+                "content": "$H(x)\\le H(1)=0$，所以$F(2a)\\le0$（$a=\\frac{1}{2}$时“$=$”成立）。",
+                "score": 1
+              },
+              {
+                "content": "所以当$a=\\frac{1}{2}$时，$F(x)$有一个零点，即$f(x)$有一个零点；当$\\frac{1}{2}<a\\le1$时，$F(x)$无零点，即$f(x)$无零点。",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知数列$\\{a_n\\}:a_1,a_2,\\cdots,a_M$，数列$\\{b_n\\}:b_1,b_2,\\cdots,b_M$，其中$M>2$，且$a_i,b_i\\in\\{1,2,\\cdots,M\\}$，$i=1,2,\\cdots,M$。记$\\{a_n\\},\\{b_n\\}$的前$n$项和分别为$S_n,T_n$，规定$S_0=T_0=0$。记$S=\\{S_j-S_i|i=0,1,2,\\cdots,M;j=1,2,\\cdots,M,且i<j\\}$，$T=\\{T_j-T_i|i=0,1,2,\\cdots,M;j=1,2,\\cdots,M,且i<j\\}$。",
+      "pages": [
+        4
+      ],
+      "parts": [
+        {
+          "id": "q021_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "若$\\{a_n\\}:2,1,3$，$\\{b_n\\}:1,3,3$，写出$S,T$；",
+          "answer": {
+            "source": "question_document",
+            "content": "$S=\\{1,2,3,4,6\\}$，$T=\\{1,3,4,6,7\\}$。",
+            "rubric": [
+              {
+                "content": "$S=\\{1,2,3,4,6\\}$。",
+                "score": 2
+              },
+              {
+                "content": "$T=\\{1,3,4,6,7\\}$。",
+                "score": 2
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q021_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "若$S=\\{2,3,5,6,8\\}$，写出所有满足条件的数列$\\{a_n\\}$，并说明理由；",
+          "answer": {
+            "source": "question_document",
+            "content": "满足条件的数列为$\\{a_n\\}:2,3,3$或$\\{a_n\\}:3,3,2$。",
+            "rubric": [
+              {
+                "content": "由$S=\\{2,3,5,6,8\\}$，可知对任意的$i\\in\\{1,2,\\cdots,M\\}$，有$a_i\\ge2$，所以$M\\le4$。若$M=4$，因为$8\\in S$，所以$a_1+a_2+a_3+a_4=8$，则$\\{a_n\\}:2,2,2,2$，不符题意，舍；若$M=3$，因为$a_i\\in\\{1,2,3\\}(i=1,2,3)$，$8=2+3+3$，数列$\\{a_n\\}:3,2,3$不符题意，舍；数列$\\{a_n\\}:2,3,3$或$\\{a_n\\}:3,3,2$满足条件。",
+                "score": 5
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q021_3",
+          "label": "（Ⅲ）",
+          "type": "proof",
+          "stem": "若$a_i\\le a_{i+1}$，$b_i\\le b_{i+1}(i=1,2,\\cdots,M-1)$，$a_2>b_2$，且$S=T$，证明：$\\exists i\\in\\{2,\\cdots,M\\}$，使得$b_i=a_M-a_i$。",
+          "answer": {
+            "source": "question_document",
+            "content": "存在$i\\in\\{2,\\cdots,M\\}$，使得$b_i=a_M-a_i$。"
+          },
+          "pages": [
+            4
+          ]
+        }
+      ]
+    }
+  ]
+}

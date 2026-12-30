@@ -1,0 +1,1125 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2024|一模|门头沟|化学|copy-01",
+    "title": "2024北京门头沟高三一模化学试题及答案",
+    "year": 2024,
+    "kind": "一模",
+    "subject": "化学",
+    "district": "门头沟",
+    "academic_year": "2023-2024"
+  },
+  "source": {
+    "file": "../../../../../raw/化学/2024/一模/chemistry-2024-mock1-mentougou-copy-01.pdf",
+    "page_count": 13,
+    "sha256": "dabd47b54eb96d99c5686ce57c2136da672a33486e4ee310e05b5ef0e7894601"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "已核对第1—10页试题页、第11—12页答案页，第13页为广告页未转录。",
+      "第1—5页OCR文本层存在化学式、上下标和选项串行错误，已按页图校正。",
+      "选择题答案由第11页集中答案表拆分到各题；第15—19题答案取自第11—12页参考答案。",
+      "第5题题干已按第2页原图补入“下列说法不正确的是”。",
+      "第18题第（6）问末尾原卷作“废渣中锰元素的质量分数”，虽与前文“称取a g晶体”表述不一致，按原卷保留。",
+      "第17题路线图、已知反应通式及部分答案结构式以图引用；第2题B、C、D图及第17题部分图示需按_crops裁取。",
+      "第18题（3）第二离子方程式依据原卷参考答案更正为$MnO_2+2Fe^{2+}+4H^+=Mn^{2+}+2Fe^{3+}+2H_2O$。",
+      "已按独立复核意见对照原页返修：q018-3 answer_error"
+    ]
+  },
+  "assets": {},
+  "materials": {},
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "中国载人航天工程取得重大成就，计划在2030年前实现中国人首次登月。下列有关说法不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "“嫦娥五号”使用的铝基复合材料，属于合金材料"
+        },
+        {
+          "key": "B",
+          "content": "月壤中含有地球上罕见的氦-3，氦-3是一种新型可控核聚变能源生产材料"
+        },
+        {
+          "key": "C",
+          "content": "中国空间站“天和”核心舱等使用的柔性太阳电池阵，将化学能转化为电能"
+        },
+        {
+          "key": "D",
+          "content": "“长征七号遥五”运载火箭采用全液氧煤油等燃料，无毒无污染称为“绿色”火箭"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "下列化学用语或图示表述正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "用电子云轮廓图表示HCl的s-p σ键形成的示意图：{\"asset\":\"a_s01_p001_f01\",\"caption\":\"HCl的s-p σ键形成示意图\"}"
+        },
+        {
+          "key": "B",
+          "content": "$2p_y$的电子云图为：{\"asset\":\"a_s01_p001_q2B\",\"caption\":\"$2p_y$电子云图\"}，其中的黑点代表核外电子的运动轨迹"
+        },
+        {
+          "key": "C",
+          "content": "$NH_3$分子的空间结构模型为：{\"asset\":\"a_s01_p001_q2C\",\"caption\":\"$NH_3$分子空间结构模型\"}"
+        },
+        {
+          "key": "D",
+          "content": "$H_2O_2$分子的空间结构为{\"asset\":\"a_s01_p001_q2D\",\"caption\":\"$H_2O_2$分子空间结构\"}，可推测出$H_2O_2$为非极性分子"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "下列有关比较，不能用电负性解释的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "键角：$H_2Se<H_2S<H_2O$"
+        },
+        {
+          "key": "B",
+          "content": "沸点：$CH_4<SiH_4<GeH_4$"
+        },
+        {
+          "key": "C",
+          "content": "共价键极性：$HCl>H_2S>PH_3$"
+        },
+        {
+          "key": "D",
+          "content": "酸性：$CF_3COOH>CCl_3COOH>CH_3COOH$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "中国科学院天津工业生物所在国际上首次实现了实验室中由二氧化碳到淀粉的合成。下列说法不正确的是\n{\"asset\":\"a_s01_p002_f01\",\"caption\":\"由二氧化碳到淀粉合成示意图\"}",
+      "options": [
+        {
+          "key": "A",
+          "content": "淀粉属于天然有机高分子"
+        },
+        {
+          "key": "B",
+          "content": "过程②中$CO_2$被还原"
+        },
+        {
+          "key": "C",
+          "content": "过程②中的$CO_2$只有$\\pi$键断裂"
+        },
+        {
+          "key": "D",
+          "content": "该技术可以将$CO_2$转化为有机物质，对实现碳中和有着积极的作用"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": "光学性能优良的高分子材料聚碳酸异山梨醇酯可由如下反应制备。\n{\"asset\":\"a_s01_p002_f02\",\"caption\":\"聚碳酸异山梨醇酯制备反应式\"}\n下列说法不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "异山梨醇有2种官能团"
+        },
+        {
+          "key": "B",
+          "content": "化合物X为$H_2O$"
+        },
+        {
+          "key": "C",
+          "content": "异山梨醇分子中有4个手性碳"
+        },
+        {
+          "key": "D",
+          "content": "该反应为缩聚反应"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": "下列实验操作或装置能达到目的的是\n{\"asset\":\"a_s01_p002_f03\",\"caption\":\"实验操作或装置\"}",
+      "options": [
+        {
+          "key": "A",
+          "content": "配制一定物质的量浓度的溶液"
+        },
+        {
+          "key": "B",
+          "content": "验证乙炔可使溴水褪色"
+        },
+        {
+          "key": "C",
+          "content": "研究浓度对化学反应速率的影响"
+        },
+        {
+          "key": "D",
+          "content": "验证生成物是乙烯"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": "下列离子方程式与所给事实不相符的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "将二氧化硫通入酸性高锰酸钾溶液：$5SO_2+2H_2O+2MnO_4^-=2Mn^{2+}+5SO_4^{2-}+4H^+$"
+        },
+        {
+          "key": "B",
+          "content": "酸性碘化钾溶液中滴加适量双氧水：$2I^-+2H^++H_2O_2=I_2+2H_2O$"
+        },
+        {
+          "key": "C",
+          "content": "将二氧化碳通入碳酸钠溶液中：$CO_3^{2-}+CO_2+H_2O=2HCO_3^-$"
+        },
+        {
+          "key": "D",
+          "content": "$NH_4HSO_3$溶液与足量$NaOH$溶液混合：$NH_4^++OH^-=NH_3\\cdot H_2O$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": "石墨相氮化碳($g-C_3N_4$)作为一种新型光催化材料，研究表明，非金属掺杂（O、S等）能提高其光催化活性。$g-C_3N_4$具有和石墨相似的层状结构，其中一种二维平面结构如图所示。\n{\"asset\":\"a_s01_p003_f01\",\"caption\":\"$g-C_3N_4$二维平面结构\"}",
+      "options": [
+        {
+          "key": "A",
+          "content": "基态C原子的成对电子数与未成对电子数之比为2：1"
+        },
+        {
+          "key": "B",
+          "content": "C、N、O的第一电离能($I_1$)大小为$I_1(O)>I_1(N)>I_1(C)$"
+        },
+        {
+          "key": "C",
+          "content": "N原子的配位数为2和3"
+        },
+        {
+          "key": "D",
+          "content": "$g-C_3N_4$晶体中存在的微粒间作用力有共价键和范德华力"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": "下列依据实验现象得到的结论正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "将稀硫酸加入铁粉中，再滴加KSCN溶液；溶液呈红色；稀硫酸将Fe氧化为$Fe^{3+}$"
+        },
+        {
+          "key": "B",
+          "content": "将铜粉加入$1.0\\ mol\\cdot L^{-1}\\ Fe_2(SO_4)_3$溶液中；溶液变蓝；金属铁比铜活泼"
+        },
+        {
+          "key": "C",
+          "content": "加热盛有少量$NH_4HCO_3$固体的试管，并在试管口放置湿润的红色石蕊试纸；石蕊试纸变蓝；$NH_4HCO_3$显碱性"
+        },
+        {
+          "key": "D",
+          "content": "向两支盛有2 mL相同浓度的银氨溶液的试管中分别加入2滴相同浓度的NaCl和NaI溶液；一支试管中产生黄色沉淀，另一支中无明显现象；$K_{sp}(AgI)<K_{sp}(AgCl)$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": "为吸收工业尾气中的NO和$SO_2$，设计如下流程，同时还能获得连二亚硫酸钠（$Na_2S_2O_4$，其结晶水合物又称保险粉）和$NH_4NO_3$产品。（Ce为铈元素）\n{\"asset\":\"a_s01_p003_f02\",\"caption\":\"工业尾气吸收与产品制备流程\"}",
+      "options": [
+        {
+          "key": "A",
+          "content": "工业尾气中的NO和$SO_2$排放到大气中会形成酸雨"
+        },
+        {
+          "key": "B",
+          "content": "装置Ⅱ的作用是吸收NO"
+        },
+        {
+          "key": "C",
+          "content": "$Ce^{4+}$从阴极口流出回到装置Ⅱ循环使用"
+        },
+        {
+          "key": "D",
+          "content": "装置Ⅳ中氧化$1\\ L\\ 2\\ mol\\cdot L^{-1}\\ NO_2^-$，至少需要标准状况下$22.4\\ L\\ O_2$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "single_choice",
+      "stem": "为减少$CO_2$的排放，科研工作者利用Q与$QH_2$电解转化法从烟气中分离$CO_2$的原理如图。已知气体可选择性通过膜电极，溶液不能通过。\n{\"asset\":\"a_s01_p004_f01\",\"caption\":\"电解转化法分离$CO_2$原理图\"}",
+      "options": [
+        {
+          "key": "A",
+          "content": "b为电源正极"
+        },
+        {
+          "key": "B",
+          "content": "$CO_2$在M极被还原"
+        },
+        {
+          "key": "C",
+          "content": "溶液中Q的物质的量保持不变"
+        },
+        {
+          "key": "D",
+          "content": "N极上的反应为$HO{-}(二甲基苯环){-}OH-2e^-=O{=}(二甲基苯环){=}O+2H^+$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "single_choice",
+      "stem": "实验测得等物质的量浓度的$NaHCO_3$和$Na_2CO_3$溶液pH随温度变化如图所示。下列说法不正确的是\n{\"asset\":\"a_s01_p004_f02\",\"caption\":\"$NaHCO_3$溶液pH随温度变化图\"}\n{\"asset\":\"a_s01_p004_f03\",\"caption\":\"$Na_2CO_3$溶液pH随温度变化图\"}",
+      "options": [
+        {
+          "key": "A",
+          "content": "$NaHCO_3$和$Na_2CO_3$水解均是吸热反应"
+        },
+        {
+          "key": "B",
+          "content": "若将N点溶液恢复到25℃，$pH>8.62$"
+        },
+        {
+          "key": "C",
+          "content": "N点时$NaHCO_3$已经完全分解"
+        },
+        {
+          "key": "D",
+          "content": "M点之前，升温pH减小是$K_w$改变与$HCO_3^-$的电离和水解平衡移动共同作用的结果"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "single_choice",
+      "stem": "我国科学家研发的“液态阳光”计划是：通过太阳能发电电解水制氢，再采用高选择性催化剂将二氧化碳加氢制备甲醇。\n主反应：$CO_2(g)+3H_2(g)\\rightleftharpoons CH_3OH(g)+H_2O(g)\\quad \\Delta H=-48.7\\ kJ\\cdot mol^{-1}$\n副反应：$CO_2(g)+H_2(g)\\rightleftharpoons CO(g)+H_2O(g)\\quad \\Delta H=+41.3\\ kJ\\cdot mol^{-1}$\n将$CO_2$和$H_2$按物质的量比1：3混合，以固定流速通过盛放Cu/Zn/Al/Zr催化剂的反应器，在相同时间内，不同温度下的实验数据如下图所示。下列说法不正确的是\n已知：$CH_3OH$产率$=\\dfrac{n(\\text{转化为}CH_3OH\\text{的}CO_2)}{n(\\text{通入的}CO_2\\text{总量})}$\n{\"asset\":\"a_s01_p005_f01\",\"caption\":\"不同温度下实验数据图\"}",
+      "options": [
+        {
+          "key": "A",
+          "content": "由图可知，催化剂活性最好的温度大约在523K"
+        },
+        {
+          "key": "B",
+          "content": "483K升温到523K，主反应的反应速率受温度影响更大"
+        },
+        {
+          "key": "C",
+          "content": "为了提高$CO_2$的平衡转化率和$CH_3OH$的平衡产率，可以选择低温、高压条件"
+        },
+        {
+          "key": "D",
+          "content": "温度由523K升到543K，$CH_3OH$的实验产率降低的原因可能是：温度升高，主反应逆移程度大于副反应正移程度"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "single_choice",
+      "stem": "化学小组同学探究铜与过量浓硝酸反应后溶液呈绿色的原因。\n资料：i. 铜与浓硝酸反应过程中可生成$HNO_2$，$HNO_2$易分解产生无色气体。\nii. $HNO_2$是一种弱酸。$HNO_2$电离出$NO_2^-$，$NO_2^-$与$Cu^{2+}$发生如下反应：$Cu^{2+}+4NO_2^-\\rightleftharpoons [Cu(NO_2)_4]^{2-}$（绿色）\n表格：{\"table\":{\"caption\":\"实验操作与现象\",\"header\":[\"编号\",\"操作\",\"现象\"],\"rows\":[[\"①\",\"分别向2 mL $6\\ mol\\cdot L^{-1}\\ HNO_3$和2 mL $6\\ mol\\cdot L^{-1}\\ NaNO_3$溶液中通入稳定的$NO_2$气流\",\"$HNO_3$溶液变黄；$NaNO_3$溶液不变黄\"],[\"②\",\"将实验①的黄色溶液与蓝色$Cu(NO_3)_2$溶液混合\",\"溶液呈绿色\"],[\"③\",\"将2 mL $NaNO_2$溶液与2 mL $Cu(NO_3)_2$溶液混合\",\"溶液呈绿色\"],[\"④\",\"向实验③所得溶液中加入1 mL浓硝酸\",\"溶液变蓝\"]]}}\n下列说法不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "依据实验①，向2 mL $3\\ mol\\cdot L^{-1}\\ H_2SO_4$通入稳定的$NO_2$气流，溶液可能会变黄"
+        },
+        {
+          "key": "B",
+          "content": "实验④加入浓硝酸后可能发生$NO_2^-+H^+=HNO_2$，使$NO_2^-$浓度下降，绿色消失"
+        },
+        {
+          "key": "C",
+          "content": "铜与过量浓硝酸反应溶液呈绿色可能原因是：浓硝酸中溶解了生成的$NO_2$呈黄色，黄色与蓝色叠加呈绿色"
+        },
+        {
+          "key": "D",
+          "content": "铜与过量浓硝酸反应溶液呈绿色可能原因是：铜与浓硝酸反应过程中，生成$[Cu(NO_2)_4]^{2-}$使溶液呈绿色"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "composite",
+      "stem": "铜氨溶液含有$[Cu(NH_3)_4]^{2+}$，具有溶解纤维素的性能，在溶解纤维素后所得溶液中再加酸时纤维素又可以沉淀析出，利用这种性质来制造人造丝。用硫酸铜溶液和氨水反应可以制得铜氨溶液。",
+      "pages": [
+        6
+      ],
+      "parts": [
+        {
+          "id": "q015-1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "score": 1,
+          "stem": "$CuSO_4$溶液呈蓝色是因为含有水合铜离子$[Cu(H_2O)_4]^{2+}$，结构示意图如下：\n{\"asset\":\"a_s01_p006_f02\",\"caption\":\"$[Cu(H_2O)_4]^{2+}$结构示意图\"}\n基态Cu原子核外电子排布式为______。",
+          "answer": {
+            "source": "question_document",
+            "content": "$1s^22s^22p^63s^23p^63d^{10}4s^1$ 或 $[Ar]3d^{10}4s^1$"
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q015-2",
+          "label": "（2）",
+          "type": "composite",
+          "stem": "制备铜氨溶液。向$CuSO_4$溶液中加入少量氨水，得到浅蓝色的碱式硫酸铜的沉淀；若继续加入氨水，沉淀溶解，得到深蓝色的含$[Cu(NH_3)_4]^{2+}$的铜氨溶液。",
+          "pages": [
+            6
+          ],
+          "parts": [
+            {
+              "id": "q015-2-1",
+              "label": "①",
+              "type": "fill_blank",
+              "score": 1,
+              "stem": "比较键角：$NH_3$______$NH_4^+$（填“大于”“小于”或“等于”）。",
+              "answer": {
+                "source": "question_document",
+                "content": "小于"
+              },
+              "pages": [
+                6
+              ]
+            },
+            {
+              "id": "q015-2-2",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "该实验中，$Cu^{2+}$与$NH_3$结合能力______（填“大于”“小于”或“等于”）$Cu^{2+}$与$H_2O$结合能力，解释原因：______。",
+              "answer": {
+                "source": "question_document",
+                "rubric": [
+                  {
+                    "content": "大于",
+                    "score": 1
+                  },
+                  {
+                    "content": "电负性O＞N，O对孤电子对的吸引力更强，故$H_2O$作配体时，O提供孤电子对与$Cu^{2+}$形成配位键的能力弱。",
+                    "score": 2
+                  }
+                ]
+              },
+              "pages": [
+                6
+              ]
+            },
+            {
+              "id": "q015-2-3",
+              "label": "③",
+              "type": "short_answer",
+              "stem": "经实验发现：金属铜与氨水和过氧化氢的混合溶液反应也可得到$[Cu(NH_3)_4]^{2+}$。金属铜单独与氨水或单独与过氧化氢都不能反应，但可与氨水和过氧化氢的混合溶液反应，其原因是______，反应的离子方程式为______。",
+              "answer": {
+                "source": "question_document",
+                "rubric": [
+                  {
+                    "content": "铜有还原性，过氧化氢有氧化性，氨与$Cu^{2+}$形成配离子，两者相互促进使反应进行。",
+                    "score": 2
+                  },
+                  {
+                    "content": "$Cu+H_2O_2+4NH_3\\cdot H_2O=[Cu(NH_3)_4]^{2+}+2OH^-+4H_2O$",
+                    "score": 2
+                  }
+                ]
+              },
+              "pages": [
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "id": "q015-3",
+          "label": "（3）",
+          "type": "calculation",
+          "score": 2,
+          "stem": "某种铜的氯化物晶胞形状为立方体，结构如图所示。已知该晶胞的密度为$\\rho\\ g\\cdot cm^{-3}$，阿伏加德罗常数为$N_A$。则该晶胞的边长为______cm（列出计算式）。\n{\"asset\":\"a_s01_p006_f01\",\"caption\":\"铜的氯化物晶胞结构\"}",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\sqrt[3]{\\dfrac{398}{\\rho N_A}}$"
+          },
+          "pages": [
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "stem": "氨是一种重要的化工原料，迄今为止，人类仍然在追求低成本、高产率的合成氨技术。",
+      "pages": [
+        7
+      ],
+      "parts": [
+        {
+          "id": "q016-I",
+          "label": "I",
+          "type": "composite",
+          "stem": "$N_2$、$H_2$直接合成氨。",
+          "pages": [
+            7
+          ],
+          "parts": [
+            {
+              "id": "q016-1",
+              "label": "（1）",
+              "type": "fill_blank",
+              "score": 2,
+              "stem": "根据图1所示的能量转换关系，$N_2$、$H_2$合成$NH_3$的热化学方程式为______。\n{\"asset\":\"a_s01_p007_f03\",\"caption\":\"图1 能量转换关系\"}",
+              "answer": {
+                "source": "question_document",
+                "content": "$N_2(g)+3H_2(g)\\rightleftharpoons 2NH_3(g)\\quad \\Delta H=-90\\ kJ\\cdot mol^{-1}$"
+              },
+              "pages": [
+                7
+              ]
+            },
+            {
+              "id": "q016-2",
+              "label": "（2）",
+              "type": "fill_blank",
+              "score": 2,
+              "stem": "为了解决合成氨反应速率和平衡产率的矛盾，选择使用$Fe-TiO_{2-x}H_y$双催化剂，通过光辐射产生温差。使$N\\equiv N$在______（填“热Fe”或“冷Ti”，下同）表面断裂，氨气在______表面生成，有利于提高合成氨的反应速率和平衡产率。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "热Fe",
+                  "冷Ti"
+                ]
+              },
+              "pages": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "id": "q016-II",
+          "label": "II",
+          "type": "composite",
+          "stem": "电化学法合成氨。应用电化学原理，硝酸盐$\\xrightarrow{还原}$亚硝酸盐$\\xrightarrow{还原}$氨，实现了高效合成氨，装置如图2。\n{\"asset\":\"a_s01_p007_f02\",\"caption\":\"图2 电化学法合成氨装置\"}",
+          "pages": [
+            7
+          ],
+          "parts": [
+            {
+              "id": "q016-3",
+              "label": "（3）",
+              "type": "fill_blank",
+              "score": 2,
+              "stem": "生成$NO_2^-$的电极反应式是______。",
+              "answer": {
+                "source": "question_document",
+                "content": "$NO_3^-+2e^-+H_2O=NO_2^-+2OH^-$"
+              },
+              "pages": [
+                7
+              ]
+            },
+            {
+              "id": "q016-4",
+              "label": "（4）",
+              "type": "fill_blank",
+              "score": 1,
+              "stem": "当电路中有2 mol电子通过时，一定量的$NO_3^-$被还原生成0.6 mol $NO_2^-$和______mol $NH_3$。",
+              "answer": {
+                "source": "question_document",
+                "content": "0.1"
+              },
+              "pages": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "id": "q016-III",
+          "label": "III",
+          "type": "composite",
+          "stem": "氯化镁循环法（MCC）合成氨。\n{\"asset\":\"a_s01_p007_f04\",\"caption\":\"氯化镁循环法合成氨流程\"}\n{\"asset\":\"a_s01_p007_f01\",\"caption\":\"图3 氯化镁循环法合成氨循环图\"}",
+          "pages": [
+            7
+          ],
+          "parts": [
+            {
+              "id": "q016-5",
+              "label": "（5）",
+              "type": "composite",
+              "stem": "选用试剂a完成转化。",
+              "pages": [
+                7
+              ],
+              "parts": [
+                {
+                  "id": "q016-5-1",
+                  "label": "①",
+                  "type": "fill_blank",
+                  "score": 2,
+                  "stem": "选用$H_2O$进行转化，将$Mg_3N_2$置于$H_2O$中能释放出$NH_3$，反应的方程式是______。",
+                  "answer": {
+                    "source": "question_document",
+                    "content": "$Mg_3N_2+6H_2O=3Mg(OH)_2\\downarrow+2NH_3\\uparrow$"
+                  },
+                  "pages": [
+                    7
+                  ]
+                },
+                {
+                  "id": "q016-5-2",
+                  "label": "②",
+                  "type": "fill_blank",
+                  "score": 2,
+                  "stem": "选用$NH_4Cl$固体进行转化，依据合成氨的过程（如图3），写出合成氨的总反应方程式：______。",
+                  "answer": {
+                    "source": "question_document",
+                    "content": "$2N_2+6H_2O\\xrightarrow{催化剂}4NH_3+3O_2$"
+                  },
+                  "pages": [
+                    7
+                  ]
+                },
+                {
+                  "id": "q016-5-3",
+                  "label": "③",
+                  "type": "short_answer",
+                  "score": 1,
+                  "stem": "相比于$H_2O$，用$NH_4Cl$固体转化$Mg_3N_2$的优点有______（写出一条即可）。",
+                  "answer": {
+                    "source": "question_document",
+                    "content": "$MgCl_2$可循环利用、生成氨气产率高、氨气易分离（合理即可）"
+                  },
+                  "pages": [
+                    7
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "stem": "某研究小组以甲苯为起始原料，按下列路线合成某利尿药物M。\n{\"asset\":\"a_s01_p008_f02\",\"caption\":\"合成路线图\"}\n已知：\n{\"asset\":\"a_s01_p008_f03\",\"caption\":\"已知反应通式\"}\n（$R_1$-$R_6$代表烃基或H原子）",
+      "pages": [
+        8,
+        12
+      ],
+      "parts": [
+        {
+          "id": "q017-1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "score": 2,
+          "stem": "A为苯的同系物，A→B的化学方程式为______。",
+          "answer": {
+            "source": "question_document",
+            "content": "{\"asset\":\"a_s01_p012_f01\",\"caption\":\"A→B的化学方程式答案\"}"
+          },
+          "pages": [
+            8,
+            12
+          ]
+        },
+        {
+          "id": "q017-2",
+          "label": "（2）",
+          "type": "fill_blank",
+          "score": 2,
+          "stem": "B→D的反应试剂及条件为______。",
+          "answer": {
+            "source": "question_document",
+            "content": "$Cl_2$，$FeCl_3$（Fe）"
+          },
+          "pages": [
+            8,
+            12
+          ]
+        },
+        {
+          "id": "q017-3",
+          "label": "（3）",
+          "type": "fill_blank",
+          "score": 1,
+          "stem": "D→E的反应类型为______。",
+          "answer": {
+            "source": "question_document",
+            "content": "还原反应"
+          },
+          "pages": [
+            8,
+            12
+          ]
+        },
+        {
+          "id": "q017-4",
+          "label": "（4）",
+          "type": "multiple_choice",
+          "score": 2,
+          "stem": "下列说法正确的是______。",
+          "options": [
+            {
+              "key": "a",
+              "content": "A的一氯代物共有3种"
+            },
+            {
+              "key": "b",
+              "content": "J在一定条件下可以生成高分子化合物"
+            },
+            {
+              "key": "c",
+              "content": "K的核磁共振氢谱共有6个峰"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "b",
+              "c"
+            ]
+          },
+          "pages": [
+            8,
+            12
+          ]
+        },
+        {
+          "id": "q017-5",
+          "label": "（5）",
+          "type": "short_answer",
+          "score": 1,
+          "stem": "F→G，H→J两步反应的设计目的是______。",
+          "answer": {
+            "source": "question_document",
+            "content": "保护$-NH_2$，防止被氧化"
+          },
+          "pages": [
+            8,
+            12
+          ]
+        },
+        {
+          "id": "q017-6",
+          "label": "（6）",
+          "type": "short_answer",
+          "stem": "已知L→M的转化过程分两步，转化关系如下图所示。\n{\"asset\":\"a_s01_p008_f01\",\"caption\":\"L→M转化关系\"}\n请写出N和P的结构简式：______、______。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "N：$CH_3CHO$",
+                "score": 2
+              },
+              {
+                "content": "P：{\"asset\":\"a_s01_p012_f02\",\"caption\":\"P的结构简式答案（写一种即可）\"}",
+                "score": 2
+              }
+            ]
+          },
+          "pages": [
+            8,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "stem": "一种高硫锰矿的主要成分$MnCO_3$，含有$SiO_2$、$FeCO_3$、MnS、FeS、CuS、NiS等杂质，其中$SiO_2$、$FeCO_3$含量较大。以该高硫锰矿为原料制备硫酸锰，流程示意图如下。\n{\"asset\":\"a_s01_p009_f02\",\"caption\":\"高硫锰矿制备硫酸锰流程示意图\"}\n已知：①金属硫化物的溶度积常数如下表。\n{\"table\":{\"caption\":\"金属硫化物的溶度积常数\",\"header\":[\"金属硫化物\",\"CuS\",\"NiS\",\"MnS\",\"FeS\"],\"rows\":[[\"$K_{sp}$\",\"$6.3\\times10^{-36}$\",\"$1.0\\times10^{-24}$\",\"$2.5\\times10^{-10}$\",\"$6.3\\times10^{-18}$\"]]}}\n②金属离子的$\\lg c(M)$与溶液pH的关系如下图所示。\n{\"asset\":\"a_s01_p009_f01\",\"caption\":\"金属离子的$\\lg c(M)$与溶液pH关系图\"}",
+      "pages": [
+        9,
+        12
+      ],
+      "parts": [
+        {
+          "id": "q018-1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "score": 1,
+          "stem": "在预处理阶段，将高硫锰矿粉碎的目的是______。",
+          "answer": {
+            "source": "question_document",
+            "content": "增大接触面积，加快反应速率"
+          },
+          "pages": [
+            9,
+            12
+          ]
+        },
+        {
+          "id": "q018-2",
+          "label": "（2）",
+          "type": "fill_blank",
+          "score": 1,
+          "stem": "若未经脱硫直接酸浸，会产生的污染物是______。",
+          "answer": {
+            "source": "question_document",
+            "content": "$H_2S$"
+          },
+          "pages": [
+            9,
+            12
+          ]
+        },
+        {
+          "id": "q018-3",
+          "label": "（3）",
+          "type": "fill_blank",
+          "stem": "酸浸时主要含锰组分发生反应的离子方程式为______；加入$MnO_2$的作用是______（用离子方程式表示）。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "$MnCO_3+2H^+=Mn^{2+}+CO_2\\uparrow+H_2O$",
+                "score": 2
+              },
+              {
+                "content": "$MnO_2+2Fe^{2+}+4H^+=Mn^{2+}+2Fe^{3+}+2H_2O$",
+                "score": 2
+              }
+            ]
+          },
+          "pages": [
+            9,
+            12
+          ]
+        },
+        {
+          "id": "q018-4",
+          "label": "（4）",
+          "type": "fill_blank",
+          "score": 2,
+          "stem": "调溶液pH到5左右，滤渣2的主要成分是______。",
+          "answer": {
+            "source": "question_document",
+            "content": "$Fe(OH)_3$"
+          },
+          "pages": [
+            9,
+            12
+          ]
+        },
+        {
+          "id": "q018-5",
+          "label": "（5）",
+          "type": "fill_blank",
+          "score": 2,
+          "stem": "由图像可知，从“操作”所得溶液中得到$MnSO_4\\cdot H_2O$晶体需进行的操作是______、洗涤、干燥。\n{\"asset\":\"a_s01_p009_f03\",\"caption\":\"$MnSO_4$溶解度随温度变化图\"}",
+          "answer": {
+            "source": "question_document",
+            "content": "蒸发结晶，趁热过滤"
+          },
+          "pages": [
+            9,
+            12
+          ]
+        },
+        {
+          "id": "q018-6",
+          "label": "（6）",
+          "type": "calculation",
+          "score": 2,
+          "stem": "锰含量测定：\ni. 称取$a$ g晶体，加水溶解，将滤液定容于100 mL容量瓶中。\nii. 取10.00 mL溶液于锥形瓶中，加少量催化剂和过量$(NH_4)_2S_2O_8$溶液，加热、充分反应，产生$MnO_4^-$和$SO_4^{2-}$，煮沸溶液使过量的$(NH_4)_2S_2O_8$分解。\niii. 加入指示剂，用$b\\ mol\\cdot L^{-1}\\ (NH_4)_2Fe(SO_4)_2$溶液滴定。滴定至终点时消耗$(NH_4)_2Fe(SO_4)_2$溶液的体积为$c$ mL，$MnO_4^-$重新变成$Mn^{2+}$。\n废渣中锰元素的质量分数为______。",
+          "answer": {
+            "source": "question_document",
+            "content": "$0.11bc/a$"
+          },
+          "pages": [
+            9,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "stem": "探究铜与浓硫酸的反应。\n加热铜与浓硫酸，在反应过程中，有刺激性气味的气体产生，溶液逐渐变为墨绿色浊液，试管底部有灰白色沉淀；继续加热，试管中出现“白雾”，浊液逐渐变澄清，溶液颜色慢慢变为浅蓝色，试管底部灰白色沉淀增多。\n资料：i. CuS、$Cu_2S$均为黑色固体。$K_{sp}(Cu_2S)=2.0\\times10^{-47}$，$K_{sp}(CuS)=8.5\\times10^{-45}$。\nii. $Cu_2O+4NH_3\\cdot H_2O=2[Cu(NH_3)_2]^+$（极浅蓝色）$+2OH^-+3H_2O$。",
+      "pages": [
+        10,
+        12
+      ],
+      "parts": [
+        {
+          "id": "q019-I",
+          "label": "I",
+          "type": "composite",
+          "stem": "沉淀成分探究。",
+          "pages": [
+            10
+          ],
+          "parts": [
+            {
+              "id": "q019-1",
+              "label": "（1）",
+              "type": "short_answer",
+              "score": 3,
+              "stem": "经检验灰白色沉淀中含有无水硫酸铜，结合化学方程式解释原因______。\n继续探究沉淀成分：取沉淀，用蒸馏水多次洗涤，干燥，得到沉淀样品，取少量样品于试管中，分别进行如下3个实验。\n{\"table\":{\"caption\":\"沉淀成分探究实验\",\"header\":[\"编号\",\"试剂a\",\"实验操作\",\"实验现象\"],\"rows\":[[\"①\",\"浓硝酸\",\"滴加适量浓硝酸\",\"沉淀逐渐溶解，产生大量红棕色气体\"],[\"②\",\"氨水\",\"滴加2 mL氨水，振荡，在空气中放置一段时间\",\"滴加氨水后，溶液呈极浅蓝色；静置后逐渐变深，呈深蓝色\"],[\"③\",\"酒精\",\"滴加5 mL酒精，充分振荡，静置、过滤，将滤液移入盛有水的试管中，稍加振荡\",\"酒精与水的界面呈现乳白色\"]]}}",
+              "answer": {
+                "source": "question_document",
+                "content": "$Cu+2H_2SO_4（浓）\\xrightarrow{\\Delta}CuSO_4+SO_2\\uparrow+2H_2O$，浓硫酸有吸水性导致生成的硫酸铜溶液由饱和变成过饱和溶液析出白色固体"
+              },
+              "pages": [
+                10,
+                12
+              ]
+            },
+            {
+              "id": "q019-2",
+              "label": "（2）",
+              "type": "short_answer",
+              "score": 1,
+              "stem": "根据实验①，推测沉淀中含有还原性物质，经检验有$Cu_2S$，反应初期生成$Cu_2S$可能原因是______。",
+              "answer": {
+                "source": "question_document",
+                "content": "在加热初期，温度较低，浓硫酸氧化性不够强，部分Cu失去1个电子变为$Cu^+$，因为$Cu^+$电子构型为$3d^{10}$，在干燥环境中较为稳定；或：$Cu_2S$溶度$K_{sp}(Cu_2S)=2.0\\times10^{-47}$特别小，所以在反应初期可能生成$Cu_2S$（答出任意一点都给分）"
+              },
+              "pages": [
+                10,
+                12
+              ]
+            },
+            {
+              "id": "q019-3",
+              "label": "（3）",
+              "type": "fill_blank",
+              "score": 2,
+              "stem": "②中浅蓝色溶液变深的反应原理是（用离子方程式表示）______。",
+              "answer": {
+                "source": "question_document",
+                "content": "$2[Cu(NH_3)_2]^+ +4NH_3\\cdot H_2O+\\dfrac{1}{2}O_2=2[Cu(NH_3)_4]^{2+}+2OH^-+3H_2O$"
+              },
+              "pages": [
+                10,
+                12
+              ]
+            },
+            {
+              "id": "q019-4",
+              "label": "（4）",
+              "type": "fill_blank",
+              "score": 2,
+              "stem": "由以上实验推断沉淀成分主要有______。",
+              "answer": {
+                "source": "question_document",
+                "content": "$Cu_2S$、$Cu_2O$、S（CuS）"
+              },
+              "pages": [
+                10,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "q019-II",
+          "label": "II",
+          "type": "composite",
+          "stem": "溶液颜色探究。\n猜测1：查阅资料：若铜丝不纯（含有铁），导致体系中含有$Fe^{2+}$和$Fe^{3+}$，与水合铜离子调和成墨绿色。\n猜测2：铜丝表面常常涂一层聚氯乙烯薄膜，聚氯乙烯在加热条件下易分解产生HCl，导致反应体系中形成$[CuCl_4]^{2-}$（黄色），与水合铜离子混合溶液呈绿色。\n{\"table\":{\"caption\":\"溶液颜色探究实验\",\"header\":[\"编号\",\"实验操作\",\"实验现象\",\"实验结论\"],\"rows\":[[\"④\",\"取铜丝与浓硫酸反应后的混合液2 mL于试管中，滴入2滴3% $H_2O_2$，再加入______\",\"溶液未变红\",\"混合液中不含$Fe^{2+}$、$Fe^{3+}$\"],[\"⑤\",\"取一段铜丝放入大试管中，加入5 mL浓硫酸，加热\",\"______\",\"铜丝表面含有氯元素\"],[\"⑥\",\"另取一段铜丝，在酒精灯上灼烧除去铜丝表面薄膜；放入大试管中，加入5 mL浓硫酸，加热\",\"溶液慢慢变蓝色、蓝黑色\",\"\"]]}}",
+          "pages": [
+            10
+          ],
+          "parts": [
+            {
+              "id": "q019-5",
+              "label": "（5）",
+              "type": "fill_blank",
+              "score": 2,
+              "stem": "④中加入的试剂是______；⑤中实验现象______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "KSCN溶液",
+                  "溶液慢慢变成绿色、墨绿色"
+                ]
+              },
+              "pages": [
+                10,
+                12
+              ]
+            },
+            {
+              "id": "q019-6",
+              "label": "（6）",
+              "type": "short_answer",
+              "score": 1,
+              "stem": "总结：铜与浓硫酸反应的多样性与______有关。",
+              "answer": {
+                "source": "question_document",
+                "content": "反应时间、硫酸浓度、反应温度等"
+              },
+              "pages": [
+                10,
+                12
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

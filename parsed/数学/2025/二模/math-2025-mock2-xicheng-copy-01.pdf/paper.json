@@ -1,0 +1,1064 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2025|二模|西城|数学|copy-01",
+    "title": "2025北京西城区高三二模数学试题及答案",
+    "year": 2025,
+    "kind": "二模",
+    "subject": "数学",
+    "district": "西城",
+    "academic_year": "2024-2025"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2025/二模/math-2025-mock2-xicheng-copy-01.pdf",
+    "page_count": 15,
+    "sha256": "23cf1756a43b779c90b9c42e8b47955a6e50af658a75c7476e50782742bd2851"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "已核对源PDF第1—14页：第1—6页为试题，第7—14页为答案及评分参考；第15页为广告页，已剔除。",
+      "第12题、第15题、第17题配图分别引用候选裁图；水印、页脚及广告噪声均未写入正文。",
+      "第18题数据表按第5页页图逐格核对；第21题变换符号及长证明按第6页、第12—14页页图核对。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "d52761173368f58091bebfbe8515c8024b868bc3537db5c8e869277d6b6e1dfa",
+      "page": 3,
+      "bbox": [
+        1682.3,
+        612.0,
+        2048.5,
+        1012.1
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "a987588422dc07cfc1c94af8017dec1f4c9a37c4d8ad67873a5fb23f8a676426",
+      "page": 3,
+      "bbox": [
+        1275.7,
+        1913.8,
+        2119.1,
+        2436.9
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "499d6e69fa16133e36bd96d91f9b15a2042a22c615f5b141eb324c15ec827a67",
+      "page": 4,
+      "bbox": [
+        1256.5,
+        1787.6,
+        1949.4,
+        2409.2
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "已知集合 $A=\\{x|x^2+2x=0\\}$，集合 $B=\\{x|x+1>0\\}$，那么",
+      "options": [
+        {
+          "key": "A",
+          "content": "$A\\cap B=\\varnothing$"
+        },
+        {
+          "key": "B",
+          "content": "$A\\subseteq B$"
+        },
+        {
+          "key": "C",
+          "content": "$B\\subseteq A$"
+        },
+        {
+          "key": "D",
+          "content": "$(\\complement_{\\mathbf{R}}A)\\cap B\\ne\\varnothing$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1,
+        7
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "设 $i$ 为虚数单位，则在复平面内，复数 $\\frac{3-i}{1+i}$ 对应的点位于",
+      "options": [
+        {
+          "key": "A",
+          "content": "第一象限"
+        },
+        {
+          "key": "B",
+          "content": "第二象限"
+        },
+        {
+          "key": "C",
+          "content": "第三象限"
+        },
+        {
+          "key": "D",
+          "content": "第四象限"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1,
+        7
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "设 $a=\\lg 2$，$b=\\lg 3$，则 $\\lg 15=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$(1-a)b$"
+        },
+        {
+          "key": "B",
+          "content": "$1-a+b$"
+        },
+        {
+          "key": "C",
+          "content": "$(1+a)b$"
+        },
+        {
+          "key": "D",
+          "content": "$1+a-b$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1,
+        7
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "若 $(x^2+1)^4=a_0+a_1x^2+a_2x^4+a_3x^6+a_4x^8$，则 $a_0-a_1+a_2-a_3+a_4=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "0"
+        },
+        {
+          "key": "B",
+          "content": "1"
+        },
+        {
+          "key": "C",
+          "content": "4"
+        },
+        {
+          "key": "D",
+          "content": "8"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1,
+        7
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": "设圆 $x^2+y^2+4x-6y+5=0$ 的圆心为 $M$，直线 $y=-x+t$ 与该圆相交于两点 $A,B$。若 $\\overrightarrow{MA}\\cdot\\overrightarrow{MB}=-4$，则实数 $t=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "1"
+        },
+        {
+          "key": "B",
+          "content": "3或1"
+        },
+        {
+          "key": "C",
+          "content": "3"
+        },
+        {
+          "key": "D",
+          "content": "3或$-1$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1,
+        7
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": "设 $F(c,0)$ 为双曲线 $E:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$ 的右焦点。已知 $a,b,c$ 成等差数列，那么双曲线 $E$ 的离心率等于",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{2}{3}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{5}{3}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac{3}{2}$"
+        },
+        {
+          "key": "D",
+          "content": "2"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2,
+        7
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": "设平面向量 $\\boldsymbol a$ 与 $\\boldsymbol b$ 不共线，$k,s\\in\\mathbf R$，则“$\\boldsymbol a+k\\boldsymbol b$ 与 $s\\boldsymbol a+2\\boldsymbol b$ 共线”是“$sk=2$”的",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2,
+        7
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": "小明在某印刷服务公司看到如下广告：“本公司承接图纸复印业务，规格可达 A1，B1 大小……”他不禁好奇：A1，B1 复印纸有多大呢？据查：所有的复印纸均为矩形，其长与宽的比值不变，且两张 A4 纸可以拼接成一张 A3 纸，两张 A3 纸可以拼接成一张 A2 纸……。已知 A4 纸的宽为 $210\\,\\mathrm{mm}$，那么 A1 纸的长和宽约为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$840\\,\\mathrm{mm}$，$594\\,\\mathrm{mm}$"
+        },
+        {
+          "key": "B",
+          "content": "$840\\,\\mathrm{mm}$，$588\\,\\mathrm{mm}$"
+        },
+        {
+          "key": "C",
+          "content": "$594\\,\\mathrm{mm}$，$420\\,\\mathrm{mm}$"
+        },
+        {
+          "key": "D",
+          "content": "$588\\,\\mathrm{mm}$，$420\\,\\mathrm{mm}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        2,
+        7
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": "设正方体 $ABCD-A_1B_1C_1D_1$ 的棱长为 2，$P$ 为正方体表面上一点，且点 $P$ 到直线 $AA_1$ 的距离与它到平面 $ABCD$ 的距离相等。记动点 $P$ 的轨迹为曲线 $W$，则曲线 $W$ 的周长为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$3\\sqrt2$"
+        },
+        {
+          "key": "B",
+          "content": "$2\\sqrt2+\\pi$"
+        },
+        {
+          "key": "C",
+          "content": "$6\\sqrt2$"
+        },
+        {
+          "key": "D",
+          "content": "$4\\sqrt2+\\pi$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        2,
+        7
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": "已知函数 $f(x)=\\begin{cases}4x-4a,&x\\le 1,\\\\ x^2-2ax+3,&x>1.\\end{cases}$ 若对于任意的 $x\\in\\mathbf R$，都有 $f(x+2)>f(x)$，那么实数 $a$ 的取值范围是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$[-4,4]$"
+        },
+        {
+          "key": "B",
+          "content": "$[-4,2]$"
+        },
+        {
+          "key": "C",
+          "content": "$(-\\infty,4)$"
+        },
+        {
+          "key": "D",
+          "content": "$(-\\infty,2]$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2,
+        7
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "stem": "函数 $f(x)=\\sqrt{x+1}+\\frac{3}{x^2}$ 的定义域为______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$[-1,0)\\cup(0,+\\infty)$"
+        ]
+      },
+      "pages": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "stem": [
+        "一个金属模具的形状、大小如右图所示，它是圆柱被挖去一个倒立的圆锥剩余的部分。那么该模具的体积为______。",
+        {
+          "asset": "a001",
+          "caption": "题12图"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$8\\pi$"
+        ]
+      },
+      "pages": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "stem": "设函数 $f(x)=2\\sin\\left(2x+\\frac{2\\pi}{3}\\right)$，则使得函数 $f(x+\\varphi)\\left(|\\varphi|<\\frac{\\pi}{2}\\right)$ 在区间 $\\left(0,\\frac{\\pi}{2}\\right)$ 上存在最大值的一个 $\\varphi$ 值为______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$-\\frac{\\pi}{3}$（答案不唯一）"
+        ]
+      },
+      "pages": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "stem": "在数列 $\\{a_n\\}$ 中，$a_1=4$，$a_5=-3$，且任意连续三项的和均为 7，则 $a_{2025}=$______；记数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，则使得 $S_n\\le 100$ 成立的最大整数 $n=$______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "6",
+          "44"
+        ],
+        "rubric": [
+          {
+            "content": "第一空：6",
+            "score": 3
+          },
+          {
+            "content": "第二空：44",
+            "score": 2
+          }
+        ]
+      },
+      "pages": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "stem": [
+        "数学中有许多形状优美、应用广泛的曲线，双纽线 $C:(x^2+y^2)^2=2a^2(x^2-y^2)$ 就是其中之一（如图），其定义为：在平面内，到两个定点 $A(-a,0)$ 和 $B(a,0)(a>0)$ 的距离之积为常数 $a^2$ 的点的轨迹。设 $P(x_0,y_0)(y_0\\ne0)$ 为 $C$ 上一点，给出下列四个结论：① $|x_0|\\le\\sqrt2 a$；② $|y_0|\\le\\frac a2$；③ 若点 $P$ 在第一象限，则 $|OP|<\\sqrt2 x_0$；④ $\\triangle PAB$ 的周长可以等于 $5a$。其中，所有正确结论的序号是______。",
+        {
+          "asset": "a002",
+          "caption": "题15图"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "①②③"
+        ],
+        "rubric": [
+          {
+            "content": "全部选对得5分；有两个选对且无错选得3分；有一个选对且无错选得2分；其他得0分。",
+            "score": 5
+          }
+        ]
+      },
+      "pages": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "score": 13,
+      "stem": "已知 $\\triangle ABC$ 中，$\\sqrt3\\sin A+2\\sin^2\\frac A2=2$。",
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求 $\\angle A$ 的大小；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "由 $\\sqrt3\\sin A+2\\sin^2\\frac A2=2$，得 $2\\sqrt3\\sin\\frac A2\\cos\\frac A2=2\\cos^2\\frac A2$。",
+                "score": 3
+              },
+              {
+                "content": "由 $A\\in(0,\\pi)$，得 $\\cos\\frac A2\\ne0$，故 $\\tan\\frac A2=\\frac{\\sqrt3}{3}$，所以 $A=\\frac{\\pi}{3}$。",
+                "score": 5
+              }
+            ]
+          },
+          "pages": [
+            4,
+            7
+          ]
+        },
+        {
+          "id": "q016_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "设 $D$ 为 $AB$ 的中点，且 $\\sin\\angle ADC=\\frac{\\sqrt{21}}7$，$AC=2$，求 $\\triangle ABC$ 的面积。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "由正弦定理，得 $\\frac{CD}{\\sin A}=\\frac{AC}{\\sin\\angle ADC}$，即 $CD=\\frac{AC\\cdot\\sin A}{\\sin\\angle ADC}=\\sqrt7$。",
+                "score": 8
+              },
+              {
+                "content": "由余弦定理，得 $CD^2=AC^2+AD^2-2AC\\cdot AD\\cdot\\cos A$，即 $(\\sqrt7)^2=2^2+AD^2-2\\times2\\times AD\\times\\cos\\frac{\\pi}{3}$，解得 $AD=3$ 或 $AD=-1$（舍）。",
+                "score": 11
+              },
+              {
+                "content": "所以 $AB=2AD=6$，故 $S_{\\triangle ABC}=\\frac12AC\\times AB\\times\\sin A=\\frac12\\times2\\times6\\times\\sin\\frac{\\pi}{3}=3\\sqrt3$。",
+                "score": 13
+              }
+            ]
+          },
+          "pages": [
+            4,
+            7
+          ]
+        }
+      ],
+      "pages": [
+        4,
+        7
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "score": 14,
+      "stem": [
+        "如图，在三棱锥 $D-ABC$ 中，平面 $DAB\\perp$ 平面 $ABC$，$AB\\perp AC$，$E,F$ 分别为 $DA,DC$ 的中点。",
+        {
+          "asset": "a003",
+          "caption": "题17图"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "（Ⅰ）",
+          "type": "proof",
+          "stem": "求证：平面 $BEF\\perp$ 平面 $DAB$；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "因为 $AC\\perp AB$，平面 $DAB\\perp$ 平面 $ABC$，平面 $DAB\\cap$ 平面 $ABC=AB$，所以 $AC\\perp$ 平面 $DAB$。",
+                "score": 3
+              },
+              {
+                "content": "由 $E,F$ 分别为 $DA,DC$ 中点，得 $EF\\parallel AC$，所以 $EF\\perp$ 平面 $DAB$。又因为 $EF\\subset$ 平面 $BEF$，所以平面 $BEF\\perp$ 平面 $DAB$。",
+                "score": 6
+              }
+            ]
+          },
+          "pages": [
+            4,
+            8
+          ]
+        },
+        {
+          "id": "q017_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "设 $AB=AC=2$，从条件①、条件②、条件③这三个条件中选择两个作为已知，求平面 $BEF$ 与平面 $ABC$ 夹角的余弦值。条件①：$AD=2$；条件②：$BD=BC$；条件③：$AB\\perp CD$。注：如果选择多个符合要求的条件分别解答，按第一个解答计分。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "选择条件①②：因为 $AD=AB=AC=2$，$AB\\perp AC$，$BD=BC$，所以 $BD=2\\sqrt2$，则 $AB^2+AD^2=BD^2$，所以 $AB\\perp AD$。由 $AC\\perp$ 平面 $DAB$，得 $AC\\perp AD$。故 $AC,AD,AB$ 两两垂直。选择条件①③：由 $AC\\perp$ 平面 $DAB$，得 $AC\\perp AD$；因为 $AB\\perp CD$，$AB\\perp AC$，$AC\\cap CD=C$，所以 $AB\\perp$ 平面 $DAC$，所以 $AB\\perp AD$，故 $AC,AD,AB$ 两两垂直。选择条件②③：由 $AC\\perp$ 平面 $DAB$，得 $AC\\perp AD$；因为 $AB\\perp CD$，$AB\\perp AC$，$AC\\cap CD=C$，所以 $AB\\perp$ 平面 $DAC$，所以 $AB\\perp AD$，故 $AC,AD,AB$ 两两垂直。又因为 $AB=AC=2$，$BD=BC$，所以 $BC^2=AB^2+AC^2=8$，$AD=\\sqrt{BD^2-AB^2}=2$。",
+                "score": 7
+              },
+              {
+                "content": "选择条件①②：如图建立空间直角坐标系 $A-xyz$，则 $A(0,0,0)$，$B(2,0,0)$，$C(0,2,0)$，$D(0,0,2)$，$E(0,0,1)$，$F(0,1,1)$，$\\overrightarrow{EF}=(0,1,0)$，$\\overrightarrow{BE}=(-2,0,1)$。其他选法建系后以下同选条件①②，略。",
+                "score": 8
+              },
+              {
+                "content": "设平面 $BEF$ 的法向量为 $\\boldsymbol m=(x,y,z)$，则 $\\begin{cases}\\boldsymbol m\\cdot\\overrightarrow{EF}=0,\\\\ \\boldsymbol m\\cdot\\overrightarrow{BE}=0,\\end{cases}$ 即 $\\begin{cases}y=0,\\\\ -2x+z=0.\\end{cases}$ 令 $x=1$，则 $z=2$，于是 $\\boldsymbol m=(1,0,2)$。",
+                "score": 11
+              },
+              {
+                "content": "易知平面 $ABC$ 的一个法向量 $\\boldsymbol n=(0,0,1)$。设平面 $BEF$ 与平面 $ABC$ 夹角为 $\\theta$，则 $\\cos\\theta=|\\cos\\langle\\boldsymbol m,\\boldsymbol n\\rangle|=\\frac{|\\boldsymbol m\\cdot\\boldsymbol n|}{|\\boldsymbol m||\\boldsymbol n|}=\\frac{2\\sqrt5}{5}$，所以平面 $BEF$ 与平面 $ABC$ 夹角的余弦值为 $\\frac{2\\sqrt5}{5}$。",
+                "score": 14
+              }
+            ]
+          },
+          "pages": [
+            4,
+            8,
+            9
+          ]
+        }
+      ],
+      "pages": [
+        4,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "score": 13,
+      "stem": [
+        "网络搜索已成为人们获取信息或解决问题的重要手段。为研究某传染性疾病的未来流行趋势，收集得到该疾病某月1号至30号的网络搜索量（单位：万次）如下：",
+        {
+          "table": {
+            "caption": "某传染性疾病某月1号至30号网络搜索量（单位：万次）",
+            "header": [
+              "时间",
+              "1号",
+              "2号",
+              "3号",
+              "4号",
+              "5号",
+              "6号",
+              "7号",
+              "8号",
+              "9号",
+              "10号",
+              "11号",
+              "12号",
+              "13号",
+              "14号",
+              "15号"
+            ],
+            "rows": [
+              [
+                "搜索量",
+                "6.2",
+                "5.1",
+                "6.1",
+                "7.2",
+                "6.1",
+                "7.4",
+                "6.2",
+                "6.3",
+                "6.4",
+                "6.3",
+                "7.1",
+                "6.3",
+                "7.3",
+                "7.6",
+                "7.9"
+              ],
+              [
+                "时间",
+                "16号",
+                "17号",
+                "18号",
+                "19号",
+                "20号",
+                "21号",
+                "22号",
+                "23号",
+                "24号",
+                "25号",
+                "26号",
+                "27号",
+                "28号",
+                "29号",
+                "30号"
+              ],
+              [
+                "搜索量",
+                "8.5",
+                "11.2",
+                "10.3",
+                "9.1",
+                "9.6",
+                "10.1",
+                "10.6",
+                "10.9",
+                "8.8",
+                "10.4",
+                "8.2",
+                "11.5",
+                "12.1",
+                "12.8",
+                "13.6"
+              ]
+            ]
+          }
+        },
+        "用频率估计概率。"
+      ],
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "从2号至14号中任取1天，求该天的搜索量比其前后两日的搜索量都低的概率；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "记事件 $A$ 为“从2号至14号中任取1天，且该天搜索量比其前后两日的搜索量都低”。根据数据，知仅有2，5，7，10，12号这5天的搜索量比其前后两日的搜索量都低，所以 $P(A)=\\frac5{13}$。",
+                "score": 4
+              }
+            ]
+          },
+          "pages": [
+            5,
+            9
+          ]
+        },
+        {
+          "id": "q018_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "假设该疾病每天的搜索量变化是相互独立的。在未来的日子里任取3天，试估计这3天该疾病搜索量的数据中既有高于10万又有低于8万的概率；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "记事件 $B$ 为“在未来的日子里任取3天，且这3天该疾病搜索量的数据中既有高于10万又有低于8万”。根据数据，知在未来的日子里某天该疾病的搜索量高于10万的概率可估计为 $\\frac{10}{30}=\\frac13$，低于8万的概率可估计为 $\\frac{15}{30}=\\frac12$。",
+                "score": 7
+              },
+              {
+                "content": "则 $P(B)=C_3^1\\times\\frac13\\times C_2^1\\times\\frac12\\times\\left(1-\\frac12-\\frac13\\right)+C_3^2\\times\\left(\\frac13\\right)^2\\times\\frac12+C_3^2\\times\\left(\\frac12\\right)^2\\times\\frac13=\\frac7{12}$。所以在未来的日子里任取3天，估计这3天该疾病搜索量的数据中既有高于10万又有低于8万的概率为 $\\frac7{12}$。",
+                "score": 10
+              }
+            ]
+          },
+          "pages": [
+            5,
+            9
+          ]
+        },
+        {
+          "id": "q018_3",
+          "label": "（Ⅲ）",
+          "type": "proof",
+          "stem": "记表中30天的搜索量的平均数为 $x_1$，去除搜索量中最大的3个和最小的3个后剩余24个搜索量的平均数为 $x_2$，试给出 $x_1$ 与 $x_2$ 的大小关系。（结论不要求证明）",
+          "answer": {
+            "source": "question_document",
+            "content": "$x_1>x_2$",
+            "rubric": [
+              {
+                "content": "$x_1>x_2$。",
+                "score": 13
+              }
+            ]
+          },
+          "pages": [
+            5,
+            9
+          ]
+        }
+      ],
+      "pages": [
+        5,
+        9
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知椭圆 $E:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$，直线 $x+\\sqrt2y+2\\sqrt2=0$ 经过椭圆 $E$ 的左顶点 $A$ 和下顶点 $B$。",
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求椭圆 $E$ 的方程和离心率；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "因为直线 $x+\\sqrt2y+2\\sqrt2=0$ 与坐标轴交点为 $A(-2\\sqrt2,0)$ 和 $B(0,-2)$，所以 $a=2\\sqrt2$，$b=2$。",
+                "score": 2
+              },
+              {
+                "content": "由 $a^2=b^2+c^2$，解得 $c=2$，所以椭圆 $E$ 的方程为 $\\frac{x^2}{8}+\\frac{y^2}{4}=1$，离心率 $e=\\frac ca=\\frac{\\sqrt2}{2}$。",
+                "score": 5
+              }
+            ]
+          },
+          "pages": [
+            5,
+            10
+          ]
+        },
+        {
+          "id": "q019_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "设过点 $G(0,s)(s>0)$ 且斜率不为0的直线交椭圆 $E$ 于 $C,D$ 两点，直线 $BC,BD$ 与直线 $y=t$ 的交点分别为 $P,Q$，线段 $CD,PQ$ 的中点分别为 $M,N$。若直线 $MN$ 经过坐标原点，求 $s+t$ 的取值范围。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "由题意，直线 $CD$ 的斜率存在，故设其方程为 $y=kx+s(k\\ne0)$。",
+                "score": 6
+              },
+              {
+                "content": "设 $C(x_1,y_1),D(x_2,y_2)$，由 $\\begin{cases}y=kx+s,\\\\ \\frac{x^2}{8}+\\frac{y^2}{4}=1,\\end{cases}$ 得 $(2k^2+1)x^2+4ksx+2s^2-8=0$，所以 $\\Delta=16k^2s^2-4(2k^2+1)(2s^2-8)>0$，$x_1+x_2=\\frac{-4ks}{2k^2+1}$，$x_1x_2=\\frac{2s^2-8}{2k^2+1}$。所以点 $M$ 的横坐标 $x_M=\\frac{x_1+x_2}{2}=\\frac{-2ks}{2k^2+1}$，纵坐标 $y_M=kx_M+s=\\frac{s}{2k^2+1}$。",
+                "score": 9
+              },
+              {
+                "content": "结合直线 $MN$ 过坐标原点，可得直线 $MN$ 的方程为 $x+2ky=0$。令 $y=t$，得点 $N$ 的坐标为 $(-2kt,t)$。当 $s\\ne2$ 时，显然点 $C,D$ 不在 $y$ 轴上。则直线 $BC:y=\\frac{y_1+2}{x_1}x-2$，直线 $BD:y=\\frac{y_2+2}{x_2}x-2$。令 $y=t$，得点 $P\\left(\\frac{(t+2)x_1}{y_1+2},t\\right)$，$Q\\left(\\frac{(t+2)x_2}{y_2+2},t\\right)$。由线段 $PQ$ 的中点为 $N$，得 $\\frac{(t+2)x_1}{y_1+2}+\\frac{(t+2)x_2}{y_2+2}=-4kt$。",
+                "score": 11
+              },
+              {
+                "content": "整理，得 $(4k^3t+2kt+4k)x_1x_2+(4k^2t+t+2)(s+2)(x_1+x_2)+4kt(s+2)^2=0$，即 $(4k^3t+2kt+4k)\\cdot\\frac{2s^2-8}{2k^2+1}+(4k^2t+t+2)(s+2)\\cdot\\frac{-4ks}{2k^2+1}+4kt(s+2)^2=0$，化简，得 $k(s+2)(st-4)=0$。由 $k\\ne0$，$s>0$，得 $st=4$。",
+                "score": 13
+              },
+              {
+                "content": "当 $s=2$ 时，由题意，点 $C,D$ 中有一个与点 $G$ 重合（不妨设点 $D$ 与点 $G$ 重合），则 $O$ 为 $BD$ 中点，且 $Q(0,t)$。在 $\\triangle BCD$ 中，$OM\\parallel BC$，则直线 $BC$ 的方程为 $y=-\\frac1{2k}x-2$，故 $P(-2k(t+2),t)$。由 $PQ$ 的中点为 $N$，得 $-k(t+2)=-2kt$，即 $t=2$，故 $st=4$。",
+                "score": 14
+              },
+              {
+                "content": "所以 $s+t\\ge2\\sqrt{st}=4$，当且仅当 $s=t=2$ 时等号成立。综上，$s+t$ 的取值范围为 $[4,+\\infty)$。",
+                "score": 15
+              }
+            ]
+          },
+          "pages": [
+            5,
+            10,
+            11
+          ]
+        }
+      ],
+      "pages": [
+        5,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知函数 $f(x)=a(x-1)e^x-\\ln x$，其中 $a>0$。",
+      "parts": [
+        {
+          "id": "q020_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "若曲线 $y=f(x)$ 在点 $(1,f(1))$ 处的切线经过点 $(2,2)$，求 $a$ 的值；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "求导，得 $f'(x)=axe^x-\\frac1x$。所以 $f(1)=0$，$f'(1)=ae-1$。",
+                "score": 2
+              },
+              {
+                "content": "故曲线 $y=f(x)$ 在点 $(1,f(1))$ 处的切线方程为 $y=(ae-1)(x-1)$。将点 $(2,2)$ 代入切线方程，得 $a=\\frac3e$。",
+                "score": 4
+              }
+            ]
+          },
+          "pages": [
+            6,
+            11
+          ]
+        },
+        {
+          "id": "q020_2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "证明：函数 $f(x)$ 存在极小值；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "函数 $f(x)$ 的定义域为 $(0,+\\infty)$，$f'(x)=\\frac{ax^2e^x-1}{x}$。设函数 $m(x)=ax^2e^x-1$，则 $m'(x)=a(x^2+2x)e^x$。由 $x>0$，得 $m'(x)>0$，所以函数 $m(x)$ 在 $(0,+\\infty)$ 上单调递增。",
+                "score": 6
+              },
+              {
+                "content": "因为 $m(0)=-1<0$，$m\\left(\\frac1{\\sqrt a}\\right)=e^{\\frac1{\\sqrt a}}-1>0$，所以存在唯一的 $x_0\\in\\left(0,\\frac1{\\sqrt a}\\right)$，使得 $m(x_0)=0$，即 $f'(x_0)=0$。当 $x$ 变化时，$f'(x)$ 与 $f(x)$ 的变化情况为：在 $(0,x_0)$ 上 $f'(x)<0$，在 $x_0$ 处 $f'(x)=0$，在 $(x_0,+\\infty)$ 上 $f'(x)>0$，且 $f(x)$ 在 $x_0$ 处取极小值。所以函数 $f(x)$ 在 $(0,x_0)$ 上单调递减，在 $(x_0,+\\infty)$ 上单调递增，故函数 $f(x)$ 存在极小值 $f(x_0)$。",
+                "score": 9
+              }
+            ]
+          },
+          "pages": [
+            6,
+            11
+          ]
+        },
+        {
+          "id": "q020_3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "记函数 $f(x)$ 的最小值为 $g(a)$，求 $g(a)$ 的最大值。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "由（Ⅱ）知，函数 $f(x)$ 有最小值 $f(x)_{\\min}=f(x_0)=g(a)$。由 $f'(x_0)=ax_0e^{x_0}-\\frac1{x_0}=0$，得 $a=\\frac1{e^{x_0}x_0^2}$。所以 $g(a)=f(x_0)=a(x_0-1)e^{x_0}-\\ln x_0=\\frac{x_0-1}{x_0^2}-\\ln x_0$。",
+                "score": 11
+              },
+              {
+                "content": "设函数 $h(x)=\\frac{x-1}{x^2}-\\ln x$，则 $h'(x)=\\frac{-(x+2)(x-1)}{x^3}$。令 $h'(x)=0$，得 $x=-2$（舍）或 $x=1$。当 $x$ 变化时，$h'(x)$ 与 $h(x)$ 的变化情况为：在 $(0,1)$ 上 $h'(x)>0$，在 $x=1$ 处 $h'(x)=0$，在 $(1,+\\infty)$ 上 $h'(x)<0$，且 $h(x)$ 在 $x=1$ 处取极大值。",
+                "score": 12
+              },
+              {
+                "content": "所以函数 $h(x)$ 在 $(0,1)$ 上单调递增，在 $(1,+\\infty)$ 上单调递减。所以当 $x=1$ 时，$h(x)_{\\max}=h(1)=0$，即当 $x_0=1$ 时，$f(x_0)_{\\max}=0$。结合 $a=\\frac1{e^{x_0}x_0^2}$，知当 $x_0=1$ 时，$a=\\frac1e$。由函数 $y=\\frac1{e^xx^2}(x>0)$ 的导数 $y'=\\frac{-(x+2)}{e^xx^3}<0$，知其在区间 $(0,+\\infty)$ 上单调递减，故当且仅当 $a=\\frac1e$ 时 $x_0=1$。所以当 $a=\\frac1e$ 时，$g(a)$ 取得最大值 0。",
+                "score": 15
+              }
+            ]
+          },
+          "pages": [
+            6,
+            12
+          ]
+        }
+      ],
+      "pages": [
+        6,
+        11,
+        12
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知 $N(N\\ge3)$ 项数列 $A:a_1,a_2,\\cdots,a_N$，对于给定 $i(i=1,2,\\cdots,N)$，定义变换 $f_i$：将数列 $A$ 中的项 $a_i$ 替换为 $t$，其余项均保持不变，记得到的新数列为 $f_i(A)$。其中，当 $i=1$ 时，$t=\\frac{a_1+a_2}{2}$；当 $2\\le i\\le N-1$ 时，$t=\\frac{a_{i-1}+a_i+a_{i+1}}{3}$；当 $i=N$ 时，$t=\\frac{a_{N-1}+a_N}{2}$。若将数列 $f_i(A)$ 再进行上述变换 $f_j(j=1,2,\\cdots,N)$，记得到的新数列为 $f_jf_i(A)$，……，重复操作，得到数列 $f_k\\cdots f_jf_i(A)(k=1,2,\\cdots)$，并称 $f_i$ 为第一次 $f$ 变换，$f_j$ 为第二次 $f$ 变换，……。",
+      "parts": [
+        {
+          "id": "q021_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "若数列 $A:1,-1,3,-4$，求数列 $f_2(A)$ 和 $f_1f_2f_2(A)$；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "由题意，得数列 $f_2(A):1,1,3,-4$，数列 $f_2f_2(A):1,\\frac53,3,-4$，故数列 $f_1f_2f_2(A):\\frac43,\\frac53,3,-4$。",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            6,
+            12
+          ]
+        },
+        {
+          "id": "q021_2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "设 $A$ 为递增数列，对 $A$ 进行有限次 $f$ 变换后得到数列 $B$。证明：$B$ 为递增数列；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "若对 $A:a_1,a_2,\\cdots,a_N(N\\ge3)$ 进行 $f_1$ 变换，即将 $a_1$ 替换为 $\\frac{a_1+a_2}{2}$，其余项不变，由 $a_1<a_2$，得 $\\frac{a_1+a_2}{2}<a_2$，故 $f_1(A)$ 仍为递增数列。",
+                "score": 5
+              },
+              {
+                "content": "若对 $A$ 进行 $f_i(i=2,3,\\cdots,N-1)$ 变换，即将 $a_i$ 替换为 $\\frac{a_{i-1}+a_i+a_{i+1}}{3}$，其余项不变，由 $a_{i-1}<a_i<a_{i+1}$，得 $a_{i-1}<\\frac{a_{i-1}+a_i+a_{i+1}}{3}<a_{i+1}$，故 $f_i(A)$ 仍为递增数列。",
+                "score": 7
+              },
+              {
+                "content": "若对 $A$ 进行 $f_N$ 变换，即将 $a_N$ 替换为 $\\frac{a_{N-1}+a_N}{2}$，其余项不变，由 $a_{N-1}<a_N$，故 $f_N(A)$ 仍为递增数列。综上，对于任意 $i=1,2,\\cdots,N$，对 $A$ 进行 $f_i$ 变换后 $f_i(A)$ 仍为递增数列。以此类推，知对 $A$ 进行有限次 $f$ 变换后，所得数列 $B$ 为递增数列。",
+                "score": 9
+              }
+            ]
+          },
+          "pages": [
+            6,
+            12,
+            13
+          ]
+        },
+        {
+          "id": "q021_3",
+          "label": "（Ⅲ）",
+          "type": "proof",
+          "stem": "当第 $m(m\\in\\mathbf N^*)$ 次 $f$ 变换前后两个数列的首项乘积为负数时，令 $\\omega_m=1$；否则 $\\omega_m=0$。对于给定的 $N$ 项数列 $A$，进行 2025 次 $f$ 变换，证明：$\\omega_1+\\omega_2+\\cdots+\\omega_{2025}\\le N-1$。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "记数列 $A:a_1,a_2,\\cdots,a_N$ 中去除等于0的项后得到的数列为 $A'$（其余项相对位置不变，下同），$f_i(A)$ 中去除等于0的项后得到的数列为 $f_i(A)'$。设 $A'$ 中相邻两项乘积为负数的有 $S$ 对，$f_i(A)'$ 中相邻两项乘积为负数的有 $S'$ 对，则 $0\\le S\\le N-1$。",
+                "score": 11
+              },
+              {
+                "content": "如果对 $A$ 进行 $f_1$ 变换，即将 $a_1$ 替换为 $\\frac{a_1+a_2}{2}$，此时若 $a_1$ 与 $a_2$ 同号，则数列 $f_1(A)'$ 中相邻两项乘积为负数的仍有 $S$ 对，即 $S'=S$；若 $a_1$ 与 $a_2$ 异号，则 $S'=S$ 或 $S'=S-1$；若 $a_1$ 与 $a_2$ 中有0，则 $\\frac{a_1+a_2}{2}$ 一定不与 $a_2$ 异号，故 $S'=S$。如果对 $A$ 进行 $f_i(i=2,3,\\cdots,N-1)$ 变换，即将 $a_i$ 替换为 $\\frac{a_{i-1}+a_i+a_{i+1}}{3}$，此时若 $a_i$ 与 $\\frac{a_{i-1}+a_i+a_{i+1}}{3}$ 同号，则 $S'=S$；若 $a_i$ 与 $\\frac{a_{i-1}+a_i+a_{i+1}}{3}$ 异号，有以下三种情况：①若 $a_{i-1}$ 与 $a_{i+1}$ 同号，显然 $a_i$ 也与 $a_{i-1}$ 异号，则 $S'=S-2$；②若 $a_{i-1}$ 与 $a_{i+1}$ 异号，则 $S'=S$；③若 $a_{i-1}$ 与 $a_{i+1}$ 中有0，易知只有一个0，不妨设 $a_{i-1}=0$，则 $a_i$ 与 $a_{i+1}$ 异号，故 $S'=S$，或 $S'=S-1$，或 $S'=S-2$。若 $a_i$ 与 $\\frac{a_{i-1}+a_i+a_{i+1}}{3}$ 同为0，则 $S'=S$；若 $a_i=0$，$\\frac{a_{i-1}+a_i+a_{i+1}}{3}\\ne0$，不妨设 $|a_{i-1}|\\ge|a_{i+1}|$，则 $\\frac{a_{i-1}+a_i+a_{i+1}}{3}$ 与 $a_{i-1}$ 同号，故 $S'=S$；若 $a_i\\ne0$，$\\frac{a_{i-1}+a_i+a_{i+1}}{3}=0$，不妨设 $|a_{i-1}|\\ge|a_{i+1}|$，则 $a_i$ 与 $a_{i-1}$ 异号，故 $S'=S$ 或 $S'=S-2$。对 $A$ 进行 $f_N$ 变换与进行 $f_1$ 变换类似。综上，对 $A$ 进行一次 $f$ 变换后，$0\\le S'\\le S\\le N-1$。",
+                "score": 13
+              },
+              {
+                "content": "以此类推，对 $A$ 进行2025次 $f$ 变换，每一次变换后所得数列中去除等于0的项后相邻两项乘积为负数的对数 $S'$ 比变换前的并不会增大，且 $S'\\le N-1$。在此之中，若某一次变换使得第一项的正负号发生改变，则该变换一定是 $f_1$ 变换，且变换之前数列的第一项与第二项异号，故变换之后所得数列中去除等于0的项后相邻两项乘积为负数的对数比变换前减少1对。所以对 $A$ 进行2025次 $f$ 变换时，其第一项的正负号最多发生 $N-1$ 次改变，即 $\\omega_1+\\omega_2+\\cdots+\\omega_{2025}\\le N-1$。",
+                "score": 15
+              }
+            ]
+          },
+          "pages": [
+            6,
+            13,
+            14
+          ]
+        }
+      ],
+      "pages": [
+        6,
+        12,
+        13,
+        14
+      ]
+    }
+  ]
+}

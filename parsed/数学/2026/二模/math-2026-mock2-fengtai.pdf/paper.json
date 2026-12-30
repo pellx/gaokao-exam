@@ -1,0 +1,823 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2026|二模|丰台|数学|",
+    "title": "2026北京丰台区高三二模数学试题及答案",
+    "year": 2026,
+    "kind": "二模",
+    "subject": "数学",
+    "district": "丰台",
+    "academic_year": "2025-2026"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2026/二模/math-2026-mock2-fengtai.pdf",
+    "page_count": 14,
+    "sha256": "a950297a923c2a48807fc1a91fe011cad6a1aaef0eeb384dbcfdaa63e97f3e3a"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "核对第1—13页题面与参考答案；第14页为平台广告及二维码，按规则剔除。",
+      "第18题题目页页首仅清晰显示“（本小题13分）”，参考答案页标为18题；本卷按答案页保留题号18。",
+      "OCR中的根号、分式、上下标及符号已按页图校正；答案均取自本卷第8—13页参考答案，source=question_document。",
+      "第13、14、17题及第17题答案中的图引用候选资产；第14页广告图未引用。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "187c5262f951a633bb2beff1a5350ded886b9f511f30919abbfe3e7295960bac",
+      "page": 3,
+      "bbox": [
+        238.5,
+        269.1,
+        357.1,
+        386.3
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "97a3a05d79e4d87bb74f94c6184a84ba848792ef57f4e2fdbfc9fd9075c1db4b",
+      "page": 3,
+      "bbox": [
+        413.6,
+        395.6,
+        526.4,
+        494.3
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "a0d786ef7311e17a41168f63d838fbbcc2ab443f1632d7a96034d67f3af7afe9",
+      "page": 4,
+      "bbox": [
+        398.2,
+        532.0,
+        506.2,
+        632.4
+      ]
+    },
+    "a004": {
+      "path": "assets/a004.png",
+      "kind": "image",
+      "sha256": "f259cb2d11b1663066fc69d1a35c4e2097bc60abae047b35842b8df0019d0d05",
+      "page": 9,
+      "bbox": [
+        403.7,
+        401.4,
+        473.3,
+        474.8
+      ]
+    }
+  },
+  "materials": {},
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知集合$A=\\{0,1\\}$，$A\\cup B=\\{-1,0,1,2\\}$，则",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-1\\in B$"
+        },
+        {
+          "key": "B",
+          "content": "$-1\\notin B$"
+        },
+        {
+          "key": "C",
+          "content": "$2\\in A\\cap B$"
+        },
+        {
+          "key": "D",
+          "content": "$2\\notin B$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "复数$\\frac{2}{1+i}$的虚部是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-2$"
+        },
+        {
+          "key": "B",
+          "content": "$-1$"
+        },
+        {
+          "key": "C",
+          "content": "$1$"
+        },
+        {
+          "key": "D",
+          "content": "$2$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "下列函数中，定义域和值域相同的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$f(x)=\\sqrt{x}$"
+        },
+        {
+          "key": "B",
+          "content": "$f(x)=\\ln|x|$"
+        },
+        {
+          "key": "C",
+          "content": "$f(x)=\\tan x$"
+        },
+        {
+          "key": "D",
+          "content": "$f(x)=\\frac{1}{x^2}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知单位向量$\\boldsymbol{a},\\boldsymbol{b}$满足$|\\boldsymbol{a}-\\boldsymbol{b}|=1$，则$\\boldsymbol{a}$与$\\boldsymbol{b}$的夹角为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$30^\\circ$"
+        },
+        {
+          "key": "B",
+          "content": "$60^\\circ$"
+        },
+        {
+          "key": "C",
+          "content": "$120^\\circ$"
+        },
+        {
+          "key": "D",
+          "content": "$150^\\circ$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知圆$x^2+y^2-2x-3=0$的圆心为$C$，斜率为$\\frac{\\sqrt{3}}{3}$的直线$l$与该圆相切且与$x$轴交于点$A$，则$|AC|=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$3$"
+        },
+        {
+          "key": "B",
+          "content": "$2$"
+        },
+        {
+          "key": "C",
+          "content": "$2\\sqrt{3}$"
+        },
+        {
+          "key": "D",
+          "content": "$4$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "在$\\left(1+\\frac{1}{x}\\right)(x-1)^3$的展开式中，$\\frac{1}{x}$的系数为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-3$"
+        },
+        {
+          "key": "B",
+          "content": "$-1$"
+        },
+        {
+          "key": "C",
+          "content": "$1$"
+        },
+        {
+          "key": "D",
+          "content": "$3$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知双曲线$E:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$的左、右焦点分别为$F_1,F_2$，$M$为双曲线$E$右支上一点，线段$MF_1$与$y$轴交于点$P$，若$|OP|=|OF_1|$（$O$为坐标原点），$|MP|=|MF_2|$，则双曲线$E$的离心率为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{\\sqrt{2}}{2}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\sqrt{2}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\sqrt{3}$"
+        },
+        {
+          "key": "D",
+          "content": "$2$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知函数$f(x)=a\\sin x+\\cos 2x(a>0),x\\in[0,2\\pi]$，若$f(x)$的最大值为$\\frac{3}{2}$，则",
+      "options": [
+        {
+          "key": "A",
+          "content": "$a=\\frac{1}{2}$，$f(x)$有2个零点"
+        },
+        {
+          "key": "B",
+          "content": "$a=\\frac{1}{2}$，$f(x)$有3个零点"
+        },
+        {
+          "key": "C",
+          "content": "$a=2$，$f(x)$有2个零点"
+        },
+        {
+          "key": "D",
+          "content": "$a=2$，$f(x)$有3个零点"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知定义域为$\\mathbf{R}$的函数$f(x)$满足$\\forall x\\in\\mathbf{R},|f(-x)|=|f(x)|$。若$f(x)$在区间$[0,+\\infty)$上单调递增，则“$f(x)$在$\\mathbf{R}$上单调递增”是“$f(x)$是奇函数”的",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充分必要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知曲线$E:x^4+y^4-2x^2-2y^2+1=0$。下列结论正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "曲线$E$上的任意一点$P$在圆$(x-1)^2+(y-1)^2=1$的内部"
+        },
+        {
+          "key": "B",
+          "content": "曲线$E$上的任意一点$P$在圆$(x-1)^2+(y-1)^2=1$的外部"
+        },
+        {
+          "key": "C",
+          "content": "曲线$E$上存在点$P$，使$|OP|\\leq\\frac{4}{5}$"
+        },
+        {
+          "key": "D",
+          "content": "曲线$E$上存在点$P$，使$|OP|\\geq2$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "不等式$2^x<\\frac{1}{4}$的解集是______。",
+      "answer": {
+        "source": "question_document",
+        "content": "$(-\\infty,-2)$"
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "已知等比数列$\\{a_n\\}$的前$n$项和为$S_n$，若$S_3,S_2,S_4$成等差数列，$a_1=1$，则$S_3=$______。",
+      "answer": {
+        "source": "question_document",
+        "content": "3"
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": [
+        "已知函数$f(x)=2\\sin(\\omega x+\\varphi)(\\omega>0,|\\varphi|<\\frac{\\pi}{2})$的部分图象如图",
+        {
+          "asset": "a001",
+          "caption": "题图"
+        },
+        "所示，则$\\omega=$______；若将函数$f(x)$的图象向右平移$\\frac{\\pi}{3}$个单位后得到函数$g(x)$的图象，请写出$y=g(x)$的图象的一条对称轴方程：______。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "2",
+          "$x=0$（答案不唯一）"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": [
+        "随着科技的不断进步，智能机器人技术已成为推动现代仓储管理领域创新发展的重要力量。如图，某智能仓储机器人在平面直角坐标系中的格点（横、纵坐标均为整数的点）上运动，每步只能向右或向上移动1个单位长度。设该机器人在横坐标为偶数的格点上，向右一步的能耗为3个单位，向上一步的能耗为2个单位；在横坐标为奇数的格点上，向右一步的能耗为2个单位，向上一步的能耗为4个单位。该机器人从$O(0,0)$出发，先向右移动2个单位长度，再向上移动2个单位长度，到达$P(2,2)$，则它的总能耗为______个单位；再从$P(2,2)$出发运动到$Q(100,100)$，那么它从$P$到$Q$的所有路径中，总能耗的最小值为______个单位。",
+        {
+          "asset": "a002",
+          "caption": "题图"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "9",
+          "441"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "已知$P$是棱长为2的正方体$ABCD-A_1B_1C_1D_1$表面及其内部的点，直线$AP$与直线$CD$所成的角为$45^\\circ$，且$BP=PC_1$，给出下列四个结论：\n①满足条件的点$P$有无数个；\n②点$P$的轨迹是一段圆弧；\n③线段$BP$长度的最大值为2；\n④三棱锥$P-BB_1C$体积的最大值为$\\frac{4-2\\sqrt{2}}{3}$。\n其中正确结论的序号是______。",
+      "answer": {
+        "source": "question_document",
+        "content": "①③④"
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "score": 13,
+      "stem": "在$\\triangle ABC$中，角$A,B,C$的对边分别为$a,b,c$，已知$a^2+c^2-b^2=\\sqrt{3}ac$。",
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求$\\angle B$；",
+          "answer": {
+            "source": "question_document",
+            "content": "根据余弦定理$a^2+c^2-b^2=2ac\\cos B$，可得$\\cos B=\\frac{a^2+c^2-b^2}{2ac}$。因为$a^2+c^2-b^2=\\sqrt{3}ac$，所以$\\cos B=\\frac{\\sqrt{3}}{2}$。因为$B\\in(0,\\pi)$，所以$B=\\frac{\\pi}{6}$。"
+          }
+        },
+        {
+          "id": "q016_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "若$a=4\\sqrt{3}$，再从条件①、条件②、条件③这三个条件中选择一个作为已知，使得$\\triangle ABC$存在，求$AC$边上的高。\n条件①：$b=\\sqrt{3}$；\n条件②：$\\sin(A-C)=1$；\n条件③：$\\overrightarrow{BA}\\cdot\\overrightarrow{BC}=24$。\n注：如果选择的条件不符合要求，第（Ⅱ）问得0分；如果选择多个符合要求的条件分别解答，按第一个解答计分。",
+          "answer": {
+            "source": "question_document",
+            "content": "选择条件②：因为$\\sin(A-C)=1$，$-\\frac{5\\pi}{6}<A-C<\\frac{5\\pi}{6}$，所以$A-C=\\frac{\\pi}{2}$。因为$B=\\frac{\\pi}{6}$，所以$A+C=\\frac{5\\pi}{6}$，所以$A=\\frac{2\\pi}{3}$，$C=\\frac{\\pi}{6}$。由正弦定理$\\frac{a}{\\sin A}=\\frac{b}{\\sin B}=\\frac{c}{\\sin C}$，可得$b=c=8\\times\\frac{1}{2}=4$。设$AC$边上的高为$h$，又因为$S=\\frac{1}{2}ac\\sin B=4\\sqrt{3}$，所以$h=\\frac{2S}{b}=2\\sqrt{3}$。\n选择条件③：因为$\\overrightarrow{BA}\\cdot\\overrightarrow{BC}=24$，所以$ac\\cos B=\\frac{\\sqrt{3}}{2}\\times4\\sqrt{3}c=24$，所以$c=4$。由余弦定理$b^2=a^2+c^2-2ac\\cos B$，可得$b^2=16$，所以$b=4$。设$AC$边上的高为$h$，又因为$S=\\frac{1}{2}ac\\sin B=4\\sqrt{3}$，所以$h=\\frac{2S}{b}=2\\sqrt{3}$。"
+          }
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "score": 14,
+      "stem": [
+        "如图，在直三棱柱$ABC-A_1B_1C_1$中，$AB\\perp AC$，$AB=AC=AA_1=2$，$E$为$A_1B_1$的中点，直线$A_1C_1$交平面$BCE$于点$F$。",
+        {
+          "asset": "a003",
+          "caption": "题图"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "（Ⅰ）",
+          "type": "proof",
+          "stem": "求证：$F$为$A_1C_1$的中点；",
+          "answer": {
+            "source": "question_document",
+            "content": "在直三棱柱$ABC-A_1B_1C_1$中，因为平面$ABC\\parallel$平面$A_1B_1C_1$，平面$ABC\\cap$平面$EBC=BC$，平面$A_1B_1C_1\\cap$平面$EBC=EF$，所以$EF\\parallel BC$。因为$BC\\parallel B_1C_1$，所以$EF\\parallel B_1C_1$。又因为$E$为$A_1B_1$的中点，所以$F$为$A_1C_1$的中点。"
+          }
+        },
+        {
+          "id": "q017_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "若$M$是棱$CC_1$上一点，且直线$AM$与平面$BCE$所成角的正弦值为$\\frac{\\sqrt{5}}{3}$，求$\\frac{CM}{CC_1}$的值。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "在直三棱柱$ABC-A_1B_1C_1$中，因为$AB\\perp AC$，所以建立如图所示的空间直角坐标系。",
+              {
+                "asset": "a004",
+                "caption": "答案图"
+              },
+              "则$A(0,0,0)$，$B(2,0,0)$，$C(0,2,0)$，$E(1,0,2)$。所以$\\overrightarrow{BC}=(-2,2,0)$，$\\overrightarrow{BE}=(-1,0,2)$。设$\\boldsymbol{n}=(x,y,z)$是平面$BCE$的法向量，则$\\boldsymbol{n}\\cdot\\overrightarrow{BC}=0$，$\\boldsymbol{n}\\cdot\\overrightarrow{BE}=0$，所以$-2x+2y=0$，$-x+2z=0$，所以$x=y$，$x=2z$。令$x=2$，得$y=2$，$z=1$，则$\\boldsymbol{n}=(2,2,1)$。设$M(0,2,m)$，$m\\in[0,2]$，则$\\overrightarrow{AM}=(0,2,m)$。设直线$AM$与平面$BCE$所成的角为$\\theta$，则$\\sin\\theta=|\\cos\\langle\\overrightarrow{AM},\\boldsymbol{n}\\rangle|=\\frac{|\\overrightarrow{AM}\\cdot\\boldsymbol{n}|}{|\\overrightarrow{AM}||\\boldsymbol{n}|}=\\frac{|m+4|}{3\\sqrt{m^2+4}}=\\frac{\\sqrt{5}}{3}$。解得$m=1$，所以$\\frac{CM}{CC_1}=\\frac{1}{2}$。"
+            ]
+          }
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "score": 13,
+      "stem": [
+        "某公司为评估员工使用人工智能技术辅助办公的能力，随机抽取了该公司$n$名员工，通用系统进行综合评分（满分为100分），得到如下频率分布表。",
+        {
+          "table": {
+            "caption": "频率分布表",
+            "header": [
+              "综合得分",
+              "频数",
+              "频率"
+            ],
+            "rows": [
+              [
+                "$[0,30)$",
+                "$a$",
+                "$b$"
+              ],
+              [
+                "$[30,60)$",
+                "60",
+                "0.6"
+              ],
+              [
+                "$[60,100]$",
+                "30",
+                "$c$"
+              ]
+            ]
+          }
+        }
+      ],
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求$n,b$的值；",
+          "answer": {
+            "source": "question_document",
+            "content": "依题意可得，$0.6n=60$，即$n=100$。所以$a=n-60-30=10$，$b=\\frac{a}{100}=0.1$。"
+          }
+        },
+        {
+          "id": "q018_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "现采用按比例分层抽样的方法从综合得分为$[30,60)$和$[60,100]$的员工中抽取6人。若从这6名员工中随机选取2人进行座谈，设$X$为选取的2名员工中综合得分不低于60分的人数，求$X$的分布列和数学期望；",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "采用按比例分层抽样的方法从综合得分为$[30,60)$和$[60,100]$的员工中抽取6人，其中综合得分为$[30,60)$的员工人数为$6\\times\\frac{60}{60+30}=4$，综合得分为$[60,100]$的员工人数为$6\\times\\frac{30}{60+30}=2$。依题意可得，$X$的所有可能取值为0,1,2。$P(X=0)=\\frac{C_4^2}{C_6^2}=\\frac{2}{5}$，$P(X=1)=\\frac{C_4^1C_2^1}{C_6^2}=\\frac{8}{15}$，$P(X=2)=\\frac{C_2^2}{C_6^2}=\\frac{1}{15}$。所以$X$的分布列为：",
+              {
+                "table": {
+                  "caption": "$X$的分布列",
+                  "header": [
+                    "$X$",
+                    "0",
+                    "1",
+                    "2"
+                  ],
+                  "rows": [
+                    [
+                      "$P$",
+                      "$\\frac{2}{5}$",
+                      "$\\frac{8}{15}$",
+                      "$\\frac{1}{15}$"
+                    ]
+                  ]
+                }
+              },
+              "$E(X)=0\\times\\frac{2}{5}+1\\times\\frac{8}{15}+2\\times\\frac{1}{15}=\\frac{2}{3}$。"
+            ]
+          }
+        },
+        {
+          "id": "q018_3",
+          "label": "（Ⅲ）",
+          "type": "short_answer",
+          "stem": "该公司为了进一步提升员工应用人工智能技术辅助办公的能力，决定聘请某机构对员工进行培训。该机构给出了以下两个方案：\n方案一：对该公司所有员工进行培训，保证培训后人均综合得分提高10分；\n方案二：只对该公司综合得分低于60分的员工进行培训，保证培训后综合得分在$[0,30)$的员工人均综合得分提高5分，综合得分在$[30,60)$的员工人均综合得分提高20分。\n用样本估计总体。为尽可能提升该公司员工的人均综合得分，应选择哪个方案？（结论不要求证明）",
+          "answer": {
+            "source": "question_document",
+            "content": "方案二。"
+          }
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知椭圆$E:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$的离心率为$\\frac{\\sqrt{3}}{2}$，以椭圆$E$的焦点和短轴顶点为顶点的四边形是边长为2的菱形。",
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求椭圆$E$的标准方程；",
+          "answer": {
+            "source": "question_document",
+            "content": "由已知得$\\begin{cases}e=\\frac{c}{a}=\\frac{\\sqrt{3}}{2},\\\\\\sqrt{b^2+c^2}=2,\\\\a^2=b^2+c^2,\\end{cases}$解得$\\begin{cases}a=2,\\\\c=\\sqrt{3},\\\\b=1.\\end{cases}$所以椭圆$E$的标准方程为$\\frac{x^2}{4}+y^2=1$。"
+          }
+        },
+        {
+          "id": "q019_2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "已知$A$为椭圆$E$的左顶点，$M,N$为椭圆$E$上两个不同的动点（均不与点$A$重合），且满足直线$AM$与直线$AN$的斜率之积为$\\frac{5}{4}$。求证：直线$MN$过定点。",
+          "answer": {
+            "source": "question_document",
+            "content": "若直线$MN$与$x$轴不相交，设$M(-m,n),N(m,n)(n\\neq0)$，且$\\frac{m^2}{4}+n^2=1$，则直线$AM,AN$的斜率之积为$\\frac{n}{-m+2}\\cdot\\frac{n}{m+2}=\\frac{n^2}{4-m^2}=\\frac{1-\\frac{m^2}{4}}{4-m^2}=\\frac{1}{4}$，与已知矛盾。\n设直线$MN$与$x$轴交于点$T(t,0)$，直线$MN$的方程为$y=k(x-t)$，$k\\neq0$。联立$\\begin{cases}y=k(x-t),\\\\\\frac{x^2}{4}+y^2=1,\\end{cases}$消去$y$得$(4k^2+1)x^2-8k^2tx+4k^2t^2-4=0$。\n由题意得，$\\Delta=64k^4t^2-16(4k^2+1)(k^2t^2-1)>0$，即$4k^2-k^2t^2+1>0$。设$M(x_1,y_1),N(x_2,y_2)$，由韦达定理得$x_1+x_2=\\frac{8k^2t}{4k^2+1}$，$x_1x_2=\\frac{4k^2t^2-4}{4k^2+1}$。由题意得$A(-2,0)$，所以$\\frac{y_1}{x_1+2}\\cdot\\frac{y_2}{x_2+2}=\\frac{5}{4}$，即$\\frac{k(x_1-t)}{x_1+2}\\cdot\\frac{k(x_2-t)}{x_2+2}=\\frac{5}{4}$，所以$(4k^2-5)x_1x_2-(10+4k^2t)(x_1+x_2)+4k^2t^2-20=0$，所以$(4k^2-5)\\frac{4k^2t^2-4}{4k^2+1}-(10+4k^2t)\\frac{8k^2t}{4k^2+1}+4k^2t^2-20=0$，所以$-24k^2-4k^2t^2-20k^2t=0$。由$k\\neq0$，得$-24-4t^2-20t=0$，即$t^2+5t+6=0$，解得$t=-2$（舍去）或$t=-3$，所以直线$MN$过定点$T(-3,0)$。"
+          }
+        }
+      ],
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知函数$f(x)=(x-1)\\ln x+ax^2$，$f'(x)$是$f(x)$的导函数。",
+      "parts": [
+        {
+          "id": "q020_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "若$f'(1)-f(1)=1$，求$a$的值；",
+          "answer": {
+            "source": "question_document",
+            "content": "$f'(x)=\\ln x+\\frac{x-1}{x}+2ax$，所以$f'(1)=2a$，又因为$f(1)=a$，由题意$f'(1)-f(1)=2a-a=1$，所以$a=1$。"
+          }
+        },
+        {
+          "id": "q020_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "若$f'(x)$存在最大值，求$a$的取值范围；",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "设$g(x)=f'(x)=\\ln x+\\frac{x-1}{x}+2ax,x\\in(0,+\\infty)$，则$g'(x)=\\frac{1}{x}+\\frac{1}{x^2}+2a=\\frac{2ax^2+x+1}{x^2},x\\in(0,+\\infty)$。\n①当$a\\geq0$时，在$(0,+\\infty)$上$g'(x)>0$，故$g(x)$在$(0,+\\infty)$单调递增，无最大值；\n②当$a<0$时，令$g'(x)=0$，得$x_1=\\frac{-1+\\sqrt{1-8a}}{4a}<0$，$x_2=\\frac{-1-\\sqrt{1-8a}}{4a}>0$。所以当$x$变化时，$g'(x),g(x)$的变化情况如下表：",
+              {
+                "table": {
+                  "caption": "$g'(x),g(x)$的变化情况",
+                  "header": [
+                    "$x$",
+                    "$(0,x_2)$",
+                    "$x_2$",
+                    "$(x_2,+\\infty)$"
+                  ],
+                  "rows": [
+                    [
+                      "$g'(x)$",
+                      "$+$",
+                      "$0$",
+                      "$-$"
+                    ],
+                    [
+                      "$g(x)$",
+                      "↗",
+                      "极大值",
+                      "↘"
+                    ]
+                  ]
+                }
+              },
+              "所以当$x=x_2=\\frac{-1-\\sqrt{1-8a}}{4a}$时，$g(x)$有最大值。综上，$a$的取值范围是$(-\\infty,0)$。"
+            ]
+          }
+        },
+        {
+          "id": "q020_3",
+          "label": "（Ⅲ）",
+          "type": "proof",
+          "stem": "设$f'(x)$在$x=1$处取得最大值。直线$l$是曲线$y=f(x)$在点$P(t,f(t))(t>1)$处的切线，且与$y$轴交于点$Q$，$O$为坐标原点。是否存在点$P$，使$\\triangle OPQ$的面积为$\\frac{1}{4}$？若存在，求$t$的值；若不存在，说明理由。",
+          "answer": {
+            "source": "question_document",
+            "content": "由（Ⅱ）知，$\\frac{-1-\\sqrt{1-8a}}{4a}=1$，整理得$a^2+a=0$，解得$a=-1$或0（舍），所以$a=-1$。此时$f(x)=(x-1)\\ln x-x^2$，所以$f'(x)=\\ln x-\\frac{1}{x}-2x+1$。所以直线$l:y-(t-1)\\ln t+t^2=\\left(\\ln t-\\frac{1}{t}-2t+1\\right)(x-t)$，令$x=0$得$y=(t-1)\\ln t-t^2-t\\left(\\ln t-\\frac{1}{t}-2t+1\\right)=-\\ln t+t^2-t+1$，所以$Q(0,-\\ln t+t^2-t+1)$。$\\triangle OPQ$的面积为$S_{\\triangle OPQ}=\\frac{1}{2}t|-\\ln t+t^2-t+1|=\\frac{1}{2}|t(-\\ln t+t^2-t+1)|$。令$h(t)=t(-\\ln t+t^2-t+1),t\\in(1,+\\infty)$，$h'(t)=-\\ln t+3t^2-2t,t\\in(1,+\\infty)$。令$m(t)=h'(t)$，则$m'(t)=\\frac{6t^2-2t-1}{t}$。$t\\in(1,+\\infty)$时，$6t^2-2t-1=3t^2+2t(t-1)+(t^2-1)>0$，所以$m'(t)=\\frac{6t^2-2t-1}{t}>0$，所以$m(t)=h'(t)$在$(1,+\\infty)$内单调递增，故$h'(t)>h'(1)=1>0$，所以$h(t)$在$(1,+\\infty)$内单调递增，故$h(t)>h(1)=1$。由此可知$S_{\\triangle OPQ}=\\frac{1}{2}|h(t)|>\\frac{1}{2}$，所以不存在符合条件的点$P$，使$S_{\\triangle OPQ}=\\frac{1}{4}$。"
+          }
+        }
+      ],
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知无穷正整数数列$\\{a_n\\}$，满足：①$a_n<a_{n+1}(n\\in\\mathbf{N}^*)$；②对于任意正整数$n$，都有$a_n^2=a_1+a_2+\\cdots+a_{a_n}$，则称数列$\\{a_n\\}$具有性质$\\Psi$。",
+      "parts": [
+        {
+          "id": "q021_1",
+          "label": "（Ⅰ）",
+          "type": "short_answer",
+          "stem": "判断下列无穷数列，是否具有性质$\\Psi$。\n①$a_n=2n-1$；②$b_n=2^n$。",
+          "answer": {
+            "source": "question_document",
+            "content": "①具有；②不具有。"
+          }
+        },
+        {
+          "id": "q021_2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "对于任意具有性质$\\Psi$的数列$\\{c_n\\}$，记$d_i=c_i-2i+1(i\\in\\mathbf{N}^*)$。求证：$(d_1+d_2+\\cdots+d_{c_n-1})^2=d_{c_n}^2(n\\in\\mathbf{N}^*)$；",
+          "answer": {
+            "source": "question_document",
+            "content": "由数列$\\{c_n\\}$具有性质$\\Psi$，得$c_n^2=c_1+c_2+\\cdots+c_{c_n}$。因此$d_1+d_2+\\cdots+d_{c_n}=(c_1+c_2+\\cdots+c_{c_n})-[1+3+\\cdots+(2c_n-1)]=c_n^2-\\frac{[1+(2c_n-1)]c_n}{2}=0$。所以$d_1+d_2+\\cdots+d_{c_n-1}=-d_{c_n}$，所以$(d_1+d_2+\\cdots+d_{c_n-1})^2=d_{c_n}^2$。"
+          }
+        },
+        {
+          "id": "q021_3",
+          "label": "（Ⅲ）",
+          "type": "proof",
+          "stem": "若数列$\\{a_n\\}$具有性质$\\Psi$，证明：集合$M=\\{i\\in\\mathbf{N}^*\\mid a_i=2i-1\\}$是无限集。",
+          "answer": {
+            "source": "question_document",
+            "content": "设数列$\\{e_n\\}$满足$e_n=a_n-(2n-1),n\\in\\mathbf{N}^*$。由题知$a_i<a_{i+1}(i\\in\\mathbf{N}^*)$，得$e_i+(2i-1)<e_{i+1}+(2i+1)$，即$e_{i+1}-e_i>-2$。\n假设$\\{e_n\\}$中满足$e_n=0$的项数有限，则存在正整数$k$，使得当$m>k$时，$e_m\\neq0$，即当$m>k$时，$e_m>0$或$e_m<0$。\n①若满足$e_m>0$的项数有限，则存在正整数$l(l\\geq k)$，使得当$m>l$时，$e_m<0$。由（Ⅱ）可知$e_1+e_2+\\cdots+e_{a_n}=0(n\\in\\mathbf{N}^*)$恒成立（*）。设$S=e_1+e_2+\\cdots+e_l$，由于当$m>l$时，$e_m<0$，又$e_m=a_m-(2m-1)$是整数，有$e_m\\leq-1$，所以$T=(e_1+e_2+\\cdots+e_l)+(e_{l+1}+e_{l+2}+\\cdots+e_{l+|S|+1})\\leq S+(-1)(|S|+1)\\leq-1$，所以对满足$a_n\\geq l+|S|+1$的正整数$n$，$e_1+e_2+\\cdots+e_{a_n}<0$，与（*）矛盾。\n②若满足$e_m<0$的项数有限，同理可得矛盾。\n③由①②可知，$\\{e_n\\}$中有无穷多项满足$e_m>0$，且有无穷多项满足$e_m<0$，因此存在正整数$i,j(i>j>k)$，使得$e_j>0$且$e_i<0$。因此存在正整数$l(i>l\\geq j)$，使得$e_l>0$且$e_{l+1}<0$，即$e_l\\geq1$且$e_{l+1}\\leq-1$，于是$e_{l+1}-e_l\\leq-2$，与$e_{l+1}-e_l>-2$矛盾。\n所以数列$\\{e_n\\}$中有无穷多项为0。即集合$M=\\{i\\in\\mathbf{N}^*\\mid a_i=2i-1\\}$是无限集。"
+          }
+        }
+      ],
+      "pages": [
+        7
+      ]
+    }
+  ]
+}

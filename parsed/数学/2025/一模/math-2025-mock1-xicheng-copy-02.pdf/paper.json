@@ -1,0 +1,1053 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2025|一模|西城|数学|copy-02",
+    "title": "2025北京西城区高三一模数学试题及答案",
+    "year": 2025,
+    "kind": "一模",
+    "subject": "数学",
+    "district": "西城",
+    "academic_year": "2024-2025"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2025/一模/math-2025-mock1-xicheng-copy-02.pdf",
+    "page_count": 13,
+    "sha256": "18c3dfbb32498e87f88dc0c0e44b708e87d604f8e1c046255eb1263a6c425a64"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "第1—6页为试题，第7—13页为“数学答案及评分参考”；答案均来自本卷答案页，source 标为 question_document。",
+      "OCR 文本层中多处公式、上下标和分式存在坏损，已依据页图逐题校正；第20题函数为 $f(x)=(x+a)e^{ax}$。",
+      "第3页第14题仅引用右侧四面体几何图，未登记左侧粽子实物照片；第7页答案中的空间直角坐标系示意图未单独引用。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "206074670879fdeb013614a8de2e5b8e2fe124bfcd8e4310054a378e35be4328",
+      "page": 2,
+      "bbox": [
+        378.7,
+        424.4,
+        475.7,
+        519.4
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "b71fb2e6f62cd85a36d6b83e02aa18c15b0d16af834c4a82314a336a17f95b72",
+      "page": 3,
+      "bbox": [
+        311.9,
+        406.9,
+        454.5,
+        533.1
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "690c7a69ccc098bff50b5b38025edf6c9e56b7b41a9822d9f0fb74f68e836b4b",
+      "page": 4,
+      "bbox": [
+        304.0,
+        248.6,
+        497.3,
+        373.0
+      ]
+    },
+    "a004": {
+      "path": "assets/a004.png",
+      "kind": "image",
+      "sha256": "1c8d32dee84aca6412934d90a6ce1d550d76286e2069a1b53f612ccce9bef636",
+      "page": 5,
+      "bbox": [
+        139.2,
+        181.0,
+        469.6,
+        350.4
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "已知集合 $A=\\{x\\mid x^2<4\\}$，$B=\\{x\\mid \\lg x>0\\}$，那么集合 $A\\cup B=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$(-2,+\\infty)$"
+        },
+        {
+          "key": "B",
+          "content": "$(-\\infty,-2)\\cup(1,+\\infty)$"
+        },
+        {
+          "key": "C",
+          "content": "$(-\\infty,2)$"
+        },
+        {
+          "key": "D",
+          "content": "$(1,+\\infty)$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "下列函数中，图象关于 $y$ 轴对称的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$y=(x-1)^2$"
+        },
+        {
+          "key": "B",
+          "content": "$y=2^x$"
+        },
+        {
+          "key": "C",
+          "content": "$y=x^4+x^2$"
+        },
+        {
+          "key": "D",
+          "content": "$y=|\\ln x|$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "在 $\\left(x^2+\\dfrac{2}{x}\\right)^4$ 的展开式中，$x^2$ 的系数等于",
+      "options": [
+        {
+          "key": "A",
+          "content": "6"
+        },
+        {
+          "key": "B",
+          "content": "12"
+        },
+        {
+          "key": "C",
+          "content": "18"
+        },
+        {
+          "key": "D",
+          "content": "24"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "在长方形 $ABCD$ 中，$E$ 为 $BC$ 的中点，$\\cos\\angle AEB=\\dfrac{2}{3}$，则 $\\cos\\angle AED=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\dfrac{4\\sqrt{5}}{9}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\dfrac{1}{9}$"
+        },
+        {
+          "key": "C",
+          "content": "$-\\dfrac{4\\sqrt{5}}{9}$"
+        },
+        {
+          "key": "D",
+          "content": "$-\\dfrac{1}{9}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": "在平面直角坐标系 $xOy$ 中，若从点 $A(0,t)$ 发出的光线经过点 $B(1,0)$，且被 $x$ 轴反射后将圆 $C:(x-4)^2+(y-3)^2=1$ 平分，则实数 $t=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "1"
+        },
+        {
+          "key": "B",
+          "content": "2"
+        },
+        {
+          "key": "C",
+          "content": "3"
+        },
+        {
+          "key": "D",
+          "content": "4"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": "设直线 $m\\subset$ 平面 $\\alpha$，平面 $\\alpha\\cap$ 平面 $\\beta=$ 直线 $l$，则“$m\\perp\\beta$”是“$m\\perp l$”的",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": "已知函数 $f(x)=\\sin x+\\sqrt{3}\\cos x$。若 $f(x_1)=f(x_2)$，则",
+      "options": [
+        {
+          "key": "A",
+          "content": "$x_1-x_2=2k\\pi,\\ k\\in\\mathbf{Z}$"
+        },
+        {
+          "key": "B",
+          "content": "$x_1-x_2=2k\\pi$ 或 $x_1+x_2=2k\\pi+\\dfrac{\\pi}{3},\\ k\\in\\mathbf{Z}$"
+        },
+        {
+          "key": "C",
+          "content": "$x_1+x_2=k\\pi+\\dfrac{\\pi}{3},\\ k\\in\\mathbf{Z}$"
+        },
+        {
+          "key": "D",
+          "content": "$x_1-x_2=2k\\pi$ 或 $x_1+x_2=k\\pi+\\dfrac{\\pi}{3},\\ k\\in\\mathbf{Z}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": "设双曲线 $E:\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1\\ (a>0,b>0)$ 的左右焦点分别为 $F_1$ 和 $F_2$。若 $E$ 上存在一点 $P$ 使得 $|PF_1|=3|PF_2|$，则双曲线 $E$ 的离心率的取值范围为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$[3,+\\infty)$"
+        },
+        {
+          "key": "B",
+          "content": "$[2,+\\infty)$"
+        },
+        {
+          "key": "C",
+          "content": "$(1,3]$"
+        },
+        {
+          "key": "D",
+          "content": "$(1,2]$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": [
+        "蜂巢的精密结构是通过优胜劣汰的进化自然形成的。若不计蜂巢壁的厚度，蜂巢的横截面可以看成正六边形网格图，如图所示。设 $P$ 为图中7个正六边形（边长为4）的某一个顶点，$A,B$ 为两个固定顶点，则 $\\overrightarrow{PA}\\cdot\\overrightarrow{PB}$ 的最大值为",
+        {
+          "asset": "a001",
+          "caption": "图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "44"
+        },
+        {
+          "key": "B",
+          "content": "48"
+        },
+        {
+          "key": "C",
+          "content": "72"
+        },
+        {
+          "key": "D",
+          "content": "76"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": "设等比数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，前 $n$ 项的乘积为 $T_n$。若 $a_1a_2<a_2a_3<0$，则",
+      "options": [
+        {
+          "key": "A",
+          "content": "$S_n$ 无最小值，$T_n$ 无最大值"
+        },
+        {
+          "key": "B",
+          "content": "$S_n$ 有最小值，$T_n$ 无最大值"
+        },
+        {
+          "key": "C",
+          "content": "$S_n$ 无最小值，$T_n$ 有最大值"
+        },
+        {
+          "key": "D",
+          "content": "$S_n$ 有最小值，$T_n$ 有最大值"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "stem": "设 $i$ 为虚数单位，则 $\\dfrac{1-i}{2-i}=$ ______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$\\dfrac{3}{5}-\\dfrac{1}{5}i$"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "stem": "设抛物线 $C:x^2=2py$ 的焦点为 $F(0,1)$，准线为 $l$，则抛物线 $C$ 上一点 $A(t,2)$ 到 $l$ 的距离为 ______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "3"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "stem": "设平面向量 $\\boldsymbol{a}=(-1,1)$，$\\boldsymbol{b}=(-2,1)$，$\\boldsymbol{c}=(x,y)$，且 $|\\boldsymbol{c}|=5$，则使得向量 $\\boldsymbol{b}-\\boldsymbol{c}$ 与 $\\boldsymbol{a}$ 共线的一组值 $x=$ ______，$y=$ ______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "-4",
+          "3（答案不唯一）"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "stem": [
+        "端午节又名端阳节、粽子节等，它是中国首个入选世界非遗的节日。从形状来分，端午节吃的粽子有三角粽、四角粽、枕形粽、牛角粽等。其中，四角粽的形状可以近似看成一个四面体 $ABCD$，如图所示。设棱 $AD$ 的长为 $6\\text{ cm}$，其余的棱长均为 $2\\sqrt{6}\\text{ cm}$，则该四角粽的表面积为 ______ $\\text{cm}^2$，内含食物的体积为 ______ $\\text{cm}^3$。（粽叶的厚度忽略不计）",
+        {
+          "asset": "a002",
+          "caption": "图"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$12\\sqrt{3}+6\\sqrt{15}$",
+          "$6\\sqrt{6}$"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "stem": "记 $[x]$ 表示不超过实数 $x$ 的最大整数。设函数 $f(x)=x+[x]$，有以下四个结论：①函数 $f(x)$ 为单调函数；②对于任意的 $x$，$f(x)+f(-x)=0$ 或 $f(x)+f(-x)=-1$；③集合 $\\{x\\mid f(x)=a\\}$（$a$ 为常数）中有且仅有一个元素；④满足 $f(x)+f(y)\\le 7$ 的点 $(x,y)(x\\ge0,y\\ge0)$ 构成的区域的面积为8。其中，所有正确结论的序号是 ______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "①②④"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "score": 13,
+      "stem": [
+        "如图，在多面体 $ABCDPQ$ 中，$AB\\perp$ 平面 $PAD$，平面 $PDC\\cap$ 平面 $PAB=PQ$，$AB\\parallel CD$，$PO\\perp AD$ 于点 $O$。",
+        {
+          "asset": "a003",
+          "caption": "图"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "（Ⅰ）",
+          "type": "proof",
+          "stem": "求证：$CD\\parallel PQ$；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "如图，因为 $AB\\parallel CD$，$CD\\not\\subset$ 平面 $ABQP$，$AB\\subset$ 平面 $ABQP$，所以 $CD\\parallel$ 平面 $ABQP$。又因为 $CD\\subset$ 平面 $CDPQ$，平面 $CDPQ\\cap$ 平面 $ABQP=PQ$，所以 $CD\\parallel PQ$。",
+                "score": 5
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q016_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "设 $AB=DO=4OA=4$，$CD=PQ=PO=2$，求直线 $PA$ 与平面 $QBC$ 所成角的正弦值。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "在平面 $ABCD$ 内过点 $O$ 作 $Oy\\parallel AB$。因为 $AB\\perp$ 平面 $PAD$，所以 $Oy\\perp$ 平面 $PAD$，所以 $Oy\\perp OP$，$Oy\\perp OD$。又因为 $PO\\perp AD$，所以 $OD,Oy,OP$ 两两互相垂直。",
+                "score": 7
+              },
+              {
+                "content": "如图建立空间直角坐标系 $O-xyz$，则 $O(0,0,0)$，$A(-1,0,0)$，$D(4,0,0)$，$C(4,2,0)$，$B(-1,4,0)$，$P(0,0,2)$，$\\overrightarrow{BC}=(5,-2,0)$，$\\overrightarrow{AP}=(1,0,2)$。",
+                "score": 7
+              },
+              {
+                "content": "由题意，得 $\\overrightarrow{CQ}=\\overrightarrow{DP}=(-4,0,2)$。设平面 $QBC$ 的法向量为 $\\boldsymbol{m}=(x,y,z)$，则 $\\begin{cases}\\boldsymbol{m}\\cdot\\overrightarrow{CQ}=0,\\\\\\boldsymbol{m}\\cdot\\overrightarrow{BC}=0,\\end{cases}$ 即 $\\begin{cases}-4x+2z=0,\\\\5x-2y=0.\\end{cases}$ 令 $x=2$，则 $y=5,z=4$。于是 $\\boldsymbol{m}=(2,5,4)$。",
+                "score": 10
+              },
+              {
+                "content": "所以 $\\cos\\langle\\boldsymbol{m},\\overrightarrow{AP}\\rangle=\\dfrac{\\boldsymbol{m}\\cdot\\overrightarrow{AP}}{|\\boldsymbol{m}||\\overrightarrow{AP}|}=\\dfrac{2}{3}$。故直线 $PA$ 与平面 $QBC$ 所成角的正弦值为 $\\dfrac{2}{3}$。",
+                "score": 13
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "score": 14,
+      "stem": "在 $\\triangle ABC$ 中，$a\\cos B+b\\cos A=4c\\cos A$。",
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求 $\\cos A$ 的值；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "由正弦定理 $\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}=\\dfrac{c}{\\sin C}$，得 $\\sin A\\cos B+\\sin B\\cos A=4\\sin C\\cos A$，即 $\\sin(A+B)=4\\sin C\\cos A$。",
+                "score": 5
+              },
+              {
+                "content": "由 $A+B+C=\\pi$，得 $\\sin(A+B)=\\sin C$。所以 $\\sin C=4\\sin C\\cos A$。由 $0<C<\\pi$，得 $\\sin C\\ne0$。所以 $\\cos A=\\dfrac{1}{4}$。",
+                "score": 8
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q017_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "若 $a=2\\sqrt{10}$，再从条件①、条件②、条件③这三个条件中选择一个作为已知，使得 $\\triangle ABC$ 存在，求 $BC$ 边上的高。条件①：$B=\\dfrac{3\\pi}{4}$；条件②：$b=6$；条件③：$\\cos C=\\dfrac{\\sqrt{10}}{4}$。注：如果选择的条件不符合要求，第（Ⅱ）问得0分；如果选择多个符合要求的条件分别解答，按第一个解答计分。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "选择条件②：由 $A\\in(0,\\pi)$，且 $\\cos A=\\dfrac{1}{4}$，得 $\\sin A=\\sqrt{1-\\cos^2A}=\\dfrac{\\sqrt{15}}{4}$。",
+                "score": 9
+              },
+              {
+                "content": "由余弦定理 $a^2=b^2+c^2-2bc\\cos A$，得 $(2\\sqrt{10})^2=6^2+c^2-2\\times6\\times c\\times\\dfrac{1}{4}$，解得 $c=4$ 或 $c=-1$（舍）。",
+                "score": 12
+              },
+              {
+                "content": "设 $BC$ 边上的高为 $h$，则三角形面积 $S=\\dfrac{1}{2}bc\\sin A=\\dfrac{1}{2}ah$，所以 $h=\\dfrac{bc\\sin A}{a}=\\dfrac{4\\times6\\times\\dfrac{\\sqrt{15}}{4}}{2\\sqrt{10}}=\\dfrac{3\\sqrt{6}}{2}$。",
+                "score": 14
+              },
+              {
+                "content": "选择条件③：由 $A\\in(0,\\pi)$，且 $\\cos A=\\dfrac{1}{4}$，得 $\\sin A=\\sqrt{1-\\cos^2A}=\\dfrac{\\sqrt{15}}{4}$。由 $C\\in(0,\\pi)$，且 $\\cos C=\\dfrac{\\sqrt{10}}{4}$，得 $\\sin C=\\dfrac{\\sqrt{6}}{4}$。",
+                "score": 9
+              },
+              {
+                "content": "所以 $\\sin B=\\sin(A+C)=\\dfrac{\\sqrt{15}}{4}\\times\\dfrac{\\sqrt{10}}{4}+\\dfrac{1}{4}\\times\\dfrac{\\sqrt{6}}{4}=\\dfrac{3\\sqrt{6}}{8}$。由正弦定理，得 $b=\\dfrac{a\\sin B}{\\sin A}=6$。",
+                "score": 11
+              },
+              {
+                "content": "所以边 $BC$ 上的高 $h=b\\sin C=6\\times\\dfrac{\\sqrt{6}}{4}=\\dfrac{3\\sqrt{6}}{2}$。",
+                "score": 14
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "score": 13,
+      "stem": [
+        "发展纯电动、插电式混合动力等新能源汽车是我国从汽车大国迈向汽车强国的必由之路。为调查研究，某地统计了辖区内从2017年至2024年这8年的新能源汽车和纯电动汽车的销量，得到如下折线图（单位：百辆）：",
+        {
+          "asset": "a004",
+          "caption": "折线图"
+        },
+        "在每一年中，记该年纯电动汽车销量占该年新能源汽车销量的比重为 $Q$。"
+      ],
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "从2017年至2024年这8年中随机抽取1年，求该年 $Q$ 值超过 $50\\%$ 的概率；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "设从2017年至2024年这8年中随机抽取1年，且该年的 $Q$ 值超过 $50\\%$ 为事件 $A$。由图表知，在2017年至2024年这8年中，有且仅有2021年至2024年这4年的 $Q$ 值超过 $50\\%$，所以 $P(A)=\\dfrac{4}{8}=\\dfrac{1}{2}$。",
+                "score": 4
+              }
+            ]
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q018_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "现从2019年至2024年这6年中依次随机抽取，每次抽取1个年份，若该年的 $Q$ 值超过 $50\\%$，则停止抽取，否则继续从剩余的年份中抽取，直至抽到 $Q$ 值超过 $50\\%$ 的年份。记抽取的次数为 $X$，求 $X$ 的分布列和数学期望；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "由图表知，在2019年至2024年这6年中，$Q$ 值超过 $50\\%$ 的有4年，所以随机变量 $X$ 的所有可能取值为1，2，3。",
+                "score": 5
+              },
+              {
+                "content": [
+                  "则 $P(X=1)=\\dfrac{4}{6}=\\dfrac{2}{3}$，$P(X=2)=\\dfrac{2\\times4}{6\\times5}=\\dfrac{4}{15}$，$P(X=3)=\\dfrac{2\\times1\\times4}{6\\times5\\times4}=\\dfrac{1}{15}$。所以 $X$ 的分布列为：",
+                  {
+                    "table": {
+                      "caption": "$X$ 的分布列",
+                      "header": [
+                        "$X$",
+                        "1",
+                        "2",
+                        "3"
+                      ],
+                      "rows": [
+                        [
+                          "$P$",
+                          "$\\dfrac{2}{3}$",
+                          "$\\dfrac{4}{15}$",
+                          "$\\dfrac{1}{15}$"
+                        ]
+                      ]
+                    }
+                  }
+                ],
+                "score": 8
+              },
+              {
+                "content": "故 $X$ 的数学期望 $EX=1\\times\\dfrac{2}{3}+2\\times\\dfrac{4}{15}+3\\times\\dfrac{1}{15}=\\dfrac{7}{5}$。",
+                "score": 10
+              }
+            ]
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q018_3",
+          "label": "（Ⅲ）",
+          "type": "short_answer",
+          "stem": "记2020年至2024年这5年新能源汽车销量数据的方差为 $s_1^2$，且这5年纯电动汽车销量数据的方差为 $s_2^2$，写出 $s_1^2$ 与 $s_2^2$ 的大小关系。（结论不要求证明）",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "$s_1^2>s_2^2$。",
+                "score": 13
+              }
+            ]
+          },
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知椭圆 $E:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\ (a>b>0)$ 的离心率为 $\\dfrac{\\sqrt{6}}{3}$，$A$ 为椭圆 $E$ 上一点，且点 $A$ 到椭圆 $E$ 的两个焦点的距离之和等于 $2\\sqrt{6}$。",
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求椭圆 $E$ 的方程；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "由题意，得 $\\begin{cases}\\dfrac{c}{a}=\\dfrac{\\sqrt{6}}{3},\\\\2a=2\\sqrt{6},\\\\a^2=b^2+c^2,\\end{cases}$",
+                "score": 3
+              },
+              {
+                "content": "解得 $a=\\sqrt{6}$，$b=\\sqrt{2}$，所以椭圆 $E$ 的方程为 $\\dfrac{x^2}{6}+\\dfrac{y^2}{2}=1$。",
+                "score": 5
+              }
+            ]
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q019_2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "若 $A$ 关于原点 $O$ 的对称点为 $B$，过点 $A$ 与 $AB$ 垂直的直线与椭圆 $E$ 的另一个交点为 $C$，$AH\\perp x$ 轴于点 $H$，直线 $BC$ 与 $x$ 轴交于点 $M$。用 $S_{\\triangle BOM}$ 与 $S_{\\triangle AOH}$ 分别表示 $\\triangle BOM$ 与 $\\triangle AOH$ 的面积，证明：$S_{\\triangle BOM}=2S_{\\triangle AOH}$。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "由题意，设点 $A(x_0,y_0)(x_0y_0\\ne0)$，则点 $B(-x_0,-y_0)$，$H(x_0,0)$。设直线 $BC$ 的方程为 $y+y_0=k(x+x_0)$，$C(x_C,y_C)$。",
+                "score": 6
+              },
+              {
+                "content": "由 $\\begin{cases}y=kx+kx_0-y_0,\\\\x^2+3y^2=6\\end{cases}$ 得 $(3k^2+1)x^2+6k(kx_0-y_0)x+3(kx_0-y_0)^2-6=0$。所以 $\\Delta>0$，$-x_0+x_C=\\dfrac{-6k(kx_0-y_0)}{3k^2+1}$，$-x_0x_C=\\dfrac{3(kx_0-y_0)^2-6}{3k^2+1}$。",
+                "score": 8
+              },
+              {
+                "content": "故 $x_C=\\dfrac{-6k(kx_0-y_0)}{3k^2+1}+x_0$，$y_C=kx_C+kx_0-y_0=\\dfrac{-6k^2(kx_0-y_0)}{3k^2+1}+2kx_0-y_0$。",
+                "score": 10
+              },
+              {
+                "content": "又因为 $AB\\perp AC$，所以 $\\overrightarrow{OA}\\cdot\\overrightarrow{AC}=(x_0,y_0)\\cdot\\left(\\dfrac{-6k(kx_0-y_0)}{3k^2+1},\\dfrac{-6k^2(kx_0-y_0)}{3k^2+1}+2kx_0-2y_0\\right)=0$，即 $(y_0-kx_0)(y_0-3kx_0)=0$，所以 $y_0=kx_0$ 或 $y_0=3kx_0$。",
+                "score": 12
+              },
+              {
+                "content": "当 $y_0=kx_0$ 时，直线 $BC$ 过原点，不符合题意。当 $y_0=3kx_0$ 时，直线 $BC$ 的方程为 $y=kx-2kx_0$，则点 $M$ 坐标为 $(2x_0,0)$。所以 $S_{\\triangle AOH}=\\dfrac{1}{2}\\times|OH|\\times|y_0|=\\dfrac{1}{2}|x_0y_0|$，$S_{\\triangle BOM}=\\dfrac{1}{2}\\times|OM|\\times|y_0|=|x_0y_0|$。故 $S_{\\triangle BOM}=2S_{\\triangle AOH}$。",
+                "score": 15
+              }
+            ]
+          },
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知函数 $f(x)=(x+a)e^{ax}$，其中 $a\\in\\mathbf{R}$。",
+      "parts": [
+        {
+          "id": "q020_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "若曲线 $y=f(x)$ 在点 $(0,f(0))$ 处的切线的斜率为2，求 $a$ 的值；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "由题意，得 $f'(x)=(ax+a^2+1)e^{ax}$。",
+                "score": 2
+              },
+              {
+                "content": "则 $f'(0)=a^2+1=2$，解得 $a=\\pm1$。",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q020_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "求函数 $f(x)$ 的单调区间；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "由（Ⅰ），知 $f'(x)=(ax+a^2+1)e^{ax}$。当 $a=0$ 时，$f(x)=x$，所以 $f(x)$ 在 $(-\\infty,+\\infty)$ 上单调递增，无减区间。",
+                "score": 4
+              },
+              {
+                "content": "当 $a\\ne0$ 时，令 $f'(x)=0$，得 $x=-\\dfrac{a^2+1}{a}$。",
+                "score": 5
+              },
+              {
+                "content": "若 $a>0$，由 $f'(x)>0$，得 $x\\in\\left(-\\dfrac{a^2+1}{a},+\\infty\\right)$；由 $f'(x)<0$，得 $x\\in\\left(-\\infty,-\\dfrac{a^2+1}{a}\\right)$。所以 $f(x)$ 的单调增区间为 $\\left(-\\dfrac{a^2+1}{a},+\\infty\\right)$，单调减区间为 $\\left(-\\infty,-\\dfrac{a^2+1}{a}\\right)$。",
+                "score": 7
+              },
+              {
+                "content": "若 $a<0$，由 $f'(x)>0$，得 $x\\in\\left(-\\infty,-\\dfrac{a^2+1}{a}\\right)$；由 $f'(x)<0$，得 $x\\in\\left(-\\dfrac{a^2+1}{a},+\\infty\\right)$。所以 $f(x)$ 的单调增区间为 $\\left(-\\infty,-\\dfrac{a^2+1}{a}\\right)$，单调减区间为 $\\left(-\\dfrac{a^2+1}{a},+\\infty\\right)$。综上，当 $a=0$ 时，函数 $f(x)$ 在 $(-\\infty,+\\infty)$ 上单调递增，无减区间；当 $a>0$ 时，函数 $f(x)$ 的单调增区间为 $\\left(-\\dfrac{a^2+1}{a},+\\infty\\right)$，单调减区间为 $\\left(-\\infty,-\\dfrac{a^2+1}{a}\\right)$；当 $a<0$ 时，函数 $f(x)$ 的单调增区间为 $\\left(-\\infty,-\\dfrac{a^2+1}{a}\\right)$，单调减区间为 $\\left(-\\dfrac{a^2+1}{a},+\\infty\\right)$。",
+                "score": 9
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q020_3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "设函数 $f(x)$ 在区间 $[-1,2]$ 上的最大值和最小值分别为 $M(a),N(a)$，求使得不等式 $M(a)\\cdot N(a)\\ge(2a-1)e^a+e^2$ 成立的 $a$ 的最小值。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "由（Ⅱ）知，当 $a=0$ 时，$f(x)$ 在区间 $[-1,2]$ 单调递增；当 $a\\ne0$ 时，令 $f'(x)=0$，得 $x=-\\dfrac{a^2+1}{a}=-a-\\dfrac{1}{a}\\in(-\\infty,-2]\\cup[2,+\\infty)$，此时在区间 $(-1,2)$ 上 $f'(x)>0$，故函数 $f(x)$ 在区间 $[-1,2]$ 上单调递增，所以 $M(a)\\cdot N(a)=f(-1)\\cdot f(2)=(a^2+a-2)e^a$。",
+                "score": 10
+              },
+              {
+                "content": "由 $M(a)\\cdot N(a)\\ge(2a-1)e^a+e^2$，得 $(a^2-a-1)e^a-e^2\\ge0$。",
+                "score": 11
+              },
+              {
+                "content": [
+                  "令 $g(a)=(a^2-a-1)e^a-e^2$，则 $g'(a)=(a^2+a-2)e^a$。由 $g'(a)=0$，得 $a=-2$ 或 $a=1$。当 $x$ 变化时，$g'(x)$ 与 $g(x)$ 的变化情况如下表：",
+                  {
+                    "table": {
+                      "caption": "$g(x)$ 的变化情况",
+                      "header": [
+                        "$a$",
+                        "$(-\\infty,-2)$",
+                        "$-2$",
+                        "$(-2,1)$",
+                        "$1$",
+                        "$(1,+\\infty)$"
+                      ],
+                      "rows": [
+                        [
+                          "$g'(a)$",
+                          "$+$",
+                          "$0$",
+                          "$-$",
+                          "$0$",
+                          "$+$"
+                        ],
+                        [
+                          "$g(a)$",
+                          "$\\nearrow$",
+                          "极大值",
+                          " ",
+                          "极小值",
+                          " "
+                        ]
+                      ]
+                    }
+                  },
+                  "所以 $g(x)$ 在 $(-\\infty,-2)$ 和 $(1,+\\infty)$ 上单调递增，在 $(-2,1)$ 上单调递减。"
+                ],
+                "score": 13
+              },
+              {
+                "content": "又因为 $g(-2)=5e^{-2}-e^2<0$，$g(1)<g(-2)<0$，且 $g(2)=0$，所以当 $a\\in[2,+\\infty)$ 时，$g(a)\\ge0$；当 $a\\in(-\\infty,2)$ 时，$g(a)<0$。即当且仅当 $a\\in[2,+\\infty)$ 时，$M(a)\\cdot N(a)\\ge(2a-1)e^a+e^2$ 恒成立，所以使得 $M(a)\\cdot N(a)\\ge(2a-1)e^a+e^2$ 成立的 $a$ 的最小值为2。",
+                "score": 15
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "score": 15,
+      "stem": [
+        "如图，设 $A$ 是由 $n\\times n\\ (n\\ge3)$ 个实数组成的 $n$ 行 $n$ 列的数表，其中 $a_{ij}$ 表示位于第 $i$ 行第 $j$ 列的实数，且满足 $a_{i1},a_{i2},\\cdots,a_{in}\\ (i=1,2,\\cdots,n)$ 与 $a_{1j},a_{2j},\\cdots,a_{nj}\\ (j=1,2,\\cdots,n)$ 均是公差不为0的等差数列。",
+        {
+          "table": {
+            "caption": "数表 $A$",
+            "header": [
+              "$a_{11}$",
+              "$a_{12}$",
+              "$\\cdots$",
+              "$a_{1n}$"
+            ],
+            "rows": [
+              [
+                "$a_{21}$",
+                "$a_{22}$",
+                "$\\cdots$",
+                "$a_{2n}$"
+              ],
+              [
+                "$\\vdots$",
+                "$\\vdots$",
+                "$\\cdots$",
+                "$\\vdots$"
+              ],
+              [
+                "$a_{n1}$",
+                "$a_{n2}$",
+                "$\\cdots$",
+                "$a_{nn}$"
+              ]
+            ]
+          }
+        },
+        "若根据条件 $p$，能求出数表 $A$ 中所有的数，则称 $A$ 能被 $p$ 确定。"
+      ],
+      "parts": [
+        {
+          "id": "q021_1",
+          "label": "（Ⅰ）",
+          "type": "short_answer",
+          "stem": "已知 $n=3$，分别根据下列条件，直接判断数表 $A$ 能否被其确定：条件 $p_1$：“已知 $a_{13},a_{22},a_{31}$”；条件 $p_2$：“已知 $a_{12},a_{21},a_{23},a_{33}$”。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "数表 $A$ 不能被 $p_1$ 确定；数表 $A$ 能被 $p_2$ 确定。",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q021_2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "设条件 $p$：“任意给定数表 $A$ 中的 $m$ 个数”，$A$ 能被 $p$ 确定，证明：$m$ 的最小值为 $2n$；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "对于一个公差为 $d$ 的等差数列 $a_1,a_2,\\cdots,a_n$，若知其中两项 $a_i$ 与 $a_j\\ (1\\le i<j\\le n)$，便可根据 $d=\\dfrac{a_j-a_i}{j-i}$，$a_1=a_i-(i-1)d$ 求出该等差数列中的每一项。故对于数表 $A$ 中的任意一行（或列），若知道其中的两个数，便可利用条件得到该行（或列）中的所有数。",
+                "score": 5
+              },
+              {
+                "content": "一方面，若知 $a_{11},a_{12},\\cdots,a_{1n},a_{21},a_{31},\\cdots,a_{n1}$ 这 $2n-1$ 个数，则无法求出 $a_{22}$，故不能得出数表 $A$ 中所有的数，所以 $m>2n-1$。",
+                "score": 7
+              },
+              {
+                "content": "另一方面，若知数表 $A$ 中的任意 $2n$ 个数，则必存在表 $A$ 中的两行，且这两行中至少有两个数已知，于是数表 $A$ 中这两行的数都能被求出，即数表 $A$ 中每一列都至少有两个数已知，所以数表 $A$ 中所有的数都能求出，即 $A$ 能被 $p$ 确定。综上，$m$ 的最小值为 $2n$。",
+                "score": 9
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q021_3",
+          "label": "（Ⅲ）",
+          "type": "proof",
+          "stem": "设条件 $p$：“已知集合 $\\{a_{ij}\\mid i=j\\text{或}i+j=n+1,\\text{其中}i=1,2,\\cdots,n\\}$ 中的任意 $k$ 个元素”，求 $k$ 的最小值，使得 $A$ 能被 $p$ 确定。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "当 $k\\le n$ 时，若知 $a_{ii}\\ (i=1,2,\\cdots,n)$ 中的 $k$ 个数，则不能求出 $A$ 中所有的数。",
+                "score": 10
+              },
+              {
+                "content": "当 $k=n+1$ 时，已知 $a_{ii}\\ (i=1,2,\\cdots,n)$ 与 $a_{ij}\\ (i+j=n+1)$ 中的任意 $n+1$ 个数，则必存在两个数在 $A$ 中位于同一行（记为第 $s$ 行），从而可求出这一行中的所有数。",
+                "score": 11
+              },
+              {
+                "content": "因为 $a_{ii}\\ (i=1,2,\\cdots,n)$ 与 $a_{ij}\\ (i+j=n+1)$ 中至多有两个数在同一行，所以除去第 $s$ 行的两个数外，余下已知的 $n-1$ 个数必在其余的 $n-1$ 行中。当 $n=3$ 时，通过列举可知：余下已知的2个数不在同一列中（所在列分别记为第 $g$ 列和第 $h$ 列）；",
+                "score": 13
+              },
+              {
+                "content": "当 $n>3$ 时，$n-1\\ge3$。因为在 $a_{ii}\\ (i=1,2,\\cdots,n)$ 与 $a_{ij}\\ (i+j=n+1)$ 中至多有两个数在同一列，所以至少有两列（记为第 $g$ 列和第 $h$ 列）中含有这已知的 $n-1$ 数中的数。又因为第 $s$ 行的数均已得到，所以在第 $g$ 列与第 $h$ 列中均至少知道两个数，故这两列中所有的数都可求出，于是数表 $A$ 中每一行至少有两个数均已得到，从而可求出数表 $A$ 中所有的数。综上，$k$ 的最小值为 $n+1$。",
+                "score": 15
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "pages": [
+        6
+      ]
+    }
+  ]
+}

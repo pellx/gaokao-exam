@@ -1,0 +1,747 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2024|零模|北京四中|数学|",
+    "title": "2024北京四中高三零模数学试题及答案",
+    "year": 2024,
+    "kind": "零模",
+    "subject": "数学",
+    "district": "西城",
+    "school": "北京四中",
+    "academic_year": "2023-2024"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2024/零模/math-2024-mock0-xicheng-school-beijingsizhong.pdf",
+    "page_count": 6,
+    "sha256": "8b5b84ca65f5db3e3456398e72c64c6f924b3d6eaef2d58d741e7f7f149db5b9"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "第1—5页为试题，第6页为北京高考在线广告，已全部剔除。",
+      "本PDF未包含答案页或评分参考，故未给各题添加answer字段。",
+      "题头为“高三数学”，与清单学科“数学”一致。",
+      "第2页第9、10题及第3页第17题配图按候选裁图引用；广告页logo和二维码不引用。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "2de797b5d0f3aabce0dbb92caba697380aa0fb431db171c69c319aa2a4789a0d",
+      "page": 2,
+      "bbox": [
+        385.2,
+        127.2,
+        546.0,
+        271.5
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "ac31e1aae565d9772b7d72174e0c02f2e916e653be09db59baaa9c1584ceb05b",
+      "page": 2,
+      "bbox": [
+        375.6,
+        329.8,
+        555.9,
+        487.9
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "9c40e48b622570c05fa181a7fa965ca7d9fe13af267daf32cf0457d396846c22",
+      "page": 3,
+      "bbox": [
+        364.7,
+        607.2,
+        519.3,
+        741.9
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知集合 $A=\\{x\\mid 0\\le x\\le 3\\}$，$B=\\{x\\mid \\log_3 x<1\\}$，则 $A\\cup B=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$(0,3]$"
+        },
+        {
+          "key": "B",
+          "content": "$[0,3]$"
+        },
+        {
+          "key": "C",
+          "content": "$[0,3)$"
+        },
+        {
+          "key": "D",
+          "content": "$(0,3)$"
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "在复平面内，复数 $i(2-i)$ 对应的点位于",
+      "options": [
+        {
+          "key": "A",
+          "content": "第一象限"
+        },
+        {
+          "key": "B",
+          "content": "第二象限"
+        },
+        {
+          "key": "C",
+          "content": "第三象限"
+        },
+        {
+          "key": "D",
+          "content": "第四象限"
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "命题“$\\exists x_0\\in(0,+\\infty)$，$\\ln x_0=x_0-1$”的否定是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\exists x_0\\in(0,+\\infty)$，$\\ln x_0\\ne x_0-1$"
+        },
+        {
+          "key": "B",
+          "content": "$\\exists x_0\\notin(0,+\\infty)$，$\\ln x_0=x_0-1$"
+        },
+        {
+          "key": "C",
+          "content": "$\\forall x\\in(0,+\\infty)$，$\\ln x\\ne x-1$"
+        },
+        {
+          "key": "D",
+          "content": "$\\forall x\\notin(0,+\\infty)$，$\\ln x=x-1$"
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "在平面直角坐标系 $xOy$ 中，设 $F_1$，$F_2$ 是双曲线 $C:x^2-\\dfrac{y^2}{2}=1$ 的两个焦点，点 $M$ 在 $C$ 上，且 $\\overrightarrow{MF_1}\\cdot\\overrightarrow{MF_2}=0$，则 $\\triangle F_1F_2M$ 的面积为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\sqrt{3}$"
+        },
+        {
+          "key": "B",
+          "content": "$2$"
+        },
+        {
+          "key": "C",
+          "content": "$\\sqrt{5}$"
+        },
+        {
+          "key": "D",
+          "content": "$4$"
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "函数 $f(x)=2^x+x$，$g(x)=\\log_2 x+x$，$h(x)=\\sqrt{x}+x$ 的零点分别为 $a$，$b$，$c$，则 $a$，$b$，$c$ 的大小顺序为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$a>b>c$"
+        },
+        {
+          "key": "B",
+          "content": "$b>a>c$"
+        },
+        {
+          "key": "C",
+          "content": "$b>c>a$"
+        },
+        {
+          "key": "D",
+          "content": "$c>a>b$"
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "在平面直角坐标系 $xOy$ 中，已知 $P$ 是圆 $C:(x-3)^2+(y-4)^2=1$ 上的动点。若 $A(-a,0)$，$B(a,0)$（$a\\ne0$），则 $\\left|\\overrightarrow{PA}+\\overrightarrow{PB}\\right|$ 的最大值为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$16$"
+        },
+        {
+          "key": "B",
+          "content": "$12$"
+        },
+        {
+          "key": "C",
+          "content": "$8$"
+        },
+        {
+          "key": "D",
+          "content": "$6$"
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "在无穷等比数列 $\\{a_n\\}$ 中，$S_n$ 为其前 $n$ 项和，则“$\\{a_n\\}$ 既有最大值，又有最小值”是“$\\{S_n\\}$ 既有最大值，又有最小值”的",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分而不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要而不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充分必要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "在 $\\triangle ABC$ 中，$B=\\dfrac{\\pi}{4}$，$BC$ 边上的高等于 $\\dfrac{1}{3}BC$，则 $\\cos A=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\dfrac{3\\sqrt{10}}{10}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\dfrac{\\sqrt{10}}{10}$"
+        },
+        {
+          "key": "C",
+          "content": "$-\\dfrac{3\\sqrt{10}}{10}$"
+        },
+        {
+          "key": "D",
+          "content": "$-\\dfrac{\\sqrt{10}}{10}$"
+        }
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "score": 4,
+      "stem": [
+        "在棱长为 $1$ 的正方体 $ABCD-A_1B_1C_1D_1$ 中，点 $F$ 是棱 $CC_1$ 的中点，$P$ 是正方体表面上的一点，若 $D_1P\\perp AF$，则线段 $D_1P$ 长度的最大值是",
+        {
+          "asset": "a001",
+          "caption": "图1"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\sqrt{2}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\dfrac{\\sqrt{34}}{4}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\dfrac{3}{2}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\sqrt{3}$"
+        }
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "score": 4,
+      "stem": [
+        "右图为某三岔路口交通环岛的简化模型。在某高峰时段，单位时间进出路口 $A$，$B$，$C$ 的机动车辆数如图所示。图中 $x_1$，$x_2$，$x_3$ 分别表示该时段单位时间通过路段 $\\overset{\\frown}{AB}$，$\\overset{\\frown}{BC}$，$\\overset{\\frown}{CA}$ 的机动车辆数（假设：单位时间内，在上述路段中，同一路段上驶入与驶出的车辆数相等），则",
+        {
+          "asset": "a002",
+          "caption": "图2"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$x_1>x_2>x_3$"
+        },
+        {
+          "key": "B",
+          "content": "$x_1>x_3>x_2$"
+        },
+        {
+          "key": "C",
+          "content": "$x_2>x_3>x_1$"
+        },
+        {
+          "key": "D",
+          "content": "$x_3>x_2>x_1$"
+        }
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "已知等差数列 $\\{a_n\\}$ 满足 $a_1=2$，公差 $d\\ne0$，且 $a_1$，$a_2$，$a_5$ 成等比数列，则 $d=$______。",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "在 $\\left(x^2-\\dfrac{1}{x}\\right)^6$ 的展开式中，其常数项是______。（用数字作答）",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "抛物线 $x^2=-4y$ 的焦点到双曲线 $\\dfrac{y^2}{3}-x^2=1$ 的渐近线的距离为______。",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "在平面直角坐标系 $xOy$ 中，角 $\\alpha$ 的始边为 $x$ 轴的非负半轴，终边与单位圆 $O$ 交于点 $P$（$P$ 不在坐标轴上）。过点 $P$ 作 $x$ 轴的垂线，垂足为 $M$。若记 $f(\\alpha)$ 为点 $M$ 到直线 $OP$ 的距离，则 $f(\\alpha)$ 的最大值为______，此时 $\\alpha$ 的一个取值为______。",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "设 $n$ 是正整数，且 $n\\ge2$，数列 $\\{a_k\\}$，$\\{b_k\\}$ 满足：$a_1=a(a>0)$，$a_{k+1}=a_k+\\dfrac{a_k^2}{n}$（$k=1,2,\\cdots,n-1$），$b_k=\\dfrac{1}{a_k+n}$（$k=1,2,\\cdots,n$），数列 $\\{b_k\\}$ 的前 $k$ 项和为 $S_k$。给出下列四个结论：\n①数列 $\\{a_k\\}$ 为单调递增数列，且各项均为正数；\n②数列 $\\{b_k\\}$ 为单调递增数列，且各项均为正数；\n③对任意正整数 $k\\in\\{1,2,\\cdots,n-1\\}$，$S_k=\\dfrac{1}{a}-\\dfrac{1}{a_{k+1}}$；\n④对任意正整数 $k\\in\\{1,2,\\cdots,n\\}$，$S_k<1$。\n其中，所有正确结论的序号是______。",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "score": 13,
+      "stem": "已知函数 $f(x)=\\cos x(\\sqrt{3}\\sin x-\\cos x)+\\dfrac{1}{2}$。",
+      "parts": [
+        {
+          "id": "q016p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求 $f\\left(\\dfrac{\\pi}{3}\\right)$ 的值；",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q016p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "当 $x\\in\\left[0,\\dfrac{\\pi}{2}\\right]$ 时，不等式 $c<f(x)<c+2$ 恒成立，求实数 $c$ 的取值范围。",
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "score": 14,
+      "stem": [
+        "如图，在四棱锥 $P-ABCD$ 中，平面 $PAB\\perp$ 平面 $ABCD$，$AD\\parallel BC$，$\\angle ABC=\\dfrac{\\pi}{2}$，$PA=PB=3$，$BC=1$，$AB=2$，$AD=3$，点 $O$ 是 $AB$ 的中点。",
+        {
+          "asset": "a003",
+          "caption": "图3"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q017p1",
+          "label": "（Ⅰ）",
+          "type": "proof",
+          "stem": "求证：$PO\\perp CD$；",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q017p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "求直线 $CP$ 与平面 $POD$ 所成角的正弦值。",
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "score": 13,
+      "stem": [
+        "已知表1和表2是某年部分日期的天安门广场升旗时刻表。",
+        {
+          "table": {
+            "caption": "表1：某年部分日期的天安门广场升旗时刻表",
+            "header": [
+              "日期",
+              "时刻",
+              "日期",
+              "时刻",
+              "日期",
+              "时刻",
+              "日期",
+              "时刻"
+            ],
+            "rows": [
+              [
+                "1月1日",
+                "7:36",
+                "4月9日",
+                "5:46",
+                "7月9日",
+                "4:53",
+                "10月8日",
+                "6:17"
+              ],
+              [
+                "1月21日",
+                "7:31",
+                "4月28日",
+                "5:19",
+                "7月27日",
+                "5:07",
+                "10月26日",
+                "6:36"
+              ],
+              [
+                "2月10日",
+                "7:14",
+                "5月16日",
+                "4:59",
+                "8月14日",
+                "5:24",
+                "11月13日",
+                "6:56"
+              ],
+              [
+                "3月2日",
+                "6:47",
+                "6月3日",
+                "4:47",
+                "9月2日",
+                "5:42",
+                "12月1日",
+                "7:16"
+              ],
+              [
+                "3月22日",
+                "6:15",
+                "6月22日",
+                "4:46",
+                "9月20日",
+                "5:59",
+                "12月20日",
+                "7:31"
+              ]
+            ]
+          }
+        },
+        {
+          "table": {
+            "caption": "表2：某年2月部分日期的天安门广场升旗时刻表",
+            "header": [
+              "日期",
+              "时刻",
+              "日期",
+              "时刻",
+              "日期",
+              "升旗时刻"
+            ],
+            "rows": [
+              [
+                "2月1日",
+                "7:23",
+                "2月11日",
+                "7:13",
+                "2月21日",
+                "6:59"
+              ],
+              [
+                "2月3日",
+                "7:22",
+                "2月13日",
+                "7:11",
+                "2月23日",
+                "6:57"
+              ],
+              [
+                "2月5日",
+                "7:20",
+                "2月15日",
+                "7:08",
+                "2月25日",
+                "6:55"
+              ],
+              [
+                "2月7日",
+                "7:17",
+                "2月17日",
+                "7:05",
+                "2月27日",
+                "6:52"
+              ],
+              [
+                "2月9日",
+                "7:15",
+                "2月19日",
+                "7:02",
+                "2月28日",
+                "6:49"
+              ]
+            ]
+          }
+        }
+      ],
+      "parts": [
+        {
+          "id": "q018p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "从表1的日期中随机选出一天，试估计这一天的升旗时刻早于 $7:00$ 的概率；",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q018p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "甲，乙二人各自从表2的日期中随机选择一天观看升旗，且两人的选择相互独立。记 $X$ 为这两人中观看升旗的时刻早于 $7:00$ 的人数，求 $X$ 的分布列和数学期望 $E(X)$；",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q018p3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "将表1和表2中的升旗时刻化为分数后作为样本数据（如 $7:31$ 化为 $7\\dfrac{31}{60}$）。记表2中所有升旗时刻对应数据的方差为 $s_1^2$，表1和表2中所有升旗时刻对应数据的方差为 $s_2^2$，判断 $s_1^2$ 与 $s_2^2$ 的大小。（只需写出结论）",
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知椭圆 $C:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1(a>b>0)$ 的左顶点为 $A(-2,0)$，两个焦点与短轴一个顶点构成等边三角形，过点 $P(1,0)$ 且与 $x$ 轴不重合的直线 $l$ 与椭圆交于 $M$，$N$ 两点。",
+      "parts": [
+        {
+          "id": "q019p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求椭圆 $C$ 的方程；",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q019p2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "若过点 $P$ 且平行于 $AM$ 的直线交直线 $x=\\dfrac{5}{2}$ 于点 $Q$，求证：直线 $NQ$ 恒过定点。",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知函数 $f(x)=x-a\\ln x$。",
+      "parts": [
+        {
+          "id": "q020p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求曲线 $y=f(x)$ 在点 $(1,f(1))$ 处的切线方程；",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q020p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "求 $f(x)$ 的单调区间；",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q020p3",
+          "label": "（Ⅲ）",
+          "type": "proof",
+          "stem": "若关于 $x$ 的方程 $x-a\\ln x=0$ 有两个不相等的实数根，记较小的实数根为 $x_0$，求证：$(a-1)x_0>a$。",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "score": 15,
+      "stem": "对给定的正整数 $n$，令 $\\Omega_n=\\{a=(a_1,a_2,\\cdots,a_n)\\mid a_i\\in\\{0,1\\},i=1,2,\\cdots,n\\}$，对任意的 $x=(x_1,x_2,\\cdots,x_n)$，$y=(y_1,y_2,\\cdots,y_n)\\in\\Omega_n$，定义 $x$ 与 $y$ 的距离\n$$d(x,y)=|x_1-y_1|+|x_2-y_2|+\\cdots+|x_n-y_n|$$\n设 $A$ 是 $\\Omega_n$ 的含有至少两个元素的子集，集合 $D=\\{d(x,y)\\mid x\\ne y,x,y\\in A\\}$ 中的最小值称为 $A$ 的特征，记作 $\\chi(A)$。",
+      "parts": [
+        {
+          "id": "q021p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "当 $n=3$ 时，直接写出下述集合的特征：\n$A=\\{(0,0,0),(1,1,1)\\}$，$B=\\{(0,0,0),(0,1,1),(1,0,1),(1,1,0)\\}$，$C=\\{(0,0,0),(0,0,1),(0,1,1),(1,1,1)\\}$；",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q021p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "当 $n=2020$ 时，设 $A\\subseteq\\Omega_{2020}$ 且 $\\chi(A)=2$，求 $A$ 中元素个数的最大值；",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q021p3",
+          "label": "（Ⅲ）",
+          "type": "proof",
+          "stem": "当 $n=2020$ 时，设 $A\\subseteq\\Omega_{2020}$ 且 $\\chi(A)=3$，求证：$A$ 中的元素个数小于 $\\dfrac{2^{2020}}{2021}$。",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    }
+  ]
+}

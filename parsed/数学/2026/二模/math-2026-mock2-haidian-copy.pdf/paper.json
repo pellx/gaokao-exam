@@ -1,0 +1,882 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2026|二模|海淀|数学|",
+    "title": "2026北京海淀区高三二模数学试题及答案",
+    "year": 2026,
+    "kind": "二模",
+    "subject": "数学",
+    "district": "海淀",
+    "academic_year": "2025-2026"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2026/二模/math-2026-mock2-haidian-copy.pdf",
+    "page_count": 16,
+    "sha256": "49e30ac994b5d55f6a8b2e7b65ee580f29fd569dada6e242551f4343a6449c29"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "实际核对源1第1—15页；第16页为平台推广页，未转录。",
+      "卷头为“海淀区2025—2026学年第二学期期末练习”，清单kind为二模，paper.id保持不变。",
+      "参考答案位于源1第7—15页，均按question_document写入。",
+      "部分OCR串行、公式与符号已按页图校正。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "90c2c001fd3e3bf5f4a137541425ab78e9e4c0800b781b3be4015a0ebd4c6e5e",
+      "page": 2,
+      "bbox": [
+        161.4,
+        345.2,
+        280.0,
+        449.8
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "37c9f8d5e463dbf54e69c1e92c60dcb8d3524c32d86a6325bdfda4527d612978",
+      "page": 2,
+      "bbox": [
+        358.2,
+        369.2,
+        444.2,
+        448.8
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "b12a8ae0c471c8aa895e9e52ebada5311f4d3bacf94120b2ba7578bcf105fbf9",
+      "page": 4,
+      "bbox": [
+        444.5,
+        136.8,
+        549.8,
+        244.0
+      ]
+    },
+    "a004": {
+      "path": "assets/a004.png",
+      "kind": "image",
+      "sha256": "f6364426bc027ba2ed94159863b5ba50f79438db2e9e9e0420a9d493fc9dad5a",
+      "page": 4,
+      "bbox": [
+        428.8,
+        582.7,
+        550.4,
+        723.9
+      ]
+    },
+    "a005": {
+      "path": "assets/a005.png",
+      "kind": "image",
+      "sha256": "7f52d3e6334823194a5445a9d8dbd00e7b7d633455c3eaafed3437eaf9bf965d",
+      "page": 9,
+      "bbox": [
+        415.4,
+        554.6,
+        538.8,
+        683.1
+      ]
+    }
+  },
+  "materials": {},
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "在复平面内，若复数 $z$ 对应的点位于第三象限，则复数 $i\\cdot z$ 对应的点位于",
+      "options": [
+        {
+          "key": "A",
+          "content": "第一象限"
+        },
+        {
+          "key": "B",
+          "content": "第二象限"
+        },
+        {
+          "key": "C",
+          "content": "第三象限"
+        },
+        {
+          "key": "D",
+          "content": "第四象限"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知 $\\boldsymbol{a},\\boldsymbol{b}$ 是单位向量，且 $\\langle\\boldsymbol{a},\\boldsymbol{b}\\rangle=\\frac{2\\pi}{3}$，则 $\\boldsymbol{a}\\cdot\\boldsymbol{b}=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{1}{2}$"
+        },
+        {
+          "key": "B",
+          "content": "$-\\frac{1}{2}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac{\\sqrt{3}}{2}$"
+        },
+        {
+          "key": "D",
+          "content": "$-\\frac{\\sqrt{3}}{2}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "函数 $f(x)=\\sqrt{x}+\\frac{4}{\\sqrt{x}+1}$ 的最小值为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$2$"
+        },
+        {
+          "key": "B",
+          "content": "$4$"
+        },
+        {
+          "key": "C",
+          "content": "$3$"
+        },
+        {
+          "key": "D",
+          "content": "$6$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "若直线 $l_1:2x-y+1=0$ 与 $l_2:ax+y+a=0$ 平行，则 $l_1$ 与 $l_2$ 的距离为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{\\sqrt{5}}{5}$"
+        },
+        {
+          "key": "B",
+          "content": "$2$"
+        },
+        {
+          "key": "C",
+          "content": "$3$"
+        },
+        {
+          "key": "D",
+          "content": "$4$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知等差数列 $\\{a_n\\}$ 中，$a_3=6$，$a_{2n}=2a_n$，则 $a_{2026}=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$2025$"
+        },
+        {
+          "key": "B",
+          "content": "$2026$"
+        },
+        {
+          "key": "C",
+          "content": "$2048$"
+        },
+        {
+          "key": "D",
+          "content": "$4052$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知 $a=\\log_3 e$，$b=\\log_3 5-\\log_3 2$，$c=2\\ln\\sqrt{3}$，则",
+      "options": [
+        {
+          "key": "A",
+          "content": "$c>a>b$"
+        },
+        {
+          "key": "B",
+          "content": "$b>c>a$"
+        },
+        {
+          "key": "C",
+          "content": "$a>c>b$"
+        },
+        {
+          "key": "D",
+          "content": "$c>b>a$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "若函数 $f(x)=\\sin x+\\cos(x+\\varphi)$ 的值域为 $[-1,1]$，则 $\\varphi$ 可以为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{\\pi}{6}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{\\pi}{2}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\pi$"
+        },
+        {
+          "key": "D",
+          "content": "$\\frac{4\\pi}{3}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "score": 4,
+      "stem": [
+        "如图1，在 $\\triangle ABC$ 中，$AC=BC=2$，$\\angle C=90^\\circ$，$E,F,G$ 分别为边 $AB,BC,AC$ 的中点。将 $\\triangle AEG$ 沿 $EG$ 折起到 $\\triangle A'EG$，$\\triangle BEF$ 沿 $EF$ 折起到 $\\triangle B'EF$，使得 $A'B'\\parallel$ 平面 $EFCG$ 且 $\\triangle A'B'E$ 为等边三角形，如图2所示，则多面体 $A'B'EFCG$ 的体积为",
+        {
+          "asset": "a001",
+          "caption": "图1"
+        },
+        {
+          "asset": "a002",
+          "caption": "图2"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{1}{3}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{\\sqrt{2}}{3}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac{2}{3}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\frac{2\\sqrt{2}}{3}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知圆 $C:x^2+y^2-2ax+2by=0\\ (ab\\ne0)$，则“$|a|=|b|$”是“圆 $C$ 与直线 $y=x$ 相切”的",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知函数 $f(x)=\\begin{cases}x^2-2x+t,&x\\le2,\\\\-2^x-t,&x>2,\\end{cases}$ 集合 $M=\\{m\\mid\\exists x_1\\ne x_2,\\ f(x_1)=f(x_2)=m\\}$。若对任意 $m_1,m_2\\in M$，都有 $|m_1-m_2|<3$，则 $t$ 的取值范围为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$[-3,+\\infty)$"
+        },
+        {
+          "key": "B",
+          "content": "$\\left[-3,-\\frac{3}{2}\\right]$"
+        },
+        {
+          "key": "C",
+          "content": "$[-2,+\\infty)$"
+        },
+        {
+          "key": "D",
+          "content": "$\\left[-2,-\\frac{3}{2}\\right]$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "双曲线 $\\frac{x^2}{2}-\\frac{y^2}{2}=1$ 的渐近线方程为 ______。",
+      "answer": {
+        "source": "question_document",
+        "content": "$y=\\pm x$"
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "在 $(1-x)^5$ 的展开式中，各项系数的最大值为 ______。",
+      "answer": {
+        "source": "question_document",
+        "content": "$10$"
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "某环保基金会的生态修复专项账户有资金 $2000$ 万元。基金会制定了如下使用方案：在第 $n$ 年开始时，若账户中的资金超过 $10$ 万元，则在该年将账户中的一半资金投入使用；若账户中的资金不超过 $10$ 万元，则在该年将账户中的全部资金投入使用，修复项目在该年结束。按上述使用方案，第 $4$ 年投入使用的资金为 ______ 万元，该修复项目将在第 ______ 年结束。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$125$",
+          "$9$"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "若锐角 $\\alpha$ 满足 $\\tan\\alpha\\le\\cos\\alpha$，则 $\\sin\\alpha$ 的一个取值为 ______；$\\cos2\\alpha$ 的最小值为 ______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$\\frac{1}{2}$（答案不唯一）",
+          "$\\sqrt{5}-2$"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "在 $\\triangle ABC$ 中，$AB=5$，$AC=4$，$BC=3$，$D$ 为边 $AB$ 的中点，$P$ 为边 $AB$ 上的动点，$Q$ 为 $\\triangle ABC$ 所在平面内的动点，且 $DQ=\\frac{5}{2}$。给出下列四个结论：\n①对任意的 $P$，存在 $Q$ 使得 $\\overrightarrow{CP}\\cdot\\overrightarrow{PQ}<0$；\n②对任意的 $Q$，存在 $P$ 使得 $\\overrightarrow{CP}\\cdot\\overrightarrow{PQ}<0$；\n③存在 $P,Q$，使得 $|2\\overrightarrow{CP}+\\overrightarrow{DQ}|=2$；\n④存在 $P,Q$，使得 $|2\\overrightarrow{CP}+\\overrightarrow{DQ}|=10$。\n其中所有正确结论的序号是 ______。",
+      "answer": {
+        "source": "question_document",
+        "content": "①④"
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "score": 14,
+      "stem": [
+        "如图，在四边形 $ABCD$ 中，$\\angle B+\\angle D=\\pi$，$AC$ 是 $\\angle DAB$ 的角平分线。",
+        {
+          "asset": "a003",
+          "caption": "图"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "（Ⅰ）",
+          "type": "proof",
+          "stem": "求证：$BC=CD$；",
+          "answer": {
+            "source": "question_document",
+            "content": "因为 $\\angle B+\\angle D=\\pi$，所以 $\\sin B=\\sin(\\pi-D)=\\sin D$。又 $AC$ 是 $\\angle DAB$ 的角平分线，所以 $\\angle DAC=\\angle CAB$，所以 $\\sin\\angle DAC=\\sin\\angle CAB$。\n在 $\\triangle ABC$ 中，由正弦定理 $\\frac{BC}{\\sin\\angle CAB}=\\frac{AC}{\\sin B}$；\n在 $\\triangle ADC$ 中，由正弦定理 $\\frac{CD}{\\sin\\angle DAC}=\\frac{AC}{\\sin D}$。\n所以 $\\frac{BC}{\\sin\\angle CAB}=\\frac{AC}{\\sin B}=\\frac{AC}{\\sin D}=\\frac{CD}{\\sin\\angle DAC}$，所以 $BC=CD$。"
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q016_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "若 $AC=14$，$CD=10$，再从条件①、条件②、条件③这三个条件中选择一个作为已知，使得四边形 $ABCD$ 存在，求四边形 $ABCD$ 的面积。\n条件①：$\\cos B=-\\frac{1}{5}$；\n条件②：$AD-AB=4$；\n条件③：$\\sin\\angle CAB=\\frac{3\\sqrt{3}}{7}$。\n注：如果选择的条件不符合要求，第（Ⅱ）问得 $0$ 分；如果选择多个符合要求的条件分别解答，按第一个解答计分。",
+          "answer": {
+            "source": "question_document",
+            "content": "选择条件①：$\\cos B=-\\frac{1}{5}$。由（Ⅰ），$BC=CD=10$。\n在 $\\triangle ABC$ 中，由余弦定理 $AC^2=AB^2+BC^2-2AB\\cdot BC\\cdot\\cos B$，所以 $14^2=AB^2+10^2-2AB\\cdot10\\cdot\\left(-\\frac{1}{5}\\right)$，解得 $AB=8$，$AB=-12$（舍）。\n同理，在 $\\triangle ACD$ 中，由 $\\cos D=-\\cos B=\\frac{1}{5}$，可得 $AD=12$。\n因为 $\\cos B=-\\frac{1}{5}$，$B\\in(0,\\pi)$，所以 $\\sin B=\\frac{2\\sqrt{6}}{5}$，$\\sin D=\\sin B=\\frac{2\\sqrt{6}}{5}$。\n所以 $S_{ABCD}=S_{\\triangle ABC}+S_{\\triangle ACD}=\\frac{1}{2}BA\\cdot BC\\cdot\\sin B+\\frac{1}{2}DA\\cdot DC\\cdot\\sin D=\\frac{1}{2}\\cdot8\\cdot10\\cdot\\frac{2\\sqrt{6}}{5}+\\frac{1}{2}\\cdot12\\cdot10\\cdot\\frac{2\\sqrt{6}}{5}$，所以 $S_{ABCD}=40\\sqrt{6}$。\n选择条件②：$AD-AB=4$。因为 $\\angle DAC=\\angle CAB$，所以 $\\cos\\angle DAC=\\cos\\angle CAB$。\n在 $\\triangle ACD$ 中，由余弦定理 $\\cos\\angle DAC=\\frac{AD^2+AC^2-DC^2}{2AD\\cdot AC}$；\n在 $\\triangle ABC$ 中，由余弦定理 $\\cos\\angle CAB=\\frac{AB^2+AC^2-BC^2}{2AB\\cdot AC}$。\n所以 $\\frac{AD^2+AC^2-DC^2}{2AD\\cdot AC}=\\frac{AB^2+AC^2-BC^2}{2AB\\cdot AC}$。\n解得 $AD=12$，$AD=-8$（舍），所以 $AB=8$。\n所以 $S_{ABCD}=S_{\\triangle ABC}+S_{\\triangle ACD}=\\frac{1}{2}BA\\cdot BC\\cdot\\sin B+\\frac{1}{2}DA\\cdot DC\\cdot\\sin D=\\frac{1}{2}\\cdot8\\cdot10\\cdot\\frac{2\\sqrt{6}}{5}+\\frac{1}{2}\\cdot12\\cdot10\\cdot\\frac{2\\sqrt{6}}{5}$，所以 $S_{ABCD}=40\\sqrt{6}$。"
+          },
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "score": 13,
+      "stem": [
+        "如图，在四棱锥 $E-ABCD$ 中，$AB\\parallel CD$，$AB=1$，$AD=AE=CD=2$，点 $G$ 为 $DE$ 的中点，且平面 $ABG$ 与 $CE$ 交于点 $F$。",
+        {
+          "asset": "a004",
+          "caption": "图"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "（Ⅰ）",
+          "type": "proof",
+          "stem": "求证：$AB=GF$；",
+          "answer": {
+            "source": "question_document",
+            "content": "因为 $AB\\parallel CD$，$AB\\not\\subset$ 平面 $CDE$，$CD\\subset$ 平面 $CDE$，所以 $AB\\parallel$ 平面 $CDE$。\n因为平面 $ABG\\cap$ 平面 $CDE=FG$，所以 $AB\\parallel FG$，所以 $CD\\parallel FG$。\n在 $\\triangle CDE$ 中，因为点 $G$ 为 $DE$ 的中点，所以点 $F$ 为 $CE$ 的中点。\n所以 $FG=\\frac{1}{2}CD=1$，所以 $AB=FG$。"
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q017_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "若平面 $ABFG\\perp$ 平面 $ADE$，四边形 $ABFG$ 为矩形，$AD\\perp AE$。点 $H$ 在线段 $CD$ 上，直线 $FH$ 与平面 $BCE$ 所成角的正弦值为 $\\frac{\\sqrt{3}}{3}$，求线段 $DH$ 的长。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "因为平面 $ABFG\\perp$ 平面 $ADE$，平面 $ABFG\\cap$ 平面 $ADE=AG$，$AB\\perp AG$，$AB\\subset$ 平面 $ABFG$，所以 $AB\\perp$ 平面 $ADE$，所以 $AB\\perp AD$，$AB\\perp AE$。又 $AD\\perp AE$。",
+              "如图，以点 $A$ 为坐标原点，建立空间直角坐标系 $O-xyz$。",
+              {
+                "asset": "a005",
+                "caption": "图"
+              },
+              "所以 $A(0,0,0)$，$B(0,0,1)$，$C(0,2,2)$，$E(2,0,0)$，$F(1,1,1)$。设 $H(0,2,h)\\ (0\\le h\\le2)$。\n所以 $\\overrightarrow{BC}=(0,2,1)$，$\\overrightarrow{BE}=(2,0,-1)$。\n设 $\\boldsymbol{n}=(x,y,z)$ 是平面 $BCE$ 的法向量，则 $\\overrightarrow{BC}\\cdot\\boldsymbol{n}=0$，$\\overrightarrow{BE}\\cdot\\boldsymbol{n}=0$，即 $\\begin{cases}2y+z=0,\\\\2x-z=0。\\end{cases}$\n令 $x=1$，则 $y=-1,z=2$，所以 $\\boldsymbol{n}=(1,-1,2)$。\n因为 $\\overrightarrow{FH}=(-1,1,h-1)$，所以 $\\sin\\theta=|\\cos\\langle\\overrightarrow{FH},\\boldsymbol{n}\\rangle|=\\frac{|\\overrightarrow{FH}\\cdot\\boldsymbol{n}|}{|\\overrightarrow{FH}||\\boldsymbol{n}|}=\\frac{|2h-4|}{\\sqrt{6}\\times\\sqrt{h^2-2h+3}}=\\frac{\\sqrt{3}}{3}$。\n解得 $h_1=1$，$h_2=5$（舍）。所以 $DH=1$。"
+            ]
+          },
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "score": 13,
+      "stem": [
+        "某公司利用自动分拣系统对价值 $500$ 元以下的中、小件包裹进行分拣。该系统对每件包裹分拣的准确率为 $99.9\\%$。若一件包裹分拣错误，当包裹价值不超过 $10$ 元时，该公司的损失费用为包裹价值的 $150\\%$；当包裹价值超过 $10$ 元但不超过 $100$ 元时，该公司的损失费用为包裹价值的 $60\\%$；当包裹价值超过 $100$ 元时，该公司的损失费用为包裹价值的 $75\\%$。\n该公司随机抽取 $10000$ 件包裹，记录并整理这些包裹的价值，获得数据如下表：",
+        {
+          "table": {
+            "caption": "包裹价值与件数",
+            "header": [
+              "价值",
+              "$(0,10]$",
+              "$(10,100]$",
+              "$(100,300]$",
+              "$(300,500)$"
+            ],
+            "rows": [
+              [
+                "件数",
+                "$4000$",
+                "$4000$",
+                "$1200$",
+                "$800$"
+              ]
+            ]
+          }
+        },
+        "假设同一组中的每个数据可用该组区间的中点值代替。\n假设不同包裹分拣正确与否相互独立。用频率估计概率。"
+      ],
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "估计一件包裹价值不超过 $100$ 元的概率；",
+          "answer": {
+            "source": "question_document",
+            "content": "包裹价值不超过 $100$ 元的概率可以估计为 $P=\\frac{4000+4000}{10000}=\\frac{4}{5}$。"
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q018_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "记 $X$ 为一件包裹分拣错误时该公司的损失费用，估计 $X$ 的数学期望；",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "由题设，$X$ 的所有可能值为 $7.5,33,150,300$（单位：元）。",
+              "$P(X=7.5)=\\frac{4000}{10000}=\\frac{2}{5}$，$P(X=33)=\\frac{4000}{10000}=\\frac{2}{5}$，$P(X=150)=\\frac{1200}{10000}=\\frac{3}{25}$，$P(X=300)=\\frac{800}{10000}=\\frac{2}{25}$。",
+              {
+                "table": {
+                  "caption": "$X$ 的分布列",
+                  "header": [
+                    "$X$",
+                    "$7.5$",
+                    "$33$",
+                    "$150$",
+                    "$300$"
+                  ],
+                  "rows": [
+                    [
+                      "$P$",
+                      "$\\frac{2}{5}$",
+                      "$\\frac{2}{5}$",
+                      "$\\frac{3}{25}$",
+                      "$\\frac{2}{25}$"
+                    ]
+                  ]
+                }
+              },
+              "$E(X)=7.5\\times\\frac{2}{5}+33\\times\\frac{2}{5}+150\\times\\frac{3}{25}+300\\times\\frac{2}{25}=58.2$（元）。"
+            ]
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q018_3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "该公司每天平均处理 $10$ 万件包裹。若使用一项新技术，可以让分拣的准确率增加到 $99.99\\%$，但每天需额外支付 $5000$ 元。仅从费用的角度考虑，该公司是否使用该项新技术？说明理由。",
+          "answer": {
+            "source": "question_document",
+            "content": "建议使用新技术。理由：$58.2\\times0.09\\%\\times100000-5000=238>0$，所以建议使用新技术。"
+          },
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "score": 15,
+      "stem": "椭圆 $E:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$ 的下顶点为 $A(0,-1)$，左焦点到 $A$ 的距离为 $\\sqrt{3}$。",
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求椭圆 $E$ 的方程及离心率；",
+          "answer": {
+            "source": "question_document",
+            "content": "由题设，$\\begin{cases}b=1,\\\\a^2=b^2+c^2=3。\\end{cases}$ 解得 $a=\\sqrt{3}$，$c=\\sqrt{2}$。所以 $E$ 的方程为 $\\frac{x^2}{3}+y^2=1$，离心率为 $e=\\frac{\\sqrt{6}}{3}$。"
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q019_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "经过点 $A$ 的直线与椭圆的另一个交点为 $D$（位于 $x$ 轴上方），与 $x$ 轴的交点为 $M$。点 $D$ 关于 $x$ 轴的对称点为 $E$。过点 $D$ 作与 $x$ 轴平行的直线交直线 $AE$ 于点 $N$。设 $\\triangle DEN$ 与 $\\triangle AEM$ 的面积分别为 $S_{\\triangle DEN}$ 与 $S_{\\triangle AEM}$，若 $S_{\\triangle DEN}=3S_{\\triangle AEM}$，求直线 $AD$ 的斜率。",
+          "answer": {
+            "source": "question_document",
+            "content": "设直线 $AD$ 的方程为 $y=kx-1$，令 $y=0$，得 $x_M=\\frac{1}{k}$，所以 $M\\left(\\frac{1}{k},0\\right)$。\n由 $\\begin{cases}y=kx-1,\\\\x^2+3y^2=3\\end{cases}$ 得 $(1+3k^2)x^2-6kx=0$，所以 $x_D=\\frac{6k}{1+3k^2}$，所以 $y_D=\\frac{3k^2-1}{1+3k^2}$，所以 $D\\left(\\frac{6k}{1+3k^2},\\frac{3k^2-1}{1+3k^2}\\right)$，所以 $E\\left(\\frac{6k}{1+3k^2},\\frac{1-3k^2}{1+3k^2}\\right)$。\n因为 $k_{AE}=\\frac{\\frac{1-3k^2}{1+3k^2}+1}{\\frac{6k}{1+3k^2}}=\\frac{1}{3k}$，所以直线 $AE$ 的方程为 $y+1=\\frac{1}{3k}x$。\n令 $y=\\frac{3k^2-1}{1+3k^2}$，得 $x_N=\\frac{18k^3}{1+3k^2}$，所以 $|DN|=\\left|\\frac{6k(3k^2-1)}{1+3k^2}\\right|$。\n因为 $S_{\\triangle DEN}=\\frac{1}{2}|DE|\\cdot|DN|$，$S_{\\triangle AEM}=S_{\\triangle AED}-S_{\\triangle DEM}=\\frac{1}{2}|DE|(|x_D|-|x_D-x_M|)$。\n因为 $\\frac{6k}{1+3k^2}$ 与 $\\frac{1}{k}$ 符号相同，所以 $S_{\\triangle AEM}=\\frac{1}{2}|DE||x_M|$。\n所以 $|DN|=3|x_M|$，所以 $\\left|\\frac{6k(3k^2-1)}{1+3k^2}\\right|=\\frac{3}{|k|}$，解得 $k=\\pm1$。\n法二：设点 $D(x_0,y_0)$，$\\frac{x_0^2}{3}+y_0^2=1$，所以 $E(x_0,-y_0)$。所以 $k_{AD}=\\frac{y_0+1}{x_0}$，所以 $AD$ 的方程为 $y+1=\\frac{y_0+1}{x_0}x$，所以 $x_M=\\frac{x_0}{y_0+1}$，所以 $M\\left(\\frac{x_0}{y_0+1},0\\right)$。\n因为 $k_{AE}=\\frac{-y_0+1}{x_0}$，所以直线 $AE$ 的方程为 $y+1=\\frac{-y_0+1}{x_0}x$。令 $y=y_0$，得 $x_N=\\frac{x_0(y_0+1)}{1-y_0}$，所以 $|DN|=\\left|\\frac{2x_0y_0}{1-y_0}\\right|$。\n因为 $S_{\\triangle DEN}=\\frac{1}{2}|DE|\\cdot|DN|$，$S_{\\triangle AEM}=S_{\\triangle AED}-S_{\\triangle DEM}=\\frac{1}{2}|DE|(|x_D|-|x_D-x_M|)$。\n因为 $\\frac{x_0}{y_0+1}$ 与 $x_0$ 符号相同，所以 $S_{\\triangle AEM}=\\frac{1}{2}|DE||x_M|$。所以 $|DN|=3|x_M|$，所以 $\\left|\\frac{2x_0y_0}{1-y_0}\\right|=3\\left|\\frac{x_0}{y_0+1}\\right|$，解得 $y_0=\\frac{1}{2}$，$y_0=-3$（舍）。所以 $k=\\pm1$。"
+          },
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知函数 $f(x)=\\frac{x+a}{\\sin x+2}$，其中 $a\\ge0$。",
+      "parts": [
+        {
+          "id": "q020_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "当 $a=0$ 时，求曲线 $y=f(x)$ 经过点 $(0,0)$ 的切线条数；",
+          "answer": {
+            "source": "question_document",
+            "content": "当 $a=0$ 时，$f(x)=\\frac{x}{\\sin x+2}$，$f'(x)=\\frac{\\sin x+2-x\\cos x}{(\\sin x+2)^2}$。\n设 $y=f(x)$ 在点 $(x_0,f(x_0))$ 处的切线经过 $(0,0)$。因为 $y-f(x_0)=f'(x_0)(x-x_0)$，代入 $(0,0)$ 得到 $-\\frac{x_0}{\\sin x_0+2}=\\frac{\\sin x_0+2-x_0\\cos x_0}{(\\sin x_0+2)^2}(-x_0)$，所以 $x_0^2\\cos x_0=0$。\n所以 $x_0=0$ 或 $x_0=2k\\pi-\\frac{\\pi}{2}$，$x_0=2k\\pi+\\frac{\\pi}{2}$。\n当 $x_0=0$ 时，$f'(0)=\\frac{1}{2}$；当 $x_0=2k\\pi-\\frac{\\pi}{2}$ 时，$f'\\left(2k\\pi-\\frac{\\pi}{2}\\right)=1$；当 $x_0=2k\\pi+\\frac{\\pi}{2}$ 时，$f'\\left(2k\\pi+\\frac{\\pi}{2}\\right)=\\frac{1}{3}$。\n所以曲线 $y=f(x)$ 经过点 $(0,0)$ 处的切线有 $3$ 条。"
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q020_2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "当 $\\frac{\\pi}{2}<a\\le2$ 时，求证：对任意 $x\\in\\left[-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right]$，$f(x)<\\frac{2a}{3}$；",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "因为 $f(x)=\\frac{x+a}{\\sin x+2}$，所以 $f'(x)=\\frac{\\sin x+2-(x+a)\\cos x}{(\\sin x+2)^2}$。\n令 $g(x)=\\sin x+2-(x+a)\\cos x$，所以 $g'(x)=(x+a)\\sin x$。\n因为 $x\\in\\left[-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right]$，$\\frac{\\pi}{2}<a\\le2$，所以 $x+a>0$。\n令 $g'(x)=0$，得 $x_1=0$。所以 $g'(x)$ 与 $g(x)$ 的变化情况如下表：",
+              {
+                "table": {
+                  "caption": "$g'(x)$ 与 $g(x)$ 的变化",
+                  "header": [
+                    "$x$",
+                    "$\\left[-\\frac{\\pi}{2},0\\right)$",
+                    "$0$",
+                    "$\\left(0,\\frac{\\pi}{2}\\right]$"
+                  ],
+                  "rows": [
+                    [
+                      "$g'(x)$",
+                      "$-$",
+                      "$0$",
+                      "$+$"
+                    ],
+                    [
+                      "$g(x)$",
+                      "$\\searrow$",
+                      "极小值",
+                      "$\\nearrow$"
+                    ]
+                  ]
+                }
+              },
+              "因为 $g(0)=2-a\\ge0$，所以 $g(x)\\ge0$，即 $f'(x)\\ge0$ 对 $x\\in\\left[-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right]$ 成立，所以 $f(x)$ 在 $\\left[-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right]$ 上单调递增。\n所以 $f(x)\\le f\\left(\\frac{\\pi}{2}\\right)=\\frac{\\frac{\\pi}{2}+a}{3}<\\frac{a+a}{3}=\\frac{2a}{3}$。"
+            ]
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q020_3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "若关于 $x$ 的方程 $f'(x)=1$ 在区间 $\\left[-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right]$ 上有且仅有 $1$ 个解，直接写出 $a$ 的最小值。",
+          "answer": {
+            "source": "question_document",
+            "content": "$a$ 的最小值为 $\\frac{\\pi}{2}$。"
+          },
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "score": 15,
+      "stem": "给定正整数 $m$，如果一个无穷数列 $\\{a_n\\}$ 满足：对于任意正整数 $k$，$a_{k+1},a_{k+2},\\cdots,a_{k+m}$ 这 $m$ 项中恰有 $a_k$ 个不同的数，则称 $\\{a_n\\}$ 为 $m-$预言数列。",
+      "parts": [
+        {
+          "id": "q021_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "分别写出下列数列是否为 $3-$预言数列；\n①$a_n=1$；\n②$b_n=\\begin{cases}\\frac{n+2}{2},&n\\text{为偶数},\\\\\\frac{n+3}{2},&n\\text{为奇数}.\\end{cases}$",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\{a_n\\}$ 是 $3-$预言数列，$\\{b_n\\}$ 不是 $3-$预言数列。"
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q021_2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "是否存在首项为 $3$ 的 $3-$预言数列？若存在，求出所有符合条件的数列；若不存在，说明理由；",
+          "answer": {
+            "source": "question_document",
+            "content": "不存在，证明如下：\n由题可知 $a_{k+1}-a_k\\in\\{-1,0,1\\}$ 且 $a_k\\in\\{1,2,3\\}\\ (k=1,2,\\cdots)$。\n假设存在，则 $a_1=3$，所以 $\\{a_2,a_3,a_4\\}=\\{1,2,3\\}$。\n（1）若 $a_2=1$，由题可知 $a_3=a_4$，矛盾；\n（2）若 $a_2=2$，由题可知 $\\{a_3,a_4\\}=\\{1,3\\}$，矛盾；\n（3）若 $a_2=3$，由题可知 $\\{a_3,a_4\\}=\\{1,2\\}$，且 $a_5=3$，又因为 $a_5-a_4\\in\\{-1,0,1\\}$，所以 $a_4=2,a_3=1$，$\\{a_4,a_5\\}=\\{2,3\\}$ 与 $a_3=1$ 矛盾。\n综上不存在首项为 $3$ 的 $3-$预言数列。"
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q021_3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "求 $m-$预言数列的个数。",
+          "answer": {
+            "source": "question_document",
+            "content": "当 $m=1$ 时，$a_n=1$，此时 $m-$预言数列的个数为 $1$；\n当 $m\\ge2$ 时，$m-$预言数列的个数为 $m+2$。\n证明如下：\n（1）同（Ⅱ）可得 $a_{k+1}-a_k\\in\\{-1,0,1\\}$ 且 $a_k\\in\\{1,2,\\cdots,m\\}\\ (k=1,2,\\cdots)$，所以若数列中某一项为 $1$，则后续 $m$ 项只可能均为 $1$ 或者均为 $2$。\n（2）设 $\\{a_n\\}$ 中的最大项为 $t$，证明 $t\\le2$。\n假设 $t\\ge3$，则存在 $a_k=t$，由题可知 $a_{k+1},a_{k+2},\\cdots,a_{k+m}$ 中恰有 $1,2,\\cdots,t$ 这 $t$ 个不同的数，所以其中存在 $a_i=t$（若有多个，则取最后一个），存在 $a_j=1$（若有多个，则取最前一个）。\n若 $j<i$，则 $a_{j+1}=a_{j+2}=\\cdots=a_{j+m}=a_j=t$，$a_{i+1}-a_i=t-1\\notin\\{-1,0,1\\}$，矛盾；\n若 $j>i$，则 $a_{i+1},a_{i+2},\\cdots,a_{i+m}$ 中恰有 $1,2,\\cdots,t$ 这 $t$ 个不同的数，又因为 $a_{i+1},a_{i+2},\\cdots,a_j$ 中没有 $t$，且 $a_j=1$，其后续 $m$ 项也没有 $t$ 矛盾。\n由上可知 $t\\le2$。\n（3）由（2）若 $t=1$，则 $a_n=1$，符合；\n若 $t=2$，设 $a_k=2$，则其后续 $m$ 项可取到 $1$ 和 $2$，且其中第一个 $1$ 的后续 $m$ 项只能为 $2$，否则其前一项（取 $2$）对应后续 $m+1$ 项只能取 $1$，矛盾，所以若 $a_k=2$，则其后续 $m$ 项只能有 $1$ 个 $1$，$m-1$ 个 $2$，共有 $m$ 种不同的取法，考虑到数列首项还可能是 $1$，所以当数列中最大项为 $2$ 时，共有 $m+1$ 个 $m-$预言数列。\n综上，当 $m\\ge2$ 时，$m-$预言数列的个数为 $m+2$。"
+          },
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "pages": [
+        6
+      ]
+    }
+  ]
+}

@@ -1,0 +1,710 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2023|真题|北京|数学|",
+    "title": "2023北京高考数学真题及答案",
+    "year": 2023,
+    "kind": "真题",
+    "subject": "数学",
+    "district": "北京",
+    "academic_year": "2022-2023"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2023/真题/math-2023-gaokao-beijing.pdf",
+    "page_count": 2,
+    "sha256": "999e48cd25e62e357114c53853638f07ff4cab11082b94fe4ba12668ffa28bd0",
+    "answer_files": [
+      {
+        "file": "../../../../../raw/数学/2023/真题/math-2023-gaokao-beijing-answers.pdf",
+        "sha256": "5c72484bb7353c4d99a800f3e0f6c7dbbb00cb3f172f7c4d51221f4eea5d3375"
+      }
+    ]
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "已核对源卷2页页图，并参考独立参考答案PDF（2页）录入答案。",
+      "第9题使用配图候选a_s01_p001_f01；第16题使用a_s01_p001_f02，其后者的q_hint标为9但按原页核对实际归属第16题。",
+      "第18题数表按页图逐格核对，共2行、每行20个价格变化符号。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "c0f16145d16baa3fa57ceb9eb625b725fc90f176d00fac2bd1203d4b511bb9c5",
+      "page": 1,
+      "bbox": [
+        102.5,
+        690.4,
+        370.2,
+        762.4
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "c12955a29195133690c2d124a1bd983859130fd4e2999e697004c283f90a0790",
+      "page": 1,
+      "bbox": [
+        634.5,
+        676.0,
+        775.4,
+        784.6
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "已知集合 $M=\\{x\\mid x+2\\ge 0\\}$，$N=\\{x\\mid x-1<0\\}$，则 $M\\cap N=$（   ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\{x\\mid -2\\le x<1\\}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\{x\\mid -2<x\\le 1\\}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\{x\\mid x\\ge -2\\}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\{x\\mid x<1\\}$"
+        }
+      ],
+      "answer": {
+        "source": "answer_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "在复平面内，复数 $z$ 对应的点的坐标是 $(-1,\\sqrt{3})$，则 $z$ 的共轭复数 $\\overline{z}=$（   ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$1+\\sqrt{3}i$"
+        },
+        {
+          "key": "B",
+          "content": "$1-\\sqrt{3}i$"
+        },
+        {
+          "key": "C",
+          "content": "$-1+\\sqrt{3}i$"
+        },
+        {
+          "key": "D",
+          "content": "$-1-\\sqrt{3}i$"
+        }
+      ],
+      "answer": {
+        "source": "answer_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "已知向量 $\\boldsymbol{a},\\boldsymbol{b}$ 满足 $\\boldsymbol{a}+\\boldsymbol{b}=(2,3)$，$\\boldsymbol{a}-\\boldsymbol{b}=(-2,1)$，则 $|\\boldsymbol{a}|^2-|\\boldsymbol{b}|^2=$（   ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-2$"
+        },
+        {
+          "key": "B",
+          "content": "$-1$"
+        },
+        {
+          "key": "C",
+          "content": "$0$"
+        },
+        {
+          "key": "D",
+          "content": "$1$"
+        }
+      ],
+      "answer": {
+        "source": "answer_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "下列函数中，在区间 $(0,+\\infty)$ 上单调递增的是（   ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$f(x)=-\\ln x$"
+        },
+        {
+          "key": "B",
+          "content": "$f(x)=\\frac{1}{2x}$"
+        },
+        {
+          "key": "C",
+          "content": "$f(x)=-\\frac{1}{x}$"
+        },
+        {
+          "key": "D",
+          "content": "$f(x)=3^{|x-1|}$"
+        }
+      ],
+      "answer": {
+        "source": "answer_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": "在 $\\left(2x-\\frac{1}{x}\\right)^5$ 的展开式中，$x$ 的系数为（   ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-40$"
+        },
+        {
+          "key": "B",
+          "content": "$40$"
+        },
+        {
+          "key": "C",
+          "content": "$-80$"
+        },
+        {
+          "key": "D",
+          "content": "$80$"
+        }
+      ],
+      "answer": {
+        "source": "answer_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": "已知抛物线 $C:y^2=8x$ 的焦点为 $F$，点 $M$ 在 $C$ 上．若 $M$ 到直线 $x=-3$ 的距离为 $5$，则 $|MF|=$（   ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$7$"
+        },
+        {
+          "key": "B",
+          "content": "$6$"
+        },
+        {
+          "key": "C",
+          "content": "$5$"
+        },
+        {
+          "key": "D",
+          "content": "$4$"
+        }
+      ],
+      "answer": {
+        "source": "answer_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": "在 $\\triangle ABC$ 中，$(a+c)(\\sin A-\\sin C)=b(\\sin A-\\sin B)$，则 $\\angle C=$（   ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{\\pi}{6}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{\\pi}{3}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac{2\\pi}{3}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\frac{5\\pi}{6}$"
+        }
+      ],
+      "answer": {
+        "source": "answer_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": "若 $xy\\ne 0$，则“$x+y=0$”是“$\\frac{y}{x}+\\frac{x}{y}=-2$”的（   ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "answer_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": [
+        "坡屋顶是我国传统建筑造型之一，蕴含着丰富的数学元素．安装灯带可以勾勒出建筑轮廓，展现造型之美．如图，某坡屋顶可视为一个五面体，其中两个面是全等的等腰梯形，两个面是全等的等腰三角形．若 $AB=25\\text{ m}$，$BC=10\\text{ m}$，且等腰梯形所在平面、等腰三角形所在平面与平面 $ABCD$ 的夹角的正切值均为 $\\frac{\\sqrt{14}}{5}$，则该五面体的所有棱长之和为（   ）",
+        {
+          "asset": "a001",
+          "caption": "题9图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$102\\text{ m}$"
+        },
+        {
+          "key": "B",
+          "content": "$112\\text{ m}$"
+        },
+        {
+          "key": "C",
+          "content": "$117\\text{ m}$"
+        },
+        {
+          "key": "D",
+          "content": "$125\\text{ m}$"
+        }
+      ],
+      "answer": {
+        "source": "answer_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": "已知数列 $\\{a_n\\}$ 满足 $a_{n+1}=\\frac{1}{4}(a_n-6)^3+6$（$n=1,2,3,\\cdots$），则（   ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "当 $a_1=3$ 时，$\\{a_n\\}$ 为递减数列，且存在常数 $M\\le 0$，使得 $a_n>M$ 恒成立"
+        },
+        {
+          "key": "B",
+          "content": "当 $a_1=5$ 时，$\\{a_n\\}$ 为递增数列，且存在常数 $M\\le 6$，使得 $a_n<M$ 恒成立"
+        },
+        {
+          "key": "C",
+          "content": "当 $a_1=7$ 时，$\\{a_n\\}$ 为递减数列，且存在常数 $M>6$，使得 $a_n>M$ 恒成立"
+        },
+        {
+          "key": "D",
+          "content": "当 $a_1=9$ 时，$\\{a_n\\}$ 为递增数列，且存在常数 $M>0$，使得 $a_n<M$ 恒成立"
+        }
+      ],
+      "answer": {
+        "source": "answer_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "stem": "已知函数 $f(x)=4^x+\\log_2 x$，则 $f\\left(\\frac{1}{2}\\right)=$______．",
+      "answer": {
+        "source": "answer_document",
+        "content": "1"
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "stem": "已知双曲线 $C$ 的焦点为 $(-2,0)$ 和 $(2,0)$，离心率为 $\\sqrt{2}$，则 $C$ 的方程为______．",
+      "answer": {
+        "source": "answer_document",
+        "content": "$\\frac{x^2}{2}-\\frac{y^2}{2}=1$"
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "stem": "已知命题 $p$：若 $\\alpha,\\beta$ 为第一象限角，且 $\\alpha>\\beta$，则 $\\tan\\alpha>\\tan\\beta$．能说明 $p$ 为假命题的一组 $\\alpha,\\beta$ 的值为 $\\alpha=$______，$\\beta=$______．",
+      "answer": {
+        "source": "answer_document",
+        "content": [
+          "$\\frac{9\\pi}{4}$",
+          "$\\frac{\\pi}{3}$"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "stem": "我国度量衡的发展有着悠久的历史，战国时期就已经出现了类似于砝码的、用来测量物体质量的“环权”．已知9枚环权的质量（单位：铢）从小到大构成项数为9的数列 $\\{a_n\\}$，该数列的前3项成等差数列，后7项成等比数列，且 $a_1=1$，$a_5=12$，$a_9=192$，则 $a_7=$______；数列 $\\{a_n\\}$ 所有项的和为______．",
+      "answer": {
+        "source": "answer_document",
+        "content": [
+          "48",
+          "384"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "stem": "设 $a>0$，函数 $f(x)=\\begin{cases}x+2,&x<-a,\\\\ \\sqrt{a^2-x^2},&-a\\le x\\le a,\\\\ -\\sqrt{x}-1,&x>a.\\end{cases}$ 给出下列四个结论：① $f(x)$ 在区间 $(a-1,+\\infty)$ 上单调递减；② 当 $a\\ge 1$ 时，$f(x)$ 存在最大值；③ 设 $M(x_1,f(x_1))$（$x_1\\le a$），$N(x_2,f(x_2))$（$x_2>a$），则 $|MN|>1$；④ 设 $P(x_3,f(x_3))$（$x_3<-a$），$Q(x_4,f(x_4))$（$x_4\\ge -a$）．若 $|PQ|$ 存在最小值，则 $a$ 的取值范围是 $\\left(0,\\frac{1}{2}\\right]$．其中所有正确结论的序号是______．",
+      "answer": {
+        "source": "answer_document",
+        "content": "②③"
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "stem": [
+        "如图，在三棱锥 $P-ABC$ 中，$PA\\perp$ 平面 $ABC$，$PA=AB=BC=1$，$PC=\\sqrt{3}$．",
+        {
+          "asset": "a002",
+          "caption": "题16图"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q016p1",
+          "label": "（1）",
+          "type": "proof",
+          "stem": "求证：$BC\\perp$ 平面 $PAB$；",
+          "answer": {
+            "source": "answer_document",
+            "content": "证明见解析"
+          }
+        },
+        {
+          "id": "q016p2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "求二面角 $A-PC-B$ 的大小．",
+          "answer": {
+            "source": "answer_document",
+            "content": "$\\frac{\\pi}{3}$"
+          }
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "stem": "设函数 $f(x)=\\sin\\omega x\\cos\\varphi+\\cos\\omega x\\sin\\varphi$（$\\omega>0$，$|\\varphi|<\\frac{\\pi}{2}$）．",
+      "parts": [
+        {
+          "id": "q017p1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "若 $f(0)=-\\frac{\\sqrt{3}}{2}$，求 $\\varphi$ 的值；",
+          "answer": {
+            "source": "answer_document",
+            "content": "$\\varphi=-\\frac{\\pi}{3}$"
+          }
+        },
+        {
+          "id": "q017p2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "已知 $f(x)$ 在区间 $\\left[-\\frac{\\pi}{3},\\frac{2\\pi}{3}\\right]$ 上单调递增，$f\\left(\\frac{2\\pi}{3}\\right)=1$，再从条件①、条件②、条件③这三个条件中选择一个作为已知，使函数 $f(x)$ 存在，求 $\\omega,\\varphi$ 的值．条件①：$f\\left(\\frac{\\pi}{3}\\right)=1$；条件②：$f\\left(-\\frac{\\pi}{3}\\right)=-1$；条件③：$f(x)$ 在区间 $\\left[-\\frac{\\pi}{2},-\\frac{\\pi}{3}\\right]$ 上单调递减．",
+          "answer": {
+            "source": "answer_document",
+            "content": "条件①不能使函数 $f(x)$ 存在；条件②或条件③可解得 $\\omega=1$，$\\varphi=-\\frac{\\pi}{6}$．"
+          }
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "stem": [
+        "为研究某种农产品价格变化的规律，收集得到了该农产品连续40天的价格变化数据，如下表所示．在描述价格变化时，用“+”表示“上涨”，即当天价格比前一天价格高；用“−”表示“下跌”，即当天价格比前一天价格低；用“0”表示“不变”，即当天价格与前一天价格相同．",
+        {
+          "table": {
+            "header": [
+              "时段",
+              "价格变化"
+            ],
+            "rows": [
+              [
+                "第1天到第20天",
+                "− + + 0 − − − + + 0 + 0 − − + − + 0 0 +"
+              ],
+              [
+                "第21天到第40天",
+                "0 + + 0 − − − + + 0 + 0 + − − − + 0 − +"
+              ]
+            ]
+          }
+        },
+        "用频率估计概率．"
+      ],
+      "parts": [
+        {
+          "id": "q018p1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "试估计该农产品价格“上涨”的概率；",
+          "answer": {
+            "source": "answer_document",
+            "content": "0.4"
+          }
+        },
+        {
+          "id": "q018p2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "假设该农产品每天的价格变化是相互独立的．在未来的日子里任取4天，试估计该农产品价格在这4天中2天“上涨”、1天“下跌”、1天“不变”的概率；",
+          "answer": {
+            "source": "answer_document",
+            "content": "0.168"
+          }
+        },
+        {
+          "id": "q018p3",
+          "label": "（3）",
+          "type": "short_answer",
+          "stem": "假设该农产品每天的价格变化只受前一天价格变化的影响．判断第41天该农产品价格“上涨”、“下跌”和“不变”的概率估计值哪个最大．（结论不要求证明）",
+          "answer": {
+            "source": "answer_document",
+            "content": "不变"
+          }
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "stem": "已知椭圆 $E:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$（$a>b>0$）的离心率为 $\\frac{\\sqrt{5}}{3}$，$A,C$ 分别是 $E$ 的上、下顶点，$B,D$ 分别是 $E$ 的左、右顶点，$|AC|=4$．",
+      "parts": [
+        {
+          "id": "q019p1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "求 $E$ 的方程；",
+          "answer": {
+            "source": "answer_document",
+            "content": "$\\frac{x^2}{9}+\\frac{y^2}{4}=1$"
+          }
+        },
+        {
+          "id": "q019p2",
+          "label": "（2）",
+          "type": "proof",
+          "stem": "设 $P$ 为第一象限内 $E$ 上的动点，直线 $PD$ 与直线 $BC$ 交于点 $M$，直线 $PA$ 与直线 $y=-2$ 交于点 $N$．求证：$MN\\parallel CD$．",
+          "answer": {
+            "source": "answer_document",
+            "content": "证明见解析"
+          }
+        }
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "stem": "设函数 $f(x)=x-x^3e^{ax+b}$，曲线 $y=f(x)$ 在点 $(1,f(1))$ 处的切线方程为 $y=-x+1$．",
+      "parts": [
+        {
+          "id": "q020p1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "求 $a,b$ 的值；",
+          "answer": {
+            "source": "answer_document",
+            "content": "$a=-1$，$b=1$"
+          }
+        },
+        {
+          "id": "q020p2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "设函数 $g(x)=f'(x)$，求 $g(x)$ 的单调区间；",
+          "answer": {
+            "source": "answer_document",
+            "content": "答案见解析"
+          }
+        },
+        {
+          "id": "q020p3",
+          "label": "（3）",
+          "type": "calculation",
+          "stem": "求 $f(x)$ 的极值点个数．",
+          "answer": {
+            "source": "answer_document",
+            "content": "3个"
+          }
+        }
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "stem": "已知数列 $\\{a_n\\},\\{b_n\\}$ 的项数均为 $m$（$m>2$），且 $a_n,b_n\\in\\{1,2,\\cdots,m\\}$，$\\{a_n\\},\\{b_n\\}$ 的前 $n$ 项和分别为 $A_n,B_n$，并规定 $A_0=B_0=0$．对于 $k\\in\\{0,1,2,\\cdots,m\\}$，定义 $r_k=\\max\\{i\\mid B_i\\le A_k,\\ i\\in\\{0,1,2,\\cdots,m\\}\\}$，其中，$\\max M$ 表示数集 $M$ 中最大的数．",
+      "parts": [
+        {
+          "id": "q021p1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "若 $a_1=2,a_2=1,a_3=3$，$b_1=1,b_2=2,b_3=3$，写出 $r_0,r_1,r_2,r_3$ 的值；",
+          "answer": {
+            "source": "answer_document",
+            "content": "$r_0=0$，$r_1=1$，$r_2=2$，$r_3=3$"
+          }
+        },
+        {
+          "id": "q021p2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "若 $a_1\\ge b_1$，且 $2r_j\\le r_{j+1}+r_{j-1}$，$j=1,2,\\cdots,m-1$，求 $r_m$；",
+          "answer": {
+            "source": "answer_document",
+            "content": "$r_m=m$"
+          }
+        },
+        {
+          "id": "q021p3",
+          "label": "（3）",
+          "type": "proof",
+          "stem": "证明：存在 $p,q,s,t\\in\\{0,1,2,\\cdots,m\\}$，满足 $p>q$，$s>t$，使得 $A_p+B_t=A_q+B_s$．",
+          "answer": {
+            "source": "answer_document",
+            "content": "证明见详解"
+          }
+        }
+      ],
+      "pages": [
+        2
+      ]
+    }
+  ]
+}

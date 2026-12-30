@@ -1,0 +1,916 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2025|二模|丰台|数学|copy-02",
+    "title": "2025北京丰台高三二模数学试题及答案",
+    "year": 2025,
+    "kind": "二模",
+    "subject": "数学",
+    "district": "丰台",
+    "academic_year": "2024-2025"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2025/二模/math-2025-mock2-fengtai-copy-02.pdf",
+    "page_count": 12,
+    "sha256": "20a54bda7c15085cae320c79dcb83c06cb0f3b5bc3fb2d6da11a6e8a5184a2a5"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "已核对第1—12页页图；第1—5页为试题，第6—12页为参考答案。",
+      "卷头与清单信息一致；公式、上下标及选项按页图核对。",
+      "引用第2页第8题图和第3页第17题图；第5页候选碎片及第7页答案坐标图未引用。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "35d193f1db6828dc1e62e7d5cc4a1b700f6705dc4b1780eabe51cf44d8f71485",
+      "page": 2,
+      "bbox": [
+        342.0,
+        100.4,
+        465.4,
+        189.2
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "e2f61d855efea9adb571c7d91661f20ee2025a6e20dd3270cb5302c741ab465a",
+      "page": 3,
+      "bbox": [
+        385.2,
+        552.3,
+        542.5,
+        664.7
+      ]
+    }
+  },
+  "materials": {},
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "已知集合 $A=\\{x\\mid -1<x<2\\}$，$B=\\{x\\mid (x-1)(x-3)>0\\}$，则 $A\\cap B=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\{x\\mid -1<x<1\\}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\{x\\mid 1<x<2\\}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\{x\\mid -1<x<2\\}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\{x\\mid -1<x<3\\}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "在复平面内，复数 $z=\\mathrm{i}(1-\\mathrm{i})$ 的共轭复数 $\\overline z$ 对应的点位于",
+      "options": [
+        {
+          "key": "A",
+          "content": "第一象限"
+        },
+        {
+          "key": "B",
+          "content": "第二象限"
+        },
+        {
+          "key": "C",
+          "content": "第三象限"
+        },
+        {
+          "key": "D",
+          "content": "第四象限"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "已知向量 $\\boldsymbol a,\\boldsymbol b$ 满足 $|\\boldsymbol a|=1,|\\boldsymbol b|=2$，且 $\\boldsymbol a^2=\\boldsymbol a\\cdot\\boldsymbol b$，则 $\\boldsymbol a$ 与 $\\boldsymbol b$ 的夹角为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{\\pi}{6}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{\\pi}{3}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac{2\\pi}{3}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\frac{5\\pi}{6}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "已知数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，且满足 $a_1=0$，$a_{n+1}+2S_n=n$，则 $a_5=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-1$"
+        },
+        {
+          "key": "B",
+          "content": "$0$"
+        },
+        {
+          "key": "C",
+          "content": "$1$"
+        },
+        {
+          "key": "D",
+          "content": "$2$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": "已知直线 $y=kx+1$ 与圆 $x^2+y^2=4$ 交于 $A,B$ 两点．当 $k$ 变化时，则 $|AB|$",
+      "options": [
+        {
+          "key": "A",
+          "content": "有最小值 $2\\sqrt3$"
+        },
+        {
+          "key": "B",
+          "content": "有最大值 $2\\sqrt3$"
+        },
+        {
+          "key": "C",
+          "content": "有最小值 $\\sqrt3$"
+        },
+        {
+          "key": "D",
+          "content": "有最大值 $\\sqrt3$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": "已知关于 $x$ 的方程 $x^2+bx+c=0(b,c\\in\\mathbf R)$ 的两实根为 $x_1,x_2$，则“$|x_1|=|x_2|$”是“关于 $x$ 的不等式 $x^2+bx+c<0$ 的解集为 $\\varnothing$”的",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": "已知抛物线 $C:y^2=2px(p>0)$ 的焦点为 $F$，准线为 $l$．过 $F$ 的直线与 $C$ 交于 $A,B$ 两点，过 $A,B$ 作 $l$ 的垂线，垂足分别为 $A',B'$．若四边形 $AA'B'B$ 的周长等于 $\\frac52|AB|$，则直线 $AB$ 的斜率为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\pm\\frac12$"
+        },
+        {
+          "key": "B",
+          "content": "$\\pm2$"
+        },
+        {
+          "key": "C",
+          "content": "$\\pm\\frac{\\sqrt3}{3}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\pm\\sqrt3$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": [
+        "如图，在棱台 $ABCD-A'B'C'D'$ 中，底面 $ABCD$ 和 $A'B'C'D'$ 为正方形，$AB=3$，$A'B'=1$，侧面均为等腰梯形，且侧面与底面 $ABCD$ 的夹角均为 $45^\\circ$，则该棱台的表面积为",
+        {
+          "asset": "a001",
+          "caption": "图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$18$"
+        },
+        {
+          "key": "B",
+          "content": "$10+8\\sqrt2$"
+        },
+        {
+          "key": "C",
+          "content": "$10+8\\sqrt3$"
+        },
+        {
+          "key": "D",
+          "content": "$34$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": "“红移”和“蓝移”是物理学和天文学中的概念．如果接收器接收到的光波的频率小于波源发出的光波的频率，则光的谱线向红光方向移动，称为“红移”；如果接收器接收到的光波的频率大于波源发出的光波的频率，则光的谱线向蓝光方向移动，称为“蓝移”．记接收器接收到的光波的频率为正数 $f'$，波源发出的光波的频率为正数 $f$，$f'$ 和 $f$ 满足光的普遍多普勒效应公式 $f'=f\\frac{\\sqrt{1-\\beta^2}}{1-\\beta\\cos\\theta}$（$\\beta\\in(0,1)$ 为波源运动速率与光速的比值，$\\theta\\in[0,\\pi]$ 为波源到接收器的方向与波源运动方向的夹角）．某同学依据该公式利用 AI 工具制作了“光的普遍多普勒效应计算器”，在给定范围内输入 $\\beta$ 和 $\\theta$ 的值，点击“计算”按钮后，运行结果显示“红移”、“蓝移”或“无频移”．下列说法正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "输入 $\\theta=0$ 和任意 $\\beta$，运行结果显示“红移”"
+        },
+        {
+          "key": "B",
+          "content": "输入 $\\theta=\\frac{\\pi}{2}$ 和任意 $\\beta$，运行结果显示“蓝移”"
+        },
+        {
+          "key": "C",
+          "content": "输入 $\\beta=\\frac45$ 和任意 $\\theta>\\frac{\\pi}{6}$，运行结果显示“红移”"
+        },
+        {
+          "key": "D",
+          "content": "输入 $\\beta=\\frac{2\\sqrt2}{3}$ 和任意 $\\theta<\\frac{\\pi}{4}$，运行结果显示“蓝移”"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": "已知 $M=\\{(x,y)\\mid y=t\\log_2x-t+1,1\\leq x\\leq2,0\\leq t\\leq1\\}$ 是平面直角坐标系 $xOy$ 中的点集，设 $d$ 是 $M$ 中两点间距离的最大值，$k$ 是 $M$ 中的点与原点 $O$ 连线的斜率，$S$ 是 $M$ 表示的图形的面积，给出下列四个结论：①$(\\sqrt2,\\frac12)\\in M$；②$d=\\sqrt2$；③$k\\in[0,\\frac12]$；④$S<\\frac12$．其中所有正确结论的个数为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$1$"
+        },
+        {
+          "key": "B",
+          "content": "$2$"
+        },
+        {
+          "key": "C",
+          "content": "$3$"
+        },
+        {
+          "key": "D",
+          "content": "$4$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "stem": "函数 $f(x)=\\frac{\\ln(1-x)}{\\sqrt x}$ 的定义域为______．",
+      "answer": {
+        "source": "question_document",
+        "content": "$(0,1)$"
+      },
+      "score": 5,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "stem": "已知双曲线 $C:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$ 的离心率为 $2$，则 $C$ 的渐近线方程为______．",
+      "answer": {
+        "source": "question_document",
+        "content": "$y=\\pm\\sqrt3x$"
+      },
+      "score": 5,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "stem": "已知直线 $x=-\\frac{\\pi}{3}$ 为函数 $f(x)=\\cos(\\omega x+\\frac{\\pi}{3})(\\omega>0)$ 图象的一条对称轴，则满足条件的一个 $\\omega$ 的取值为______；若 $f(x)$ 在区间 $(-\\frac{\\pi}{3},0)$ 上有零点，则 $\\omega$ 的最小值为______．",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$1$（答案不唯一）",
+          "$4$"
+        ]
+      },
+      "score": 5,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "stem": "已知 $(x-1)^2(2x-1)^4=a_0+a_1x+a_2x^2+a_3x^3+\\cdots+a_6x^6$，则 $a_1=$______；$a_1+a_3+a_5=$______．（用数字作答）",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$-10$",
+          "$-162$"
+        ]
+      },
+      "score": 5,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "stem": "已知数列 $\\{a_n\\}$ 满足 $a_1=1$，$a_{n+1}=k\\sqrt{a_n+1}-1(k>0)$，给出下列四个结论：①存在唯一的正实数 $k$，使得 $\\{a_n\\}$ 是常数列；②当 $k=1$ 时，$\\{\\log_2(a_n+1)\\}$ 是等比数列；③若 $\\{a_n\\}$ 是递增数列，则 $k\\in(0,\\sqrt2)$；④若对任意的正整数 $n$，都有 $a_n<3$，则 $k\\in(0,2]$．其中所有正确结论的序号为______．",
+      "answer": {
+        "source": "question_document",
+        "content": "①②④"
+      },
+      "score": 5,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "score": 13,
+      "stem": "在 $\\triangle ABC$ 中，$\\sqrt3c\\sin B+b\\sin2C=0$．",
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求 $\\angle C$；",
+          "answer": {
+            "source": "question_document",
+            "content": "在 $\\triangle ABC$ 中，因为 $\\sqrt3c\\sin B+b\\sin2C=0$，由正弦定理 $\\frac{a}{\\sin A}=\\frac{b}{\\sin B}=\\frac{c}{\\sin C}$ 及 $\\sin2C=2\\sin C\\cos C$，得 $\\sqrt3\\sin C\\sin B+2\\sin B\\sin C\\cos C=0$．因为 $\\sin B\\neq0,\\sin C\\neq0$，所以 $\\sqrt3+2\\cos C=0$，所以 $\\cos C=-\\frac{\\sqrt3}{2}$，所以 $\\angle C=\\frac{5\\pi}{6}$．",
+            "rubric": [
+              {
+                "content": "得出 $\\angle C=\\frac{5\\pi}{6}$",
+                "score": 6
+              }
+            ]
+          },
+          "pages": [
+            3,
+            6
+          ]
+        },
+        {
+          "id": "q016_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "若 $a=1$，$b=\\sqrt3$，求 $AB$ 边上的高．",
+          "answer": {
+            "source": "question_document",
+            "content": "因为 $\\angle C=\\frac{5\\pi}{6}$，$a=1$，$b=\\sqrt3$，由余弦定理 $c^2=a^2+b^2-2ab\\cos C$，得 $c^2=1+3-2\\times1\\times\\sqrt3\\times(-\\frac{\\sqrt3}{2})=7$，所以 $c=\\sqrt7$．设 $AB$ 边上的高为 $h$，又 $\\triangle ABC$ 的面积 $S=\\frac12ab\\sin C=\\frac12ch$，所以 $h=\\frac{ab\\sin C}{c}=\\frac{1\\times\\sqrt3\\times\\frac12}{\\sqrt7}=\\frac{\\sqrt{21}}{14}$．所以 $AB$ 边上的高为 $\\frac{\\sqrt{21}}{14}$．",
+            "rubric": [
+              {
+                "content": "本问解答完成（原卷累计标注“……13分”）",
+                "score": 13
+              }
+            ]
+          },
+          "pages": [
+            3,
+            6
+          ]
+        }
+      ],
+      "pages": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "score": 14,
+      "stem": [
+        "如图，在四棱柱 $ABCD-A'B'C'D'$ 中，底面 $ABCD$ 与侧面 $ADD'A'$ 均为菱形，$AB\\perp$ 平面 $ADD'A'$，$AD=2$，$E$ 为 $CC'$ 的中点，$DD'$ 与平面 $ABE$ 交于点 $F$．",
+        {
+          "asset": "a002",
+          "caption": "图"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "（Ⅰ）",
+          "type": "proof",
+          "stem": "求证：$F$ 为 $DD'$ 的中点；",
+          "answer": {
+            "source": "question_document",
+            "content": "在菱形 $ABCD$ 中，$CD\\parallel AB$．因为 $CD\\not\\subset$ 平面 $ABEF$，$AB\\subset$ 平面 $ABEF$，所以 $CD\\parallel$ 平面 $ABEF$．又 $CD\\subset$ 平面 $CDD'C'$，平面 $CDD'C'\\cap$ 平面 $ABEF=EF$，所以 $CD\\parallel EF$．又四棱柱 $ABCD-A'B'C'D'$ 中，$CE\\parallel DF$，所以四边形 $CEFD$ 为平行四边形．所以 $DF=CE=\\frac12CC'=\\frac12DD'$，所以 $F$ 为 $DD'$ 的中点．",
+            "rubric": [
+              {
+                "content": "证明 $F$ 为 $DD'$ 的中点",
+                "score": 5
+              }
+            ]
+          },
+          "pages": [
+            3,
+            6,
+            7
+          ]
+        },
+        {
+          "id": "q017_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "再从条件①、条件②这两个条件中选择一个作为已知，判断在线段 $A'C$ 上是否存在点 $G$，使得直线 $AG$ 与平面 $ABE$ 所成角的正弦值为 $\\frac34$？若存在，求 $\\frac{A'G}{A'C}$ 的值；若不存在，说明理由．条件①：$AD=AD'$；条件②：$DD'\\perp BF$．注：如果选择条件①、条件②分别解答，按第一个解答计分．",
+          "answer": {
+            "source": "question_document",
+            "content": "选择条件①：取 $A'D'$ 中点 $H$，连接 $AH$．在菱形 $ADD'A'$ 中，$AA'=A'D'=AD$．因为 $AD=AD'$，所以 $\\triangle AA'D'$ 为等边三角形．因为 $H$ 为 $A'D'$ 中点，所以 $AH\\perp A'D'$，故 $AH\\perp AD$．因为 $AB\\perp$ 平面 $ADD'A'$，且 $AD,AH\\subset$ 平面 $ADD'A'$，所以 $AB\\perp AD$，$AB\\perp AH$．所以 $AB,AD,AH$ 两两垂直．如图建立空间直角坐标系 $A-xyz$，则 $A(0,0,0),B(2,0,0),C(2,2,0),A'(0,-1,\\sqrt3),F(0,\\frac32,\\frac{\\sqrt3}{2})$．所以 $\\overrightarrow{AB}=(2,0,0)$，$\\overrightarrow{AF}=(0,\\frac32,\\frac{\\sqrt3}{2})$，$\\overrightarrow{AA'}=(0,-1,\\sqrt3)$，$\\overrightarrow{A'C}=(2,3,-\\sqrt3)$．设平面 $ABE$ 的一个法向量为 $\\boldsymbol n=(x,y,z)$，则 $\\boldsymbol n\\cdot\\overrightarrow{AB}=0,\\boldsymbol n\\cdot\\overrightarrow{AF}=0$，即 $2x=0,\\frac32y+\\frac{\\sqrt3}{2}z=0$．令 $z=\\sqrt3$，则 $x=0,y=-1$．于是 $\\boldsymbol n=(0,-1,\\sqrt3)$．设 $\\overrightarrow{A'G}=\\lambda\\overrightarrow{A'C}=(2\\lambda,3\\lambda,-\\sqrt3\\lambda),0\\leq\\lambda\\leq1$，所以 $\\overrightarrow{AG}=\\overrightarrow{AA'}+\\overrightarrow{A'G}=(2\\lambda,3\\lambda-1,\\sqrt3-\\sqrt3\\lambda)$．设直线 $AG$ 与平面 $ABE$ 所成角为 $\\theta$，所以 $\\sin\\theta=|\\cos\\langle\\overrightarrow{AG},\\boldsymbol n\\rangle|=\\frac{|\\overrightarrow{AG}\\cdot\\boldsymbol n|}{|\\overrightarrow{AG}||\\boldsymbol n|}=\\frac{|4-6\\lambda|}{4\\sqrt{4\\lambda^2-3\\lambda+1}}=\\frac34$．解得 $\\lambda=\\frac13$．所以存在符合条件的点 $G$，$\\frac{A'G}{A'C}=\\frac13$．选择条件②：取 $A'D'$ 中点 $H$，连接 $AH$．因为 $AB\\perp$ 平面 $ADD'A'$，且 $AD,DD',AH\\subset$ 平面 $ADD'A'$，所以 $AB\\perp AD,AB\\perp DD',AB\\perp AH$．又 $DD'\\perp BF$，且 $AB,BF\\subset$ 平面 $ABEF$，$AB\\cap BF=B$，所以 $DD'\\perp$ 平面 $ABEF$．因为 $AF\\subset$ 平面 $ABEF$，所以 $DD'\\perp AF$．又因为 $F$ 为 $DD'$ 中点，所以 $AD=AD'$．在菱形 $ADD'A'$ 中，$AA'=A'D'=AD$，所以 $\\triangle AA'D'$ 为等边三角形．所以 $AH\\perp A'D'$，故 $AH\\perp AD$．所以 $AB,AD,AH$ 两两垂直．如图建立空间直角坐标系 $A-xyz$，则 $A(0,0,0),C(2,2,0),A'(0,-1,\\sqrt3)$．所以 $\\overrightarrow{DD'}=\\overrightarrow{AA'}=(0,-1,\\sqrt3)$，$\\overrightarrow{A'C}=(2,3,-\\sqrt3)$．因为 $DD'\\perp$ 平面 $ABEF$，所以取平面 $ABE$ 的一个法向量为 $\\boldsymbol n=\\overrightarrow{DD'}=(0,-1,\\sqrt3)$．设 $\\overrightarrow{A'G}=\\lambda\\overrightarrow{A'C}=(2\\lambda,3\\lambda,-\\sqrt3\\lambda),0\\leq\\lambda\\leq1$，所以 $\\overrightarrow{AG}=\\overrightarrow{AA'}+\\overrightarrow{A'G}=(2\\lambda,3\\lambda-1,\\sqrt3-\\sqrt3\\lambda)$．设直线 $AG$ 与平面 $ABE$ 所成角为 $\\theta$，所以 $\\sin\\theta=|\\cos\\langle\\overrightarrow{AG},\\boldsymbol n\\rangle|=\\frac{|\\overrightarrow{AG}\\cdot\\boldsymbol n|}{|\\overrightarrow{AG}||\\boldsymbol n|}=\\frac{|4-6\\lambda|}{4\\sqrt{4\\lambda^2-3\\lambda+1}}=\\frac34$．解得 $\\lambda=\\frac13$．所以存在符合条件的点 $G$，$\\frac{A'G}{A'C}=\\frac13$．",
+            "rubric": [
+              {
+                "content": "任选条件解答完成（原卷两个选择方案末端均累计标注“……14分”）",
+                "score": 14
+              }
+            ]
+          },
+          "pages": [
+            3,
+            4,
+            7,
+            8
+          ]
+        }
+      ],
+      "pages": [
+        3,
+        4,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "score": 13,
+      "stem": "为调查某校学生户外活动时长和视力的关系，某研究小组在该校随机选取了 $100$ 名学生，记录他们的日均户外活动时长（单位：小时）及近视情况，统计得到：日均户外活动时长在区间 $[0,1)$ 内有 $70$ 人，近视率为 $80\\%$；日均户外活动时长在区间 $[1,2)$ 内有 $20$ 人，近视率为 $40\\%$；日均户外活动时长在区间 $[2,3]$ 内有 $10$ 人，近视率为 $20\\%$．注：近视率是指某区间内近视人数与该区间内人数的比值．",
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "估计该校日均户外活动时长不低于 $1$ 小时的学生的近视率；",
+          "answer": {
+            "source": "question_document",
+            "content": "由题意，样本中日均户外活动时长不低于 $1$ 小时的学生有 $20+10=30$ 人，其中近视的学生有 $20\\times0.4+10\\times0.2=10$ 人，所以估计该校日均户外活动时长不低于 $1$ 小时学生的近视率为 $\\frac{10}{30}=\\frac13$．",
+            "rubric": [
+              {
+                "content": "求得近视率为 $\\frac13$",
+                "score": 4
+              }
+            ]
+          },
+          "pages": [
+            4,
+            8,
+            9
+          ]
+        },
+        {
+          "id": "q018_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "用频率估计概率．从该校日均户外活动时长低于 $1$ 小时的学生和不低于 $1$ 小时的学生中各随机选取 $2$ 名，求这 $4$ 名学生中恰有 $2$ 名近视的概率；",
+          "answer": {
+            "source": "question_document",
+            "content": "设事件 $A=$“从该校日均户外活动时长低于 $1$ 小时的学生和不低于 $1$ 小时的学生中各随机选取 $2$ 名，这 $4$ 名学生中恰有 $2$ 名近视”．由题意，从该校日均户外活动时长低于 $1$ 小时的学生中随机选取 $1$ 名，这名学生近视的概率为 $\\frac45$，从该校日均户外活动时长不低于 $1$ 小时的学生中随机选取 $1$ 名，这名学生近视的概率为 $\\frac13$．则 $P(A)=(\\frac45)^2\\times(1-\\frac13)^2+C_2^1\\times\\frac45\\times(1-\\frac45)\\times C_2^1\\times\\frac13\\times(1-\\frac13)+(1-\\frac45)^2(\\frac13)^2=\\frac{97}{225}$．",
+            "rubric": [
+              {
+                "content": "求得概率为 $\\frac{97}{225}$（原卷累计标注“……11分”）",
+                "score": 11
+              }
+            ]
+          },
+          "pages": [
+            4,
+            9
+          ]
+        },
+        {
+          "id": "q018_3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "为响应国家降低青少年近视率的号召，该校提出“护眼有妙招，科学动起来”的口号，计划在以下 $2$ 项措施中选择 $1$ 项实施．措施一：每日给全校学生增设 $0.5$ 小时晨跑活动；措施二：每日给日均户外活动时长低于 $1$ 小时的学生增设 $1$ 小时户外活动．假设所有学生都能按要求参加相应活动，记采取措施一后该校全体学生的日均户外活动时长的平均值为 $\\bar x$，采取措施二后该校全体学生的日均户外活动时长的平均值为 $\\bar y$．用样本估计总体，试比较 $\\bar x$ 与 $\\bar y$ 的大小．（结论不要求证明）",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\bar x<\\bar y$．",
+            "rubric": [
+              {
+                "content": "得出 $\\bar x<\\bar y$（原卷累计标注“……13分”）",
+                "score": 13
+              }
+            ]
+          },
+          "pages": [
+            4,
+            9
+          ]
+        }
+      ],
+      "pages": [
+        4,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知椭圆 $E:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的左顶点为 $A(-2,0)$，焦距为 $2\\sqrt2$．",
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求椭圆 $E$ 的方程；",
+          "answer": {
+            "source": "question_document",
+            "content": "由题意 $\\begin{cases}a=2,\\\\2c=2\\sqrt2,\\\\a^2=b^2+c^2\\end{cases}$，解得 $c=\\sqrt2,b=\\sqrt2$．所以椭圆 $E$ 的方程为 $\\frac{x^2}{4}+\\frac{y^2}{2}=1$．",
+            "rubric": [
+              {
+                "content": "求得椭圆方程 $\\frac{x^2}{4}+\\frac{y^2}{2}=1$",
+                "score": 5
+              }
+            ]
+          },
+          "pages": [
+            4,
+            9
+          ]
+        },
+        {
+          "id": "q019_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "设 $O$ 为原点，过点 $A$ 且斜率为 $k$ 的直线 $l$ 与椭圆 $E$ 的另一个交点为 $T$，线段 $AT$ 的垂直平分线与 $x$ 轴交于点 $M$，与 $y$ 轴交于点 $N$．过点 $P(1,0)$ 且与 $l$ 平行的直线与 $y$ 轴交于点 $Q$．若 $\\triangle OMN$ 与 $\\triangle NPQ$ 的面积之比为 $4:3$，求 $k$ 的值．",
+          "answer": {
+            "source": "question_document",
+            "content": "由题意，直线 $l$ 的方程为 $y=k(x+2)(k\\neq0)$，由 $\\begin{cases}\\frac{x^2}{4}+\\frac{y^2}{2}=1,\\\\y=k(x+2)\\end{cases}$ 得 $(1+2k^2)x^2+8k^2x+8k^2-4=0$．由题意，$\\Delta>0$．设 $T(x_0,y_0)$，则 $-2x_0=\\frac{8k^2-4}{1+2k^2}$，解得 $x_0=\\frac{-4k^2+2}{1+2k^2}$，$y_0=k(\\frac{-4k^2+2}{1+2k^2}+2)=\\frac{4k}{1+2k^2}$，所以线段 $AT$ 的中点为 $(\\frac{-4k^2}{1+2k^2},\\frac{2k}{1+2k^2})$．线段 $AT$ 垂直平分线的方程为 $y-\\frac{2k}{1+2k^2}=-\\frac1k(x+\\frac{4k^2}{1+2k^2})$．令 $y=0$ 得 $x=\\frac{-2k^2}{1+2k^2}$，所以 $M(\\frac{-2k^2}{1+2k^2},0)$．令 $x=0$ 得 $y=\\frac{-2k}{1+2k^2}$，所以 $N(0,\\frac{-2k}{1+2k^2})$．所以 $S_{\\triangle OMN}=\\frac12|\\frac{-2k}{1+2k^2}|\\cdot|\\frac{-2k^2}{1+2k^2}|=\\frac12|\\frac{4k^3}{(1+2k^2)^2}|$．因为过点 $P(1,0)$ 与直线 $l$ 平行的直线的方程为 $y=k(x-1)$，故 $Q(0,-k)$．所以 $S_{\\triangle NPQ}=\\frac12|\\frac{-2k}{1+2k^2}-(-k)|=\\frac12|\\frac{k(2k^2-1)}{1+2k^2}|$．因为 $\\frac{S_{\\triangle OMN}}{S_{\\triangle NPQ}}=\\frac43$，所以 $\\frac{\\frac12|\\frac{4k^3}{(1+2k^2)^2}|}{\\frac12|\\frac{k(2k^2-1)}{1+2k^2}|}=\\frac43$，整理得 $3k^2=|4k^4-1|$．若 $4k^4>1$，则 $4k^4-3k^2-1=0$，解得 $k^2=1$，故 $k=\\pm1$；若 $4k^4\\leq1$，则 $4k^4+3k^2-1=0$，解得 $k^2=\\frac14$，故 $k=\\pm\\frac12$．综上，$k=\\pm1$ 或 $\\pm\\frac12$．",
+            "rubric": [
+              {
+                "content": "求得 $k=\\pm1$ 或 $\\pm\\frac12$（原卷累计标注“……15分”）",
+                "score": 15
+              }
+            ]
+          },
+          "pages": [
+            4,
+            9,
+            10
+          ]
+        }
+      ],
+      "pages": [
+        4,
+        9,
+        10
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知函数 $f(x)=(x^3+2x^2)e^{ax+b}(a,b\\in\\mathbf R)$ 在点 $(-1,f(-1))$ 处的切线方程为 $y=1$．",
+      "parts": [
+        {
+          "id": "q020_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求 $a,b$ 的值；",
+          "answer": {
+            "source": "question_document",
+            "content": "因为 $f(x)=(x^3+2x^2)e^{ax+b}(a,b\\in\\mathbf R)$，所以 $f'(x)=(ax^3+2ax^2+3x^2+4x)e^{ax+b}=[ax^3+(2a+3)x^2+4x]e^{ax+b}$．由题意 $\\begin{cases}f'(-1)=(a-1)e^{-a+b}=0,\\\\f(-1)=e^{-a+b}=1,\\end{cases}$ 解得 $\\begin{cases}a=1,\\\\b=1.\\end{cases}$",
+            "rubric": [
+              {
+                "content": "求得 $a=1,b=1$",
+                "score": 5
+              }
+            ]
+          },
+          "pages": [
+            5,
+            10
+          ]
+        },
+        {
+          "id": "q020_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "求 $f(x)$ 的单调区间；",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "由（Ⅰ）得 $f(x)=(x^3+2x^2)e^{x+1}$，$f'(x)=(x^3+5x^2+4x)e^{x+1}$．令 $f'(x)=0$，解得 $x=0$，$x=-1$，$x=-4$．当 $x$ 变化时，$f'(x)$，$f(x)$ 的变化情况如表所示：",
+              {
+                "table": {
+                  "caption": "当 $x$ 变化时，$f'(x)$，$f(x)$ 的变化情况",
+                  "header": [
+                    "$x$",
+                    "$(-\\infty,-4)$",
+                    "$-4$",
+                    "$(-4,-1)$",
+                    "$-1$",
+                    "$(-1,0)$",
+                    "$0$",
+                    "$(0,+\\infty)$"
+                  ],
+                  "rows": [
+                    [
+                      "$f'(x)$",
+                      "$-$",
+                      "$0$",
+                      "$+$",
+                      "$0$",
+                      "$-$",
+                      "$0$",
+                      "$+$"
+                    ],
+                    [
+                      "$f(x)$",
+                      "单调递减",
+                      "$-32e^{-3}$",
+                      "单调递增",
+                      "$1$",
+                      "单调递减",
+                      "$0$",
+                      "单调递增"
+                    ]
+                  ]
+                }
+              },
+              "所以 $f(x)$ 的单调递增区间为 $(-4,-1)$，$(0,+\\infty)$，单调递减区间为 $(-\\infty,-4)$，$(-1,0)$．"
+            ],
+            "rubric": [
+              {
+                "content": "求得单调递增区间为 $(-4,-1)$，$(0,+\\infty)$；单调递减区间为 $(-\\infty,-4)$，$(-1,0)$（原卷累计标注“……11分”）",
+                "score": 11
+              }
+            ]
+          },
+          "pages": [
+            5,
+            10
+          ]
+        },
+        {
+          "id": "q020_3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "若 $f(x)\\leq -x^2-2x$，求 $x$ 的取值范围．",
+          "answer": {
+            "source": "question_document",
+            "content": "设 $g(x)=f(x)-(-x^2-2x)=(x^3+2x^2)e^{x+1}+x^2+2x=(x^2+2x)(xe^{x+1}+1)$．设 $h(x)=xe^{x+1}+1$，则 $h'(x)=(x+1)e^{x+1}$．当 $x>-1$ 时，$h'(x)>0$，$h(x)$ 单调递增，$h(x)>h(-1)=0$；当 $x<-1$ 时，$h'(x)<0$，$h(x)$ 单调递减，$h(x)>h(-1)=0$．所以 $h(x)=xe^{x+1}+1\\geq0$ 恒成立．由题意，$g(x)\\leq0$ 等价于 $\\begin{cases}h(x)>0,\\\\x^2+2x\\leq0\\end{cases}$ 或 $h(x)=0$，解得 $\\begin{cases}x\\neq-1,\\\\-2\\leq x\\leq0\\end{cases}$ 或 $x=-1$．综上，$x$ 的取值范围是 $[-2,0]$．",
+            "rubric": [
+              {
+                "content": "求得 $x$ 的取值范围是 $[-2,0]$（原卷累计标注“……15分”）",
+                "score": 15
+              }
+            ]
+          },
+          "pages": [
+            5,
+            10,
+            11
+          ]
+        }
+      ],
+      "pages": [
+        5,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "score": 15,
+      "stem": "设数列 $\\{a_n\\}$ 是 $1,2,\\cdots,n(n\\in\\mathbf N^*)$ 的一个排列．由 $\\{a_n\\}$ 中连续 $r$ 项组成的集合称作“$\\{a_n\\}$ 的长为 $r$ 的子列集”，其中 $1\\leq r\\leq n$．任取不大于 $n$ 的正整数 $s,t$，当 $st\\geq n$ 时，若数列 $\\{a_n\\}$ 的任意长为 $s$ 的子列集 $B=\\{b_1,b_2,\\cdots,b_s\\}$ 和数列 $1,2,\\cdots,n$ 的任意长为 $t$ 的子列集 $C=\\{c_1,c_2,\\cdots,c_t\\}$，都有 $B\\cap C\\neq\\varnothing$，则称数列 $\\{a_n\\}$ 为“好数列”．",
+      "parts": [
+        {
+          "id": "q021_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "判断下列数列是否为“好数列”：①$1,3,5,2,4$；②$1,4,6,2,5,3$．",
+          "answer": {
+            "source": "question_document",
+            "content": "①是“好数列”；②不是“好数列”．",
+            "rubric": [
+              {
+                "content": "判断①是“好数列”、②不是“好数列”",
+                "score": 4
+              }
+            ]
+          },
+          "pages": [
+            5,
+            11
+          ]
+        },
+        {
+          "id": "q021_2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "证明：由 $1,2,\\cdots,n$ 的排列构成的所有“好数列”中，存在首项不超过 $\\left[\\frac{n+1}{2}\\right]$ 的“好数列”（$[x]$ 表示不超过 $x$ 的最大整数）；",
+          "answer": {
+            "source": "question_document",
+            "content": "若 $a_1,a_2,\\cdots,a_n$ 是“好数列”，对满足 $st\\geq n$ 的正整数 $s,t$，数列 $a_1,a_2,\\cdots,a_n$ 的任意长为 $s$ 的子列集 $B=\\{b_1,b_2,\\cdots,b_s\\}$ 和数列 $1,2,\\cdots,n$ 的任意长为 $t$ 的子列集 $C=\\{c_1,c_2,\\cdots,c_t\\}$，都有 $B\\cap C\\neq\\varnothing$，即存在 $b_i=c_j(1\\leq i\\leq s,1\\leq j\\leq t)$．令 $B'=\\{n+1-b_1,n+1-b_2,\\cdots,n+1-b_s\\}$ 与 $C'=\\{n+1-c_1,n+1-c_2,\\cdots,n+1-c_t\\}$，于是集合 $B'$ 和 $C'$ 也分别是数列 $\\{a_n\\}$ 和数列 $1,2,\\cdots,n$ 的子列集，又存在 $b_i=c_j(1\\leq i\\leq s,1\\leq j\\leq t)$，得 $n+1-b_i=n+1-c_j(1\\leq i\\leq s,1\\leq j\\leq t)$．因此 $B'\\cap C'\\neq\\varnothing$．所以，数列 $n+1-a_1,n+1-a_2,\\cdots,n+1-a_n$ 也是“好数列”．设 $a_1$ 与 $n+1-a_1$ 中较小者为 $m$，则 $m\\leq a_1$ 且 $m\\leq n+1-a_1$，因此 $2m\\leq a_1+n+1-a_1=n+1$，即 $m\\leq\\frac{n+1}{2}$，于是 $m\\leq\\left[\\frac{n+1}{2}\\right]$，所以存在首项不超过 $\\left[\\frac{n+1}{2}\\right]$ 的“好数列”．",
+            "rubric": [
+              {
+                "content": "完成存在性证明（原卷累计标注“……9分”）",
+                "score": 9
+              }
+            ]
+          },
+          "pages": [
+            5,
+            11
+          ]
+        },
+        {
+          "id": "q021_3",
+          "label": "（Ⅲ）",
+          "type": "proof",
+          "stem": "若数列 $\\{a_n\\}$ 为“好数列”，求 $n$ 的最大值．",
+          "answer": {
+            "source": "question_document",
+            "content": "$n$ 的最大值为 $7$．(1)先考虑 $n=2m(m\\geq3)$．假设存在“好数列”$a_1,a_2,\\cdots,a_{2m}$．由（Ⅱ）可知，不妨设 $a_1\\leq m$．若 $a_1=1$，则由长为 $m$ 的子列集 $\\{a_2,a_3,\\cdots,a_{m+1}\\}$ 和 $\\{a_{m+1},a_{m+2},\\cdots,a_{2m}\\}$ 与集合 $\\{1,2\\}$ 的交集非空，知 $a_{m+1}=2$，即此“好数列”为：$1,a_2,\\cdots,a_m,2,a_{m+2},\\cdots,a_{2m}$．又 $3(m-1)=2m+(m-3)\\geq n$，长为 $m-1$ 的子列集 $\\{a_2,\\cdots,a_m\\}$ 和 $\\{a_{m+2},\\cdots,a_{2m}\\}$ 与集合 $\\{1,2,3\\}$ 的交集非空．所以 $3\\in\\{a_2,\\cdots,a_m\\}$ 且 $3\\in\\{a_{m+2},\\cdots,a_{2m}\\}$，与 $\\{a_2,\\cdots,a_m\\}\\cap\\{a_{m+2},\\cdots,a_{2m}\\}=\\varnothing$ 矛盾．若 $a_1=k>1$，则由长为 $m$ 的子列集 $\\{a_2,a_3,\\cdots,a_{m+1}\\}$ 和 $\\{a_{m+1},a_{m+2},\\cdots,a_{2m}\\}$ 与集合 $\\{k-1,k\\}$ 的交集非空，知 $a_{m+1}=k-1$；又与集合 $\\{k,k+1\\}$ 的交集非空，知 $a_{m+1}=k+1$，矛盾．(2)再考虑 $n=2m+1(m\\geq4)$．假设存在“好数列”$a_1,a_2,\\cdots,a_{2m+1}$．由（Ⅱ）可知，不妨设 $a_1\\leq m+1$．若 $a_1=1$，则由长为 $m+1$ 的子列集 $\\{a_2,a_3,\\cdots,a_{m+1},a_{m+2}\\}$ 和 $\\{a_{m+1},a_{m+2},\\cdots,a_{2m+1}\\}$ 与集合 $\\{1,2\\}$ 的交集非空，知 $2\\in\\{a_{m+1},a_{m+2}\\}$．又 $3(m-1)=2m+1+(m-4)\\geq n$，长为 $m-1$ 的子列集 $\\{a_2,\\cdots,a_m\\}$ 和 $\\{a_{m+3},\\cdots,a_{2m+1}\\}$ 与集合 $\\{1,2,3\\}$ 的交集非空．所以 $3\\in\\{a_2,\\cdots,a_m\\}$ 且 $3\\in\\{a_{m+3},\\cdots,a_{2m+1}\\}$，与 $\\{a_2,\\cdots,a_m\\}\\cap\\{a_{m+3},\\cdots,a_{2m+1}\\}=\\varnothing$ 矛盾．若 $a_1=k>1$，则由长为 $m+1$ 的子列集 $\\{a_2,\\cdots,a_{m+1},a_{m+2}\\}$ 和 $\\{a_{m+1},a_{m+2},\\cdots,a_{2m+1}\\}$ 与集合 $\\{k-1,k\\}$ 的交集非空，知 $k-1\\in\\{a_{m+1},a_{m+2}\\}$；又与集合 $\\{k,k+1\\}$ 的交集非空，知 $k+1\\in\\{a_{m+1},a_{m+2}\\}$，此时，长为 $m-1$ 的子列集 $\\{a_2,\\cdots,a_m\\}\\cap\\{k-1,k,k+1\\}=\\varnothing$，矛盾．所以，当 $n\\geq8$ 时，不存在“好数列”．又数列 $1,4,6,2,5,3,7$ 是“好数列”．综上，$n$ 的最大值为 $7$．（若用其他方法解题，请酌情给分）",
+            "rubric": [
+              {
+                "content": "证得 $n$ 的最大值为 $7$（原卷累计标注“……15分”）",
+                "score": 15
+              }
+            ]
+          },
+          "pages": [
+            5,
+            11,
+            12
+          ]
+        }
+      ],
+      "pages": [
+        5,
+        11,
+        12
+      ]
+    }
+  ]
+}

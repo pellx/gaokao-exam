@@ -1,0 +1,804 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2025|三模|北京八中|数学|考前热身",
+    "title": "2025北京八中高三考前热身数学试题及答案",
+    "year": 2025,
+    "kind": "三模",
+    "subject": "数学",
+    "district": "西城",
+    "school": "北京八中",
+    "variant": "考前热身",
+    "academic_year": "2024-2025"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2025/三模/math-2025-mock3-xicheng-school-beijingbazhong-variant-kaoqianreshen.pdf",
+    "page_count": 17,
+    "sha256": "82b22c13db03865601c3c08dbdc0a9248de4d323201880a67e00dd342f783e96"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "清单学科与卷头一致；试卷正文在第1—4页，答案与解析在第5—16页，第17页为平台宣传页已剔除。",
+      "第1—4页依据页图校正了OCR中的分式、根式、上下标和题号；答案部分依据页图核对。",
+      "几何图与统计图按候选框或补充裁剪框登记；扫描水印及广告文字未写入正文。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "73800428a45f6f1c719b5978fdcd697d99678dff1b93edd173267e35146dba4a",
+      "page": 1,
+      "bbox": [
+        183.4,
+        602.6,
+        421.6,
+        681.8
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "65a0a9e143bbe9ebbe8d46c18428a3216a631ea6a933a925b6fb6172a1607698",
+      "page": 2,
+      "bbox": [
+        370.8,
+        336.6,
+        522.7,
+        403.8
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "2843149f939c56023f0ffaf772b28e09422219de3e611111904a90666f7dde5b",
+      "page": 3,
+      "bbox": [
+        228.8,
+        264.4,
+        376.9,
+        368.0
+      ]
+    },
+    "a004": {
+      "path": "assets/a004.png",
+      "kind": "image",
+      "sha256": "ae603b284123a8c9cffd1afb276c18c4dfb29748f0d5f37f5d641f4f419e32f5",
+      "page": 3,
+      "bbox": [
+        388.0,
+        560.0,
+        545.0,
+        695.0
+      ]
+    }
+  },
+  "materials": {},
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知全集 $U=\\{-1,0,1,2,3,4,5\\}$，集合 $A=\\{x\\in\\mathbf N\\mid x-3<0\\}$，则 $\\complement_U A=$（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\{-1,4,5\\}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\{-1,0,4,5\\}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\{-1,3,4,5\\}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\{-1,0,3,4,5\\}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "若 $z(1+i)=1-2i$，则 $z=$（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-\\frac12-\\frac32i$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac12+\\frac32i$"
+        },
+        {
+          "key": "C",
+          "content": "$-\\frac32-\\frac12i$"
+        },
+        {
+          "key": "D",
+          "content": "$-\\frac32+\\frac12i$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "下列函数中，既是奇函数，又在区间 $(0,1)$ 上单调递增的是（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$y=2^x$"
+        },
+        {
+          "key": "B",
+          "content": "$y=\\ln|x|$"
+        },
+        {
+          "key": "C",
+          "content": "$y=x^{\\frac23}$"
+        },
+        {
+          "key": "D",
+          "content": "$y=\\sin x$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "若直线 $l:y=kx+3$ 与圆 $C:x^2+y^2=4$ 相交于 $A,B$ 两点，且 $\\angle AOB=\\frac{\\pi}{3}$（其中 $O$ 为原点），则 $k$ 的值为（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-\\sqrt3$"
+        },
+        {
+          "key": "B",
+          "content": "$-\\sqrt3$ 或 $\\sqrt3$"
+        },
+        {
+          "key": "C",
+          "content": "$\\sqrt2$"
+        },
+        {
+          "key": "D",
+          "content": "$-\\sqrt2$ 或 $\\sqrt2$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "大气压强 $p=\\frac{\\text{压力}}{\\text{受力面积}}$，它的单位是“帕斯卡”（$\\mathrm{Pa}$，$1\\mathrm{Pa}=1\\mathrm{N/m^2}$），大气压强 $p(\\mathrm{Pa})$ 随海拔高度 $h(\\mathrm{m})$ 的变化规律是 $p=p_0e^{-kh}(k=0.000126\\,\\mathrm{m}^{-1})$，$p_0$ 是海平面大气压强。已知在某高山 $A_1,A_2$ 两处测得的大气压强分别为 $p_1,p_2$，$\\frac{p_1}{p_2}=\\frac12$，那么 $A_1,A_2$ 两处的海拔高度的差约为（　）（参考数据：$\\ln2\\approx0.693$）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$550\\,\\mathrm{m}$"
+        },
+        {
+          "key": "B",
+          "content": "$1818\\,\\mathrm{m}$"
+        },
+        {
+          "key": "C",
+          "content": "$5500\\,\\mathrm{m}$"
+        },
+        {
+          "key": "D",
+          "content": "$8732\\,\\mathrm{m}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "score": 4,
+      "stem": [
+        "剪纸是中国古老的传统民间艺术之一，剪纸时常会沿着纸的某条对称轴对折，将一张纸片先左右折叠，再上下折叠，然后沿半圆弧虚线裁剪，展开得到最后的图形，若正方形 $ABCD$ 的边长为 $2$，点 $P$ 在四段圆弧上运动，则 $\\overrightarrow{AP}\\cdot\\overrightarrow{AB}$ 的取值范围为（　）",
+        {
+          "asset": "a001",
+          "caption": "第6题图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$[-1,3]$"
+        },
+        {
+          "key": "B",
+          "content": "$[-2,6]$"
+        },
+        {
+          "key": "C",
+          "content": "$[-3,9]$"
+        },
+        {
+          "key": "D",
+          "content": "$[-3,6]$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "若函数 $f(x)$ 满足关系式 $f(x)+2f\\left(\\frac1x\\right)=3x$，则 $f(2)=$（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$1$"
+        },
+        {
+          "key": "B",
+          "content": "$-1$"
+        },
+        {
+          "key": "C",
+          "content": "$-\\frac32$"
+        },
+        {
+          "key": "D",
+          "content": "$\\frac32$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "若数列 $\\{a_n\\}$ 满足 $a_n=(\\sqrt2)^n-\\frac{128}{n}$，其前 $n$ 项和为 $S_n$，则（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$S_n$ 既无最大值，又无最小值"
+        },
+        {
+          "key": "B",
+          "content": "当且仅当 $n=1$ 时，$S_n$ 取得最小值"
+        },
+        {
+          "key": "C",
+          "content": "当且仅当 $n=8$ 时，$S_n$ 取得最小值"
+        },
+        {
+          "key": "D",
+          "content": "$\\forall n\\in\\mathbf N^*$，$S_n\\ge S_7$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知双曲线 $C:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a,b>0)$ 的左焦点为 $F$，右顶点为 $A$，过 $F$ 作 $C$ 的一条渐近线的垂线 $FD$，$D$ 为垂足。若 $|DF|=|DA|$，则 $C$ 的离心率为（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$2\\sqrt2$"
+        },
+        {
+          "key": "B",
+          "content": "$2$"
+        },
+        {
+          "key": "C",
+          "content": "$\\sqrt3$"
+        },
+        {
+          "key": "D",
+          "content": "$\\sqrt2$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "score": 4,
+      "stem": [
+        "攒尖是中国古建筑中屋顶的一种结构形式，常见的有圆形攒尖、三角攒尖、四角攒尖、六角攒尖等，多见于亭阁式建筑。兰州市著名景点三台阁的屋顶部分也是典型的攒尖结构。如图所示是某研究性学习小组制作的三台阁仿真模型的屋顶部分，它可以看作是正三棱柱和不含下底面的正四棱台的组合体。已知正四棱台侧棱、下底的长度（单位：$\\mathrm{dm}$）分别为 $4,6$，侧面与底面所成二面角的正切值为 $\\sqrt2$，正三棱柱各棱长均相等，则该结构表面积为（　）",
+        {
+          "asset": "a002",
+          "caption": "第10题图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$34\\sqrt3+8\\,\\mathrm{dm^2}$"
+        },
+        {
+          "key": "B",
+          "content": "$34\\sqrt3+44\\,\\mathrm{dm^2}$"
+        },
+        {
+          "key": "C",
+          "content": "$34\\sqrt3+48\\,\\mathrm{dm^2}$"
+        },
+        {
+          "key": "D",
+          "content": "$34\\sqrt5+8\\,\\mathrm{dm^2}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "函数 $f(x)=\\sqrt{3-x}+\\ln(x-1)$ 的定义域是________。",
+      "answer": {
+        "source": "question_document",
+        "content": "$(1,3]$"
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "已知多项式 $(x-1)^3+(x+1)^4=x^4+a_1x^3+a_2x^2+a_3x+a_4$，则 $a_1=$________，$a_2+a_3+a_4=$________。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$5$",
+          "$10$"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "已知抛物线 $C:y^2=8x$ 的顶点为 $O$，焦点为 $F$。点 $P$ 在 $C$ 上，点 $Q$ 与点 $P$ 关于 $y$ 轴对称。若 $QF$ 平分 $\\angle PFO$，则点 $P$ 的横坐标为________。",
+      "answer": {
+        "source": "question_document",
+        "content": "$2$"
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "在 $\\triangle ABC$ 中，$a=2$，$b=2\\sqrt2$，若 $\\angle A=\\frac{\\pi}{4}$，则 $c=$________；若满足条件的三角形有两个，则 $\\angle A$ 的一个值可以是________。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$2$",
+          "$0<\\angle A<\\frac{\\pi}{4}$"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "已知函数 $f(x)=\\begin{cases}x^2+2x+a-1,&-3\\le x\\le0,\\\\-x^2+2x-a,&0<x\\le3.\\end{cases}$ 当 $a=0$ 时，$f(x)$ 的最小值等于________；若对于定义域内的任意 $x$，$f(x)\\le|x|$ 恒成立，则实数 $a$ 的取值范围是________。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$-3$",
+          "$\\left[\\frac14,1\\right]$"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "score": 13,
+      "stem": "设函数 $f(x)=\\sin\\omega x+\\sqrt3\\cos\\omega x(\\omega>0)$。从下列三个条件中选择两个作为已知，使函数 $f(x)$ 存在。\n条件①：函数 $f(x)$ 的图象经过点 $\\left(-\\frac{\\pi}{6},2\\right)$；\n条件②：$f(x)$ 在区间 $\\left[-\\frac{5\\pi}{12},\\frac{\\pi}{12}\\right]$ 上单调递增；\n条件③：$x=\\frac{\\pi}{12}$ 是 $f(x)$ 的一条对称轴。\n注：如果选择的条件不符合要求，第（1）问得 $0$ 分；如果选择多个符合要求的条件分别解答，按第一个解答计分。",
+      "parts": [
+        {
+          "id": "q016_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求 $f(x)$ 的最小正周期及单调递减区间；",
+          "answer": {
+            "source": "question_document",
+            "content": "只能选择条件②③，得 $\\omega=2$，$f(x)=2\\sin\\left(2x+\\frac{\\pi}{3}\\right)$。最小正周期为 $\\pi$；单调递减区间为 $\\left[\\frac{\\pi}{12}+k\\pi,\\frac{7\\pi}{12}+k\\pi\\right](k\\in\\mathbf Z)$。"
+          },
+          "pages": [
+            2
+          ]
+        },
+        {
+          "id": "q016_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "若对于任意的 $x\\in\\left[\\frac{\\pi}{2},\\pi\\right]$，都有 $f(x)\\le c$，求实数 $c$ 的取值范围。",
+          "answer": {
+            "source": "question_document",
+            "content": "$[\\sqrt3,+\\infty)$"
+          },
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "score": 13,
+      "stem": [
+        "某花卉企业引进了数百种不同品种的康乃馨，通过试验田培育，得到了这些康乃馨种子在当地环境下的发芽率，并按发芽率分为 $8$ 组：$[0.486,0.536)$，$[0.536,0.586)$，…，$[0.836,0.886)$ 加以统计，得到如图所示的频率分布直方图。企业对康乃馨的种子进行分级，将发芽率不低于 $0.736$ 的种子定为“$A$级”，发芽率低于 $0.736$ 但不低于 $0.636$ 的种子定为“$B$级”，发芽率低于 $0.636$ 的种子定为“$C$级”。",
+        {
+          "asset": "a003",
+          "caption": "第17题频率分布直方图"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q017_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "现从这些康乃馨种子中随机抽取一种，估计该种子不是“$C$级”种子的概率；",
+          "answer": {
+            "source": "question_document",
+            "content": "$0.8$"
+          },
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q017_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "该花卉企业销售花种，且每份“$A$级”、“$B$级”、“$C$级”康乃馨种子的售价分别为 $20$ 元、$15$ 元、$10$ 元。某人在市场上随机购买了该企业销售的康乃馨种子两份，共花费 $X$ 元，以频率为概率，求 $X$ 的分布列和数学期望；",
+          "answer": {
+            "source": "question_document",
+            "content": "$X$ 的分布列为 $\\begin{array}{c|ccccc}X&20&25&30&35&40\\\\\\hline P&0.04&0.2&0.37&0.3&0.09\\end{array}$；$E(X)=31$。"
+          },
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q017_p3",
+          "label": "（Ⅲ）",
+          "type": "short_answer",
+          "stem": "企业改进了花卉培育技术，使得每种康乃馨种子的发芽率提高到原来的 $1.1$ 倍，那么对于这些康乃馨的种子，与旧的发芽率数据的方差相比，技术改进后发芽率数据的方差是否发生变化？若发生变化，是变大了还是变小了？（结论不需要证明）",
+          "answer": {
+            "source": "question_document",
+            "content": "变大了。"
+          },
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "score": 14,
+      "stem": [
+        "在如图所示的多面体中，$AB\\parallel CD$，四边形 $ACFE$ 为矩形，$AB=AE=1$，$AD=CD=2$。",
+        {
+          "asset": "a004",
+          "caption": "第18题图"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q018_p1",
+          "label": "（Ⅰ）",
+          "type": "proof",
+          "stem": "求证：$DF\\parallel$ 平面 $ABE$；",
+          "answer": {
+            "source": "question_document",
+            "content": "因为四边形 $ACFE$ 为矩形，所以 $CF\\parallel AE$。又 $AB\\parallel CD$，故平面 $ABE\\parallel$ 平面 $CDF$。又 $DF\\subset$ 平面 $CDF$，所以 $DF\\parallel$ 平面 $ABE$。"
+          },
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q018_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "$AB\\perp AD$，平面 $AED\\perp$ 平面 $ABCD$，求直线 $DF$ 与平面 $BEF$ 所成角的正弦值。",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{\\sqrt{15}}{5}$"
+          },
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知椭圆 $C:\\frac{x^2}{4}+\\frac{y^2}{3}=1$ 的左焦点为 $F$，$A,B$ 分别为左右顶点。点 $D$ 是直线 $x=2$ 上异于 $B$ 点的动点，直线 $AD$ 交椭圆 $C$ 的另一点为 $P$ 点。",
+      "parts": [
+        {
+          "id": "q019_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求 $\\overrightarrow{FD}\\cdot\\overrightarrow{FP}$ 的值；",
+          "answer": {
+            "source": "question_document",
+            "content": "$9$"
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q019_p2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "直线 $DF$ 与 $PB$ 交于点 $H$，求证：$\\angle BFH=\\angle DBH$。",
+          "answer": {
+            "source": "question_document",
+            "content": "由 $\\angle DBH+\\angle FBH=90^\\circ$，要证 $\\angle BFH=\\angle DBH$，只需证 $DF\\perp PB$；由坐标计算得 $\\overrightarrow{DF}\\cdot\\overrightarrow{PB}=0$，于是 $DF\\perp PB$，故 $\\angle BFH=\\angle DBH$。"
+          },
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知函数 $f(x)=\\ln(x+a)-\\frac1{x+a}-2x$ 在 $x=0$ 处取得极值。",
+      "parts": [
+        {
+          "id": "q020_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求 $f(x)$ 的单调区间；",
+          "answer": {
+            "source": "question_document",
+            "content": "$a=1$；函数 $f(x)$ 的单调递增区间为 $(-1,0)$，单调递减区间为 $(0,+\\infty)$。"
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q020_p2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "设 $g(x)=x\\ln(x+a)-x^2-x$，求证：曲线 $y=g(x)$ 存在两条斜率为 $-2$ 且不重合的切线。",
+          "answer": {
+            "source": "question_document",
+            "content": "存在 $x_1\\in(e^{-2}-1,0)$、$x_2\\in(0,e-1)$，使 $g'(x_1)=g'(x_2)=-2$；再证 $g(x_1)+2x_1\\ne g(x_2)+2x_2$，故两条切线不重合，从而结论成立。"
+          },
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "score": 15,
+      "stem": "对于一个 $m$ 行 $n$ 列的数表 $A_{m\\times n}(m\\ge2,n\\ge3)$，用 $a_{i,j}$ 表示数表中第 $i$ 行第 $j$ 列的数，$a_{i,j}\\in\\{0,1\\}(i=1,2,\\cdots,m;j=1,2,\\cdots,n)$。对于给定的正整数 $t$，若数表 $A_{m\\times n}$ 满足以下两个条件，则称数表 $A_{m\\times n}$ 具有性质 $p(t)$：\n① $a_{1,j}=1$，$a_{m,j}=0(j=1,2,\\cdots,n)$；\n② $|a_{i,1}-a_{i+1,1}|+|a_{i,2}-a_{i+1,2}|+\\cdots+|a_{i,n}-a_{i+1,n}|=t(i=1,2,\\cdots,m-1)$。",
+      "parts": [
+        {
+          "id": "q021_p1",
+          "label": "（Ⅰ）",
+          "type": "composite",
+          "stem": "以下给出数表1和数表2。\n数表1：$\\begin{array}{|c|c|c|}\\hline1&1&1\\\\\\hline0&1&0\\\\\\hline0&0&0\\\\\\hline\\end{array}$\n数表2：$\\begin{array}{|c|c|c|c|}\\hline1&1&1&1\\\\\\hline0&1&0&0\\\\\\hline0&0&1&1\\\\\\hline1&1&0&1\\\\\\hline0&0&0&0\\\\\\hline\\end{array}$",
+          "parts": [
+            {
+              "id": "q021_p1_1",
+              "label": "（i）",
+              "type": "proof",
+              "stem": "数表1是否具有性质 $p(2)$？说明理由；",
+              "answer": {
+                "source": "question_document",
+                "content": "不具有。理由：$|a_{2,1}-a_{3,1}|+|a_{2,2}-a_{3,2}|+|a_{2,3}-a_{3,3}|=1\\ne2$。"
+              },
+              "pages": [
+                4
+              ]
+            },
+            {
+              "id": "q021_p1_2",
+              "label": "（ii）",
+              "type": "short_answer",
+              "stem": "是否存在正整数 $t$，使得数表2具有性质 $p(t)$？若存在，直接写出 $t$ 的值，若不存在，说明理由；",
+              "answer": {
+                "source": "question_document",
+                "content": "存在，$t=3$。"
+              },
+              "pages": [
+                4
+              ]
+            }
+          ],
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q021_p2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "是否存在数表 $A_{m\\times2023}$ 具有性质 $p(6)$？若存在，求出 $m$ 的最小值，若不存在，说明理由；",
+          "answer": {
+            "source": "question_document",
+            "content": "不存在。因为相邻两行中恰有 $6$ 列的数不同，从第 $i$ 行到第 $i+1$ 行，$1$ 的个数增加 $6-2k$ 个，奇偶性不变；故任意两行中 $1$ 的个数奇偶性相同，与第一行有 $2023$ 个 $1$、最后一行有 $0$ 个 $1$ 矛盾。"
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q021_p3",
+          "label": "（Ⅲ）",
+          "type": "proof",
+          "stem": "给定偶数 $n(n\\ge3)$，对每一个 $t\\in\\{2,3,\\cdots,n-1\\}$，将集合 $\\{m\\mid A_{m\\times n}\\text{ 具有性质 }p(t)\\}$ 中的最小元素记为 $f(t)$，求 $f(t)$ 的最大值。",
+          "answer": {
+            "source": "question_document",
+            "content": "$f(t)$ 的最大值为 $n+1$。"
+          },
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    }
+  ]
+}

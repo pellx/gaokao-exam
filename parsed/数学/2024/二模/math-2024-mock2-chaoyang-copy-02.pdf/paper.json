@@ -1,0 +1,854 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2024|二模|朝阳|数学|copy-02",
+    "title": "2024北京高三朝阳二模数学试题及答案",
+    "year": 2024,
+    "kind": "二模",
+    "subject": "数学",
+    "district": "朝阳",
+    "academic_year": "2023-2024"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2024/二模/math-2024-mock2-chaoyang-copy-02.pdf",
+    "page_count": 12,
+    "sha256": "9c4c15445ad2bab778d8701d7e9007887f8bb388b0b589734f52e649f59e2bc8"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "已核对源PDF第1–12页页图；第1–6页为试题，第7–12页为参考答案。",
+      "已剔除页眉二维码及广告水印；第10题、第18题配图引用候选裁图。",
+      "第17题B地区6月数据在原页图中仅清晰可见“10.”，按可见值转录，待原图复核。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "cdd460a59c46d3635445dc9afe7563504fe03b38678846e9ddce46d115bd84de",
+      "page": 2,
+      "bbox": [
+        357.8,
+        617.8,
+        506.9,
+        704.5
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "70e4b4ccc59e958d3b3a2197f5523b559b6f632957182b3d9896ceec32ef3378",
+      "page": 5,
+      "bbox": [
+        346.5,
+        225.2,
+        446.2,
+        384.0
+      ]
+    }
+  },
+  "materials": {},
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知集合 $A=\\{x\\in\\mathbf R\\mid x^2<10\\}$，$B=\\{2,3,4,5\\}$，则 $A\\cap B=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\{2\\}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\{2,3\\}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\{3,4\\}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\{2,3,4\\}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "下列函数中，既是奇函数又在其定义域上是增函数的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$f(x)=\\sin x$"
+        },
+        {
+          "key": "B",
+          "content": "$f(x)=\\cos x$"
+        },
+        {
+          "key": "C",
+          "content": "$f(x)=\\sqrt{x}$"
+        },
+        {
+          "key": "D",
+          "content": "$f(x)=x^3$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "设等差数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，若 $a_1=1$，$a_4=7$，则 $S_{10}=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$60$"
+        },
+        {
+          "key": "B",
+          "content": "$80$"
+        },
+        {
+          "key": "C",
+          "content": "$90$"
+        },
+        {
+          "key": "D",
+          "content": "$100$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知抛物线 $C:y^2=4x$ 的焦点为 $F$，点 $P$ 为 $C$ 上一点．若 $|PF|=8$，则点 $P$ 的横坐标为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$5$"
+        },
+        {
+          "key": "B",
+          "content": "$6$"
+        },
+        {
+          "key": "C",
+          "content": "$7$"
+        },
+        {
+          "key": "D",
+          "content": "$8$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知函数 $f(x)=\\begin{cases}x^2+1,&x\\le 1,\\\\2^x-a,&x>1\\end{cases}$ 存在最小值，则实数 $a$ 的取值范围是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$(-\\infty,1]$"
+        },
+        {
+          "key": "B",
+          "content": "$(-\\infty,1)$"
+        },
+        {
+          "key": "C",
+          "content": "$[1,+\\infty)$"
+        },
+        {
+          "key": "D",
+          "content": "$(1,+\\infty)$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知 $\\alpha,\\beta$ 是两个互相垂直的平面，$l,m$ 是两条直线，$\\alpha\\cap\\beta=l$，则“$m\\perp l$”是“$m\\perp\\alpha$”的",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "在平面直角坐标系 $xOy$ 中，锐角 $\\alpha$ 以 $O$ 为顶点，$Ox$ 为始边．将 $\\alpha$ 的终边绕 $O$ 逆时针旋转 $\\frac{\\pi}{4}$ 后与单位圆交于点 $P(x,y)$，若 $\\cos\\alpha=\\frac{\\sqrt2}{10}$，则 $y=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-\\frac{4}{5}$"
+        },
+        {
+          "key": "B",
+          "content": "$-\\frac{3}{5}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac{3}{5}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\frac{4}{5}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "假设某飞行器在空中高速飞行时所受的阻力 $f$ 满足公式 $f=\\frac12\\rho CSv^2$，其中 $\\rho$ 是空气密度，$S$ 是该飞行器的迎风面积，$v$ 是该飞行器相对于空气的速度，$C$ 是空气阻力系数（其大小取决于多种其他因素），反映该飞行器克服阻力做功快慢程度的物理量为功率 $P=fv$．当 $\\rho,S$ 不变，$v$ 比原来提高 $10\\%$ 时，下列说法正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "若 $C$ 不变，则 $P$ 比原来提高不超过 $30\\%$"
+        },
+        {
+          "key": "B",
+          "content": "若 $C$ 不变，则 $P$ 比原来提高超过 $40\\%$"
+        },
+        {
+          "key": "C",
+          "content": "为使 $P$ 不变，则 $C$ 比原来降低不超过 $30\\%$"
+        },
+        {
+          "key": "D",
+          "content": "为使 $P$ 不变，则 $C$ 比原来降低超过 $40\\%$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知双曲线 $C:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$ 的右焦点为 $F$，$c$ 是双曲线 $C$ 的半焦距，点 $A$ 是圆 $x^2+y^2=c^2$ 上一点，线段 $FA$ 与双曲线 $C$ 的右支交于点 $B$．若 $|FA|=a$，$\\overrightarrow{FA}=2\\overrightarrow{FB}$，则双曲线 $C$ 的离心率为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{\\sqrt7}{2}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{3\\sqrt3}{2}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\sqrt7$"
+        },
+        {
+          "key": "D",
+          "content": "$\\frac{3\\sqrt7}{2}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "score": 4,
+      "stem": [
+        "北宋科学家沈括在《梦溪笔谈》中记载了“隙积术”，提出长方台形垛积的一般求和公式．如图，由大小相同的小球堆成的一个长方台形垛积的第一层有 $ab$ 个小球，第二层有 $(a+1)(b+1)$ 个小球，第三层有 $(a+2)(b+2)$ 个小球……依此类推，最底层有 $cd$ 个小球，共有 $n$ 层，由“隙积术”可得这些小球的总个数为 $\\frac{n}{6}[(2b+d)a+(2d+b)c+(c-a)]$．若由小球堆成的某个长方台形垛积共 $8$ 层，小球总个数为 $240$，则该垛积的第一层的小球个数为",
+        {
+          "asset": "a001",
+          "caption": "图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$1$"
+        },
+        {
+          "key": "B",
+          "content": "$2$"
+        },
+        {
+          "key": "C",
+          "content": "$3$"
+        },
+        {
+          "key": "D",
+          "content": "$4$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "若复数 $z$ 满足 $(1-i)z=2$，则 $z$ 的虚部为______．",
+      "answer": {
+        "source": "question_document",
+        "content": "1"
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "已知向量 $\\boldsymbol a=(3,4)$，$\\boldsymbol b=(-k,2)$，且 $(\\boldsymbol a+\\boldsymbol b)\\parallel\\boldsymbol a$，则实数 $k=$______．",
+      "answer": {
+        "source": "question_document",
+        "content": "$-\\frac{3}{2}$"
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "在 $(1-3x)^n$ 的展开式中，若各二项式系数的和等于 $64$，则 $n=$______，此时 $x^2$ 的系数是______．（用数字作答）",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "6",
+          "135"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "若直线 $y=k(x+2)-1$ 与曲线 $y=\\sqrt{1-x^2}$ 有两个不同的交点，则实数 $k$ 的一个取值为______．",
+      "answer": {
+        "source": "question_document",
+        "content": "$1$（答案不唯一）"
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "$n$ 为正整数，已知函数 $f_1(x)=x^2-1$，$f_2(x)=\\left|x-\\frac12\\right|$，$f_3(x)=\\frac12\\sin2\\pi x$，当 $k\\in\\{1,2,3\\}$ 时，记 $I_k=|f_k(a_1)-f_k(a_0)|+|f_k(a_2)-f_k(a_1)|+\\cdots+|f_k(a_n)-f_k(a_{n-1})|$，其中 $a_i=\\frac{i}{n}(i=0,1,2,\\cdots,n)$．给出下列四个结论：\n① $\\forall n\\in\\mathbf N^*$，$I_1=1$；\n② $\\forall n\\in\\mathbf N^*$，$I_2<I_3$；\n③ 若 $n=2023$，则 $I_2<I_1<I_3$；\n④ 若 $n=2024$，则 $I_2<I_1<I_3$．\n其中所有正确结论的序号是______．",
+      "answer": {
+        "source": "question_document",
+        "content": "①③"
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "score": 13,
+      "stem": "在 $\\triangle ABC$ 中，$\\angle A$ 为锐角，且 $\\sin2A=\\frac65\\cos A$．",
+      "parts": [
+        {
+          "id": "q016_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求 $\\cos A$ 的值；",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\cos A=\\frac45$"
+          },
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q016_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "再从条件①、条件②、条件③这三个条件中选择两个作为已知，求 $c$．\n条件①：$\\cos B=\\frac{\\sqrt5}{3}$；\n条件②：$a=9$；\n条件③：$b=10$．\n注：如果选择多组条件分别解答，按第一个解答计分．",
+          "answer": {
+            "source": "question_document",
+            "content": "选条件①②时，$c=8+3\\sqrt5$；选条件①③时，$c=8+3\\sqrt5$；选条件②③时，$c=8\\pm3\\sqrt5$"
+          },
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "score": 13,
+      "stem": [
+        "科技发展日新月异，电动汽车受到越来越多消费者的青睐．据统计，2023年1月至12月 $A,B$ 两地区电动汽车市场各月的销售量数据如下：",
+        {
+          "table": {
+            "caption": "2023年1月至12月A，B两地区电动汽车市场各月销售量数据",
+            "header": [
+              " ",
+              "1月",
+              "2月",
+              "3月",
+              "4月",
+              "5月",
+              "6月",
+              "7月",
+              "8月",
+              "9月",
+              "10月",
+              "11月",
+              "12月"
+            ],
+            "rows": [
+              [
+                "A地区（单位：万辆）",
+                "29.4",
+                "39.7",
+                "54.3",
+                "49.4",
+                "56.2",
+                "65.4",
+                "61.1",
+                "68.2",
+                "70.2",
+                "71.9",
+                "77.1",
+                "89.2"
+              ],
+              [
+                "B地区（单位：万辆）",
+                "7.8",
+                "8.8",
+                "8.1",
+                "8.3",
+                "9.2",
+                "10.",
+                "9.7",
+                "9.9",
+                "10.4",
+                "9.4",
+                "8.9",
+                "10.1"
+              ],
+              [
+                "月销量比",
+                "3.8",
+                "4.5",
+                "6.7",
+                "6.0",
+                "6.1",
+                "6.5",
+                "6.3",
+                "6.9",
+                "6.8",
+                "7.6",
+                "8.7",
+                "8.8"
+              ]
+            ]
+          }
+        },
+        "月销量比是指：该月 $A$ 地区电动汽车市场的销售量与 $B$ 地区的销售量的比值（保留一位小数）．"
+      ],
+      "parts": [
+        {
+          "id": "q017_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "在2023年2月至12月中随机抽取1个月，求 $A$ 地区电动汽车市场该月的销售量高于上月的销售量的概率；",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{9}{11}$"
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q017_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "从2023年1月至12月中随机抽取3个月，求在这3个月中恰有1个月的月销量比超过8且至少有1个月的月销量比低于5的概率；",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{17}{110}$"
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q017_p3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "记2023年1月至12月 $A,B$ 两地区电动汽车市场各月的销售量数据的方差分别为 $s_1^2,s_2^2$，试判断 $s_1^2$ 与 $s_2^2$ 的大小．（结论不要求证明）",
+          "answer": {
+            "source": "question_document",
+            "content": "$s_1^2>s_2^2$"
+          },
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "score": 14,
+      "stem": [
+        "如图，六面体 $ABCD-EFGD_1$ 是直四棱柱 $ABCD-A_1B_1C_1D_1$ 被过点 $D_1$ 的平面 $\\alpha$ 所截得到的几何体，$DD_1\\perp$ 底面 $ABCD$，底面 $ABCD$ 是边长为 $2$ 的正方形，$DD_1=4$，$AE=2$，$CG=3$．",
+        {
+          "asset": "a002",
+          "caption": "图"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q018_p1",
+          "label": "（Ⅰ）",
+          "type": "proof",
+          "stem": "求证：$AC\\perp D_1F$；",
+          "answer": {
+            "source": "question_document",
+            "content": "连接 $BD$，可证 $AC\\perp$ 平面 $D_1DBF$，从而 $AC\\perp D_1F$"
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q018_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "求平面 $EFGD_1$ 与平面 $ABCD$ 的夹角的余弦值；",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac23$"
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q018_p3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "在线段 $DG$ 上是否存在一点 $P$，使得 $AP\\parallel$ 平面 $EFGD_1$？若存在，求出 $\\frac{DP}{DG}$ 的值；若不存在，说明理由．",
+          "answer": {
+            "source": "question_document",
+            "content": "存在，$\\frac{DP}{DG}=\\frac12$"
+          },
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知椭圆 $E$ 的两个顶点分别为 $A(-2,0)$，$B(2,0)$，焦点在 $x$ 轴上，且椭圆 $E$ 过点 $C\\left(\\sqrt2,\\frac{\\sqrt2}{2}\\right)$．",
+      "parts": [
+        {
+          "id": "q019_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求椭圆 $E$ 的方程；",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{x^2}{4}+y^2=1$"
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q019_p2",
+          "label": "（Ⅱ）",
+          "type": "composite",
+          "stem": "设 $O$ 为原点，不经过椭圆 $E$ 的顶点的直线 $l$ 与椭圆 $E$ 交于两点 $P(x_1,y_1)$，$Q(x_2,y_2)(x_1\\neq x_2)$，直线 $BP$ 与直线 $OC$ 交于点 $H$，点 $M$ 与点 $Q$ 关于原点对称．",
+          "parts": [
+            {
+              "id": "q019_p2s1",
+              "label": "（i）",
+              "type": "calculation",
+              "stem": "求点 $H$ 的坐标（用 $x_1,y_1$ 表示）；",
+              "answer": {
+                "source": "question_document",
+                "content": "$H\\left(\\frac{4y_1}{2y_1-x_1+2},\\frac{2y_1}{2y_1-x_1+2}\\right)$"
+              },
+              "pages": [
+                5
+              ]
+            },
+            {
+              "id": "q019_p2s2",
+              "label": "（ii）",
+              "type": "proof",
+              "stem": "若 $A,H,M$ 三点共线，求证：直线 $l$ 经过定点．",
+              "answer": {
+                "source": "question_document",
+                "content": "直线 $l$ 经过定点 $(-2,-1)$"
+              },
+              "pages": [
+                5
+              ]
+            }
+          ],
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知函数 $f(x)=ax-\\ln(1-x)(a\\in\\mathbf R)$．",
+      "parts": [
+        {
+          "id": "q020_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求曲线 $y=f(x)$ 在点 $(0,f(0))$ 处的切线方程；",
+          "answer": {
+            "source": "question_document",
+            "content": "$y=(a+1)x$"
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q020_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "若 $f(x)\\ge0$ 恒成立，求 $a$ 的值；",
+          "answer": {
+            "source": "question_document",
+            "content": "$a=-1$"
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q020_p3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "若 $f(x)$ 有两个不同的零点 $x_1,x_2$，且 $|x_2-x_1|>e-1$，求 $a$ 的取值范围．",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\left(\\frac{1}{1-e},0\\right)$"
+          },
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "score": 15,
+      "stem": "设 $n$ 为正整数，集合 $A_n=\\{\\alpha\\mid\\alpha=(a_1,a_2,\\cdots,a_n),a_i\\in\\{0,1\\},i=1,2,\\cdots,n\\}$．对于 $\\alpha=(a_1,a_2,\\cdots,a_n)\\in A_n$，设集合 $P(\\alpha)=\\{t\\in\\mathbf N\\mid0\\le t\\le n-1,a_{i+t}=a_i,i=1,2,\\cdots,n-t\\}$．",
+      "parts": [
+        {
+          "id": "q021_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "若 $\\alpha=(0,1,0,0,1,0)$，$\\beta=(0,1,0,0,1,0,1,0,0,1,0)$，写出集合 $P(\\alpha),P(\\beta)$；",
+          "answer": {
+            "source": "question_document",
+            "content": "$P(\\alpha)=\\{0,3,5\\}$，$P(\\beta)=\\{0,5,8,10\\}$"
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q021_p2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "若 $\\alpha=(a_1,a_2,\\cdots,a_n)\\in A_n$，且 $s,t\\in P(\\alpha)$ 满足 $s<t$，令 $\\alpha'=(a_1,a_2,\\cdots,a_{n-s})\\in A_{n-s}$，求证：$t-s\\in P(\\alpha')$；",
+          "answer": {
+            "source": "question_document",
+            "content": "$t-s\\in P(\\alpha')$"
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q021_p3",
+          "label": "（Ⅲ）",
+          "type": "proof",
+          "stem": "若 $\\alpha=(a_1,a_2,\\cdots,a_n)\\in A_n$，且 $P(\\alpha)=\\{s_1,s_2,\\cdots,s_m\\}(s_1<s_2<\\cdots<s_m,m\\ge3)$，求证：$2s_{k+1}\\ge s_k+s_{k+2}(k=1,2,\\cdots,m-2)$．",
+          "answer": {
+            "source": "question_document",
+            "content": "$2s_{k+1}\\ge s_k+s_{k+2}(k=1,2,\\cdots,m-2)$"
+          },
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "pages": [
+        6
+      ]
+    }
+  ]
+}

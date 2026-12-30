@@ -1,0 +1,850 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2024|三模|北京四中|数学|保温",
+    "title": "2024年北京四中高三保温卷数学试题及答案",
+    "year": 2024,
+    "kind": "三模",
+    "subject": "数学",
+    "district": "西城",
+    "school": "北京四中",
+    "variant": "保温",
+    "academic_year": "2023-2024"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2024/三模/math-2024-mock3-xicheng.pdf",
+    "page_count": 13,
+    "sha256": "34d298b482b60355fd2fad6e23c8828b3237b4b5380064b4e2222ab62e67de98"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "已核对第1—12页页图，并整合第6—12页参考答案；第13页为推广广告页，未转录。",
+      "卷头原题为“2024 北京四中高三数学保温测试”，paper.title沿用清单标题。",
+      "第17题保留“选择②”“选择③”两种参考答案及原卷“选择①不得分”表述。",
+      "第20题参考答案结论照录为“[-1,+∞)”，未按题干中的“a<0”改写。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "b9fa2ecfd25c4219bffdfd03c69cd4596915ee213c0b7cd31f6aab0026d28cfb",
+      "page": 3,
+      "bbox": [
+        377.7,
+        533.7,
+        519.2,
+        639.0
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "8ead3e388d625447923c4c4e8a9f36ac1c4f1d5bc0bbdd0667b7e324889c4dea",
+      "page": 7,
+      "bbox": [
+        392.8,
+        444.3,
+        527.1,
+        542.3
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "dec5cb722a09de716ae311be0307caf596b02576f1d1b50ac2b4967d4586af7c",
+      "page": 8,
+      "bbox": [
+        365.0,
+        299.6,
+        504.1,
+        399.4
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "设集合 $A=\\{1,2\\}$，$B=(-\\infty,a)$，若 $A\\cap B=\\{1\\}$，则实数 $a$ 的取值范围是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$(1,2)$"
+        },
+        {
+          "key": "B",
+          "content": "$(1,2]$"
+        },
+        {
+          "key": "C",
+          "content": "$[1,2)$"
+        },
+        {
+          "key": "D",
+          "content": "$[1,2]$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1,
+        6
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "如果复数 $\\dfrac{2-bi}{1+2i}$（其中 $i$ 为虚数单位，$b$ 为实数）为纯虚数，那么 $b=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$1$"
+        },
+        {
+          "key": "B",
+          "content": "$2$"
+        },
+        {
+          "key": "C",
+          "content": "$4$"
+        },
+        {
+          "key": "D",
+          "content": "$-4$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1,
+        6
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "已知 $x,y\\in\\mathbf{R}$，且 $x+y>0$，则",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\dfrac{1}{x}+\\dfrac{1}{y}>0$"
+        },
+        {
+          "key": "B",
+          "content": "$x^3+y^3>0$"
+        },
+        {
+          "key": "C",
+          "content": "$\\lg(x+y)>0$"
+        },
+        {
+          "key": "D",
+          "content": "$\\sin(x+y)>0$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1,
+        6
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "函数 $f(x)$ 在 $(-\\infty,+\\infty)$ 单调递减，且为奇函数. 若 $f(1)=-1$，则满足 $-1\\le f(x-2)\\le1$ 的 $x$ 的取值范围是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$[-2,2]$"
+        },
+        {
+          "key": "B",
+          "content": "$[-1,1]$"
+        },
+        {
+          "key": "C",
+          "content": "$[0,4]$"
+        },
+        {
+          "key": "D",
+          "content": "$[1,3]$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1,
+        6
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": "已知 $F$ 是抛物线 $C:y^2=8x$ 的焦点，$M$ 是 $C$ 上一点，$FM$ 的延长线交 $y$ 轴于点 $N$. 若 $M$ 为 $FN$ 的中点，则 $|FN|=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$4$"
+        },
+        {
+          "key": "B",
+          "content": "$5$"
+        },
+        {
+          "key": "C",
+          "content": "$6$"
+        },
+        {
+          "key": "D",
+          "content": "$7$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1,
+        6
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": "若 $\\exists a>0$，使得 $f(x+a)>f(x-a)$ 对任意 $x\\in\\mathbf{R}$ 成立，则 $f(x)$ 可以是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\left(\\dfrac{1}{2}\\right)^x$"
+        },
+        {
+          "key": "B",
+          "content": "$\\sin x$"
+        },
+        {
+          "key": "C",
+          "content": "$x^3-x$"
+        },
+        {
+          "key": "D",
+          "content": "$x^2-1$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1,
+        6
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": "已知圆 $(x-a)^2+(y-b)^2=1$ 经过原点，则圆上的点到直线 $y=x+2$ 距离的最大值为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$2\\sqrt{2}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\sqrt{2}+2$"
+        },
+        {
+          "key": "C",
+          "content": "$\\sqrt{2}+1$"
+        },
+        {
+          "key": "D",
+          "content": "$\\sqrt{2}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2,
+        6
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": "已知数列 $\\{a_n\\}$ 的通项为 $a_n=n^2-2\\lambda n$，则“$\\lambda\\le1$”是“$\\forall n\\in\\mathbf{N}^*,a_{n+1}>a_n$”的",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        2,
+        6
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": "已知 $f(x)=2\\sin\\left(2x+\\dfrac{\\pi}{3}\\right)$，若存在 $x_1,x_2,x_3\\in\\left[0,\\dfrac{3\\pi}{2}\\right]$（$x_1,x_2,x_3$ 彼此不等），使得 $f(x_1)=f(x_2)=f(x_3)$，设 $x_1+x_2+x_3$ 的最大值为 $M$，最小值为 $N$，则 $M-N=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\dfrac{\\pi}{3}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\pi$"
+        },
+        {
+          "key": "C",
+          "content": "$\\dfrac{4\\pi}{3}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\dfrac{3\\pi}{2}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        2,
+        6
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": "已知等比数列 $\\{a_n\\}$ 的公比为 $q$，前 $n$ 项和为 $S_n$，下列结论正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "若 $q>0$，则 $\\{a_n\\}$ 是递增数列或递减数列"
+        },
+        {
+          "key": "B",
+          "content": "若 $a_1>0,a_1\\ge S_{2023}$，则 $q\\in(-1,0)$"
+        },
+        {
+          "key": "C",
+          "content": "若 $q^2<1$，则 $\\exists M\\in\\mathbf{R}$，使得 $\\forall n\\in\\mathbf{N}^*,|S_n|\\le M$"
+        },
+        {
+          "key": "D",
+          "content": "若 $a_2\\sqrt{a_1-a_3}\\le0$，则 $S_n$ 有最大值"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2,
+        6
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "stem": "在 $\\left(\\sqrt{x}-\\dfrac{3}{x}\\right)^7$ 的展开式中，含有 $x^2$ 的项的系数是______.",
+      "answer": {
+        "source": "question_document",
+        "content": "-21"
+      },
+      "pages": [
+        2,
+        6
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "stem": "双曲线 $C:x^2-2y^2=-1$ 的离心率是______，渐近线方程是______.",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$\\sqrt{3}$",
+          "$y=\\pm\\dfrac{\\sqrt{2}}{2}x$"
+        ]
+      },
+      "pages": [
+        2,
+        6
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "stem": "已知命题 $p$：“$\\triangle ABC$ 中，若 $b=c+3,A=\\dfrac{\\pi}{3}$，则 $\\triangle ABC$ 为钝角三角形”. 能说明 $p$ 为假命题的一个 $c$ 的值为______.",
+      "answer": {
+        "source": "question_document",
+        "content": "答案不唯一，$c\\ge3$"
+      },
+      "pages": [
+        2,
+        6
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "stem": "已知函数 $f(x)=\\begin{cases}x^3+ax,&x<a,\\\\2x,&x\\ge a.\\end{cases}$ 若 $f(x)$ 的值域为 $\\mathbf{R}$，则 $a$ 的一个取值为______；若 $f(x)$ 是 $\\mathbf{R}$ 上的增函数，则实数 $a$ 的取值范围是______.",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$0$",
+          "$(-\\infty,-2]\\cup[0,1]$"
+        ]
+      },
+      "pages": [
+        2,
+        6
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "stem": "直线 $x=1$ 与抛物线 $C:y^2=4x$ 交于 $M,N$ 两点，点 $P$ 是抛物线 $C$ 准线上的一点，记 $\\overrightarrow{OP}=a\\overrightarrow{OM}+b\\overrightarrow{ON}$（$a,b\\in\\mathbf{R}$），其中 $O$ 为抛物线 $C$ 的顶点. 给出下列命题：\n① $\\exists a<0$，使得 $\\overrightarrow{OP}$ 与 $\\overrightarrow{ON}$ 平行；\n② $\\exists a<0$ 且 $b<0$，使得 $\\overrightarrow{OP}$ 与 $\\overrightarrow{ON}$ 垂直；\n③ $\\triangle PMN$ 不可能是等边三角形；\n④ 无论点 $P$ 在准线上如何运动，$a+b=-1$ 总成立.\n其中，所有正确命题的序号是______.",
+      "answer": {
+        "source": "question_document",
+        "content": "②③④"
+      },
+      "pages": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "stem": "在 $\\triangle ABC$ 中，角 $A,B,C$ 所对的边分别为 $a,b,c$，且 $\\dfrac{\\cos C}{\\cos A}=\\dfrac{2b-c}{a}$.",
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求角 $A$ 的大小；",
+          "answer": {
+            "source": "question_document",
+            "content": "因为 $\\dfrac{\\cos C}{\\cos A}=\\dfrac{2b-c}{a}$，\n所以由正弦定理可得 $\\dfrac{\\cos C}{\\cos A}=\\dfrac{2\\sin B-\\sin C}{\\sin A}$，\n即 $\\sin A\\cos C=2\\cos A\\sin B-\\cos A\\sin C$.\n所以 $\\sin A\\cos C+\\cos A\\sin C=2\\cos A\\sin B$.\n所以 $\\sin(A+C)=2\\cos A\\sin B$.\n因为 $\\sin(A+C)=\\sin(\\pi-B)=\\sin B$，\n所以 $\\sin B=2\\cos A\\sin B$.\n因为 $B\\in(0,\\pi)$，所以 $\\sin B\\ne0$，所以 $\\cos A=\\dfrac{1}{2}$.\n因为 $A\\in(0,\\pi)$，所以 $A=\\dfrac{\\pi}{3}$."
+          },
+          "pages": [
+            3,
+            6
+          ]
+        },
+        {
+          "id": "q016_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "若 $a=2\\sqrt{3},b=2$，$D$ 为 $BC$ 边上的一点，$\\angle BAD=\\angle CAD$，求 $\\triangle ABD$ 的面积.",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\angle BAD=\\angle CAD$，所以 $\\angle BAD=\\angle CAD=\\dfrac{\\pi}{6}$.\n因为 $a=2\\sqrt{3},b=2,A=\\dfrac{\\pi}{3}$，\n所以由余弦定理得 $12=4+c^2-2\\times2\\times c\\times\\dfrac{1}{2}$，即 $c^2-2c-8=0$，\n所以 $c=4$.\n因为 $a^2+b^2=c^2$，所以 $\\triangle ABC$ 为直角三角形.\n所以 $B=\\dfrac{\\pi}{6}$，所以 $AD=BD=2CD$.\n所以 $S_{\\triangle ABD}=\\dfrac{1}{2}\\times AB\\times BD\\sin\\angle B=\\dfrac{1}{2}\\times4\\times\\dfrac{4\\sqrt{3}}{3}\\times\\dfrac{1}{2}=\\dfrac{4\\sqrt{3}}{3}$.\n所以 $\\triangle ABD$ 的面积是 $\\dfrac{4\\sqrt{3}}{3}$."
+          },
+          "pages": [
+            3,
+            6,
+            7
+          ]
+        }
+      ],
+      "pages": [
+        3,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "stem": [
+        "如图，在三棱锥 $P-ABC$ 中，$AB=BC=2$，$PA=PB=PC=2$，$O$ 为 $AC$ 的中点.",
+        {
+          "asset": "a001",
+          "caption": "图"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "（Ⅰ）",
+          "type": "proof",
+          "stem": "证明：$PB\\perp AC$.",
+          "answer": {
+            "source": "question_document",
+            "content": "连结 $PO,OB$.\n$AB=BC\\Rightarrow OB\\perp AC$；同理得 $PO\\perp AC$.\n$PO\\cap OB=O$，所以 $AC\\perp$ 平面 $POB$，\n所以 $AC\\perp PB$."
+          },
+          "pages": [
+            3,
+            7
+          ]
+        },
+        {
+          "id": "q017_2",
+          "label": "（Ⅱ）",
+          "type": "composite",
+          "stem": "再从条件①、条件②、条件③这三个条件中选择一个作为已知，使得三棱锥 $P-ABC$ 存在. 条件：① $PO=1$；② $AC=2\\sqrt{2}$；③ $PO\\perp BC$.",
+          "parts": [
+            {
+              "id": "q017_2_1",
+              "label": "（i）",
+              "type": "proof",
+              "stem": "证明：$PO\\perp$ 平面 $ABC$；",
+              "answer": {
+                "source": "question_document",
+                "content": "选择①不得分.\n选择②：（i）因为 $O$ 为 $AC$ 的中点，$AB=BC=2$，$PA=PB=PC=2$，\n所以 $BO\\perp AC,PO\\perp AC$.\n因为 $AC=2\\sqrt{2}$，所以 $PO=BO=\\sqrt{2}$.\n因为 $BP=2$，所以 $OP^2+OB^2=BP^2$，所以 $OP\\perp OB$.\n因为 $OB\\cap OC=O$，所以 $PO\\perp$ 平面 $ABC$.\n选择③：（i）因为 $O$ 为 $AC$ 的中点，$PA=PB=PC=2$，\n所以 $PO\\perp AC$.\n因为 $PO\\perp BC,BC\\cap AC=C$，\n所以 $PO\\perp$ 平面 $ABC$."
+              },
+              "pages": [
+                3,
+                7,
+                8
+              ]
+            },
+            {
+              "id": "q017_2_2",
+              "label": "（ii）",
+              "type": "calculation",
+              "stem": "求二面角 $B-PC-A$ 的余弦值.",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "选择②：（ii）由题意得：$AB^2+BC^2=AC^2\\Rightarrow AB\\perp BC$.\n同理得 $PA\\perp PC$.\n则 $OP=OB=\\sqrt{2}$，$PO^2+OB^2=PB^2$，\n得 $PO\\perp OB$，由（Ⅰ）可得 $PO\\perp AC$.\n$OB\\cap AC=O$，$PO\\perp$ 平面 $ABC$.\n所以 $OB,OC,OP$ 两两垂直，建立如图所示坐标系.",
+                  {
+                    "asset": "a002",
+                    "caption": "图"
+                  },
+                  "则 $B(\\sqrt{2},0,0),C(0,\\sqrt{2},0),P(0,0,\\sqrt{2})$，$\\overrightarrow{PB}=(\\sqrt{2},0,-\\sqrt{2})$，$\\overrightarrow{PC}=(0,\\sqrt{2},-\\sqrt{2})$.\n设平面 $PBC$ 的法向量为 $\\vec n_1=(x,y,z)$，\n则 $\\begin{cases}\\overrightarrow{PB}\\cdot\\vec n_1=0,\\\\\\overrightarrow{PC}\\cdot\\vec n_1=0\\end{cases}\\Rightarrow\\vec n_1=(1,1,1)$，\n平面 $PAC$ 的法向量 $\\vec n_2=(1,0,0)$. 设二面角 $B-PC-A$ 的大小为 $\\theta$，显然 $\\theta$ 为锐角，\n可得 $\\cos\\theta=\\left|\\cos\\langle\\vec n_1,\\vec n_2\\rangle\\right|=\\dfrac{|\\vec n_1\\cdot\\vec n_2|}{|\\vec n_1||\\vec n_2|}=\\dfrac{1}{\\sqrt{3}}=\\dfrac{\\sqrt{3}}{3}$.",
+                  "选择③：（ii）由（Ⅰ）得 $PO\\perp AC,PO\\perp BC$，可得 $PO\\perp$ 平面 $ABC$，由题意 $PA=PB=PC$，\n则 $BO=AO=CO$，可得 $\\triangle ABC$ 为直角三角形，$AB=BC=2\\Rightarrow OB=OC=OA=\\sqrt{2}$.\n$OB,OC,OP$ 两两垂直，建立如图所示坐标系.",
+                  {
+                    "asset": "a003",
+                    "caption": "图"
+                  },
+                  "则 $B(\\sqrt{2},0,0),C(0,\\sqrt{2},0),P(0,0,\\sqrt{2})$，\n$\\overrightarrow{PB}=(\\sqrt{2},0,-\\sqrt{2})$，$\\overrightarrow{PC}=(0,\\sqrt{2},-\\sqrt{2})$.\n设平面 $PBC$ 的法向量为 $\\vec n_1=(x,y,z)$，\n则 $\\begin{cases}\\overrightarrow{PB}\\cdot\\vec n_1=0,\\\\\\overrightarrow{PC}\\cdot\\vec n_1=0\\end{cases}\\Rightarrow\\vec n_1=(1,1,1)$，\n平面 $PAC$ 的法向量 $\\vec n_2=(1,0,0)$.\n设二面角 $B-PC-A$ 的大小为 $\\theta$，显然 $\\theta$ 为锐角，\n可得 $\\cos\\theta=\\left|\\cos\\langle\\vec n_1,\\vec n_2\\rangle\\right|=\\dfrac{|\\vec n_1\\cdot\\vec n_2|}{|\\vec n_1||\\vec n_2|}=\\dfrac{1}{\\sqrt{3}}=\\dfrac{\\sqrt{3}}{3}$."
+                ]
+              },
+              "pages": [
+                3,
+                7,
+                8
+              ]
+            }
+          ],
+          "pages": [
+            3,
+            7,
+            8
+          ]
+        }
+      ],
+      "pages": [
+        3,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "stem": "某学校工会组织趣味投篮比赛，每名选手只能在下列两种比赛方式中选择一种，累计得分高者获胜.\n方式一：选手投篮3次，每次投中可得1分，未投中不得分，累计得分；\n方式二：选手最多投3次，如第1次投中可进行第2次投篮，如第2次投中可进行第3次投篮. 如某次未投中，则投篮中止. 每投中1次可得2分，未投中不得分，累计得分；\n已知甲选择方式一参加比赛，乙选择方式二参加比赛. 假设甲、乙每次投中的概率均为 $\\dfrac{1}{2}$，且每次投篮相互独立.",
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求甲得分不低于2分的概率；",
+          "answer": {
+            "source": "question_document",
+            "content": "设甲选择方式一参加比赛得分为 $X$.\n$P(X=2)=C_3^2\\left(\\dfrac{1}{2}\\right)^2\\left(1-\\dfrac{1}{2}\\right)=\\dfrac{3}{8}$，\n$P(X=3)=\\left(\\dfrac{1}{2}\\right)^3=\\dfrac{1}{8}$.\n设甲得分不低于2分为事件 $A$，\n则 $P(A)=P(X=2)+P(X=3)=\\dfrac{1}{2}$."
+          },
+          "pages": [
+            4,
+            8
+          ]
+        },
+        {
+          "id": "q018_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "求乙得分的分布列及期望；",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "设乙选择方式二参加比赛得分为 $Y$，$Y$ 的可能取值为 $0,2,4,6$.\n$P(Y=0)=\\dfrac{1}{2}$，$P(Y=2)=\\dfrac{1}{2}\\times\\left(1-\\dfrac{1}{2}\\right)=\\dfrac{1}{4}$，$P(Y=4)=\\dfrac{1}{2}\\times\\dfrac{1}{2}\\times\\left(1-\\dfrac{1}{2}\\right)=\\dfrac{1}{8}$，\n$P(Y=6)=\\dfrac{1}{2}\\times\\dfrac{1}{2}\\times\\dfrac{1}{2}=\\dfrac{1}{8}$.\n所以 $Y$ 的分布列为",
+              {
+                "table": {
+                  "caption": "$Y$ 的分布列",
+                  "header": [
+                    "$Y$",
+                    "0",
+                    "2",
+                    "4",
+                    "6"
+                  ],
+                  "rows": [
+                    [
+                      "$P$",
+                      "$\\dfrac{1}{2}$",
+                      "$\\dfrac{1}{4}$",
+                      "$\\dfrac{1}{8}$",
+                      "$\\dfrac{1}{8}$"
+                    ]
+                  ]
+                }
+              },
+              "所以 $E(Y)=0\\times\\dfrac{1}{2}+2\\times\\dfrac{1}{4}+4\\times\\dfrac{1}{8}+6\\times\\dfrac{1}{8}=\\dfrac{7}{4}$."
+            ]
+          },
+          "pages": [
+            4,
+            8,
+            9
+          ]
+        },
+        {
+          "id": "q018_3",
+          "label": "（Ⅲ）",
+          "type": "short_answer",
+          "stem": "甲、乙谁胜出的可能性更大？直接写出结论.",
+          "answer": {
+            "source": "question_document",
+            "content": "甲获胜的可能性更大.\n（理由：若甲胜，则可能结果为甲3分，乙0分、2分；甲2分，乙0分；甲1分，乙0分. 此时甲胜的概率 $p=\\dfrac{1}{8}\\times\\dfrac{3}{4}+\\dfrac{3}{8}\\times\\dfrac{1}{2}+\\dfrac{3}{8}\\times\\dfrac{1}{2}=\\dfrac{15}{32}$.\n若乙胜，则可能结果为乙6分，甲0分、1分、2分、3分；乙4分，甲0分、1分、2分、3分；乙2分，甲0分、1分，此时乙获胜的概率 $p=\\dfrac{1}{8}\\times1+\\dfrac{1}{8}\\times1+\\dfrac{1}{4}\\times\\dfrac{1}{2}=\\dfrac{3}{8}$. 因此甲获胜的可能性更大.）"
+          },
+          "pages": [
+            4,
+            9
+          ]
+        }
+      ],
+      "pages": [
+        4,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "stem": "已知椭圆 $C:\\dfrac{x^2}{4}+\\dfrac{y^2}{2}=1$.",
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求椭圆 $C$ 的离心率和长轴长；",
+          "answer": {
+            "source": "question_document",
+            "content": "由题意：$a^2=4,b^2=2$，所以 $a=2$.\n因为 $a^2=b^2+c^2$，所以 $c^2=2,c=\\sqrt{2}$.\n所以 $e=\\dfrac{c}{a}=\\dfrac{\\sqrt{2}}{2}$.\n所以椭圆 $C$ 离心率为 $\\dfrac{\\sqrt{2}}{2}$，长轴长为4."
+          },
+          "pages": [
+            4,
+            9
+          ]
+        },
+        {
+          "id": "q019_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "已知直线 $y=kx+2$ 与椭圆 $C$ 有两个不同的交点 $A,B$，$P$ 为 $x$ 轴上一点. 是否存在实数 $k$，使得 $\\triangle PAB$ 是以点 $P$ 为直角顶点的等腰直角三角形？若存在，求出 $k$ 的值及点 $P$ 的坐标；若不存在，说明理由.",
+          "answer": {
+            "source": "question_document",
+            "content": "联立 $\\begin{cases}y=kx+2,\\\\\\dfrac{x^2}{4}+\\dfrac{y^2}{2}=1\\end{cases}$ 消 $y$ 整理得：$(2k^2+1)x^2+8kx+4=0$.\n因为直线与椭圆交于 $A,B$ 两点，故 $\\Delta>0$，解得 $k^2>\\dfrac{1}{2}$.\n设 $A(x_1,y_1),B(x_2,y_2)$，则 $x_1+x_2=\\dfrac{-8k}{2k^2+1}$，$x_1x_2=\\dfrac{4}{2k^2+1}$.\n设 $AB$ 中点 $G(x_0,y_0)$，则 $x_0=\\dfrac{x_1+x_2}{2}=\\dfrac{-4k}{2k^2+1}$，$y_0=kx_0+2=\\dfrac{2}{2k^2+1}$，\n故 $G\\left(\\dfrac{-4k}{2k^2+1},\\dfrac{2}{2k^2+1}\\right)$.\n假设存在 $k$ 和点 $P(m,0)$，使得 $\\triangle PAB$ 是以 $P$ 为直角顶点的等腰直角三角形，\n则 $PG\\perp AB$，故 $k_{PG}\\cdot k_{AB}=-1$，\n所以 $\\dfrac{\\dfrac{2}{2k^2+1}}{\\dfrac{-4k}{2k^2+1}-m}\\times k=-1$，解得 $m=\\dfrac{-2k}{2k^2+1}$，故 $P\\left(\\dfrac{-2k}{2k^2+1},0\\right)$.\n又因为 $\\angle APB=\\dfrac{\\pi}{2}$，所以 $\\overrightarrow{PA}\\cdot\\overrightarrow{PB}=0$.\n所以 $(x_1-m,y_1)\\cdot(x_2-m,y_2)=0$，即 $(x_1-m)(x_2-m)+y_1y_2=0$.\n整理得 $(k^2+1)x_1x_2+(2k-m)(x_1+x_2)+m^2+4=0$.\n所以 $(k^2+1)\\cdot\\dfrac{4}{2k^2+1}-(2k-m)\\cdot\\dfrac{8k}{2k^2+1}+m^2+4=0$，\n代入 $m=\\dfrac{-2k}{2k^2+1}$，整理得 $k^4=1$，即 $k^2=1$.\n当 $k=-1$ 时，$P$ 点坐标为 $\\left(\\dfrac{2}{3},0\\right)$；当 $k=1$ 时，$P$ 点坐标为 $\\left(-\\dfrac{2}{3},0\\right)$.\n此时，$\\triangle PAB$ 是以 $P$ 为直角顶点的等腰直角三角形."
+          },
+          "pages": [
+            4,
+            9,
+            10
+          ]
+        }
+      ],
+      "pages": [
+        4,
+        9,
+        10
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "stem": "已知函数 $f(x)=2e^x+a\\ln(x+1)-2$.",
+      "parts": [
+        {
+          "id": "q020_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求 $f(x)$ 在点 $(0,f(0))$ 处的切线方程；",
+          "answer": {
+            "source": "question_document",
+            "content": "$f(0)=0$.\n因为 $f'(x)=2e^x+\\dfrac{a}{x+1}$（$x>-1$），所以 $f'(0)=2+a$.\n所以切线方程为 $y=(2+a)x$."
+          },
+          "pages": [
+            4,
+            10
+          ]
+        },
+        {
+          "id": "q020_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "当 $a=-2$ 时，讨论 $f(x)$ 的单调性；",
+          "answer": {
+            "source": "question_document",
+            "content": "当 $a=-2$ 时，$f(x)=2e^x-2\\ln(x+1)-2,x>-1$.\n$f'(x)=2e^x-\\dfrac{2}{x+1}$，$f'(x)$ 在 $(-1,+\\infty)$ 单调递增，且 $f'(0)=0$.\n当 $x\\in(-1,0)$ 时，$f'(x)<0$；当 $x\\in(0,+\\infty)$ 时，$f'(x)>0$.\n所以函数 $f(x)$ 在 $(-1,0)$ 单调递减，在 $(0,+\\infty)$ 单调递增."
+          },
+          "pages": [
+            4,
+            10
+          ]
+        },
+        {
+          "id": "q020_3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "当 $a<0$ 时，若对任意的 $x\\in[0,\\pi]$，$f(x)\\ge\\sin x$ 恒成立，求 $a$ 的取值范围.",
+          "answer": {
+            "source": "question_document",
+            "content": "令 $g(x)=f(x)-\\sin x=2e^x+a\\ln(x+1)-2-\\sin x,x\\in[0,\\pi]$.\n当 $x\\in[0,\\pi]$ 时，$f(x)\\ge\\sin x$ 恒成立等价于 $g(x)\\ge g(0)=0$ 恒成立.\n由于 $g'(x)=f'(x)-\\cos x=2e^x+\\dfrac{a}{x+1}-\\cos x,x\\in[0,\\pi]$，\n所以当 $a<0$ 时，$g'(x)=2e^x+\\dfrac{a}{x+1}-\\cos x$ 在 $[0,\\pi]$ 单调递增，$g'(0)=2+a-1=1+a$.\n①当 $1+a\\ge0$ 即 $-1\\le a<0$ 时，$g'(x)\\ge g'(0)=1+a\\ge0$，\n函数 $y=g(x)$ 在 $[0,\\pi]$ 单调递增，所以 $g(x)\\ge g(0)=0$ 在 $[0,\\pi]$ 恒成立，符合题意.\n②当 $1+a<0$ 即 $a<-1$ 时，$g'(0)=1+a<0,g'(\\pi)=2e^\\pi+\\dfrac{a}{\\pi+1}+1$，\n若 $g'(\\pi)\\le0$，即 $a\\le-(\\pi+1)(2e^\\pi+1)$ 时，$g'(x)$ 在 $(0,\\pi)$ 恒小于0，\n则 $g(x)$ 在 $(0,\\pi)$ 单调递减，$g(x)<g(0)=0$，不符合题意.\n若 $g'(\\pi)>0$，即 $-(\\pi+1)(2e^\\pi+1)<a<-1$ 时，存在 $x_0\\in(0,\\pi)$ 使得 $g'(x_0)=0$.\n所以当 $x\\in(0,x_0)$ 时，$g'(x)<0$，则 $g(x)$ 在 $(0,x_0)$ 单调递减，\n$g(x)<g(0)=0$，不符合题意.\n综上所述，$a$ 的取值范围是 $[-1,+\\infty)$."
+          },
+          "pages": [
+            4,
+            10,
+            11
+          ]
+        }
+      ],
+      "pages": [
+        4,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "stem": "项数为 $n=2k$ 的数列 $a_1,a_2,\\cdots,a_n$ 是 $1,2,\\cdots,n$ 的一个全排列，如果它满足对任意 $1\\le i<n$，当 $i$ 是奇数时，$a_{i+1}<a_i$；当 $i$ 是偶数时，$a_{i+1}>a_i$，则称 $a_1,a_2,\\cdots,a_n$ 是交错全排列，并称集合 $\\{a_1,a_3,a_5,\\cdots,a_{2k-1}\\}$ 为它的峰值集.",
+      "parts": [
+        {
+          "id": "q021_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "分别判断下列数列是否为 $1,2,3,4$ 的交错全排列. 如果是，求出它的峰值集：\n① $3,4,1,2$；\n② $2,1,4,3$；",
+          "answer": {
+            "source": "question_document",
+            "content": "①否；②是，峰值集是 $\\{2,4\\}$."
+          },
+          "pages": [
+            5,
+            11
+          ]
+        },
+        {
+          "id": "q021_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "设 $a_1,a_2,a_3,a_4,a_5,a_6$ 是 $1,2,3,4,5,6$ 的交错全排列，且它的峰值集是 $\\{2,4,6\\}$，求这个数列；",
+          "answer": {
+            "source": "question_document",
+            "content": "这个数列是 $2,1,4,3,6,5$.\n因为 $a_3$ 大于 $a_2$ 和 $a_4$，$a_5$ 大于 $a_4$ 和 $a_6$，\n所以 $a_3$ 和 $a_5$ 不可能是 $2$，因此 $a_1=2$.\n由 $a_2<a_1$ 得 $a_2=1$.\n所以 $a_4,a_6$ 中一个是 $3$，一个是 $5$，因此 $a_5=6$，\n于是 $a_3=4$.\n由 $a_4<a_3$，得 $a_4=3$.\n因此有 $a_6=5$."
+          },
+          "pages": [
+            5,
+            11
+          ]
+        },
+        {
+          "id": "q021_3",
+          "label": "（Ⅲ）",
+          "type": "proof",
+          "stem": "设 $k\\ge2$，求峰值集是 $\\{3,5,7,\\cdots,2k-1,2k\\}$ 的 $1,2,\\cdots,n$ 的交错全排列的个数 $b_k$.",
+          "answer": {
+            "source": "question_document",
+            "content": "$b_k=4^{k-1}$.\n显然 $b_2=4$，只需要证对任意的 $k\\ge3$，$b_k=4b_{k-1}$.\n任取峰值集是 $\\{3,5,7,\\cdots,2k-1,2k\\}$ 的 $1,2,\\cdots,n$ 的交错全排列 $a_1,a_2,\\cdots,a_n$.\n①如果 $a_1=3$，则 $a_2=1$ 或 $2$，那么把 $a_3,a_4,\\cdots,a_n$ 中唯一的 $1$ 或 $2$ 变为 $1$，其余数减去 $2$，则构成 $1,2,\\cdots,n-2$ 的交错全排列，且峰值集为 $\\{3,5,7,\\cdots,2k-3,2k-2\\}$. 显然过程是可逆的，因此这样的 $a_1,a_2,\\cdots,a_n$ 的个数是 $2b_{k-1}$.\n②如果对某个 $1\\le j\\le k-1$，$a_{2j+1}=3$，则 $a_{2j}=1,a_{2j+2}=2$ 或 $a_{2j}=2,a_{2j+2}=1$. 则把 $a_1,a_2,\\cdots,a_{2j-1},a_{2j+1},a_{2j+3},a_{2j+4},\\cdots,a_n$ 中所有数减去 $2$，则构成 $1,2,\\cdots,n-2$ 的交错全排列，且峰值集为 $\\{3,5,7,\\cdots,2k-3,2k-2\\}$.\n显然过程是可逆的，因此这样的 $a_1,a_2,\\cdots,a_n$ 的个数是 $2b_{k-1}$."
+          },
+          "pages": [
+            5,
+            11,
+            12
+          ]
+        }
+      ],
+      "pages": [
+        5,
+        11,
+        12
+      ]
+    }
+  ]
+}

@@ -1,0 +1,993 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2025|三模|八一学校|化学|三模",
+    "title": "2025北京八一学校高三三模化学试题及答案",
+    "year": 2025,
+    "kind": "三模",
+    "subject": "化学",
+    "district": "海淀",
+    "school": "八一学校",
+    "variant": "三模",
+    "academic_year": "2024-2025"
+  },
+  "source": {
+    "file": "../../../../../raw/化学/2025/三模/chemistry-2025-mock3-haidian-school-bayixuexiao.pdf",
+    "sha256": "1f5a6019940f86661c5688dc4b09caa2d1e7555912f2f9db10e49906353ffe4a",
+    "page_count": 12
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "卷头为“北京市八一学校2025届高三年级考前练习 化学”，与清单一致；参考答案在第10—11页。",
+      "实际核对第1—11页；第12页为平台广告，未转录。",
+      "核对第8—9页：原卷题目编号由第17题直接跳至第19题，题目部分确无第18题题干；参考答案第11页含第18题答案，但按原卷不增补第18题。",
+      "水印、页脚、北京高考在线/京考一点通等广告噪声已剔除。",
+      "第13、14题图示以文本/表格转写；其余配图按候选asset引用。",
+      "已按独立复核意见对照原页返修：q018 missing_question"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "59fdf2989b0aafd0631db15ed45d2c5d904f32f84496f5f16d5512ccdb87505b",
+      "page": 10,
+      "bbox": [
+        96.3,
+        230.4,
+        147.4,
+        261.9
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "2127daed24c4951482fa91649146117772372626f98fc319271a6029784049c4",
+      "page": 10,
+      "bbox": [
+        78.8,
+        461.8,
+        290.3,
+        514.3
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "325590735cf5fbd9a28bf04235268ac406ffa92ffc2dc841480eb522bc514975",
+      "page": 10,
+      "bbox": [
+        49.0,
+        680.5,
+        403.8,
+        759.4
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "score": 3,
+      "stem": "中国“天宫”空间站使用了很多高新技术材料。下列对涉及材料的说法不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "核心舱的离子推进器使用氙气作为推进剂，氙位于元素周期表0族"
+        },
+        {
+          "key": "B",
+          "content": "被誉为“百变金刚”的太空机械臂主要成分为铝合金，其强度大于纯铝"
+        },
+        {
+          "key": "C",
+          "content": "“问天”实验舱使用砷化镓(GaAs)太阳能电池，砷和镓位于元素周期表第四周期"
+        },
+        {
+          "key": "D",
+          "content": "太阳能电池翼基板采用碳纤维框架和玻璃纤维网，两者均属于有机高分子材料"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "score": 3,
+      "stem": "下列物质的应用中，与氧化还原反应无关的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "利用CO从铁矿石中获得铁"
+        },
+        {
+          "key": "B",
+          "content": "工业上以氨气为原料生产硝酸"
+        },
+        {
+          "key": "C",
+          "content": "在船体上镶嵌锌块避免船体遭受腐蚀"
+        },
+        {
+          "key": "D",
+          "content": "电镀前用NaOH溶液除去铁钉表面的油污"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "score": 3,
+      "stem": "下列说法不正确的是。{\"asset\":\"a_s01_p001_f01\",\"caption\":\"选项B中的核苷酸结构式\"}",
+      "options": [
+        {
+          "key": "A",
+          "content": "纤维素能够发生酯化反应，不能被银氨溶液等弱氧化剂氧化"
+        },
+        {
+          "key": "B",
+          "content": "核苷与磷酸通过醚键结合形成核苷酸，如结构式所示"
+        },
+        {
+          "key": "C",
+          "content": "攀登高山时佩戴护目镜，防止强紫外线引起皮肤和眼睛的蛋白质变性灼伤"
+        },
+        {
+          "key": "D",
+          "content": "丙醛糖（CH₂OH—CHOH—CHO）分子中含有手性碳原子，存在对映异构体"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "score": 3,
+      "stem": "下列方程式与所给事实不相符的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "浓硝酸保存于棕色试剂瓶中是为了防止：4HNO₃ —光照→ 4NO₂↑+3O₂↑+2H₂O"
+        },
+        {
+          "key": "B",
+          "content": "向NaCl饱和溶液中依次通入过量NH₃、CO₂，析出沉淀：NaCl+NH₃+CO₂+H₂O=NaHCO₃↓+NH₄Cl"
+        },
+        {
+          "key": "C",
+          "content": "将Cl₂通入冷的石灰乳中，制得漂白粉：2Cl₂+2Ca(OH)₂=CaCl₂+Ca(ClO)₂+2H₂O"
+        },
+        {
+          "key": "D",
+          "content": "电解饱和食盐水，两极（碳棒）均产生气体：2Cl⁻+2H₂O —电解→ 2OH⁻+H₂↑+Cl₂↑"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "score": 3,
+      "stem": "下列关于同主族元素C、Si及其化合物的性质比较和原因分析不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "熔点：CO₂<SiO₂；原因：摩尔质量：CO₂<SiO₂"
+        },
+        {
+          "key": "B",
+          "content": "电负性：C>Si；原因：原子半径：C<Si"
+        },
+        {
+          "key": "C",
+          "content": "酸性：H₂CO₃>H₂SiO₃；原因：非金属性：C>Si"
+        },
+        {
+          "key": "D",
+          "content": "热稳定性：CH₄>SiH₄；原因：键能：C—H>Si—H"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "score": 3,
+      "stem": "近日科学家合成了一种新型芳香化合物K₇₂(N₆)₄(N₅)₅₆(N₂)₇₂，其结构中含有N₆⁴⁻（平面正六边形，与苯的结构类似）、N₅⁻（平面正五边形）以及N₂。下列说法不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "氮的原子结构示意图：圈内+7，核外电子数2、5"
+        },
+        {
+          "key": "B",
+          "content": "N₂的电子式：:N:::N:"
+        },
+        {
+          "key": "C",
+          "content": "N₆⁴⁻和N₅⁻中N原子杂化方式为sp³"
+        },
+        {
+          "key": "D",
+          "content": "N₆⁴⁻和N₅⁻中含有大π键"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "score": 3,
+      "stem": "室温下，将Na₂CO₃溶液与过量CaSO₄固体混合，溶液pH随时间变化如图。{\"asset\":\"a_s01_p002_f01\",\"caption\":\"溶液pH随时间变化图\"}已知：Ksp(CaSO₄)=4.9×10⁻⁵，Ksp(CaCO₃)=3.4×10⁻⁹。下列说法不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "两者混合发生反应：CaSO₄(s)+CO₃²⁻(aq)⇌CaCO₃(s)+SO₄²⁻(aq)"
+        },
+        {
+          "key": "B",
+          "content": "随着反应的进行，CO₃²⁻+H₂O⇌HCO₃⁻+OH⁻逆向移动，溶液pH下降"
+        },
+        {
+          "key": "C",
+          "content": "充分反应后上层清液中 c(SO₄²⁻)/c(CO₃²⁻) 约为1.4×10⁴"
+        },
+        {
+          "key": "D",
+          "content": "0~600s内上层清液中存在：c(Na⁺)+2c(Ca²⁺)=c(HCO₃⁻)+2c(CO₃²⁻)+2c(SO₄²⁻)"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "score": 3,
+      "stem": "下列实验（图中部分夹持装置略）不能达到实验目的的是。{\"asset\":\"a_s01_p003_f02\",\"caption\":\"第8题实验装置图\"}",
+      "options": [
+        {
+          "key": "A",
+          "content": "证明羟基使苯环活化（饱和溴水滴入苯酚溶液和苯中）"
+        },
+        {
+          "key": "B",
+          "content": "除去乙酸乙酯中的少量乙酸（乙醇、浓硫酸，乙酸乙酯（乙酸））"
+        },
+        {
+          "key": "C",
+          "content": "制备Fe(OH)₃胶体（饱和FeCl₃溶液滴入沸水）"
+        },
+        {
+          "key": "D",
+          "content": "证明浓硫酸具有强氧化性（浓硫酸与铜丝加热，品红溶液，浸NaOH溶液的棉花）"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "score": 3,
+      "stem": "间接电解法合成苯甲醛的原理如图所示。{\"asset\":\"a_s01_p003_f01\",\"caption\":\"间接电解法合成苯甲醛原理图\"}下列说法不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "电极a与电源正极相连"
+        },
+        {
+          "key": "B",
+          "content": "“氧化池”中发生反应：甲苯+4Mn³⁺+H₂O→苯甲醛+4Mn²⁺+4H⁺"
+        },
+        {
+          "key": "C",
+          "content": "电解一段时间后，电解池阴极区溶液pH升高（忽略溶液体积变化）"
+        },
+        {
+          "key": "D",
+          "content": "用有机溶剂分离出苯甲醛，避免其在电解池中放电发生副反应"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "score": 3,
+      "stem": "甲醛水溶液久置会发生聚合，生成低聚甲醛，反应如下（均为放热反应）：HCHO+H₂O⇌HO—CH₂—OH；nHO—CH₂—OH⇌HO—[CH₂O]ₙ—H+(n−1)H₂O（低聚甲醛）。下列说法不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "生成低聚甲醛的过程中，发生了加成、取代反应"
+        },
+        {
+          "key": "B",
+          "content": "低聚甲醛的生成可能导致甲醛溶液出现浑浊"
+        },
+        {
+          "key": "C",
+          "content": "在回流装置中加热久置的甲醛溶液到一定温度，甲醛可再生"
+        },
+        {
+          "key": "D",
+          "content": "向久置的甲醛溶液中加入酸性KMnO₄溶液，若褪色证明甲醛有剩余"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "single_choice",
+      "score": 3,
+      "stem": "高分子材料聚芳醚腈（PEN）被广泛应用于航空航天、汽车等领域。某聚芳醚腈的合成反应如下（未配平）：{\"asset\":\"a_s01_p004_f03\",\"caption\":\"聚芳醚腈（PEN）合成反应\"}下列有关说法不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "Cl—苯环(CN)—Cl的官能团有碳氯键、氰基"
+        },
+        {
+          "key": "B",
+          "content": "HO—苯环—OH的核磁共振氢谱有三组峰"
+        },
+        {
+          "key": "C",
+          "content": "将水移出体系有利于提高合成PEN的产率"
+        },
+        {
+          "key": "D",
+          "content": "PEN中的—CN可作为交联点，生成网状结构的高分子"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "single_choice",
+      "score": 3,
+      "stem": "脱除汽车尾气中NO和CO包括以下两个反应：①2NO+CO⇌N₂O+CO₂；②N₂O+CO⇌N₂+CO₂。将恒定组成的NO和CO混合气通入不同温度的反应器，相同时间内检测物质浓度，结果如下。{\"asset\":\"a_s01_p004_f01\",\"caption\":\"左图\"}{\"asset\":\"a_s01_p004_f02\",\"caption\":\"右图\"}已知：NO的脱除率=n(转化为N₂的NO)/n(初始的NO)×100%。下列分析不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "低温不利于NO和CO的脱除"
+        },
+        {
+          "key": "B",
+          "content": "420℃，该时间段内几乎不发生反应①，主要发生反应②"
+        },
+        {
+          "key": "C",
+          "content": "450℃，该时间段内NO的脱除率约为88%"
+        },
+        {
+          "key": "D",
+          "content": "高温下NO和CO主要脱除反应为：2NO+2CO⇌N₂+2CO₂"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "single_choice",
+      "score": 3,
+      "stem": "钛酸钡(BaTiO₃)是电子陶瓷基础母体原料，超细微BaTiO₃粉体的制备方法如下：TiCl₄ —H₂C₂O₄/(NH₃·H₂O)→ 溶液1 —BaCl₂→ BaTiO(C₂O₄)₂·4H₂O沉淀 —煅烧→ BaTiO₃粉体+气体A。已知：TiCl₄+(x+2)H₂O⇌TiO₂·xH₂O+4HCl。下列说法不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "向TiCl₄中先加入H₂C₂O₄，可防止其水解生成TiO₂·xH₂O"
+        },
+        {
+          "key": "B",
+          "content": "得到溶液1的反应：TiCl₄+2H₂C₂O₄+6NH₃·H₂O=(NH₄)₂TiO(C₂O₄)₂+4NH₄Cl+5H₂O"
+        },
+        {
+          "key": "C",
+          "content": "加入过量氨水，有利于提高BaTiO(C₂O₄)₂·4H₂O的产率"
+        },
+        {
+          "key": "D",
+          "content": "“煅烧”得到的气体A是CO、CO₂和H₂O的混合物"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "single_choice",
+      "score": 3,
+      "stem": "小组同学探究Cu和物质A的反应，实验如下。{\"table\":{\"caption\":\"Cu和物质A的反应实验\",\"header\":[\"装置\",\"序号\",\"物质A\",\"实验现象\"],\"rows\":[[\"试管（上层物质A、下层铜粉）\",\"①\",\"0.6 mol·L⁻¹ Fe(NO₃)₃溶液（调pH=1）\",\"铜粉溶解，溶液变为深棕色[经检验含Fe(NO)²⁺]\"],[\"试管（上层物质A、下层铜粉）\",\"②\",\"0.6 mol·L⁻¹ FeCl₃溶液\",\"铜粉溶解，溶液变为蓝绿色\"],[\"试管（上层物质A、下层铜粉）\",\"③\",\"1.8 mol·L⁻¹ NaNO₃溶液（调pH=1）\",\"无明显变化\"]],\"notes\":\"原卷“装置”列为三行合并单元格，此处重复填写。\"}}下列分析不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "②中铜粉溶解的原因：Cu+2Fe³⁺=Cu²⁺+2Fe²⁺"
+        },
+        {
+          "key": "B",
+          "content": "①中产生NO的原因：pH=1时Cu直接将NO₃⁻还原为NO"
+        },
+        {
+          "key": "C",
+          "content": "若向③中加入FeSO₄固体，推测铜粉会溶解"
+        },
+        {
+          "key": "D",
+          "content": "①②③现象的差异不仅与物质氧化性（或还原性）强弱有关，也与反应速率有关"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "composite",
+      "score": 9,
+      "stem": "锂离子电池是目前广泛应用的二次电池。由于锂资源储量有限，科学家将目光转向钾离子电池。",
+      "parts": [
+        {
+          "id": "q015_p1",
+          "label": "（1）",
+          "type": "composite",
+          "stem": "环状碳酸酯（结构简式：O=C(−O−CH₂−CH₂−O−)）用作钾离子电池的电解液溶剂，可由CO₂与有机物X经加成反应得到。",
+          "parts": [
+            {
+              "id": "q015_p1_1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "上述环状碳酸酯中碳原子杂化方式为____。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "sp²、sp³"
+                ]
+              }
+            },
+            {
+              "id": "q015_p1_2",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "X的结构简式为____。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  {
+                    "asset": "a001",
+                    "caption": "X的结构简式"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "q015_p2",
+          "label": "（2）",
+          "type": "fill_blank",
+          "stem": "由于离子半径：K⁺____Li⁺（填“>”或“<”），在充、放电过程中，K⁺的嵌入、脱出会破坏锂离子电池正极材料的结构，应研发新的正极材料。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              ">"
+            ]
+          }
+        },
+        {
+          "id": "q015_p3",
+          "label": "（3）",
+          "type": "composite",
+          "stem": "Mn[Fe(CN)₆]可用作钾离子电池的正极材料，其晶胞结构如下图所示。{\"asset\":\"a_s01_p006_f01\",\"caption\":\"Mn[Fe(CN)₆]晶胞结构\"}",
+          "parts": [
+            {
+              "id": "q015_p3_1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "距离Mn³⁺最近的Fe³⁺有____个。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "6"
+                ]
+              }
+            },
+            {
+              "id": "q015_p3_2",
+              "label": "②",
+              "type": "short_answer",
+              "stem": "第三电离能I₃：Mn>Fe，结合原子结构解释原因：____。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "Mn²⁺的价电子排布为3d⁵，为比较稳定的半满结构；Fe²⁺的价电子排布为3d⁶，更易失去1个电子变成相对稳定的半满结构"
+                ]
+              }
+            },
+            {
+              "id": "q015_p3_3",
+              "label": "③",
+              "type": "fill_blank",
+              "stem": "Mn[Fe(CN)₆]放电后转化为K₂Mn[Fe(CN)₆]，充电时物质的变化如下：K₂Mn[Fe(CN)₆] —充电→ A —充电→ Mn[Fe(CN)₆]。充电时生成A的电极反应式____（请标注A中Fe和Mn的化合价）。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "K₂Mn[Fe(CN)₆]−e⁻=KMn[Fe(CN)₆]+K⁺（反应物中Fe、Mn均为+2价；生成物A中Mn为+2价、Fe为+3价）"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "score": 12,
+      "stem": "奥美拉唑可用于治疗十二指肠溃疡等疾病，其合成路线如下。{\"asset\":\"a_s01_p007_f01\",\"caption\":\"奥美拉唑合成路线\"}",
+      "parts": [
+        {
+          "id": "q016_p1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": "A能与FeCl₃溶液作用显紫色，A的名称是____。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "苯酚"
+            ]
+          }
+        },
+        {
+          "id": "q016_p2",
+          "label": "（2）",
+          "type": "fill_blank",
+          "stem": "A→B的化学方程式是____。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "C₆H₅OH+CH₃OH —浓硫酸/△→ C₆H₅OCH₃+H₂O"
+            ]
+          }
+        },
+        {
+          "id": "q016_p3",
+          "label": "（3）",
+          "type": "fill_blank",
+          "stem": "试剂a是____。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "浓硝酸、浓硫酸"
+            ]
+          }
+        },
+        {
+          "id": "q016_p4",
+          "label": "（4）",
+          "type": "fill_blank",
+          "stem": "满足下列条件的E的同分异构有____种。i．苯环上有两个取代基；ii．能与NaOH溶液发生反应。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "6"
+            ]
+          }
+        },
+        {
+          "id": "q016_p5",
+          "label": "（5）",
+          "type": "composite",
+          "stem": "E→G的过程：{\"asset\":\"a_s01_p007_f03\",\"caption\":\"E→G的过程\"}",
+          "parts": [
+            {
+              "id": "q016_p5_1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "M中含有的官能团有醚键、____。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "酰胺基"
+                ]
+              }
+            },
+            {
+              "id": "q016_p5_2",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "N与NaOH反应的化学方程式是____。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  {
+                    "asset": "a002",
+                    "caption": "N与NaOH反应的化学方程式"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "q016_p6",
+          "label": "（6）",
+          "type": "composite",
+          "stem": "合成目标吡啶衍生物的路线如下。{\"asset\":\"a_s01_p007_f04\",\"caption\":\"第（6）小题合成路线\"}",
+          "parts": [
+            {
+              "id": "q016_p6_1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "CH₃CHO可由CH≡CH与____（填化学式）经加成反应得到。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "H₂O"
+                ]
+              }
+            },
+            {
+              "id": "q016_p6_2",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "K转化为目标产物的同时有SO₂生成，化学方程式是____。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  {
+                    "asset": "a003",
+                    "caption": "K转化为目标产物的化学方程式"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "score": 12,
+      "stem": "电解锰渣含有MnO₂、MnCO₃、FeCO₃、CaO、SiO₂等。将电解锰渣与电解残液混合制成浆液，能在脱除烟气（含SO₂、O₂、N₂等）中SO₂的同时，实现电解锰渣的资源化利用。{\"asset\":\"a_s01_p008_f02\",\"caption\":\"电解锰渣资源化利用流程\"}",
+      "parts": [
+        {
+          "id": "q017_p1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": "上述流程中为增大反应速率采取的措施有____。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "研磨、搅拌"
+            ]
+          }
+        },
+        {
+          "id": "q017_p2",
+          "label": "（2）",
+          "type": "fill_blank",
+          "stem": "电解锰渣中的MnO₂能吸收烟气中的SO₂，反应的方程式为____。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "MnO₂+SO₂=MnSO₄"
+            ]
+          }
+        },
+        {
+          "id": "q017_p3",
+          "label": "（3）",
+          "type": "composite",
+          "stem": "电解锰渣与电解残液混合后，浆液中部分离子浓度(mol·L⁻¹)及pH在脱硫过程中的变化如下。{\"table\":{\"caption\":\"脱硫过程中部分离子浓度及pH变化\",\"header\":[\" \",\"Mn²⁺\",\"Ca²⁺\",\"Fe²⁺\",\"SO₄²⁻\",\"pH\"],\"rows\":[[\"0 min\",\"2.5×10⁻⁶\",\"3.8×10⁻⁵\",\"2.3×10⁻⁶\",\"6.6×10⁻⁴\",\"7.5\"],[\"180 min\",\"1.3×10⁻⁴\",\"2.2×10⁻⁴\",\"7.5×10⁻⁵\",\"1.7×10⁻²\",\"1.7\"]]}}",
+          "parts": [
+            {
+              "id": "q017_p3_1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "用方程式表示脱硫过程溶液pH降低的原因____。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "O₂+2SO₂+2H₂O=2H₂SO₄"
+                ]
+              }
+            },
+            {
+              "id": "q017_p3_2",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "分析浆液中Mn²⁺浓度增大的原因：i．MnO₂被SO₂还原；ii．MnO₂被Fe²⁺还原，离子方程式为____；iii．____（用离子方程式表示）。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "MnO₂+2Fe²⁺+4H⁺=Mn²⁺+2Fe³⁺+2H₂O",
+                  "MnCO₃+2H⁺=Mn²⁺+H₂O+CO₂↑"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "q017_p4",
+          "label": "（4）",
+          "type": "composite",
+          "stem": "电解获得MnO₂，装置如下图所示。{\"asset\":\"a_s01_p008_f01\",\"caption\":\"电解获得MnO₂装置\"}",
+          "parts": [
+            {
+              "id": "q017_p4_1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "滤液2在电解池____（填“阳”或“阴”）极放电产生MnO₂。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "阳"
+                ]
+              }
+            },
+            {
+              "id": "q017_p4_2",
+              "label": "②",
+              "type": "short_answer",
+              "stem": "净化过程须除去Fe²⁺。研究发现，滤液2中即使含有少量Fe²⁺，也会导致MnO₂产率大幅降低，分析原因：____。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "Fe²⁺还原MnO₂生成Fe³⁺，Fe³⁺在阴极放电又生成Fe²⁺（Fe³⁺+e⁻=Fe²⁺），上述过程不断循环"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "score": 12,
+      "stem": "石墨电极常用作惰性电极，但在电解过程中常伴有损耗（石墨的氧化和脱落）。用右图所示装置分别电解下列溶液10min（通过相同电量），记录阳极区的现象如下。{\"asset\":\"a_s01_p009_f01\",\"caption\":\"电解装置图\"}{\"table\":{\"caption\":\"电解不同溶液时阳极区的现象\",\"header\":[\"编号\",\"电解液\",\"阳极区的现象\"],\"rows\":[[\"甲\",\"1 mol·L⁻¹ Na₂SO₄\",\"有气体逸出，液体颜色不变，池底逐渐沉积黑色粉末\"],[\"乙\",\"2 mol·L⁻¹ NaOH\",\"有气体逸出，液体逐渐变为棕褐色\"],[\"丙\",\"2 mol·L⁻¹ NaCl\",\"有气体逸出，液体逐渐变为黄绿色，无黑色粉末\"]]}}",
+      "parts": [
+        {
+          "id": "q019_p1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": "甲中阳极产生气体的电极反应式是____。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "2H₂O−4e⁻=O₂↑+4H⁺"
+            ]
+          }
+        },
+        {
+          "id": "q019_p2",
+          "label": "（2）",
+          "type": "fill_blank",
+          "stem": "甲所得阳极液中有H₂O₂。某同学设计实验：向硫酸酸化的FeSO₄溶液中滴加几滴KSCN溶液，再滴入少量电解后的阳极液，溶液立即变红。该实验不能证明阳极液中含有H₂O₂，因为阳极液中还含有____（填物质）。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "O₂"
+            ]
+          }
+        },
+        {
+          "id": "q019_p3",
+          "label": "（3）",
+          "type": "composite",
+          "stem": "探究乙所得阳极液的成分。",
+          "parts": [
+            {
+              "id": "q019_p3_1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "证实该分散系是胶体：用激光笔照射阳极液，在与光束垂直的方向观察到____（填实验现象）。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "光亮的通路"
+                ]
+              }
+            },
+            {
+              "id": "q019_p3_2",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "证实阳极液中含有CO₃²⁻。{\"asset\":\"a_s01_p009_f02\",\"caption\":\"证实阳极液中含有CO₃²⁻的实验流程\"}i和ii的目的是排除OH⁻的干扰。ii中反应的离子方程式是____。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "HCO₃⁻+OH⁻=CO₃²⁻+H₂O"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "q019_p4",
+          "label": "（4）",
+          "type": "short_answer",
+          "stem": "设计实验用化学方法证明，电解时甲和丙中阳极产生的气体不同：____。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "将湿润的淀粉KI试纸分别靠近甲和丙的阳极管口，只有丙的试纸变蓝（或将带火星的木条分别靠近甲和丙的阳极管口，只有甲的火星变亮；合理即可）"
+            ]
+          }
+        },
+        {
+          "id": "q019_p5",
+          "label": "（5）",
+          "type": "composite",
+          "stem": "仪器分析表明，析氧后的石墨电极表面与新打磨的石墨电极表面相比，−OH、−COOH等含氧官能团的含量明显增加。",
+          "parts": [
+            {
+              "id": "q019_p5_1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "结合石墨晶体结构分析，电解过程中石墨粉末脱落时破坏的作用力有____。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "层内C—C共价键和层间范德华力"
+                ]
+              }
+            },
+            {
+              "id": "q019_p5_2",
+              "label": "②",
+              "type": "short_answer",
+              "stem": "与甲对比，乙中脱落的石墨更易分散成胶体的原因是____。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "碱性条件下，−COOH中和生成−COO⁻，增大了层间的斥力，使石墨粒子尺寸更小（使石墨粒子亲水性增强，更易分散）"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "pages": [
+        9
+      ]
+    }
+  ]
+}

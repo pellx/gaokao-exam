@@ -1,0 +1,1139 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2025|三模|三十五中|物理|三模",
+    "title": "2025年北京三十五中高三三模物理试题及答案",
+    "year": 2025,
+    "kind": "三模",
+    "subject": "物理",
+    "district": "西城",
+    "school": "北京市第三十五中学",
+    "variant": "三模",
+    "academic_year": "2024-2025"
+  },
+  "source": {
+    "file": "../../../../../raw/物理/2025/三模/physics-2025-mock3-xicheng-school-sanshiwuzhong.pdf",
+    "page_count": 12,
+    "sha256": "d4e63edcb101d6fb3accf82f6b212aff7c214bcc27679f8a27a25ad6e9535e5a"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "卷头科目为物理，与清单一致。",
+      "第1—8页为试题，第9—11页为原卷答案及评分参考，第12页为广告页，未转录。",
+      "第5、8、12、16(4)、20(2)c及答图4等配图按页图另作裁切声明。",
+      "原卷答案中的分步给分已写入相应子题的answer.rubric。",
+      "第13题数据表及第16(1)题数据表已按LaTeX数组形式写入题干，以符合当前schema。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "c5344a4ddc5d9b785f49cf017a5a6a258fd2762411b4e1b088ae2d1d4f94edaf",
+      "page": 9,
+      "bbox": [
+        249.7,
+        265.1,
+        391.8,
+        351.1
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "d396de9da62b7d7bc102788ba50326744d8dce3eec2f06480a6d25a706307ff0",
+      "page": 9,
+      "bbox": [
+        410.0,
+        260.0,
+        515.0,
+        375.0
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "d03f555f5112bd871001ccfede233ab5bc6ddb85c82165fbe64cd21d2e9b649f",
+      "page": 11,
+      "bbox": [
+        204.3,
+        598.5,
+        416.4,
+        720.9
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "如图1，一绝热容器被隔板K隔开成A、B两部分。已知A内有一定量的稀薄气体，B内为真空。抽开隔板K后，A内气体进入B，最终达到平衡状态。{\"asset\":\"a_s01_p001_f01\",\"caption\":\"图1\"}",
+      "options": [
+        {
+          "key": "A",
+          "content": "气体温度降低"
+        },
+        {
+          "key": "B",
+          "content": "气体内能不变"
+        },
+        {
+          "key": "C",
+          "content": "气体内能减小"
+        },
+        {
+          "key": "D",
+          "content": "气体压强增大"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "在光电效应实验中，小明用同一光电管在不同实验条件下得到了三条光电流与电压之间的关系曲线（甲、乙、丙），如图2所示。则：{\"asset\":\"a_s01_p001_f02\",\"caption\":\"图2\"}",
+      "options": [
+        {
+          "key": "A",
+          "content": "乙、丙所对应的截止频率一样大"
+        },
+        {
+          "key": "B",
+          "content": "甲光所产生光电子的最大初动能最大"
+        },
+        {
+          "key": "C",
+          "content": "甲光比乙光的频率大"
+        },
+        {
+          "key": "D",
+          "content": "乙光比丙光的波长大"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "下列四个核反应方程中，括弧中是电子的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "${}^{23}_{11}\\mathrm{Na}+(\\quad)\\to{}^{1}_{1}\\mathrm{H}+{}^{26}_{12}\\mathrm{Mg}$"
+        },
+        {
+          "key": "B",
+          "content": "${}^{234}_{90}\\mathrm{Th}\\to{}^{234}_{91}\\mathrm{Pa}+(\\quad)$"
+        },
+        {
+          "key": "C",
+          "content": "${}^{27}_{13}\\mathrm{Al}+{}^{4}_{2}\\mathrm{He}\\to(\\quad)+{}^{30}_{15}\\mathrm{P}$"
+        },
+        {
+          "key": "D",
+          "content": "${}^{16}_{8}\\mathrm{O}+{}^{1}_{0}\\mathrm{n}\\to(\\quad)+{}^{16}_{7}\\mathrm{N}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "如图甲，两列沿相反方向传播的横波，形状相当于正弦曲线的一半，上下对称，其振幅和波长都相等。它们在相遇的某一时刻会出现两列波“消失”的现象，如图乙。请判断：从此时刻开始a、b两质点将向哪个方向运动？{\"asset\":\"a_s01_p001_f03\",\"caption\":\"图甲、图乙\"}",
+      "options": [
+        {
+          "key": "A",
+          "content": "a、b都向上运动"
+        },
+        {
+          "key": "B",
+          "content": "a、b都向下运动"
+        },
+        {
+          "key": "C",
+          "content": "a向下、b向上运动"
+        },
+        {
+          "key": "D",
+          "content": "a向上、b向下运动"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": "如图所示，长为$l$的细绳上端悬于P点，下端拴一个质量为$m$的小球（可看作质点）。小球在水平面内做匀速圆周运动，细绳与竖直方向的夹角为$\\theta$，不计空气阻力，重力加速度为$g$。若细绳的长度增大为$1.5l$，仍使小球在同一水平面内做匀速圆周运动（小球距悬点的高度差不变），下列说法正确的是{\"asset\":\"a_s01_p002_c05\",\"caption\":\"图\"}",
+      "options": [
+        {
+          "key": "A",
+          "content": "小球的角速度增大为原来的1.5倍"
+        },
+        {
+          "key": "B",
+          "content": "小球的线速度增大为原来的1.5倍"
+        },
+        {
+          "key": "C",
+          "content": "小球的加速度增大为原来的1.5倍"
+        },
+        {
+          "key": "D",
+          "content": "小球对细绳的拉力变为原来的1.5倍"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": "A、B两物体的质量之比$m_A:m_B=2:1$，它们以相同的初速度$v_0$在水平面上做匀减速直线运动，直到停止，其$v-t$图像如图所示。则在此过程中，关于A、B两物体，下列说法错误的是{\"asset\":\"a_s01_p002_f01\",\"caption\":\"图\"}",
+      "options": [
+        {
+          "key": "A",
+          "content": "摩擦力的冲量之比$I_A:I_B$是$2:1$"
+        },
+        {
+          "key": "B",
+          "content": "摩擦力做功之比$W_A:W_B$是$2:1$"
+        },
+        {
+          "key": "C",
+          "content": "它们所受摩擦力之比$f_A:f_B$是$2:1$"
+        },
+        {
+          "key": "D",
+          "content": "它们与水平面之间的动摩擦因数之比$\\mu_A:\\mu_B$是$2:1$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": "如图所示，线圈A和线圈B绕在同一个铁芯P上，线圈B连接一电流表。下列选项正确的是{\"asset\":\"a_s01_p002_f03\",\"caption\":\"图\"}",
+      "options": [
+        {
+          "key": "A",
+          "content": "若A接通一直流电源瞬间，电流表中有电流通过"
+        },
+        {
+          "key": "B",
+          "content": "若A接通一直流电源瞬间，A、B线圈相互吸引"
+        },
+        {
+          "key": "C",
+          "content": "若A接一正弦交流电源，电流表中无电流通过"
+        },
+        {
+          "key": "D",
+          "content": "若A接一正弦交流电源，A和B中的磁场始终反向"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": "如图所示为模拟街头变压器通过降压给用户供电的示意图。变压器输入的交流电压可视为不变，变压器输出的低压交流电通过输电线输送给用户，定值电阻$R_0$表示输电线的电阻，变阻器$R$表示用户用电器的总电阻。若变压器为理想变压器，电表为理想电表，当接入电路的家用电器个数增加时（相当于滑动变阻器滑片下移）{\"asset\":\"a_s01_p002_c08\",\"caption\":\"图\"}",
+      "options": [
+        {
+          "key": "A",
+          "content": "$V_2$示数变大"
+        },
+        {
+          "key": "B",
+          "content": "$R_0$上的功率变小"
+        },
+        {
+          "key": "C",
+          "content": "$A_1$示数变大"
+        },
+        {
+          "key": "D",
+          "content": "$A_2$示数变小"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": "有两个经过精确校准的电压表$V_1$和$V_2$。如图，当用它们分别来测量图中的电阻$R_0$两端的电压时，读数分别为$15.3\\mathrm{V}$和$15.8\\mathrm{V}$，那么在未接上电压表时，$R_0$两端的电压可能是{\"asset\":\"a_s01_p002_f02\",\"caption\":\"图\"}",
+      "options": [
+        {
+          "key": "A",
+          "content": "$15.9\\mathrm{V}$"
+        },
+        {
+          "key": "B",
+          "content": "$15.6\\mathrm{V}$"
+        },
+        {
+          "key": "C",
+          "content": "$15.3\\mathrm{V}$"
+        },
+        {
+          "key": "D",
+          "content": "$15.2\\mathrm{V}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": "如图所示，在一个圆形区域内有垂直于圆平面的匀强磁场，现有两个质量相等、所带电荷量大小也相等的带电粒子a和b，先后以不同的速率从圆边沿的A点对准圆形区域的圆心O射入圆形磁场区域，它们穿过磁场区域的运动轨迹如图所示。粒子之间的相互作用力及所受重力和空气阻力均可忽略不计，下列说法中正确的是{\"asset\":\"a_s01_p003_f01\",\"caption\":\"图\"}",
+      "options": [
+        {
+          "key": "A",
+          "content": "b粒子在磁场中做圆周运动的周期较大"
+        },
+        {
+          "key": "B",
+          "content": "穿过磁场区域的过程a粒子运动的时间较长"
+        },
+        {
+          "key": "C",
+          "content": "穿过磁场区域的过程洛伦兹力对a做功较多"
+        },
+        {
+          "key": "D",
+          "content": "射入圆形磁场区域时a粒子的速率较大"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "single_choice",
+      "stem": "如图所示，不计质量的轻质滑轮下方悬挂重物A和B，悬挂滑轮的轻质细线竖直。开始时，重物A、B处于静止状态，释放后A、B开始运动。已知A、B的质量均为$m$，摩擦阻力和空气阻力均忽略不计，重力加速度为$g$。下列说法正确的是{\"asset\":\"a_s01_p003_f02\",\"caption\":\"图\"}",
+      "options": [
+        {
+          "key": "A",
+          "content": "拉力对A做的功等于A的动能增加量"
+        },
+        {
+          "key": "B",
+          "content": "重力对B做的功等于A、B两物体的动能增加量"
+        },
+        {
+          "key": "C",
+          "content": "细线上拉力的大小为$0.6mg$"
+        },
+        {
+          "key": "D",
+          "content": "A的加速度大小等于$0.5g$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "single_choice",
+      "stem": "如图所示，实线是竖直面内以O点为圆心的圆，MN和PQ是圆的两条相互垂直的直径，在竖直面内存在由Q点指向P点的匀强电场。从O点在竖直面内向各个方向以大小相同的初速度发射电荷量和质量完全相同的带正电小球，通过圆上各点的小球中，经过N点的小球速度最大。不计空气阻力及小球间的相互作用。小球通过圆上各点时，下列说法正确的是{\"asset\":\"a_s01_p003_c12\",\"caption\":\"图\"}",
+      "options": [
+        {
+          "key": "A",
+          "content": "通过Q点的小球，重力势能与动能之和最大"
+        },
+        {
+          "key": "B",
+          "content": "通过P点的小球，重力势能与动能之和最大"
+        },
+        {
+          "key": "C",
+          "content": "通过M点的小球，电势能与重力势能之和最小"
+        },
+        {
+          "key": "D",
+          "content": "通过N点的小球，电势能与重力势能之和最大"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "single_choice",
+      "stem": "太阳系各行星几乎在同一平面内沿同一方向绕太阳做圆周运动。当地球恰好运行到某地外行星和太阳之间，且三者几乎排成一条直线的现象，称为“行星冲日”。已知地球及各地外行星绕太阳运动的轨道半径如下表所示。根据表中信息，可以判断：$\\begin{array}{c|cccccc} & 地球 & 火星 & 木星 & 土星 & 天王星 & 海王星\\\\ \\hline 轨道半径R/\\mathrm{AU} & 1.0 & 1.5 & 5.2 & 9.5 & 19 & 30 \\end{array}$",
+      "options": [
+        {
+          "key": "A",
+          "content": "火星相邻两次冲日的时间间隔大于两年"
+        },
+        {
+          "key": "B",
+          "content": "某些地外行星一年中可能会出现两次冲日现象"
+        },
+        {
+          "key": "C",
+          "content": "天王星相邻两次冲日的时间间隔约为土星的一半"
+        },
+        {
+          "key": "D",
+          "content": "地外行星中，海王星相邻两次冲日的时间间隔最长"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "single_choice",
+      "stem": "生产流水线上常要对产品计数。图1是利用光敏电阻自动计数的示意图，A是一台发光强度可调的发光仪器，B是接收处理光信号的仪器，核心元件为光敏电阻$R_G$，特性曲线如图2所示。计数电路用来分析定值电阻$R$两端的电压变化$\\Delta U$，当$\\Delta U$大于预设值$U_H$时可以实现相应的计数功能。光敏电阻$R_G$始终会受到流水线中环境光强的影响。下列说法正确的是{\"asset\":\"a_s01_p004_f03\",\"caption\":\"图1、图2\"}",
+      "options": [
+        {
+          "key": "A",
+          "content": "仅减小A的发光强度，计数过程中$\\Delta U$将增大"
+        },
+        {
+          "key": "B",
+          "content": "仅减小环境光强，计数过程中$\\Delta U$将减小"
+        },
+        {
+          "key": "C",
+          "content": "仅增大环境光强，不会影响装置的正常运行"
+        },
+        {
+          "key": "D",
+          "content": "仅增大环境光强，适当降低$U_H$可以保证计数装置正常运行"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "composite",
+      "stem": "（8分）",
+      "score": 8,
+      "pages": [
+        4
+      ],
+      "parts": [
+        {
+          "id": "q015_1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": "用螺旋测微器测量金属丝的直径，某次示数如图15-1所示，该次测量值为______$\\mathrm{mm}$。{\"asset\":\"a_s01_p004_f01\",\"caption\":\"图15-1\"}",
+          "answer": {
+            "source": "question_document",
+            "content": "0.550"
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q015_2",
+          "label": "（2）",
+          "type": "fill_blank",
+          "stem": "如图15-2，光沿AO从真空射入某介质中，以O点为圆心、OB长度为半径画圆，与折射光线的交点为B，过B点向两介质的交界面作垂线，交点为N，BN与AO的延长线的交点为M。则该介质的折射率为$n=$______（用图中给出的线段长度的比值表示）{\"asset\":\"a_s01_p004_f02\",\"caption\":\"图15-2\"}",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{OB}{OM}$"
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q015_3",
+          "label": "（3）",
+          "type": "single_choice",
+          "stem": "下列实验中需要用到天平的是（    ）",
+          "options": [
+            {
+              "key": "A",
+              "content": "验证机械能守恒定律"
+            },
+            {
+              "key": "B",
+              "content": "验证动量守恒定律"
+            },
+            {
+              "key": "C",
+              "content": "探究弹簧弹力与形变量的关系"
+            },
+            {
+              "key": "D",
+              "content": "探究平抛运动的规律"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "B"
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q015_4",
+          "label": "（4）",
+          "type": "multiple_choice",
+          "stem": "某同学在“用油膜法估测分子直径”实验中的计算结果明显偏大，可能的原因是______。",
+          "options": [
+            {
+              "key": "A",
+              "content": "配制油酸酒精溶液时，不小心把酒精倒多了一点，导致油酸浓度偏低。"
+            },
+            {
+              "key": "B",
+              "content": "求每滴溶液的体积时，$1\\mathrm{cm}^3$溶液的滴数少记了10滴。"
+            },
+            {
+              "key": "C",
+              "content": "在计算注射器滴出的每一滴油酸酒精溶液体积后，不小心错拿了一个粗针管注射器把溶液滴在水面上，导致每滴油酸酒精溶液的体积比原来的大。"
+            },
+            {
+              "key": "D",
+              "content": "计算油膜面积时，将所有不足一格的方格都当作一个格来计算。"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "A",
+              "B"
+            ]
+          },
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "stem": "（10分）在“测定金属的电阻率”实验中，所用测量仪器均已校准。",
+      "score": 10,
+      "pages": [
+        5
+      ],
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": "用伏安法测金属丝的电阻$R_x$。实验所用器材为：电池阻（电动势$3\\mathrm{V}$，内阻约$1\\Omega$）、电流表（内阻约$0.1\\Omega$）、电压表（内阻约$3\\mathrm{k}\\Omega$）、滑动变阻器$R$（$0\\sim20\\Omega$，额定电流$2\\mathrm{A}$）、开关、导线若干。某小组同学利用以上器材正确连接好电路，进行实验测量，记录数据如下：$\\begin{array}{c|ccccccc} 次数 & 1 & 2 & 3 & 4 & 5 & 6 & 7\\\\ \\hline U/\\mathrm{V} & 0.10 & 0.30 & 0.70 & 1.00 & 1.50 & 1.70 & 2.30\\\\ I/\\mathrm{A} & 0.020 & 0.060 & 0.160 & 0.220 & 0.340 & 0.460 & 0.520 \\end{array}$ 由以上实验数据可知，他们测量$R_x$是采用图16-1中的______图（选填“甲”或“乙”）。{\"asset\":\"a_s01_p005_f03\",\"caption\":\"图16-1\"}",
+          "answer": {
+            "source": "question_document",
+            "content": "甲"
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q016_2",
+          "label": "（2）",
+          "type": "drawing",
+          "stem": "如图16-2所示是测量$R_x$的实验器材实物图，图中已连接了部分导线。请根据（2）中所选的电路图，补充完成图中实物间的连线，并使滑动变阻器的滑片P置于变阻器的左端时，在闭合开关的瞬间，电压表或电流表不至于被烧坏。{\"asset\":\"a_s01_p005_f01\",\"caption\":\"图16-2\"}",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              {
+                "asset": "a001",
+                "caption": "答图2"
+              }
+            ],
+            "rubric": [
+              {
+                "content": "如“答图2”。",
+                "score": 2
+              }
+            ]
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q016_3",
+          "label": "（3）",
+          "type": "fill_blank",
+          "stem": "这个小组的同学在坐标纸上建立$U$、$I$坐标系，如图16-3所示，图中已标出了与测量数据对应的4个坐标点。在图中根据已标出的坐标点，描绘$U-I$图线（本步骤在试卷上完成，不占分数），根据图线可得到金属丝的阻值$R_x=$______$\\Omega$（保留两位有效数字）。{\"asset\":\"a_s01_p005_f02\",\"caption\":\"图16-3\"}",
+          "answer": {
+            "source": "question_document",
+            "content": "4.3～4.7"
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q016_4",
+          "label": "（4）",
+          "type": "drawing",
+          "stem": "该小组同学利用上述相同实验器材，分别按照（1）中图甲和图乙的电路图正确连接电路和规范操作。将滑动变阻器滑片P从一端滑向另一端，探究电压表示数$U$与滑片P移动距离$x$间的关系，滑动变阻器电阻丝的总长度为$L$。请在图16-4中定性画出图甲和图乙电路对应的$U-x$关系图像，并分别用甲和乙标出。{\"asset\":\"a_s01_p005_c16_4\",\"caption\":\"图16-4\"}",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              {
+                "asset": "a002",
+                "caption": "答图4"
+              }
+            ],
+            "rubric": [
+              {
+                "content": "如“答图4”；答图4中，甲、乙两个图线分别占2分。",
+                "score": 4
+              }
+            ]
+          },
+          "pages": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "stem": "（9分）某质谱仪原理如图所示，A为粒子加速器，加速电压为$U_1$；B为速度选择器，磁场与电场正交，磁感应强度为$B_1$，两板间距离为$d$；C为偏转分离器，磁感应强度为$B_2$。现有一质量为$m$、电荷量为$+q$的粒子（不计重力），初速度为0，经A加速后，该粒子进入B恰好做匀速运动，粒子从M点进入C后做匀速圆周运动，打在底片上的N点。求：{\"asset\":\"a_s01_p006_f03\",\"caption\":\"题图\"}",
+      "score": 9,
+      "pages": [
+        6
+      ],
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "粒子进入速度选择器的速度大小$v$；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "粒子在电场中加速，根据动能定理：$qU_1=\\frac{1}{2}mv^2$。",
+                "score": 2
+              },
+              {
+                "content": "解得$v=\\sqrt{\\frac{2qU_1}{m}}$。",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q017_2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "速度选择器两板间的电压$U_2$；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "粒子在速度选择器中做匀速运动，受力平衡：$q\\frac{U_2}{d}=qvB_1$。",
+                "score": 2
+              },
+              {
+                "content": "解得$U_2=B_1d\\sqrt{\\frac{2qU_1}{m}}$。",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q017_3",
+          "label": "（3）",
+          "type": "calculation",
+          "stem": "MN的距离$L$。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "粒子在磁场中做匀速圆周运动：$qvB_2=m\\frac{v^2}{r}$。",
+                "score": 2
+              },
+              {
+                "content": "得$L=2r=\\frac{2}{B_2}\\sqrt{\\frac{2mU_1}{q}}$。",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "stem": "（9分）一般的曲线运动，尽管曲线各个位置的弯曲程度不一样，但在研究时，可以把这条曲线分割为许多很短的小段，质点在每小段的运动都可以看作圆周运动的一部分，该一小段圆周的半径为该点的曲率半径。这样，在分析质点经过曲线上某位置的运动时，就可以采用圆周运动的分析方法来处理了。小珂发现游乐场的过山车轨道不是圆形轨道而是“水滴形”轨道（如图1），小珂设计了如图2所示的过山车模型，质量为$m$的小球在A点由静止释放沿倾斜轨道AB下滑，经水平轨道BC进入半径$R_1=0.8\\mathrm{m}$的圆形轨道，恰能做完整的圆周运动；再经水平轨道CE进入“水滴形”曲线轨道EFG，E点的曲率半径$R_2=2\\mathrm{m}$，“水滴形”轨道最高点F与圆形轨道最高点D等高。忽略所有轨道摩擦力，各轨道都平滑连接，“水滴形”轨道左右对称，$g$取$10\\mathrm{m/s^2}$。{\"asset\":\"a_s01_p006_f02\",\"caption\":\"图1\"}{\"asset\":\"a_s01_p006_f01\",\"caption\":\"图2\"}",
+      "score": 9,
+      "pages": [
+        6
+      ],
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "求小球释放点A距离水平面的高度$H$。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "小球在D点，向心加速度$a_D$大小为$g$，由牛顿第二定律有$mg=m\\frac{v_D^2}{R_1}$。",
+                "score": 1
+              },
+              {
+                "content": "由A到D，由机械能守恒定律有$mgH=\\frac{1}{2}mv_D^2+2mgR_1$。",
+                "score": 1
+              },
+              {
+                "content": "解得$H=2\\mathrm{m}$。",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q018_2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "在圆形轨道上运动时，小球在最低点C与最高点D的向心加速度大小的差值。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "由A到C，由机械能守恒定律有$mgH=\\frac{1}{2}mv_C^2$。",
+                "score": 1
+              },
+              {
+                "content": "在圆轨道上C点，向心加速度$a_C=\\frac{v_C^2}{R_1}=5g$。",
+                "score": 1
+              },
+              {
+                "content": "可得$a_C-a_D=4g=40\\mathrm{m/s^2}$。",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q018_3",
+          "label": "（3）",
+          "type": "calculation",
+          "stem": "在“水滴形”轨道EFG上运动时，小球的向心加速度大小为一个定值，求“水滴形”轨道EFG上任意一点的曲率半径$r$随距地面高度$h$变化的函数表达式（即：用$h$和$R_1$表示$r$）。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "小球在E点，向心加速度$a_E=\\frac{v_E^2}{R_2}$，及$mgH=\\frac{1}{2}mv_E^2$，解得$a_E=2g$。",
+                "score": 1
+              },
+              {
+                "content": "由题意可知，小球在轨道EFG上任意一点的向心加速度均为$2g$。设小球运动到距地面高为$h$处，速度大小为$v$，由机械能守恒：$mgH=\\frac{1}{2}mv^2+mgh$。",
+                "score": 1
+              },
+              {
+                "content": "又$\\frac{v^2}{r}=2g$，解得$r=2.5R_1-h$或$r=2-h$。",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "stem": "（10分）当磁场相对于导体运动时，会带动导体一起运动，这种作用称为“电磁驱动”。“电磁驱动”在生产生活中有着非常广泛的应用。",
+      "score": 10,
+      "pages": [
+        7
+      ],
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "如图1所示，两条相距$L=1\\mathrm{m}$的平行金属导轨位于同一水平面内，其左端接一阻值为$R_0=2\\Omega$的电阻。矩形匀强磁场区域的磁感应强度大小为$B_0=1\\mathrm{T}$、方向竖直向下，金属杆ab位于磁场区域内且静置在导轨上。若磁场区域以速度$v_0=6\\mathrm{m/s}$匀速向右运动，金属杆会在安培力的作用下运动起来。除$R_0$外其它电阻不计。请判断金属杆中的感应电流方向，并计算金属杆初始时电流$I_0$的大小。{\"asset\":\"a_s01_p007_f02\",\"caption\":\"图1\"}",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "磁场向右运动，相当于磁场不动、导体向左运动，根据右手定则，判断流经金属杆的电流方向是由a指向b。",
+                "score": 1
+              },
+              {
+                "content": "初始时，感应电动势$E_0=B_0Lv_0$。",
+                "score": 1
+              },
+              {
+                "content": "根据闭合电路欧姆定律，有$I_0=\\frac{E_0}{R_0}=3\\mathrm{A}$。",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "q019_2",
+          "label": "（2）",
+          "type": "composite",
+          "stem": "某种磁悬浮列车的驱动系统可简化为如下模型：固定在列车下端的动力绕组可视为一个矩形纯电阻金属框，电阻为$R$，金属框置于$xOy$平面内，长为$l$的MN边平行于$y$轴，宽为$d$的NP边平行于$x$轴，如图2所示。列车轨道沿$Ox$方向，轨道区域内存在垂直于金属框平面的磁场，磁感应强度$B$沿$Ox$方向按正弦规律分布，其空间周期为$\\lambda$，最大值为$B_m$，如图3所示，且金属框同一长边上各处的磁感应强度均相同。当整个磁场以速度$v$沿$Ox$方向匀速平移时，磁场对金属框的作用力充当驱动力，使列车沿$Ox$方向加速行驶。某时刻，列车速度为$v'$（$v'<v$），MN边所在位置的磁感应强度恰为$B_m$。设在短暂时间内，MN、PQ边所在位置的磁感应强度随时间的变化可以忽略，并忽略一切阻力。{\"asset\":\"a_s01_p007_f03\",\"caption\":\"图2\"}{\"asset\":\"a_s01_p007_f01\",\"caption\":\"图3\"}",
+          "pages": [
+            7
+          ],
+          "parts": [
+            {
+              "id": "q019_2a",
+              "label": "a",
+              "type": "calculation",
+              "stem": "若$d=\\frac{3\\lambda}{4}$，求此刻列车的驱动力$F$的大小；",
+              "answer": {
+                "source": "question_document",
+                "rubric": [
+                  {
+                    "content": "由于此刻MN边所在位置的磁感应强度为$B_m$，且$d=\\frac{3\\lambda}{4}$，故PQ边处于磁感应强度为0的位置。回路中的电动势$E=B_m l(v-v')$。",
+                    "score": 1
+                  },
+                  {
+                    "content": "电流$I=\\frac{E}{R}$；MN边受的安培力$F_{\\text{安}}=IlB_m$，PQ边受的安培力为0。",
+                    "score": 1
+                  },
+                  {
+                    "content": "所以$F=F_{\\text{安}}=\\frac{B_m^2l^2(v-v')}{R}$。",
+                    "score": 1
+                  }
+                ]
+              },
+              "pages": [
+                7
+              ]
+            },
+            {
+              "id": "q019_2b",
+              "label": "b",
+              "type": "calculation",
+              "stem": "为使列车在此刻能获得最大驱动力，请写出$\\lambda$与$d$之间应满足的关系式，并计算最大驱动力的瞬时功率$P_m$。",
+              "answer": {
+                "source": "question_document",
+                "rubric": [
+                  {
+                    "content": "为使列车在此刻能获得最大驱动力，PQ边应位于磁场中磁感应强度负向最大值的位置，即$\\lambda/2$的奇数倍，所以$d=(2k-1)\\frac{\\lambda}{2}$（$k=1,2,3,\\ldots$）。",
+                    "score": 1
+                  },
+                  {
+                    "content": "此时回路总电动势为$E_m=2B_ml(v-v')$。",
+                    "score": 1
+                  },
+                  {
+                    "content": "电流$I_m=\\frac{E_m}{R}$，MN、PQ每条边所受的安培力为$F=I_mlB_m$；金属框受到的总驱动力为$F_{\\text{驱}}=2F_m=\\frac{4B_m^2l^2(v-v')}{R}$。",
+                    "score": 1
+                  },
+                  {
+                    "content": "最大驱动力的瞬时功率$P_m=F_{\\text{驱}}v'=\\frac{4B_m^2l^2(vv'-v'^2)}{R}$。",
+                    "score": 1
+                  }
+                ]
+              },
+              "pages": [
+                7
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "stem": "（12分）电荷的定向移动形成电流。已知电子质量为$m$，元电荷为$e$。",
+      "score": 12,
+      "pages": [
+        8
+      ],
+      "parts": [
+        {
+          "id": "q020_1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "如图1所示，两个截面不同的均匀铜棒接在电路中通以稳恒电流，已知电子定向移动通过导体横截面A形成的电流为$I_1$。求$\\Delta t$时间内通过导体横截面B的电子数$N$。{\"asset\":\"a_s01_p008_f01\",\"caption\":\"图1\"}",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "根据$I=\\frac{\\Delta Q}{\\Delta t}$，得单位时间通过导体横截面A的电子数$n_1=\\frac{I_1}{e}$。",
+                "score": 1
+              },
+              {
+                "content": "因为单位时间通过导体横截面A的电子数与通过导体横截面B的电子数相等，所以时间$\\Delta t$内通过导体横截面B的电子数$N=n_1\\Delta t=\\frac{I_1}{e}\\Delta t$。",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q020_2",
+          "label": "（2）",
+          "type": "composite",
+          "stem": "真空中一对半径均为$R_1$的圆形金属板P、Q圆心正对平行放置，两板距离为$d$，Q板中心镀有一层半径为$R_2$（$R_2<R_1$）的圆形锌金属薄膜。Q板受到紫外线持续照射后，锌薄膜中的电子可吸收光的能量而逸出。现将两金属板P、Q与两端电压$U_{PQ}$可调的电源、灵敏电流计G连接成如图2所示的电路。已知单位时间内从锌薄膜中逸出的光电子数为$n$、逸出时的最大动能为$E_{km}$，且光电子逸出的方向各不相同。忽略光电子的重力以及光电子之间的相互作用，不考虑平行板的边缘效应，光照条件保持不变，只有锌金属薄膜发生光电效应。{\"asset\":\"a_s01_p008_f02\",\"caption\":\"图2\"}",
+          "pages": [
+            8
+          ],
+          "parts": [
+            {
+              "id": "q020_2a",
+              "label": "a",
+              "type": "calculation",
+              "stem": "调整电源两端电压，使灵敏电流计示数恰好为零，求此时电压$U_c$。",
+              "answer": {
+                "source": "question_document",
+                "rubric": [
+                  {
+                    "content": "以具有最大动能且沿垂直金属板运动的电子为研究对象，若其刚到达P板时速度刚好减小到0，则不会有电子经过灵敏电流计G，此为$I$为零的临界情况，意味着$U_{PQ}<0$。根据动能定理，光电子由Q板到P板的过程中，有$-eU_c=0-E_{km}$。",
+                    "score": 1
+                  },
+                  {
+                    "content": "得$U_c=\\frac{E_{km}}{e}$。",
+                    "score": 1
+                  }
+                ]
+              },
+              "pages": [
+                8
+              ]
+            },
+            {
+              "id": "q020_2b",
+              "label": "b",
+              "type": "calculation",
+              "stem": "实验发现，当$U_{PQ}$大于或等于某一电压值$U_m$时灵敏电流计示数始终为最大值$I_m$，求$I_m$和$U_m$。",
+              "answer": {
+                "source": "question_document",
+                "rubric": [
+                  {
+                    "content": "当$U_{PQ}>0$时，若从锌膜边缘平行Q板射出的动能最大的光电子做匀变速曲线（类平抛）运动，刚好能到达P板边缘时，则所有电子均能到达P板，此时电源两端电压为$U_m$。设电子的初速度为$v$、运动时间为$t$。",
+                    "score": 1
+                  },
+                  {
+                    "content": "电流的最大值$I_m=ne$。",
+                    "score": 1
+                  },
+                  {
+                    "content": "根据牛顿第二定律，光电子运动的加速度$a=\\frac{eU_m}{md}$。",
+                    "score": 1
+                  },
+                  {
+                    "content": "平行于金属板方向的运动有$R_1-R_2=vt$。",
+                    "score": 1
+                  },
+                  {
+                    "content": "垂直于金属板方向的运动有$d=\\frac{1}{2}at^2$。",
+                    "score": 1
+                  },
+                  {
+                    "content": "光电子最大动能与初速度关系$E_{km}=\\frac{1}{2}mv^2$；联立可得$U_m=\\frac{4d^2E_{km}}{e(R_1-R_2)^2}$。",
+                    "score": 1
+                  }
+                ]
+              },
+              "pages": [
+                8
+              ]
+            },
+            {
+              "id": "q020_2c",
+              "label": "c",
+              "type": "drawing",
+              "stem": "保持$R_2$不变，仅改变$R_1$的大小，结合（2）a和（2）b的结论，在图3中分别定性画出当$R_1=2R_2$时$I$随$U_{PQ}$变化的图线①和当$R_1=4R_2$时$I$随$U_{PQ}$变化的图线②。{\"asset\":\"a_s01_p008_c20_3\",\"caption\":\"图3\"}",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  {
+                    "asset": "a003",
+                    "caption": "答图2"
+                  }
+                ],
+                "rubric": [
+                  {
+                    "content": "结合上述结论，可定性画出$I$随$U_{PQ}$变化的图线如答图2。",
+                    "score": 2
+                  }
+                ]
+              },
+              "pages": [
+                8
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

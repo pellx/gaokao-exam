@@ -1,0 +1,670 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2026|三模|海淀进修实验学校|数学|三模",
+    "title": "2026北京海淀进修实验学校高三三模数学试题及答案",
+    "year": 2026,
+    "kind": "三模",
+    "subject": "数学",
+    "district": "海淀",
+    "school": "海淀进修实验学校",
+    "variant": "三模",
+    "academic_year": "2025-2026"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2026/三模/math-2026-mock3-haidian-school-haidianjinxiushiyanxuexiao.pdf",
+    "page_count": 6,
+    "sha256": "e8f570a78dd35808db94b5ff89530ddf4585a3a559250de17263c252e82f14d9"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "已对照第1—5页页图核对题干、公式、选项及配图；第6页为平台广告页，已整体剔除。",
+      "源卷正文为试题，未见答案、评分参考或解析；虽标题含“及答案”，本卷未转录任何答案。",
+      "第1页选择题第1题的集合条件经页图核对为 $|\\frac{1}{x}\\le1$ 外侧集合符号形式，不是对 $\\frac1x$ 取绝对值。",
+      "保留原题号1—21及各小问编号，未补写分值；选择题与填空题仅按卷头明确标出的每小题分值记录score。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "1e4cb656ce58706a2b4d53feb57c1db86758e5c0885be954ff306c6de94d3656",
+      "page": 2,
+      "bbox": [
+        54.5,
+        150.8,
+        215.6,
+        284.5
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "884d6b8ac3b3c12cdc881613b33c596ba0898887c07786d97088376a1dfaace4",
+      "page": 3,
+      "bbox": [
+        52.4,
+        97.4,
+        184.0,
+        213.6
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "e37bd199b64c4d58d2bb1dd6db7b7bec8d9216062793c250189230f21910376a",
+      "page": 3,
+      "bbox": [
+        52.8,
+        605.7,
+        182.3,
+        687.3
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "已知集合 $A=\\left\\{x\\left|\\frac{1}{x}\\le1\\right.\\right\\}$，则 $\\complement_{\\mathbf R}A=$（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\{x|x<1\\}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\{x|0<x<1\\}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\{x|0\\le x<1\\}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\{x|x\\le0\\text{或}x>1\\}$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "抛物线的准线方程是 $y=-1$，则抛物线的标准方程是（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$x^2=4y$"
+        },
+        {
+          "key": "B",
+          "content": "$x^2=-4y$"
+        },
+        {
+          "key": "C",
+          "content": "$y^2=4x$"
+        },
+        {
+          "key": "D",
+          "content": "$y^2=-4x$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "已知复数 $(x+i)(1-i)=yi$，$x\\in\\mathbf R$，$y\\in\\mathbf R$，则复数 $x+yi$ 的虚部是（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-i$"
+        },
+        {
+          "key": "B",
+          "content": "$-1$"
+        },
+        {
+          "key": "C",
+          "content": "$2$"
+        },
+        {
+          "key": "D",
+          "content": "$-2$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "以下函数既是偶函数又在 $(0,+\\infty)$ 上单调递增的是（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$f(x)=-\\cos x$"
+        },
+        {
+          "key": "B",
+          "content": "$f(x)=x|x|$"
+        },
+        {
+          "key": "C",
+          "content": "$f(x)=|\\lg x|$"
+        },
+        {
+          "key": "D",
+          "content": "$f(x)=e^x+e^{-x}$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": "从原点向圆 $x^2+y^2-12y+27=0$ 作两条切线，则该圆夹在两条切线间的劣弧长为（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\pi$"
+        },
+        {
+          "key": "B",
+          "content": "$2\\pi$"
+        },
+        {
+          "key": "C",
+          "content": "$4\\pi$"
+        },
+        {
+          "key": "D",
+          "content": "$6\\pi$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": "设 $\\{b_n\\}$ 是公差为 $1$ 的等差数列，且 $b_n=a_{n+1}+a_n$，若 $a_1=1$，则 $a_{2027}=$（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$2026$"
+        },
+        {
+          "key": "B",
+          "content": "$2027$"
+        },
+        {
+          "key": "C",
+          "content": "$1013$"
+        },
+        {
+          "key": "D",
+          "content": "$1014$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": "在平面直角坐标系中角 $\\theta$ 的顶点在原点，始边与 $x$ 轴正半轴重合，则“角 $\\theta$ 终边在第二象限”是“$\\sin\\theta>\\cos\\theta>\\tan\\theta$”的（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充分必要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": [
+        "高三教学楼门口张贴着“努力的力量”的宣传栏，勉励着同学们专心学习，每天进步一点点，时间会给我们带来惊喜．如果每天的进步率都是 $2\\%$，那么一年后是 $(1+2\\%)^{365}\\approx1377.4$，如果每天的落后率都是 $2\\%$，那么一年后是 $(1-2\\%)^{365}\\approx0.0006$，一年后“进步”是“落后”的 $\\frac{1.02^{365}}{0.98^{365}}\\approx230$ 万倍，现张三同学每天进步 $20\\%$，李四同学每天落后 $10\\%$，假设开始两人相当，则大约（　　）天后，张三超过李四的 $100$ 倍．",
+        "（参考数据：$\\lg2\\approx0.301$，$\\lg3\\approx0.478$）",
+        {
+          "asset": "a001",
+          "caption": "图1"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$7$"
+        },
+        {
+          "key": "B",
+          "content": "$17$"
+        },
+        {
+          "key": "C",
+          "content": "$27$"
+        },
+        {
+          "key": "D",
+          "content": "$37$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": "已知 $\\triangle ABC$ 是边长为 $6$ 的等边三角形，点 $D$ 是 $AB$ 的中点，点 $G$ 是线段 $CD$ 上一点，满足 $\\overrightarrow{AG}=\\lambda\\overrightarrow{AB}+\\frac{1}{5}\\overrightarrow{AC}$，则 $\\overrightarrow{GA}\\cdot\\overrightarrow{AC}=$（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-\\frac{72}{5}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{36}{5}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac{72}{5}$"
+        },
+        {
+          "key": "D",
+          "content": "$-\\frac{36}{5}$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": "高斯是德国著名的数学家，近代数学奠基者之一，享有“数学王子”的称号，为了纪念数学家高斯，我们把函数 $y=[x](x\\in\\mathbf R)$ 称为高斯函数，其中 $[x]$ 表示不超过 $x$ 的最大整数，如 $[1.1]=1$，$[-1.1]=-2$，则点集 $P=\\{(x,y)|[x]^2+[y]^2=1\\}$ 所表示的平面区域的面积是（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$2$"
+        },
+        {
+          "key": "B",
+          "content": "$\\pi$"
+        },
+        {
+          "key": "C",
+          "content": "$4$"
+        },
+        {
+          "key": "D",
+          "content": "$6$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "stem": "若 $(1-2x)^4=a_0+a_1x+a_2x^2+a_3x^3+a_4x^4$，则 $a_1+a_3=$______．",
+      "score": 5,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "stem": "若双曲线 $C_1:\\frac{x^2}{4}-\\frac{y^2}{2}=1$ 与 $C_2:\\frac{y^2}{a^2}-\\frac{x^2}{b^2}=1$ 具有相同的渐近线，则 $C_2$ 的离心率为______．",
+      "score": 5,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "stem": "已知函数 $f(x)=\\cos\\left(x+\\frac{\\pi}{4}\\right)\\cos\\left(x-\\frac{\\pi}{4}\\right)$，则 $f(x)$ 的最大值为______，将函数 $f(x)$ 图象向右平移 $\\varphi$ 个单位 $(0<\\varphi<\\frac{\\pi}{2})$ 得到函数 $g(x)$，若对任意 $x\\in\\mathbf R$，都有 $g(x)+g(-x)=0$ 成立，则常数 $\\varphi$ 的最小值为______．",
+      "score": 5,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "stem": [
+        "鲁班锁是中国传统的智力玩具，起源于中国古代建筑中首创的榫卯结构，它的外观是如图所示的十字立方体，其上下、左右、前后完全对称，六根完全一样的正四棱柱体分成三组，经 $90^\\circ$ 榫卯起来．若正四棱柱的高为 $8$，底面正方形的边长为 $2$，现将该鲁班锁放进一个球形容器内，则该球形容器（容器壁的厚度忽略不计）的体积的最小值为______．",
+        {
+          "asset": "a002",
+          "caption": "图1"
+        }
+      ],
+      "score": 5,
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "stem": "已知函数 $f(x)=\\begin{cases}1-|2x-3|,&1\\le x\\le2,\\\\ \\frac12 f\\left(\\frac{x}{2}\\right),&x>2,\\end{cases}$ 则下列说法中所有正确的序号是______．\n①$f(1024)=0$\n②若函数 $y=f(x)-kx$ 有 $4$ 个零点，则实数 $k$ 的取值范围为 $\\left(\\frac{1}{24},\\frac{1}{6}\\right)$\n③当 $x\\in[2^{n-1},2^n](n\\in\\mathbf N^*)$ 时，函数 $f(x)$ 的图象与 $x$ 轴围成的图形的面积为 $1$\n④对于实数 $x\\in[1,+\\infty)$，不等式 $2xf(x)-3\\le0$ 恒成立",
+      "score": 5,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "stem": "在 $\\triangle ABC$ 中，角 $A,B,C$ 所对的边为 $a,b,c$，已知 $\\sqrt{3}a\\sin B=b\\cos A+b$．",
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "求 $A$；",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q016_2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "若 $a=7$，从条件①、条件②、条件③这三个条件中选择一个作为已知，使得 $\\triangle ABC$ 存在，求 $\\triangle ABC$ 最长边上高线的长．\n条件①：$\\sin C=\\frac{5\\sqrt3}{14}$；条件②：$\\triangle ABC$ 的面积为 $10\\sqrt3$；条件③：$b=10$．",
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "stem": [
+        "如图，已知三棱柱 $ABC-A_1B_1C_1$ 中，$\\triangle ABC$ 为正三角形，点 $E$ 在棱 $AB$ 上，$BC_1\\parallel$ 平面 $A_1EC$．",
+        {
+          "asset": "a003",
+          "caption": "图1"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "（1）",
+          "type": "proof",
+          "stem": "求证：$E$ 为 $AB$ 的中点；",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q017_2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "若平面 $A_1B_1C_1\\perp$ 平面 $A_1ACC_1$，侧面 $A_1ACC_1$ 为矩形，$AC=2$，$AA_1=\\sqrt2$，求直线 $BC$ 与平面 $A_1EC$ 所成角的正弦值及点 $B_1$ 到平面 $A_1EC$ 的距离．",
+          "pages": [
+            3,
+            4
+          ]
+        }
+      ],
+      "pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "stem": [
+        "无人驾驶技术是汽车研发领域的一个重要方向．某学校技术俱乐部研发了一个感知路况障碍的小汽车模型，该模型通过三个传感器共同判断路段是否有路障．在对该模型进行测试中，该俱乐部同学寻找了 $80$ 个不同的路段作为测试样本，数据如下表：",
+        {
+          "table": {
+            "caption": "路况测试数据",
+            "header": [
+              "测试结果真实路况",
+              "传感器1有障碍",
+              "传感器1无障碍",
+              "传感器1无法识别",
+              "传感器2有障碍",
+              "传感器2无障碍",
+              "传感器2无法识别",
+              "传感器3有障碍",
+              "传感器3无障碍",
+              "传感器3无法识别"
+            ],
+            "rows": [
+              [
+                "无障碍",
+                "4",
+                "15",
+                "1",
+                "1",
+                "15",
+                "4",
+                "8",
+                "12",
+                "0"
+              ],
+              [
+                "有障碍",
+                "40",
+                "10",
+                "10",
+                "45",
+                "5",
+                "10",
+                "45",
+                "10",
+                "5"
+              ]
+            ]
+          }
+        },
+        "假设用频率估计概率，且三个传感器对路况的判断相互独立．"
+      ],
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "从这 $80$ 个路段中随机抽取一个路段，求传感器1对该路况判断正确的概率；",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q018_2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "从这 $80$ 个路段中随机抽取一个有障碍的路段进行测试，设 $X$ 为传感器1和传感器2判断正确的传感器个数，求 $X$ 的分布列和数学期望；",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q018_3",
+          "label": "（3）",
+          "type": "calculation",
+          "stem": "现有一辆小汽车同时装载了以上 $3$ 种传感器．在通过某路段时，只要 $3$ 个传感器中一个判断有障碍或无法识别，则小汽车减速．那么是否可以通过提高传感器3的判断正确率，使得小汽车在无障碍的道路上减速的概率小于 $\\frac12$？（结论不要求证明）",
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "stem": "已知椭圆 $E:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的离心率为 $\\frac{\\sqrt3}{2}$，$A,B$ 为椭圆的左、右顶点，$C$ 为椭圆的上顶点，线段 $AC$ 的长为 $\\sqrt5$．",
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "求椭圆 $E$ 的方程；",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q019_2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "$P$ 为椭圆上一点，直线 $AC$ 与直线 $PB$ 交于点 $Q$，直线 $PC$ 与 $x$ 轴交于点 $T$，设直线 $PB,QT$ 的斜率分别为 $k_1,k_2$，求 $\\frac{2k_1+1}{2k_2}$ 的值．",
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "stem": "已知函数 $f(x)=ae^{2x}+(a-2)e^x-x(a\\in\\mathbf R)$．",
+      "parts": [
+        {
+          "id": "q020_1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "当 $a=0$ 时，求 $f(x)$ 在 $(0,f(0))$ 处的切线方程；",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q020_2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "讨论 $f(x)$ 的单调性；",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q020_3",
+          "label": "（3）",
+          "type": "calculation",
+          "stem": "若 $f(x)$ 有两个零点，求实数 $a$ 的取值范围．",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "stem": "已知 $n$ 项数列 $A_n:a_1,a_2,\\cdots,a_n(n\\ge3)$，满足 $\\forall i\\ne j$ 有 $a_i\\ne a_j$．若变换 $T$ 满足 $\\forall i\\in\\{1,2,\\cdots,n\\}$，有 $T(a_i)\\in\\{a_1,a_2,\\cdots,a_n\\}$，且 $\\forall i\\ne j$ 有 $T(a_i)\\ne T(a_j)$，则称数列 $T(A_n):T(a_1),T(a_2),\\cdots,T(a_n)$ 是数列 $A_n$ 的一个排列．$\\forall i\\in\\{1,2,\\cdots,n\\}$，记 $T(a_i)=T^1(a_i)$，$T^{k+1}(a_i)=T(T^k(a_i))(k\\in\\mathbf N_+)$，如果 $k$ 是满足 $T^k(a_i)=a_{n+1-i}(\\forall i\\in\\{1,2,\\cdots,n\\})$ 的最小正整数，称数列 $A_n$ 存在 $k$ 阶逆序排列，称 $T$ 是 $A_n$ 的 $k$ 阶逆序变换．",
+      "parts": [
+        {
+          "id": "q021_1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "已知数列 $A_4:1,2,3,4$，数列 $T(A_4):3,1,4,2$，求 $T^2(A_4),T^4(A_4)$；",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q021_2",
+          "label": "（2）",
+          "type": "proof",
+          "stem": "证明：对于 $4$ 项数列 $A_4$，不存在 $3$ 阶逆序变换；",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q021_3",
+          "label": "（3）",
+          "type": "calculation",
+          "stem": "若 $n$ 项数列 $A_n$ 存在 $3$ 阶逆序变换，求 $n$ 的最小值．",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    }
+  ]
+}

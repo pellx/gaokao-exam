@@ -1,0 +1,1167 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2024|三模|十一学校|数学|三模",
+    "title": "2024北京十一学校高三三模数学试题及答案",
+    "year": 2024,
+    "kind": "三模",
+    "subject": "数学",
+    "district": "海淀",
+    "school": "十一学校",
+    "variant": "三模",
+    "academic_year": "2023-2024"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2024/三模/math-2024-mock3-haidian-school-shiyixuexiao.pdf",
+    "page_count": 16,
+    "sha256": "f10043987619b0f170e369cf00b1d28c0c2b39b366d584d49c887d478bfd468e"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "实际核对页：p1-p15 的文本与页图；p16 为广告页，未转录。",
+      "p1 第3题在 OCR 文本中缺失，已按页图补全题干与选项；第1页页眉虽题“参考答案”，但含试题1-10。",
+      "p5-p15 为答案与解析，已并入各题 answer/analysis；只按原卷内容转录，未补分值。",
+      "第9题图引用 a_s01_p001_f01（候选 q_hint 标为8，按页图归属第9题）。",
+      "第12题图引用 a_s01_p002_f02（候选 q_hint 标为11）；第15题图引用 a_s01_p002_f01。",
+      "第9题答案页与题干页均有函数图；本题只引用题干页函数图。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "26151df88cd5ecefe3968d7205e2f2c674797e140612f0ee5a844bd1a3bf36e7",
+      "page": 1,
+      "bbox": [
+        411.3,
+        536.2,
+        574.4,
+        658.2
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "3abeaa6112c9d0023d04c930bb42d2724a672fbf199ba58df3a23b0a7afd4898",
+      "page": 2,
+      "bbox": [
+        432.9,
+        71.7,
+        563.1,
+        188.6
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "62731657eeccca55e2c3c0610c188ecd02bd9434031e969a5018d8fac9392daa",
+      "page": 2,
+      "bbox": [
+        422.6,
+        409.0,
+        565.2,
+        549.2
+      ]
+    },
+    "a004": {
+      "path": "assets/a004.png",
+      "kind": "image",
+      "sha256": "df0f6926366f82dd30a75bf931d68b48363bf55a9eb4087820eb4e2537b809e1",
+      "page": 3,
+      "bbox": [
+        443.5,
+        22.6,
+        572.0,
+        155.3
+      ]
+    },
+    "a005": {
+      "path": "assets/a005.png",
+      "kind": "image",
+      "sha256": "55feef5ed960977bac423a16d8bccad54ca184e978c8426ca1c73719da498aa6",
+      "page": 4,
+      "bbox": [
+        393.5,
+        7.9,
+        575.5,
+        153.9
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "若复数 $z=a-1+5(a+1)i$ 为纯虚数，其中 $a\\in\\mathbb{R}$，$i$ 为虚数单位，则 $\\dfrac{a+i^5}{1-ai}=$（　　）。",
+      "options": [
+        {
+          "key": "A",
+          "content": "$i$"
+        },
+        {
+          "key": "B",
+          "content": "$-i$"
+        },
+        {
+          "key": "C",
+          "content": "$1$"
+        },
+        {
+          "key": "D",
+          "content": "$-1$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "analysis": "由 $z=a-1+5(a+1)i$ 是纯虚数可知 $a=1$，所以 $\\dfrac{a+i^5}{1-ai}=\\dfrac{1+i}{1-i}=\\dfrac{(1+i)^2}{2}=i$。答案 A。",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知 $A=\\{x|\\log_2(x-1)\\le 1\\}$，$B=\\{x||x-3|>2\\}$，则 $A\\cap B=$（　　）。",
+      "options": [
+        {
+          "key": "A",
+          "content": "空集"
+        },
+        {
+          "key": "B",
+          "content": "$\\{x|x\\le 3或x>5\\}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\{x|x\\le 3或x>5且x\\ne 1\\}$"
+        },
+        {
+          "key": "D",
+          "content": "以上都不对"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "analysis": "$A=\\{x|\\log_2(x-1)\\le \\log_2 2\\}=\\{x|1<x\\le 3\\}$，$B=\\{x|x<1或x>5\\}$，所以 $A\\cap B=\\varnothing$。答案 A。",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知向量 $\\vec a=(1,1)$，$\\vec b=(1,-1)$，若 $(\\vec a+\\lambda\\vec b)\\perp(\\vec a+\\mu\\vec b)$，则（　　）。",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\lambda+\\mu=1$"
+        },
+        {
+          "key": "B",
+          "content": "$\\lambda+\\mu=-1$"
+        },
+        {
+          "key": "C",
+          "content": "$\\lambda\\mu=1$"
+        },
+        {
+          "key": "D",
+          "content": "$\\lambda\\mu=-1$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "analysis": "因为 $\\vec a=(1,1)$，$\\vec b=(1,-1)$，所以 $\\vec a+\\lambda\\vec b=(1+\\lambda,1-\\lambda)$，$\\vec a+\\mu\\vec b=(1+\\mu,1-\\mu)$。由垂直可得 $(1+\\lambda)(1+\\mu)+(1-\\lambda)(1-\\mu)=0$，整理得 $\\lambda\\mu=-1$。故选 D。",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知 $m,n$ 是两条直线，$\\alpha$ 是一个平面，且 $m//\\alpha$，那么“$m\\perp n$”是“$n\\perp\\alpha$”的（　　）。",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分而不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要而不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充分必要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "analysis": "由 $m,n$ 是两条直线，$\\alpha$ 是一个平面且 $m//\\alpha$，如果 $m\\perp n$，可推得 $n//\\alpha$ 或 $n\\subset\\alpha$、$n$ 与 $\\alpha$ 相交等情形；反之，如果 $n\\perp\\alpha$，可推得 $m\\perp n$。所以“$m\\perp n$”是“$n\\perp\\alpha$”的必要不充分条件。故选 B。",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "数列 $\\{a_n\\}$ 是等差数列，$\\{b_n\\}$ 是各项均为正数的等比数列，公比 $q>1$ 且 $a_5=b_5$，则（　　）。",
+      "options": [
+        {
+          "key": "A",
+          "content": "$a_3+a_7>b_4+b_6$"
+        },
+        {
+          "key": "B",
+          "content": "$a_3+a_7\\ge b_4+b_6$"
+        },
+        {
+          "key": "C",
+          "content": "$a_3+a_7<b_4+b_6$"
+        },
+        {
+          "key": "D",
+          "content": "$a_3+a_7=b_4+b_6$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "analysis": "因为 $a_n$ 是等差数列且 $a_5=b_5$，所以 $a_3+a_7=2a_5=2b_5$；又 $b_n$ 是各项均为正数的等比数列，公比 $q>1$，所以 $b_4+b_6=\\dfrac{b_5}{q}+b_5q=b_5\\left(\\dfrac1q+q\\right)>2b_5$。答案为 C。",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "在 $(x^2-2)(2x-1)^5$ 的展开式中，$x^5$ 项的系数为（　　）。",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-144$"
+        },
+        {
+          "key": "B",
+          "content": "$-16$"
+        },
+        {
+          "key": "C",
+          "content": "$16$"
+        },
+        {
+          "key": "D",
+          "content": "$144$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "analysis": "$(2x-1)^5=-(1-2x)^5$，其展开式通项公式为 $T_{r+1}=-\\mathrm C_5^r(-2x)^r$，$r=0,1,2,3,4,5$，所以所求 $x^5$ 项的系数为 $-\\mathrm C_5^3(-2)^3+2\\mathrm C_5^2(-2)^2=80-64=16$。答案 C。",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知函数 $y=f(x)$ 满足：$y=f(-x)$ 和 $y=f(x+2)$ 都是偶函数，且 $f(1)=\\dfrac{\\pi}{3}$，设 $F(x)=f(x)+f(-x)$，则 $F(3)=$（　　）。",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\dfrac{\\pi}{3}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\dfrac{2\\pi}{3}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\pi$"
+        },
+        {
+          "key": "D",
+          "content": "$\\dfrac{4\\pi}{3}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "analysis": "因为 $y=f(-x)$ 为偶函数，所以 $f(-(-x))=f(-x)$，所以 $f(-x)=f(x)$，即 $y=f(x)$ 为偶函数；又 $y=f(x+2)$ 是偶函数，所以 $f(-x+2)=f(x+2)$，当 $x=1$ 时，$f(1)=f(3)$；$F(3)=f(3)+f(-3)=2f(3)=2f(1)=\\dfrac{2\\pi}{3}$。故选 B。",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知圆 $C:(x-\\sqrt3)^2+(y-1)^2=1$ 和两点 $A(-t,0)$，$B(t,0)(t>0)$，若圆 $C$ 上存在点 $P$，使得 $\\vec{PA}\\cdot\\vec{PB}=0$，则 $t$ 的取值范围为（　　）。",
+      "options": [
+        {
+          "key": "A",
+          "content": "$(0,1]$"
+        },
+        {
+          "key": "B",
+          "content": "$[1,3]$"
+        },
+        {
+          "key": "C",
+          "content": "$[2,3]$"
+        },
+        {
+          "key": "D",
+          "content": "$[3,4]$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "analysis": "$\\vec{PA}\\cdot\\vec{PB}=0$ 说明 $P$ 在以 $AB$ 为直径的圆 $x^2+y^2=t^2$ 上，而 $P$ 又在圆 $C$ 上，因此两圆有公共点，则圆心距位于半径差的绝对值与半径和的闭区间中，所以 $|t-1|\\le |OC|\\le t+1$，即 $|t-1|\\le 2\\le t+1$，又 $t>0$，解得 $1\\le t\\le 3$。答案 B。",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "score": 4,
+      "stem": [
+        "已知函数 $f(x)$ 的部分图象如右图所示，则 $f(x)$ 的解析式可能为（　　）。",
+        {
+          "asset": "a001",
+          "caption": "图1"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\dfrac{5e^x-5e^{-x}}{x^2+2}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\dfrac{5\\sin x}{x^2+1}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\dfrac{5e^x+5e^{-x}}{x^2+2}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\dfrac{5\\cos x}{x^2+1}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "analysis": "由图象关于 $y$ 轴对称，知其为偶函数，且 $f(-2)=f(2)<0$；A、B中函数为奇函数，排除A、B；当 $x>0$ 时 $\\dfrac{5(e^x-e^{-x})}{x^2+2}>0$、$\\dfrac{5(e^x+e^{-x})}{x^2+2}>0$，即A、C中在 $(0,+\\infty)$ 上函数值为正，排除；故选 D。",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "卵圆是常见的一类曲线，已知一个卵圆 $C$ 的方程为 $\\dfrac{x^2}{x+2}+\\dfrac{y^2}{4}=1(x>-2)$，$O$ 为坐标原点，点 $A(1,0)$，点 $P$ 为卵圆上任意一点，有下列四种说法：①卵圆 $C$ 关于 $x$ 轴对称；②卵圆上不存在两点关于直线 $x=\\dfrac12$ 对称；③线段 $PO$ 长度的取值范围是 $[1,2]$；④$\\triangle OAP$ 的面积最大值为 $1$。其中正确说法的序号是（　　）。",
+      "options": [
+        {
+          "key": "A",
+          "content": "①②③"
+        },
+        {
+          "key": "B",
+          "content": "①③④"
+        },
+        {
+          "key": "C",
+          "content": "②③④"
+        },
+        {
+          "key": "D",
+          "content": "①②④"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "analysis": "对于①：由对称理论易得①正确；对于②：卵圆 $C$ 与 $y$ 轴交点为 $(0,-2)$、$(0,2)$，与 $x$ 轴交点为 $(-1,0)$、$(2,0)$，恰好关于 $x=\\dfrac12$ 对称，②错误；对于③、④分别可借助方程表示并求最值，③④正确。答案 B。",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "过抛物线 $y=\\dfrac14 x^2$ 的焦点 $F$ 的直线交抛物线于 $A,B$ 两点，若弦 $AB$ 中点纵坐标为 $2$，则 $|AB|=$______。",
+      "answer": {
+        "source": "question_document",
+        "content": "6"
+      },
+      "analysis": "由 $y=\\dfrac14 x^2$ 得 $x^2=4y$，所以 $F(0,1)$，准线为 $l:y=-1$，$|AB|=y_A+y_B+2=2\\times 2+2=6$。",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": [
+        "已知向量 $\\vec a$，$\\vec b$，$\\vec c$ 在正方形网格中的位置如图所示，若 $\\vec c=\\lambda\\vec a+\\mu\\vec b$（$\\lambda,\\mu\\in\\mathbb{R}$），则 $\\dfrac{\\lambda}{\\mu}$ 的值______。",
+        {
+          "asset": "a002",
+          "caption": "图1"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "-4"
+      },
+      "analysis": "坐标法易得 $\\lambda=2$，$\\mu=-\\dfrac12$，得 $\\dfrac{\\lambda}{\\mu}=-4$。",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "在 $\\triangle ABC$ 中，$a,b,c$ 分别是角 $A,B,C$ 的对边，且 $a+c=2b$，则角 $B$ 的取值范围为______。",
+      "answer": {
+        "source": "question_document",
+        "content": "$(0,\\dfrac{\\pi}{3}]$"
+      },
+      "analysis": "$\\cos B=\\dfrac{a^2+c^2-b^2}{2ac}=\\dfrac{a^2+c^2-\\left(\\dfrac{a+c}{2}\\right)^2}{2ac}=\\dfrac{3a^2+3c^2-2ac}{8ac}\\ge\\dfrac{6ac-2ac}{8ac}=\\dfrac12$；当且仅当 $a=c=b$，即 $\\triangle ABC$ 为等边三角形时，$\\cos B=\\dfrac12$。又 $0<B<\\pi$，所以 $B\\in(0,\\dfrac{\\pi}{3}]$。",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "在统计调查中，对一些敏感性问题，要精心设计问卷，设法消除被调查者的顾虑，使他们能够如实回答问题。否则，被调查者往往会拒绝回答，或不提供真实情况。某中学为了调查本校中学生某不良习惯 $A$ 的发生情况，对随机抽出的 $200$ 名中学生进行了调查。调查中设置了两个问题：问题1：你的阳历生日日期是否偶数？问题2：你是否有 $A$ 习惯？调查者准备了一个不透明袋子，里面装有大小、形状和质量完全一样的 $5$ 个白球和 $5$ 个红球。每个被调查者随机从袋中摸出 $1$ 个球（摸出的球再放回袋中并搅拌均匀），摸到白球的学生如实回答第一个问题，摸到红球的学生如实回答第二个问题，回答“是”的人往一个盒子中放一个小石子，回答“否”的人什么都不做。已知调查结束后，盒子里共有 $55$ 个小石子。据此估计此中学学生中有习惯 $A$ 的人数的百分比为______。",
+      "answer": {
+        "source": "question_document",
+        "content": "5%"
+      },
+      "analysis": "根据题意，被调查者回答第一个问题的概率为 $P=\\dfrac{5}{10}=\\dfrac12$；其阳历生日日期是偶数的概率也是 $\\dfrac12$。所以随机抽出的 $200$ 名学生中，回答两个问题的人数估计各有 $200\\times\\dfrac12=100$ 人，所以 $200$ 人中抽取到白球并回答第一个问题为“是”的学生估计有 $200\\times\\dfrac12\\times\\dfrac12=50$ 人；所以抽到红球并回答第二个问题为“是”的人数估计为 $55-50=5$ 人。由此估计此中学学生有 $A$ 习惯人数的百分比为 $\\dfrac5{100}=5\\%$。",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": [
+        "我国南北朝时期的数学家祖暅提出体积的计算原理（祖暅原理）：“幂势既同，则积不容异。”“势”即是几何体的高，“幂”是截面积，意思是：如果两等高的几何体在同高处的截面积相等，那么这两个几何体的体积相等。已知双曲线 $C$ 的焦点在 $x$ 轴上，离心率为 $\\sqrt5$，且过点 $(2,2\\sqrt3)$，则双曲线的渐近线方程为______。若直线 $y=0$ 与 $y=6$ 在第一象限内与双曲线及其渐近线围成如图阴影部分所示的图形，则该图形绕 $y$ 轴旋转一周所得几何体的体积为______。",
+        {
+          "asset": "a003",
+          "caption": "图1"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$y=\\pm 2x$",
+          "$6\\pi$"
+        ]
+      },
+      "analysis": "由双曲线离心率 $e=\\dfrac ca=\\sqrt5$，得 $c=\\sqrt5 a$，所以 $c^2=a^2+b^2=5a^2$，所以 $b^2=4a^2$；双曲线过点 $(2,2\\sqrt3)$，解得 $a^2=1$，$b^2=4$，双曲线方程为 $x^2-\\dfrac{y^2}{4}=1$，渐近线方程为 $y=\\pm2x$。由祖暅原理可得该阴影图形绕 $y$ 轴旋转一周所得几何体的体积与底面半径为 $1$、高为 $6$ 的圆柱体积相等，为 $6\\pi$。",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "score": 13,
+      "stem": [
+        "在平面直角坐标系 $xOy$ 中，锐角 $\\alpha$ 的顶点与原点 $O$ 重合，始边与 $x$ 轴的正半轴重合，终边与单位圆交于 $M(x_1,y_1)$，将 $\\alpha$ 的终边按逆时针方向旋转 $\\dfrac{\\pi}{3}$，交单位圆于 $N(x_2,y_2)$，记 $f(\\alpha)=y_1+y_2$。",
+        {
+          "asset": "a004",
+          "caption": "图1"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求函数 $f(\\alpha)$ 的值域；",
+          "answer": {
+            "source": "question_document",
+            "content": "$(\\dfrac{\\sqrt3}{2},\\sqrt3]$",
+            "rubric": [
+              {
+                "content": "$y_1=\\sin\\alpha$，$y_2=\\sin\\left(\\alpha+\\dfrac{\\pi}{3}\\right)$",
+                "score": 2
+              },
+              {
+                "content": "$f(\\alpha)=\\sqrt3\\sin\\left(\\alpha+\\dfrac{\\pi}{6}\\right)$",
+                "score": 4
+              },
+              {
+                "content": "函数 $f(\\alpha)$ 的值域是 $(\\dfrac{\\sqrt3}{2},\\sqrt3]$",
+                "score": 6
+              }
+            ]
+          },
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q016_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "在 $\\triangle ABC$ 中，若 $f(C)=\\sqrt3$，$c=7$，$\\sin A+\\sin B=\\dfrac{13\\sqrt3}{14}$，求 $\\triangle ABC$ 的面积。",
+          "answer": {
+            "source": "question_document",
+            "content": "$10\\sqrt3$",
+            "rubric": [
+              {
+                "content": "由（Ⅰ）得 $f(C)=\\sqrt3\\sin\\left(C+\\dfrac{\\pi}{6}\\right)=\\sqrt3$，所以 $\\sin\\left(C+\\dfrac{\\pi}{6}\\right)=1$，得 $C=\\dfrac{\\pi}{3}$",
+                "score": 7
+              },
+              {
+                "content": "由正弦定理得 $a+b=13$",
+                "score": 10
+              },
+              {
+                "content": "由余弦定理 $c^2=a^2+b^2-2ab\\cos C=(a+b)^2-3ab$ 得 $ab=40$",
+                "score": 12
+              },
+              {
+                "content": "$S_{\\triangle ABC}=\\dfrac12 ab\\sin C=10\\sqrt3$",
+                "score": 13
+              }
+            ]
+          },
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "score": 13,
+      "stem": [
+        "近年来，汽车自动驾驶技术高速发展，日趋成熟。自动驾驶是依靠人工智能、视觉计算、雷达、监控装置和全球定位系统协同合作，让自动驾驶系统可以在没有人类主动的操作下，自动安全地操作机动车辆的技术，其安全性备受人们的关注。2015年起，美国加州机动车管理局要求获得自动驾驶道路测试资质的公司每年1月1日之前上交一份自动驾驶年度报告，总结道路测试总里程数，以及过程中所经历的所有自动驾驶脱离事件，脱离事件是指在自动驾驶系统遇到无法处理的情况时，由驾驶员人工干预的事件。每次脱离平均行驶里程（MPD值，Miles per Disengagement），代表自动驾驶汽车每行驶多少里程才需要人工干预一次，它由一家公司报告的总里程数除以总脱离次数得到，这是衡量一辆自动驾驶汽车“驾驶水平”的重要指标之一。下图是今年发布的《加州2023年自动驾驶脱离报告》中选取了10家公司的数据。",
+        {
+          "table": {
+            "caption": "《加州2023年自动驾驶脱离报告》中选取的10家公司的数据",
+            "header": [
+              "公司",
+              "所属国家",
+              "测试总里程（英里）",
+              "脱离次数",
+              "MPD值"
+            ],
+            "rows": [
+              [
+                "百度",
+                "中国",
+                "108300",
+                "6",
+                "18050"
+              ],
+              [
+                "谷歌Waymo",
+                "美国",
+                "1454137",
+                "110",
+                "13219"
+              ],
+              [
+                "通用Cruise",
+                "美国",
+                "831040",
+                "68",
+                "12221"
+              ],
+              [
+                "比亚迪",
+                "中国",
+                "32054",
+                "3",
+                "10684"
+              ],
+              [
+                "小马智行",
+                "中国",
+                "174845",
+                "27",
+                "6475"
+              ],
+              [
+                "Nuro",
+                "美国",
+                "68762",
+                "34",
+                "2022"
+              ],
+              [
+                "Zoox",
+                "美国",
+                "67015",
+                "42",
+                "1595"
+              ],
+              [
+                "小米",
+                "中国",
+                "12272",
+                "8",
+                "1534"
+              ],
+              [
+                "苹果",
+                "美国",
+                "7544",
+                "64",
+                "117"
+              ],
+              [
+                "奔驰",
+                "德国",
+                "14238",
+                "2054",
+                "6.9"
+              ]
+            ]
+          }
+        }
+      ],
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "从表中随机抽取一家中国公司和一家美国公司，求抽到的中国公司比抽到的美国公司 MPD 值高的概率；",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\dfrac35$",
+            "rubric": [
+              {
+                "content": "表中有4家中国公司，5家美国公司，随机抽取一家中国公司和一家美国公司共 $4\\times5=20$ 种情况",
+                "score": 1
+              },
+              {
+                "content": "抽到的中国公司比抽到的美国公司 MPD 值高的情况共有 $5+3+3+1=12$ 种",
+                "score": 2
+              },
+              {
+                "content": "$p=\\dfrac{12}{20}=\\dfrac35$",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q017_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "从表中的10家公司随机抽取3家，求至少有2家 MPD 值大于10000的概率；",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\dfrac13$",
+            "rubric": [
+              {
+                "content": "表中的10家公司中有4家 MPD 值大于10000",
+                "score": 4
+              },
+              {
+                "content": "设“从表中的10家公司随机抽取3家，至少有2家 MPD 值大于10000”为事件 $A$，设“恰有2家公司 MPD 值大于10000”为事件 $B$，“恰有3家公司 MPD 值大于10000”为事件 $C$，则 $A=B\\cup C$，且 $B,C$ 互斥",
+                "score": 6
+              },
+              {
+                "content": "$P(A)=P(B)+P(C)$",
+                "score": 7
+              },
+              {
+                "content": "$P(A)=\\dfrac{\\mathrm C_4^2\\mathrm C_6^1+\\mathrm C_4^3\\mathrm C_6^0}{\\mathrm C_{10}^3}=\\dfrac{36+4}{120}=\\dfrac13$",
+                "score": 9
+              }
+            ]
+          },
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q017_3",
+          "label": "（Ⅲ）",
+          "type": "proof",
+          "stem": "有人认为根据《加州2023年自动驾驶脱离报告》的数据，可以说明百度公司的自动驾驶技术已经全面超越谷歌公司。你是否同意此观点？并说明你的理由。",
+          "answer": {
+            "source": "question_document",
+            "content": "我不同意此观点。理由：虽然百度公司的 MPD 值为18050，高于谷歌Waymo的13219，但是百度公司的测试总里程108300远小于谷歌Waymo的1454137，样本比较小，测试值与实际值偏差较大的可能性更大；而且 MPD 值只是衡量自动驾驶汽车“驾驶水平”的重要指标之一，不能说明百度公司的自动驾驶技术在其他方面也超越了谷歌公司。",
+            "rubric": [
+              {
+                "content": "我不同意此观点",
+                "score": 10
+              },
+              {
+                "content": "理由须提到数据说明，如测试总里程差异、MPD值只是重要指标之一等",
+                "score": 13
+              }
+            ]
+          },
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "score": 14,
+      "stem": [
+        "四棱锥 $P-ABCD$ 中，底面 $ABCD$ 是边长为 $2$ 的菱形，$\\angle DAB=\\dfrac{2\\pi}{3}$，$AC\\cap BD=O$ 且 $PO\\perp$ 平面 $ABCD$，$PO=\\sqrt3$，点 $F,G$ 分别是线段 $PB,PD$ 的中点，点 $E$ 在 $PA$ 上且 $PA=3PE$。",
+        {
+          "asset": "a005",
+          "caption": "图1"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "（Ⅰ）",
+          "type": "proof",
+          "stem": "求证：$BD//$平面 $EFG$；",
+          "answer": {
+            "source": "question_document",
+            "content": "$BD//$平面 $EFG$",
+            "rubric": [
+              {
+                "content": "在 $\\triangle PBD$ 中，因为点 $F,G$ 分别是线段 $PB,PD$ 上的中点，所以 $FG//BD$",
+                "score": 2
+              },
+              {
+                "content": "因为 $BD\\not\\subset$ 平面 $EFG$，$FG\\subset$ 平面 $EFG$，所以 $BD//$平面 $EFG$",
+                "score": 4
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q018_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "求直线 $AB$ 与平面 $EFG$ 所成角的正弦值；",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\dfrac{\\sqrt{21}}{14}$",
+            "rubric": [
+              {
+                "content": "因为底面 $ABCD$ 是边长为2的菱形，所以 $OA\\perp OB$",
+                "score": 5
+              },
+              {
+                "content": "因为 $PO\\perp$ 平面 $ABCD$，所以 $PO\\perp OA$，$PO\\perp OB$",
+                "score": 6
+              },
+              {
+                "content": "建立空间直角坐标系，写出各点坐标",
+                "score": 7
+              },
+              {
+                "content": "求得平面 $EFG$ 的法向量 $\\vec n=\\left(-\\dfrac{3}{2},0,\\sqrt3\\right)$",
+                "score": 8
+              },
+              {
+                "content": "求 $\\cos\\langle\\vec{AB},\\vec n\\rangle=\\dfrac{\\sqrt{21}}{14}$",
+                "score": 9
+              },
+              {
+                "content": "直线 $AB$ 与平面 $EFG$ 所成角的正弦值为 $\\dfrac{\\sqrt{21}}{14}$",
+                "score": 10
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q018_3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "请画出平面 $EFG$ 与四棱锥的表面的交线，并写出作图的步骤。",
+          "answer": {
+            "source": "question_document",
+            "content": "连接 $CG,CF$，四边形 $EFCG$ 为平面 $EFG$ 与四棱锥的表面的交线。法二：在平面 $PAB$ 内延长 $EF$ 与 $AB$ 延长线相交于点 $M$，可证 $BM=AB=2$；在平面 $PAD$ 内延长 $EG$ 与 $AD$ 延长线相交于点 $N$，得 $DN=AD=2$；在菱形 $ABCD$ 中连结 $MN$ 过点 $C$；连结 $FC,GC$，则四边形 $CGEF$ 就是所求作的交线。",
+            "rubric": [
+              {
+                "content": "正确作出平面 $EFG$ 与四棱锥表面的交线并给出步骤",
+                "score": 14
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知函数 $f(x)=\\ln(x+1)+k(x+1)$。",
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求 $f(x)$ 的单调区间；",
+          "answer": {
+            "source": "question_document",
+            "content": "定义域为 $(-1,+\\infty)$。当 $k\\ge0$ 时，递增区间为 $(-1,+\\infty)$，无递减区间；当 $k<0$ 时，递增区间为 $(-1,-1-\\dfrac1k)$，递减区间为 $(-1-\\dfrac1k,+\\infty)$。",
+            "rubric": [
+              {
+                "content": "函数 $f(x)$ 的定义域为 $(-1,+\\infty)$",
+                "score": 1
+              },
+              {
+                "content": "$f'(x)=\\dfrac1{x+1}+k$",
+                "score": 2
+              },
+              {
+                "content": "① $k\\ge0$ 时，$f'(x)>0$，$f(x)$ 的递增区间为 $(-1,+\\infty)$，无递减区间",
+                "score": 3
+              },
+              {
+                "content": "③ $k<0$ 时，令 $f'(x)>0$ 得 $-1<x<-1-\\dfrac1k$；令 $f'(x)<0$ 得 $x>-1-\\dfrac1k$",
+                "score": 4
+              },
+              {
+                "content": "所以 $f(x)$ 的递增区间为 $(-1,-1-\\dfrac1k)$，递减区间为 $(-1-\\dfrac1k,+\\infty)$",
+                "score": 5
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q019_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "若 $f(x)\\le-1$ 恒成立，求实数 $k$ 的取值范围；",
+          "answer": {
+            "source": "question_document",
+            "content": "$k\\le-1$",
+            "rubric": [
+              {
+                "content": "由（Ⅰ）知，$k\\ge0$ 时，$f(x)$ 在 $(-1,+\\infty)$ 上递增，$f(0)=k\\ge0$，不合题意",
+                "score": 6
+              },
+              {
+                "content": "故只考虑 $k<0$ 的情况，由（Ⅰ）知 $f(x)_{\\max}=f\\left(-1-\\dfrac1k\\right)=-1-\\ln(-k)\\le-1$，即 $\\ln(-k)\\ge0\\Rightarrow-k\\ge1\\Rightarrow k\\le-1$",
+                "score": 8
+              },
+              {
+                "content": "综上，$k$ 的取值范围为 $k\\le-1$",
+                "score": 9
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q019_3",
+          "label": "（Ⅲ）",
+          "type": "proof",
+          "stem": "求证：$\\sum_{i=2}^n\\dfrac{\\ln i}{i+1}<\\dfrac{n(n-1)}{4}$（$n\\in\\mathbb{N}$ 且 $n\\ge2$）。",
+          "answer": {
+            "source": "question_document",
+            "content": "由（Ⅱ）知：当 $k=-1$ 时，$\\ln(x+1)-(x+1)\\le-1$ 恒成立，所以 $\\ln(x+1)\\le x$。所以 $\\ln x<x-1$ 当 $x\\ge2$ 恒成立，进而 $\\ln n^2<n^2-1(n\\in\\mathbb{N}^*,n\\ge2)$ 即 $2\\ln n<(n-1)(n+1)$，所以 $\\dfrac{\\ln n}{n+1}<\\dfrac{n-1}{2}(n\\in\\mathbb{N}^*,n\\ge2)$。从而 $\\sum_{i=2}^n\\dfrac{\\ln i}{i+1}<\\dfrac12+\\dfrac22+\\cdots+\\dfrac{n-1}{2}=\\dfrac{n(n-1)}4$。",
+            "rubric": [
+              {
+                "content": "由（Ⅱ）得当 $k=-1$ 时，$\\ln(x+1)-(x+1)\\le-1$ 恒成立，所以 $\\ln(x+1)\\le x$",
+                "score": 10
+              },
+              {
+                "content": "$\\dfrac{\\ln n}{n+1}<\\dfrac{n-1}{2}(n\\in\\mathbb{N}^*,n\\ge2)$",
+                "score": 12
+              },
+              {
+                "content": "$\\sum_{i=2}^n\\dfrac{\\ln i}{i+1}<\\dfrac{1}{2}+\\dfrac{2}{2}+\\cdots+\\dfrac{n-1}{2}=\\dfrac{n(n-1)}4$",
+                "score": 15
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知椭圆 $C$ 的标准方程为 $\\dfrac{x^2}{4}+y^2=1$，梯形 $ABCD$ 的顶点在椭圆上。",
+      "parts": [
+        {
+          "id": "q020_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "已知梯形 $ABCD$ 的两腰 $AD=BC$，且两个底边 $AB$ 和 $DC$ 与坐标轴平行或在坐标轴上。若梯形一底边 $AB=2$，高为 $\\sqrt3$，求梯形 $ABCD$ 的面积；",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\dfrac{3\\sqrt3}{2}$",
+            "rubric": [
+              {
+                "content": "若两底 $AB$ 和 $DC$ 与 $y$ 轴平行，由椭圆方程得 $A,B$ 为该椭圆的上下顶点",
+                "score": 1
+              },
+              {
+                "content": "不妨设 $DC$ 在 $y$ 轴右侧，设 $C(\\sqrt3,y)$，$D(\\sqrt3,-y)$，代入椭圆方程解得 $C(\\sqrt3,\\dfrac12)$，$D(\\sqrt3,-\\dfrac12)$",
+                "score": 2
+              },
+              {
+                "content": "梯形另外一底 $CD=1$，因此面积 $S=\\dfrac{2+1}{2}\\sqrt3=\\dfrac{3\\sqrt3}{2}$",
+                "score": 3
+              },
+              {
+                "content": "若两底 $AB$ 和 $DC$ 与 $x$ 轴平行，因为 $AB=2$，不妨设 $AB$ 在 $x$ 轴上方且 $A(1,\\dfrac{\\sqrt3}{2})$，$B(-1,\\dfrac{\\sqrt3}{2})$",
+                "score": 4
+              },
+              {
+                "content": "由高为 $\\sqrt3$ 可得 $C(1,-\\dfrac{\\sqrt3}{2})$，$D(-1,-\\dfrac{\\sqrt3}{2})$，但此时四边形 $ABCD$ 为矩形，不合题意，故舍去",
+                "score": 5
+              },
+              {
+                "content": "综合可得满足条件的梯形 $ABCD$ 的面积为 $\\dfrac{3\\sqrt3}{2}$",
+                "score": 6
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q020_2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "若梯形 $ABCD$ 的两底 $AB$ 和 $DC$ 与坐标轴不平行且不在坐标轴上，判断该梯形是否可以为等腰梯形？并说明理由。",
+          "answer": {
+            "source": "question_document",
+            "content": "该梯形不可能为等腰梯形。",
+            "rubric": [
+              {
+                "content": "该梯形不可能为等腰梯形",
+                "score": 7
+              },
+              {
+                "content": "由题意可知梯形两底所在直线的斜率存在且不为零，设直线 $AB$ 方程为 $y=kx+m_1$，直线 $CD$ 方程为 $y=kx+m_2$，其中 $k\\ne0,m_1\\ne m_2$",
+                "score": 7
+              },
+              {
+                "content": "联立方程整理得 $(1+4k^2)x^2+8km_1x+4m_1^2-4=0$",
+                "score": 9
+              },
+              {
+                "content": "$\\Delta=(8km_1)^2-4(1+4k^2)(4m_1^2-4)>0$，整理得 $4k^2-m_1^2+1>0$ ①",
+                "score": 10
+              },
+              {
+                "content": "故 $AB$ 中点 $M$ 坐标为 $M\\left(-\\dfrac{4km_1}{1+4k^2},\\dfrac{m_1}{1+4k^2}\\right)$；同理可得 $CD$ 中点 $N$ 坐标为 $N\\left(-\\dfrac{4km_2}{1+4k^2},\\dfrac{m_2}{1+4k^2}\\right)$",
+                "score": 12
+              },
+              {
+                "content": "若梯形 $ABCD$ 为等腰梯形，则有 $AB\\perp MN$，即 $k\\cdot k_{MN}=-1$",
+                "score": 13
+              },
+              {
+                "content": "但 $k_{MN}=\\dfrac{\\dfrac{m_2}{1+4k^2}-\\dfrac{m_1}{1+4k^2}}{-\\dfrac{4km_2}{1+4k^2}+\\dfrac{4km_1}{1+4k^2}}=-\\dfrac1{4k}\\ne-\\dfrac1k$，所以梯形 $ABCD$ 不可能为等腰梯形",
+                "score": 15
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知 $L\\in\\mathbb{N}^*$，数列 $A:a_1,a_2,\\cdots,a_n$ 中的项均为不大于 $L$ 的正整数。$c_k$ 表示 $a_1,a_2,\\cdots,a_n$ 中 $k$ 的个数 $(k=1,2,\\cdots,L)$。定义变换 $T$：$T$ 将数列 $A$ 变成数列 $T(A):t(a_1),t(a_2),\\cdots,t(a_n)$，其中 $t(k)=L\\cdot\\dfrac{c_1+c_2+\\cdots+c_k}{n}$。",
+      "parts": [
+        {
+          "id": "q021_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "若 $L=4$，对数列 $A:1,1,2,3,3,4$，写出 $c_i(1\\le i\\le4)$ 的值；",
+          "answer": {
+            "source": "question_document",
+            "content": "$c_1=2$，$c_2=1$，$c_3=2$，$c_4=1$",
+            "rubric": [
+              {
+                "content": "$c_1=2$，$c_2=1$，$c_3=2$，$c_4=1$",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q021_2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "已知对任意的 $k(k=1,2,\\cdots,L)$，存在 $A$ 中的项 $a_m$，使得 $a_m=k$。求证：$t(a_i)=a_i(i=1,2,\\cdots,n)$ 的充分必要条件为 $c_i=c_j(i,j=1,2,\\cdots,L)$；",
+          "answer": {
+            "source": "question_document",
+            "content": "证明：由于对任意的正整数 $k(1\\le k\\le L)$，存在 $A$ 中的项 $a_m$，使得 $a_m=k$，所以 $c_1,c_2,\\cdots,c_L$ 均不为零。必要性：若 $t(a_i)=a_i(1\\le i\\le n)$，由 $t(k)=L\\cdot\\dfrac{c_1+c_2+\\cdots+c_k}{n}$，得 $t(1)=L\\cdot\\dfrac{c_1}{n}=1$，$t(2)=L\\cdot\\dfrac{c_1+c_2}{n}=2$，$\\cdots$，$t(L)=L\\cdot\\dfrac{c_1+c_2+\\cdots+c_L}{n}=L$，解得 $c_i=c_j(i,j=1,2,\\cdots,L)$。充分性：若 $c_i=c_j(i,j=1,2,\\cdots,L)$，不妨设 $n=c_i=c_j(i,j=1,2,\\cdots,L)$，可得到 $h\\cdot L=n$，所以 $t(1)=L\\cdot\\dfrac{h}{n}=1$，$t(2)=L\\cdot\\dfrac{2h}{n}=2$，$\\cdots$，$t(L)=L$，所以 $t(a_i)=a_i(1\\le i\\le n)$ 成立。",
+            "rubric": [
+              {
+                "content": "必要性证明，解得 $c_i=c_j(i,j=1,2,\\cdots,L)$",
+                "score": 6
+              },
+              {
+                "content": "充分性证明，得到 $t(k)=k$，所以 $t(a_i)=a_i(1\\le i\\le n)$ 成立",
+                "score": 9
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q021_3",
+          "label": "（Ⅲ）",
+          "type": "proof",
+          "stem": "若 $L=n$，对于数列 $A:a_1,a_2,\\cdots,a_n$，令 $T(T(A)):b_1,b_2,\\cdots,b_n$，求证：$b_i=t(a_i)(i=1,2,\\cdots,n)$。",
+          "answer": {
+            "source": "question_document",
+            "content": "证明：设 $A:a_1,a_2,\\cdots,a_n$ 的所有不同取值为 $u_1,u_2,\\cdots,u_m$，且满足 $u_1<u_2<\\cdots<u_m$。不妨设 $A:u_{11},u_{12},\\cdots,u_{1r_1},u_{21},u_{22},\\cdots,u_{2r_2},\\cdots,u_{m1},u_{m2},\\cdots,u_{mr_m}$，其中 $u_{11}=u_{12}=\\cdots=u_{1r_1}$，$u_{21}=u_{22}=\\cdots=u_{2r_2}$，$\\cdots$，$u_{m1}=u_{m2}=\\cdots=u_{mr_m}$。又因为 $L=n$，根据变换有 $t(u_{11})=t(u_{12})=\\cdots=t(u_{1r_1})=t(u_1)=L\\cdot\\dfrac{c_{u_1}}{n}=r_1$；$t(u_{2})=L\\cdot\\dfrac{c_{u_1}+c_{u_2}}{n}=r_1+r_2$；$\\cdots$；$t(u_m)=L\\cdot\\dfrac{c_{u_1}+\\cdots+c_{u_m}}{n}=r_1+r_2+\\cdots+r_m=L$。所以 $T(A):t(u_1),\\cdots,t(u_1),t(u_2),\\cdots,t(u_2),\\cdots,t(u_m),\\cdots,t(u_m)$，即 $T(A):r_1,\\cdots,r_1,r_1+r_2,\\cdots,r_1+r_2,\\cdots,L,\\cdots,L$。所以 $T(T(A)):t(r_1),\\cdots,t(r_1),t(r_1+r_2),\\cdots,t(r_1+r_2),\\cdots,t(L),\\cdots,t(L)$。因为 $r_1<r_1+r_2<\\cdots<r_1+r_2+\\cdots+r_m$，所以有 $t(r_1)=r_1$，$t(r_1+r_2)=r_1+r_2$，$\\cdots$，$t(r_1+r_2+\\cdots+r_m)=L$。因此 $b_1=b_2=\\cdots=b_{r_1}=r_1$，$b_{r_1+1}=b_{r_1+2}=\\cdots=b_{r_1+r_2}=r_1+r_2$，$\\cdots$，$b_{r_1+r_2+\\cdots+r_{m-1}+1}=\\cdots=b_n=L$，从而 $b_i=t(a_i)(i=1,2,\\cdots,n)$。",
+            "rubric": [
+              {
+                "content": "设不同取值并分组，利用 $L=n$ 求得 $t(u_j)=r_1+\\cdots+r_j$",
+                "score": 10
+              },
+              {
+                "content": "得到 $T(A)$ 与 $T(T(A))$ 的形式，并证明 $b_i=t(a_i)(i=1,2,\\cdots,n)$",
+                "score": 15
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    }
+  ]
+}

@@ -1,0 +1,913 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2024|一模|海淀|数学|copy-02",
+    "title": "2024北京海淀高三一模数学试题及答案",
+    "year": 2024,
+    "kind": "一模",
+    "subject": "数学",
+    "district": "海淀",
+    "academic_year": "2023-2024"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2024/一模/math-2024-mock1-haidian-copy-02.pdf",
+    "page_count": 12,
+    "sha256": "c9499e95986c0d823e0cb3723f695687f658016553ce6f20af3c78f6794843a4"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "已核对源PDF第1—4页试题及第5—12页参考答案；本PDF含试题4页与参考答案8页。",
+      "第1页配图候选的q_hint=8，但页图显示该图属于第9题函数图象，已归入第9题。",
+      "第15题函数根式覆盖 $x^3-x$。",
+      "第18题小问按卷面与参考答案核对为（I）（i）（ii）（II）。",
+      "第21题（I）数列依卷面条件及参考答案 $b_1=1,b_3=6$ 核对录入为 $3,1,2,2,1,3,2,3,1$。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "eef0b5b1c7878243e0baa596e228648f339e6f34a7ed29fd5ec454a140b5c00d",
+      "page": 1,
+      "bbox": [
+        358.5,
+        674.3,
+        542.9,
+        768.9
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "2ed46ff123becdc2465343077cbdf7b8f604520d0920291bdb78a8628b5a295f",
+      "page": 2,
+      "bbox": [
+        410.2,
+        112.4,
+        540.1,
+        213.6
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "8d6bc1de6a979a8e37d631fa7a3203e6cd9851f4607127e6942b8edbbb961832",
+      "page": 2,
+      "bbox": [
+        425.7,
+        225.2,
+        539.8,
+        335.9
+      ]
+    },
+    "a004": {
+      "path": "assets/a004.png",
+      "kind": "image",
+      "sha256": "497c04ce6d988f78790fe3fa8a86241a3ad1add07ed29cfb95f4758790ec3acf",
+      "page": 3,
+      "bbox": [
+        406.1,
+        253.3,
+        536.0,
+        380.9
+      ]
+    },
+    "a005": {
+      "path": "assets/a005.png",
+      "kind": "image",
+      "sha256": "ecb53db81d9fcdc63bcd206d254bf38c4b8cb23e2e93b0ddcf51f9dcb888c2eb",
+      "page": 6,
+      "bbox": [
+        337.6,
+        139.5,
+        474.3,
+        262.2
+      ]
+    },
+    "a006": {
+      "path": "assets/a006.png",
+      "kind": "image",
+      "sha256": "84c7db2096618f1fbb843d1d1de43fa01d41f260d7d17d8c4dcf724708bacf2c",
+      "page": 6,
+      "bbox": [
+        352.0,
+        496.7,
+        488.7,
+        619.4
+      ]
+    },
+    "a007": {
+      "path": "assets/a007.png",
+      "kind": "image",
+      "sha256": "51d5117fd6d20ef87a3f6337b6e2213a900d61957ec3c7712c00531d879263ba",
+      "page": 7,
+      "bbox": [
+        357.8,
+        267.7,
+        504.5,
+        414.4
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知全集 $U=\\{x\\mid -2\\le x\\le 2\\}$，集合 $A=\\{x\\mid -1\\le x<2\\}$，则 $C_UA=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$(-2,-1)$"
+        },
+        {
+          "key": "B",
+          "content": "$[-2,-1]$"
+        },
+        {
+          "key": "C",
+          "content": "$(-2,-1)\\cup\\{2\\}$"
+        },
+        {
+          "key": "D",
+          "content": "$[-2,-1)\\cup\\{2\\}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "若复数 $z$ 满足 $i\\cdot z=1+i$，则 $z$ 的共轭复数 $\\overline z=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$1+i$"
+        },
+        {
+          "key": "B",
+          "content": "$1-i$"
+        },
+        {
+          "key": "C",
+          "content": "$-1+i$"
+        },
+        {
+          "key": "D",
+          "content": "$-1-i$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知 $\\{a_n\\}$ 为等差数列，$S_n$ 为其前 $n$ 项和。若 $a_1=2a_2$，公差 $d\\ne0$，$S_m=0$，则 $m$ 的值为",
+      "options": [
+        {
+          "key": "A",
+          "content": "4"
+        },
+        {
+          "key": "B",
+          "content": "5"
+        },
+        {
+          "key": "C",
+          "content": "6"
+        },
+        {
+          "key": "D",
+          "content": "7"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知向量 $\\boldsymbol a,\\boldsymbol b$ 满足 $|\\boldsymbol a|=2$，$\\boldsymbol b=(2,0)$，且 $|\\boldsymbol a+\\boldsymbol b|=2$，则 $\\langle\\boldsymbol a,\\boldsymbol b\\rangle=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{\\pi}{6}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{\\pi}{3}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac{2\\pi}{3}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\frac{5\\pi}{6}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "若双曲线 $\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$ 上的一点到焦点 $(-\\sqrt5,0)$ 的距离比到焦点 $(\\sqrt5,0)$ 的距离大 $b$，则该双曲线的方程为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{x^2}{4}-y^2=1$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{x^2}{2}-y^2=1$"
+        },
+        {
+          "key": "C",
+          "content": "$x^2-\\frac{y^2}{2}=1$"
+        },
+        {
+          "key": "D",
+          "content": "$x^2-\\frac{y^2}{4}=1$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "设 $\\alpha,\\beta$ 是两个不同的平面，$l,m$ 是两条直线，且 $m\\subset\\alpha$，$l\\perp\\alpha$。则“$l\\perp\\beta$”是“$m\\parallel\\beta$”的",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分而不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要而不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充分必要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知 $f(x)=\\begin{cases}x^3,&x\\le0,\\\\ \\lg(x+1),&x>0,\\end{cases}$ 函数 $f(x)$ 的零点个数为 $m$，过点 $(0,2)$ 与曲线 $y=f(x)$ 相切的直线的条数为 $n$，则 $m,n$ 的值分别为",
+      "options": [
+        {
+          "key": "A",
+          "content": "1,1"
+        },
+        {
+          "key": "B",
+          "content": "1,2"
+        },
+        {
+          "key": "C",
+          "content": "2,1"
+        },
+        {
+          "key": "D",
+          "content": "2,2"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "在平面直角坐标系 $xOy$ 中，角 $\\alpha$ 以 $Ox$ 为始边，终边在第三象限，则",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\sin\\alpha-\\cos\\alpha\\le\\tan\\alpha$"
+        },
+        {
+          "key": "B",
+          "content": "$\\sin\\alpha-\\cos\\alpha\\ge\\tan\\alpha$"
+        },
+        {
+          "key": "C",
+          "content": "$\\sin\\alpha\\cdot\\cos\\alpha<\\tan\\alpha$"
+        },
+        {
+          "key": "D",
+          "content": "$\\sin\\alpha\\cdot\\cos\\alpha>\\tan\\alpha$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "score": 4,
+      "stem": [
+        "函数 $f(x)$ 是定义在 $(-4,4)$ 上的偶函数，其图象如图所示，",
+        {
+          "asset": "a001",
+          "caption": "函数图象"
+        },
+        "$f(3)=0$。设 $f'(x)$ 是 $f(x)$ 的导函数，则关于 $x$ 的不等式 $f(x+1)\\cdot f'(x)\\ge0$ 的解集是"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$[0,2]$"
+        },
+        {
+          "key": "B",
+          "content": "$[-3,0]\\cup[3,4)$"
+        },
+        {
+          "key": "C",
+          "content": "$(-5,0]\\cup[2,4)$"
+        },
+        {
+          "key": "D",
+          "content": "$(-4,0]\\cup[2,3)$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "score": 4,
+      "stem": [
+        "某生物兴趣小组在显微镜下拍摄到一种黏菌的繁殖轨迹，如图1。",
+        {
+          "asset": "a002",
+          "caption": "图1"
+        },
+        "通过观察发现，该黏菌繁殖符合如下规律：①黏菌沿直线繁殖一段距离后，就会以该直线为对称轴分叉（分叉的角度约为 $60^\\circ$），再沿直线繁殖，…；②每次分叉后沿直线繁殖的距离约为前一段沿直线繁殖的距离的一半。于是，该组同学将整个繁殖过程抽象为如图2所示的一个数学模型：黏菌从圆形培养皿的中心 $O$ 开始，沿直线繁殖到 $A_1$，然后分叉向 $A_{21}$ 与 $A_{22}$ 方向继续繁殖，其中",
+        {
+          "asset": "a003",
+          "caption": "图2"
+        },
+        "$\\angle A_{21}A_1A_{22}=60^\\circ$，且 $A_1A_{21}$ 与 $A_1A_{22}$ 关于 $OA_1$ 所在直线对称，$A_1A_{21}=A_1A_{22}=\\frac12OA_1,\\cdots$。若 $OA_1=4\\text{ cm}$，为保证黏菌在繁殖过程中不会碰到培养皿壁，则培养皿的半径 $r(r\\in\\mathbf N^*$，单位：$\\text{cm}$）至少为"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "6"
+        },
+        {
+          "key": "B",
+          "content": "7"
+        },
+        {
+          "key": "C",
+          "content": "8"
+        },
+        {
+          "key": "D",
+          "content": "9"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "已知 $\\ln\\frac ab=2$，则 $\\ln a^2-\\ln b^2=$______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "4"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "已知 $\\odot C:(x-1)^2+y^2=3$，线段 $AB$ 是过点 $(2,1)$ 的弦，则 $|AB|$ 的最小值为______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "2"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "若 $(x-2)^4=a_4x^4+a_3x^3+a_2x^2+a_1x+a_0$，则 $a_0=$______；$\\frac{a_1+a_3}{a_0+a_2+a_4}=$______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "16",
+          "$-\\frac{40}{41}$"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "已知函数 $f(x)=\\sin(x+\\frac{\\pi}{4})\\sin2x$，则 $f(\\frac{5\\pi}{4})=$______；函数 $f(x)$ 的图象的一个对称中心的坐标为______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "-1",
+          "$(-\\frac{\\pi}{4},0)$（答案不唯一）"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "已知函数 $f(x)=\\sqrt{x^3-x}$，给出下列四个结论：\n①函数 $f(x)$ 是奇函数；\n②$\\forall k\\in\\mathbf R$，且 $k\\ne0$，关于 $x$ 的方程 $f(x)-kx=0$ 恰有两个不相等的实数根；\n③已知 $P$ 是曲线 $y=f(x)$ 上任意一点，$A(-\\frac12,0)$，则 $|AP|\\ge\\frac12$；\n④设 $M(x_1,y_1)$ 为曲线 $y=f(x)$ 上一点，$N(x_2,y_2)$ 为曲线 $y=-f(x)$ 上一点，若 $|x_1+x_2|=1$，则 $|MN|\\ge1$。\n其中所有正确结论的序号是______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "②③④"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "score": 13,
+      "stem": "在 $\\triangle ABC$ 中，$b\\sin C+\\sqrt3c\\cos B=2c$。",
+      "pages": [
+        3
+      ],
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "（I）",
+          "type": "calculation",
+          "stem": "求 $\\angle B$；",
+          "answer": {
+            "source": "question_document",
+            "content": "$B=\\frac{\\pi}{6}$"
+          },
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q016_2",
+          "label": "（II）",
+          "type": "calculation",
+          "stem": "若 $a=2\\sqrt3$，$b+c=4$，求 $\\triangle ABC$ 的面积。",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\triangle ABC$ 的面积为 $\\sqrt3$"
+          },
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "score": 14,
+      "stem": [
+        "如图，在四棱锥 $P-ABCD$ 中，$AD\\parallel BC$，$M$ 为 $BP$ 的中点，$AM\\parallel$ 平面 $CDP$。",
+        {
+          "asset": "a004",
+          "caption": "四棱锥 $P-ABCD$"
+        }
+      ],
+      "pages": [
+        3
+      ],
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "（I）",
+          "type": "proof",
+          "stem": "求证：$BC=2AD$；",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "证明：取 $PC$ 的中点 $N$，连接 $MN$，$ND$。",
+              {
+                "asset": "a005",
+                "caption": "辅助线图"
+              },
+              "因为 $M$ 为 $BP$ 的中点，所以 $MN=\\frac12BC$，$MN\\parallel BC$。因为 $AD\\parallel BC$，所以 $AD\\parallel MN$，所以 $M,N,D,A$ 四点共面。因为 $AM\\parallel$ 平面 $CDP$，平面 $MNDA\\cap$ 平面 $CDP=DN$，所以 $AM\\parallel DN$。所以 $MN=AD$。所以 $BC=2AD$。"
+            ]
+          },
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q017_2",
+          "label": "（II）",
+          "type": "composite",
+          "stem": "若 $PA\\perp AB$，$AB=AP=AD=CD=1$，再从条件①、条件②、条件③这三个条件中选择一个作为已知，使四棱锥 $P-ABCD$ 存在且唯一确定。\n条件①：$BP=DP$；\n条件②：$AB\\perp PC$；\n条件③：$\\angle CBM=\\angle CPM$。\n注：如果选择的条件不符合要求，第（i）问得0分；如果选择多个符合要求的条件分别解答，按第一个解答计分。",
+          "pages": [
+            3
+          ],
+          "parts": [
+            {
+              "id": "q017_2_1",
+              "label": "（i）",
+              "type": "proof",
+              "stem": "求证：$PA\\perp$ 平面 $ABCD$；",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "取 $BC$ 的中点 $E$，连接 $AE,AC$。由（I）知 $BC=2AD$，所以 $EC=AD$。因为 $EC\\parallel AD$，所以四边形 $AECD$ 是平行四边形，所以 $EC=AD=1$，$AE=CD$。因为 $AB=CD=1$，所以 $AE=1=\\frac12BC$，所以 $\\angle BAC=90^\\circ$，即 $AB\\perp AC$。",
+                  {
+                    "asset": "a006",
+                    "caption": "取 $BC$ 中点 $E$"
+                  },
+                  "选条件①：$BP=DP$。因为 $AB=AD=1$，$PA=PA$，所以 $\\triangle PAB\\cong\\triangle PAD$，所以 $\\angle PAB=\\angle PAD$。因为 $AB\\perp PA$，所以 $\\angle PAB=90^\\circ$，所以 $\\angle PAD=90^\\circ$，即 $AP\\perp AD$。所以 $AP\\perp$ 平面 $ABCD$。\n选条件③：$\\angle CBM=\\angle CPM$。所以 $CB=CP$。因为 $AB=AP=1$，$CA=CA$，所以 $\\triangle ABC\\cong\\triangle APC$，所以 $\\angle PAC=\\angle BAC=90^\\circ$，即 $PA\\perp AC$。因为 $PA\\perp AB$，所以 $PA\\perp$ 平面 $ABCD$。"
+                ]
+              },
+              "pages": [
+                3
+              ]
+            },
+            {
+              "id": "q017_2_2",
+              "label": "（ii）",
+              "type": "calculation",
+              "stem": "设平面 $CDP\\cap$ 平面 $BAP=l$，求二面角 $C-l-B$ 的余弦值。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "选条件①：由（i）知 $AP\\perp$ 平面 $ABCD$，所以 $AP\\perp AC$。因为 $PA\\perp AB$，$AP=1$，建立空间直角坐标系 $A-xyz$。",
+                  {
+                    "asset": "a007",
+                    "caption": "空间直角坐标系"
+                  },
+                  "则 $P(0,0,1)$，$C(0,\\sqrt3,0)$，$D(-\\frac12,\\frac{\\sqrt3}{2},0)$。所以 $\\overrightarrow{CD}=(-\\frac12,-\\frac{\\sqrt3}{2},0)$，$\\overrightarrow{PD}=(-\\frac12,\\frac{\\sqrt3}{2},-1)$，$\\overrightarrow{AC}=(0,\\sqrt3,0)$。设平面 $PDC$ 的法向量为 $\\boldsymbol n=(x,y,z)$，则 $\\begin{cases}\\boldsymbol n\\cdot\\overrightarrow{CD}=0,\\\\ \\boldsymbol n\\cdot\\overrightarrow{PD}=0,\\end{cases}$ 即 $\\begin{cases}-\\frac12x-\\frac{\\sqrt3}{2}y=0,\\\\ -\\frac12x+\\frac{\\sqrt3}{2}y-z=0.\\end{cases}$ 令 $x=\\sqrt3$，则 $y=-1$，$z=-\\sqrt3$，于是 $\\boldsymbol n=(\\sqrt3,-1,-\\sqrt3)$。因为 $\\overrightarrow{AC}$ 为平面 $PAB$ 的法向量，且 $\\cos\\langle\\overrightarrow{AC},\\boldsymbol n\\rangle=\\frac{\\overrightarrow{AC}\\cdot\\boldsymbol n}{|\\overrightarrow{AC}|\\cdot|\\boldsymbol n|}=-\\frac{\\sqrt7}{7}$，所以二面角 $C-l-B$ 的余弦值为 $\\frac{\\sqrt7}{7}$。\n选条件③：（ii）同选条件①。"
+                ]
+              },
+              "pages": [
+                3
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "score": 13,
+      "stem": [
+        "某学校为提升学生的科学素养，要求所有学生在学年中完成规定的学习任务，并获得相应过程性积分。现从该校随机抽取100名学生，获得其科普测试成绩（百分制，且均为整数）及相应过程性积分数据，整理如下表：",
+        {
+          "table": {
+            "caption": "表",
+            "header": [
+              "科普测试成绩$x$",
+              "科普过程性积分",
+              "人数"
+            ],
+            "rows": [
+              [
+                "$90\\le x\\le100$",
+                "4",
+                "10"
+              ],
+              [
+                "$80\\le x<90$",
+                "3",
+                "$a$"
+              ],
+              [
+                "$70\\le x<80$",
+                "2",
+                "$b$"
+              ],
+              [
+                "$60\\le x<70$",
+                "1",
+                "23"
+              ],
+              [
+                "$0\\le x<60$",
+                "0",
+                "2"
+              ]
+            ]
+          }
+        }
+      ],
+      "pages": [
+        3
+      ],
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "（I）",
+          "type": "composite",
+          "stem": "当 $a=35$ 时，",
+          "pages": [
+            3
+          ],
+          "parts": [
+            {
+              "id": "q018_1_1",
+              "label": "（i）",
+              "type": "calculation",
+              "stem": "从该校随机抽取一名学生，估计这名学生的科普过程性积分不少于3分的概率；",
+              "answer": {
+                "source": "question_document",
+                "content": "0.45"
+              },
+              "pages": [
+                3
+              ]
+            },
+            {
+              "id": "q018_1_2",
+              "label": "（ii）",
+              "type": "calculation",
+              "stem": "从该校科普测试成绩不低于80分的学生中随机抽取2名，记 $X$ 为这2名学生的科普过程性积分之和，估计 $X$ 的数学期望 $E(X)$；",
+              "answer": {
+                "source": "question_document",
+                "content": "$E(X)=\\frac{58}{9}$"
+              },
+              "pages": [
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "id": "q018_2",
+          "label": "（II）",
+          "type": "calculation",
+          "stem": "从该校科普过程性积分不高于1分的学生中随机抽取一名，其科普测试成绩记为 $Y_1$，上述100名学生科普测试成绩的平均值记为 $Y_2$。若根据表中信息能推断 $Y_1\\le Y_2$ 恒成立，直接写出 $a$ 的最小值。",
+          "answer": {
+            "source": "question_document",
+            "content": "7"
+          },
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知椭圆 $G:x^2+my^2=m$ 的离心率为 $\\frac{\\sqrt2}{2}$，$A_1,A_2$ 分别是 $G$ 的左、右顶点，$F$ 是 $G$ 的右焦点。",
+      "pages": [
+        4
+      ],
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "（I）",
+          "type": "calculation",
+          "stem": "求 $m$ 的值及点 $F$ 的坐标；",
+          "answer": {
+            "source": "question_document",
+            "content": "$m=2$，$F(1,0)$"
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q019_2",
+          "label": "（II）",
+          "type": "calculation",
+          "stem": "设 $P$ 是椭圆 $G$ 上异于顶点的动点，点 $Q$ 在直线 $x=2$ 上，且 $PF\\perp FQ$，直线 $PQ$ 与 $x$ 轴交于点 $M$。比较 $|MP|^2$ 与 $|MA_1|\\cdot|MA_2|$ 的大小。",
+          "answer": {
+            "source": "question_document",
+            "content": "设 $P(x_0,y_0)(x_0y_0\\ne0)$，$Q(2,y_Q)$，$M(x_M,0)$，由 $x_0^2+2y_0^2=2$、$PF\\perp FQ$ 及 $Q,P,M$ 三点共线可得 $x_M=\\frac{2}{x_0}$。因为 $A_1(-\\sqrt2,0),A_2(\\sqrt2,0)$，所以 $|MP|^2-|MA_1|\\cdot|MA_2|=\\frac{x_0^2}{2}-1<0$，即 $|MP|^2<|MA_1|\\cdot|MA_2|$。"
+          },
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知函数 $f(x)=xe^{a-\\frac12x}$。",
+      "pages": [
+        4
+      ],
+      "parts": [
+        {
+          "id": "q020_1",
+          "label": "（I）",
+          "type": "calculation",
+          "stem": "求 $f(x)$ 的单调区间；",
+          "answer": {
+            "source": "question_document",
+            "content": "单调递增区间是 $(-\\infty,2)$；单调递减区间是 $(2,+\\infty)$。"
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q020_2",
+          "label": "（II）",
+          "type": "calculation",
+          "stem": "若函数 $g(x)=|f(x)+e^{-2a}|$，$x\\in(0,+\\infty)$ 存在最大值，求 $a$ 的取值范围。",
+          "answer": {
+            "source": "question_document",
+            "content": "$a$ 的取值范围为 $[-1,+\\infty)$。"
+          },
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知 $Q:a_1,a_2,\\cdots,a_{m^2}(m\\ge2,m\\in\\mathbf N^*)$ 为有穷正整数数列，其最大项的值为 $m$，且当 $k=0,1,\\cdots,m-1$ 时，均有 $a_{km+i}\\ne a_{km+j}(1\\le i<j\\le m)$。设 $b_0=0$，对于 $t\\in\\{0,1,\\cdots,m-1\\}$，定义 $b_{t+1}=\\min\\{n\\mid n>b_t,a_n>t\\}$，其中，$\\min M$ 表示数集 $M$ 中最小的数。",
+      "pages": [
+        4
+      ],
+      "parts": [
+        {
+          "id": "q021_1",
+          "label": "（I）",
+          "type": "calculation",
+          "stem": "若 $Q:3,1,2,2,1,3,2,3,1$，写出 $b_1,b_3$ 的值；",
+          "answer": {
+            "source": "question_document",
+            "content": "$b_1=1$，$b_3=6$"
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q021_2",
+          "label": "（II）",
+          "type": "calculation",
+          "stem": "若存在 $Q$ 满足：$b_1+b_2+b_3=11$，求 $m$ 的最小值；",
+          "answer": {
+            "source": "question_document",
+            "content": "$m$ 的最小值为 $4$。"
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q021_3",
+          "label": "（III）",
+          "type": "proof",
+          "stem": "当 $m=2024$ 时，证明：对所有 $Q$，$b_{2023}\\le20240$。",
+          "answer": {
+            "source": "question_document",
+            "content": "因为 $b_{t+1}=\\min\\{n\\mid n>b_t,a_n>t\\}$，$t=0,1,\\cdots,2023$，所以 $b_{t+1}>b_t$。\n（i）若 $b_{t+1}\\le2024$，则当 $n<b_{t+1}$ 时，至少以下情况之一成立：①$a_n\\le t$，这样的 $n$ 至多有 $t$ 个；②存在 $i\\le t$，$b_i=n$，这样的 $n$ 至多有 $t$ 个。所以小于 $b_{t+1}$ 的 $n$ 至多有 $2t$ 个，所以 $b_{t+1}\\le2t+1$。令 $2t+1\\le2024$，解得 $t+1\\le1012$，所以 $b_{1012}\\le2024$。\n（ii）对 $k\\in\\mathbf N^*$，若 $b_t\\le2024k<b_{t+1}$，且 $2024k<b_{t+l+1}\\le2024(k+1)$，则当 $n\\in(2024k,b_{t+l+1})$ 时，至少以下情况之一成立：①$a_n\\le t+l$，这样的 $n$ 至多有 $t+l$ 个；②存在 $i$，$t<i\\le t+l$ 且 $b_i=n$，这样的 $n$ 至多有 $l$ 个。所以 $b_{t+l+1}\\le2024k+t+2l+1$。令 $t+2l+1\\le2024$，解得 $l\\le[\\frac{2023-t}{2}]$，即 $t+l+1\\le[\\frac{2025+t}{2}]$，其中 $[x]$ 表示不大于 $x$ 的最大整数。所以当 $b_t\\le2024k<b_{t+1}$ 时，$b_{[\\frac{2025+t}{2}]}\\le2024(k+1)$。综上所述，定义 $C_1=1012$，$C_{k+1}=[\\frac{2025+C_k}{2}]$，则 $b_{C_k}\\le2024k$。依次可得 $C_2=1518,C_3=1771,C_4=1898,C_5=1961,C_6=1993,C_7=2009,C_8=2017,C_9=2021,C_{10}=2023$。所以 $b_{2023}\\le2024\\times10=20240$。"
+          },
+          "pages": [
+            4
+          ]
+        }
+      ]
+    }
+  ]
+}
