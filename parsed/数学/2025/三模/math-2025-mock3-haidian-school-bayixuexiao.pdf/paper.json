@@ -1,0 +1,808 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2025|三模|八一学校|数学|三模",
+    "title": "2025年北京八一学校高三三模数学试题及答案",
+    "year": 2025,
+    "kind": "三模",
+    "subject": "数学",
+    "district": "海淀",
+    "school": "八一学校",
+    "variant": "三模",
+    "academic_year": "2024-2025"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2025/三模/math-2025-mock3-haidian-school-bayixuexiao.pdf",
+    "page_count": 22,
+    "sha256": "9f491e86ce2e6ae1326cc85517b403e654b6d2ecf6282a798482c6abce062e94"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "卷头科目为数学，与清单一致。",
+      "实际核对第1—4页试题及第5—21页参考答案；第22页为广告页未转录。",
+      "原卷填空题标题印为“本大题共8小题”，但卷面实际题号为11—15共5题，按原卷题号保留，未补号。",
+      "答案均来自同一PDF中的“参考答案”，answer.source 标为 question_document；水印与页脚已剔除。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "375135ba9f13e969da32894b5d85d547d16c29c239b81afbee6854cb32ef6959",
+      "page": 2,
+      "bbox": [
+        53.8,
+        284.2,
+        132.6,
+        388.1
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "92337deb1ac224f222b01d6f0bd29b488762e9bcb175de84ca90ec77ed2c6ede",
+      "page": 2,
+      "bbox": [
+        141.9,
+        285.9,
+        266.6,
+        387.0
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "b6ec5f946e9ae8a72eb92a0f3021a0a55a3222dab9498941d38637ff4fc49273",
+      "page": 3,
+      "bbox": [
+        53.9,
+        381.8,
+        163.3,
+        522.8
+      ]
+    },
+    "a004": {
+      "path": "assets/a004.png",
+      "kind": "image",
+      "sha256": "567ec726a1bcc3f206daf194ac944e7e6577dd5e6d772eabba8dbefe4fdb92cd",
+      "page": 3,
+      "bbox": [
+        53.9,
+        640.3,
+        228.6,
+        743.8
+      ]
+    }
+  },
+  "materials": {},
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "设 $A=\\{x|x>1\\}$，$B=\\{x|x^2-2x-3<0\\}$，则 $(\\complement_{\\mathbb{R}}A)\\cap B=$（ ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\{x|x>-1\\}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\{x|-1<x\\le 1\\}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\{x|-1<x<1\\}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\{x|1<x<3\\}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "若复数 $z$ 满足 $(1+i)z=|1+i|$，则 $z$ 的虚部为（ ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-\\sqrt{2}i$"
+        },
+        {
+          "key": "B",
+          "content": "$-\\sqrt{2}$"
+        },
+        {
+          "key": "C",
+          "content": "$-\\frac{\\sqrt{2}}{2}i$"
+        },
+        {
+          "key": "D",
+          "content": "$-\\frac{\\sqrt{2}}{2}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "已知 $a=0.3^{1.5}$，$b=\\log_{1.5}0.3$，$c=1.5^{0.3}$，则（ ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$a<b<c$"
+        },
+        {
+          "key": "B",
+          "content": "$b<a<c$"
+        },
+        {
+          "key": "C",
+          "content": "$a<c<b$"
+        },
+        {
+          "key": "D",
+          "content": "$b<c<a$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "函数 $f(x)=\\cos x-\\cos 2x$ 是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "奇函数，且最大值为2"
+        },
+        {
+          "key": "B",
+          "content": "偶函数，且最大值为2"
+        },
+        {
+          "key": "C",
+          "content": "奇函数，且最大值为$\\frac{9}{8}$"
+        },
+        {
+          "key": "D",
+          "content": "偶函数，且最大值为$\\frac{9}{8}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": "已知 $S_n$ 是数列 $\\{a_n\\}$ 的前 $n$ 项和，则“$S_n=n^2-n$”是“数列 $\\{a_n\\}$ 是公差为2的等差数列”的（ ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": "设抛物线 $C:y^2=4x$ 的焦点为 $F$，点 $P$ 为 $C$ 上的任意点，若点 $A$ 使得 $|AP|+|PF|$ 的最小值为4，则下列选项中，符合题意的点 $A$ 可为（ ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$(4,2)$"
+        },
+        {
+          "key": "B",
+          "content": "$(4,4)$"
+        },
+        {
+          "key": "C",
+          "content": "$(3,3)$"
+        },
+        {
+          "key": "D",
+          "content": "$(3,4)$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": "把函数 $y=2\\sin 2x$ 的图象向左平移 $\\frac{\\pi}{3}$ 个单位长度，再将所得图象向上平移1个单位长度，可得到函数 $f(x)$ 的图象，则（ ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$f(x)=2\\sin\\left(2x+\\frac{\\pi}{3}\\right)+1$"
+        },
+        {
+          "key": "B",
+          "content": "$f(x)$ 的最小正周期为 $2\\pi$"
+        },
+        {
+          "key": "C",
+          "content": "$f(x)$ 的图象关于直线 $x=\\frac{\\pi}{6}$ 对称"
+        },
+        {
+          "key": "D",
+          "content": "$f(x)$ 在 $\\left[\\frac{\\pi}{6},\\frac{5\\pi}{12}\\right]$ 上单调递减"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": "在生活中，人们常用声强级 $y$（单位：$\\mathrm{dB}$）来表示声强度 $I$（单位：$\\mathrm{W/m^2}$）的相对大小，具体关系式为 $y=10\\lg\\left(\\frac{I}{I_0}\\right)$，其中基准值 $I_0=10^{-12}\\mathrm{W/m^2}$．若声强度为 $I_1$ 时的声强级为 $60\\mathrm{dB}$，那么当声强度变为 $4I_1$ 时的声强级约为（ ）（参考数据：$\\lg2\\approx0.3$）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$63\\mathrm{dB}$"
+        },
+        {
+          "key": "B",
+          "content": "$66\\mathrm{dB}$"
+        },
+        {
+          "key": "C",
+          "content": "$72\\mathrm{dB}$"
+        },
+        {
+          "key": "D",
+          "content": "$76\\mathrm{dB}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": [
+        "故宫角楼的屋顶是我国十字脊顶的典型代表，如图1，它是由两个完全相同的直三棱柱垂直交叉构成，将其抽象成几何体如图2所示．已知三棱柱 $ABF-CDE$ 和 $BDG-ACH$ 是两个完全相同的直三棱柱，侧棱 $EF$ 与 $GH$ 互相垂直平分，$EF,GH$ 交于点 $I$，$AF=BF=a$，$AF\\perp BF$，则点 $G$ 到平面 $ACEF$ 的距离是（ ）",
+        {
+          "asset": "a001",
+          "caption": "图1"
+        },
+        {
+          "asset": "a002",
+          "caption": "图2"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{\\sqrt{3}}{3}a$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{1}{2}a$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac{\\sqrt{2}}{2}a$"
+        },
+        {
+          "key": "D",
+          "content": "$\\frac{\\sqrt{2}}{4}a$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": "在直角坐标系 $xOy$ 中，全集 $U=\\{(x,y)|x,y\\in\\mathbb{R}\\}$，集合 $A=\\{(x,y)|x\\cos\\theta+(y-4)\\sin\\theta=1,0\\le\\theta\\le2\\pi\\}$，已知集合 $A$ 的补集 $\\complement_U A$ 所对应区域的对称中心为 $M$，点 $P$ 是线段 $x+y=8$（$x>0,y>0$）上的动点，点 $Q$ 是 $x$ 轴上的动点，则 $\\triangle MPQ$ 周长的最小值为（ ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "24"
+        },
+        {
+          "key": "B",
+          "content": "$4\\sqrt{10}$"
+        },
+        {
+          "key": "C",
+          "content": "14"
+        },
+        {
+          "key": "D",
+          "content": "$8+4\\sqrt{2}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "stem": "函数 $f(x)=\\frac{\\sqrt{4-x^2}}{\\lg(x+1)}$ 的定义域为______．",
+      "answer": {
+        "source": "question_document",
+        "content": "$(-1,0)\\cup(0,2]$"
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "stem": "设 $(1-x)^n=a_0+a_1x+a_2x^2+\\cdots+a_nx^n$，则 $a_0=$______；当 $a_8=-a_9$ 时，$n=$______．",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "1",
+          "17"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "stem": "若双曲线经过点 $(1,\\sqrt3)$，其渐近线方程为 $y=\\pm2x$，则双曲线的方程是______．",
+      "answer": {
+        "source": "question_document",
+        "content": "$4x^2-y^2=1$"
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "stem": "在等腰梯形 $ABCD$ 中，设 $\\overrightarrow{AB}=\\vec a$，$\\overrightarrow{AD}=\\vec b$，$\\overrightarrow{DC}=2\\overrightarrow{AB}$，$M$ 为 $BC$ 的中点，则 $\\overrightarrow{AM}=$______（用 $\\vec a$ 和 $\\vec b$ 表示），当 $x=$______时，$|\\vec b-x\\vec a|$ 最小．",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$\\frac{3}{2}\\vec a+\\frac{1}{2}\\vec b$",
+          "$-\\frac{1}{2}$"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "stem": "已知直线 $l:y=kx+b$ 和曲线 $C:y=\\frac{1}{1+x^2}$，给出下列四个结论：\\n①存在实数 $k$ 和 $b$，使直线 $l$ 和曲线 $C$ 没有交点；\\n②存在实数 $k$，对任意实数 $b$，直线 $l$ 和曲线 $C$ 恰有1个交点；\\n③存在实数 $b$，对任意实数 $k$，直线 $l$ 和曲线 $C$ 不会恰有2个交点；\\n④对任意实数 $k$ 和 $b$，直线 $l$ 和曲线 $C$ 不会恰有3个交点．\\n其中所有正确结论的序号是______．",
+      "answer": {
+        "source": "question_document",
+        "content": "①②③"
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "stem": "在 $\\triangle ABC$ 中，$a,b,c$ 分别为内角 $A,B,C$ 的对边，且满足\\n$(b-a)(\\sin B+\\sin A)=c(\\sqrt3\\sin B-\\sin C)$．",
+      "parts": [
+        {
+          "id": "q016p1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "求 $A$ 的大小；",
+          "answer": {
+            "source": "question_document",
+            "content": "$A=\\frac{\\pi}{6}$"
+          },
+          "analysis": "由正弦定理得 $(b-a)(b+a)=c(\\sqrt3 b-c)$，即 $b^2+c^2-a^2=\\sqrt3bc$，所以 $\\cos A=\\frac{b^2+c^2-a^2}{2bc}=\\frac{\\sqrt3}{2}$．因为 $0<A<\\pi$，所以 $A=\\frac{\\pi}{6}$．",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q016p2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "再在① $a=2$，② $B=\\frac{\\pi}{4}$，③ $c=\\sqrt3 b$ 这三个条件中，选出两个使 $\\triangle ABC$ 唯一确定的条件补充在下面的问题中，并解答问题．若______，______，求 $\\triangle ABC$ 的面积．",
+          "answer": {
+            "source": "question_document",
+            "content": "方案一：选①②，$S_{\\triangle ABC}=\\sqrt3+1$；方案二：选①③，$S_{\\triangle ABC}=\\sqrt3$．"
+          },
+          "analysis": "方案一：选条件①和②．由正弦定理得 $b=\\frac{a}{\\sin A}\\sin B=2\\sqrt2$；由余弦定理得 $(2\\sqrt2)^2=2^2+c^2-2\\cdot2c\\cos\\frac{\\pi}{4}$，解得 $c=\\sqrt2+\\sqrt6$．所以 $S=\\frac12ac\\sin B=\\sqrt3+1$．方案二：选条件①和③．由余弦定理得 $4=b^2+3b^2-3b^2$，所以 $b=2$，$c=2\\sqrt3$，所以 $S=\\frac12bc\\sin A=\\sqrt3$．",
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "stem": [
+        "如图，在长方体 $ABCD-A_1B_1C_1D_1$ 中，$AA_1=3AB=3BC=6$，点 $F$ 是 $BB_1$ 的中点，点 $P$ 在 $CC_1$ 上，若过 $FP$ 的平面 $\\alpha$ 交 $AA_1$ 于 $E$，交 $DD_1$ 于 $Q$．",
+        {
+          "asset": "a003",
+          "caption": "第17题图"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q017p1",
+          "label": "（1）",
+          "type": "proof",
+          "stem": "求证：$EF\\parallel$ 平面 $PBQ$；",
+          "answer": {
+            "source": "question_document",
+            "content": "证明见解析"
+          },
+          "analysis": "因为平面 $ABB_1A_1\\parallel$ 平面 $DCC_1D_1$，且平面 $ABB_1A_1\\cap\\alpha=EF$，平面 $DCC_1D_1\\cap\\alpha=PQ$，所以 $EF\\parallel PQ$．又 $EF\\not\\subset$ 平面 $PBQ$，$PQ\\subset$ 平面 $PBQ$，所以 $EF\\parallel$ 平面 $PBQ$．",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q017p2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "若点 $Q$ 是 $DD_1$ 的中点，且 $PC_1=1$，求异面直线 $EP$ 与 $BQ$ 所成角的余弦值；",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{\\sqrt{102}}{17}$"
+          },
+          "analysis": "以 $D$ 为原点，$DA,DC,DD_1$ 为 $x,y,z$ 轴建立空间直角坐标系．可得 $B(2,2,0)$，$P(0,2,5)$，$Q(0,0,3)$，$F(2,2,3)$．由 $\\overrightarrow{QE}=\\overrightarrow{PF}$ 得 $E(2,0,1)$．于是 $\\overrightarrow{EP}=(-2,2,4)$，$\\overrightarrow{QB}=(2,2,-3)$．$\\cos\\langle\\overrightarrow{EP},\\overrightarrow{QB}\\rangle=\\frac{-12}{\\sqrt{24}\\sqrt{17}}=-\\frac{\\sqrt{102}}{17}$，故异面直线 $EP$ 与 $BQ$ 所成角的余弦值为 $\\frac{\\sqrt{102}}{17}$．",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q017p3",
+          "label": "（3）",
+          "type": "calculation",
+          "stem": "在（2）的条件下，若平面 $ABCD$ 上有一点 $H$ 满足 $HA_1\\perp$ 平面 $\\alpha$，求点 $H$ 的坐标．",
+          "answer": {
+            "source": "question_document",
+            "content": "$H(-4,6,0)$"
+          },
+          "analysis": "设 $H(a,b,0)$．由 $A_1(2,0,6)$ 得 $\\overrightarrow{A_1H}=(a-2,b,-6)$．取 $\\overrightarrow{QP}=(0,2,2)$，$\\overrightarrow{QF}=(2,2,0)$，由 $A_1H\\perp$ 平面 $\\alpha$ 得 $\\overrightarrow{QP}\\cdot\\overrightarrow{A_1H}=2b-12=0$，$\\overrightarrow{QF}\\cdot\\overrightarrow{A_1H}=2(a-2)+2b=0$，解得 $a=-4,b=6$，所以 $H(-4,6,0)$．",
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "stem": [
+        "某厂商调查甲、乙两种不同型号电视机在10个卖场的销售量（单位：台），并根据这10个卖场的销售情况，得到如图所示的茎叶图．",
+        {
+          "asset": "a004",
+          "caption": "茎叶图"
+        },
+        "为了鼓励卖场，在同型号电视机的销售中，该厂商将销售量高于数据平均数的卖场命名为该型号电视机的“星级卖场”．"
+      ],
+      "parts": [
+        {
+          "id": "q018p1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "当 $a=b=3$ 时，记甲型号电视机的“星级卖场”数量为 $m$，乙型号电视机的“星级卖场”数量为 $n$，比较 $m,n$ 的大小关系；",
+          "answer": {
+            "source": "question_document",
+            "content": "$m=n$"
+          },
+          "analysis": "甲组数据平均数为 $\\frac{10+10+14+18+22+25+27+30+41+43}{10}=24$，高于平均数的有5个；乙组数据平均数为 $\\frac{10+18+20+22+23+31+32+33+33+43}{10}=26.5$，高于平均数的有5个，所以 $m=n=5$．",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q018p2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "在这10个卖场中，随机选取2个卖场，记 $X$ 为其中甲型号电视机的“星级卖场”的个数，求 $X$ 的分布列和数学期望；",
+          "answer": {
+            "source": "question_document",
+            "content": "$P(X=0)=\\frac{2}{9}$，$P(X=1)=\\frac{5}{9}$，$P(X=2)=\\frac{2}{9}$；$E(X)=1$．"
+          },
+          "analysis": "$X$ 的所有可能取值为 $0,1,2$．$P(X=0)=\\frac{C_5^0C_5^2}{C_{10}^2}=\\frac{2}{9}$，$P(X=1)=\\frac{C_5^1C_5^1}{C_{10}^2}=\\frac{5}{9}$，$P(X=2)=\\frac{C_5^2C_5^0}{C_{10}^2}=\\frac{2}{9}$．所以 $E(X)=0\\times\\frac{2}{9}+1\\times\\frac{5}{9}+2\\times\\frac{2}{9}=1$．",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q018p3",
+          "label": "（3）",
+          "type": "fill_blank",
+          "stem": "若 $a=1$，记乙型号电视机销售量的方差为 $s^2$，根据茎叶图推断 $b$ 为何值时，$s^2$ 达到最小值．（只需写出结论）",
+          "answer": {
+            "source": "question_document",
+            "content": "$b=0$"
+          },
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "stem": "已知函数 $f(x)=\\frac{ax}{e^x+a}-1$，$a\\ne0$．",
+      "parts": [
+        {
+          "id": "q019p1",
+          "label": "（1）",
+          "type": "composite",
+          "stem": "当 $a=1$ 时，",
+          "parts": [
+            {
+              "id": "q019p11",
+              "label": "①",
+              "type": "calculation",
+              "stem": "求曲线 $y=f(x)$ 在 $x=0$ 处的切线方程；",
+              "answer": {
+                "source": "question_document",
+                "content": "$y=\\frac{1}{2}x-1$"
+              },
+              "analysis": "$a=1$ 时 $f'(x)=\\frac{e^x+1-xe^x}{(e^x+1)^2}$，故 $f'(0)=\\frac{1+1}{(1+1)^2}=\\frac12$，$f(0)=-1$，切线方程为 $y=\\frac12x-1$．",
+              "pages": [
+                4
+              ]
+            },
+            {
+              "id": "q019p12",
+              "label": "②",
+              "type": "proof",
+              "stem": "求证：$f(x)$ 在 $(0,+\\infty)$ 上有唯一极大值点；",
+              "answer": {
+                "source": "question_document",
+                "content": "证明见解析"
+              },
+              "analysis": "令 $g(x)=e^x+1-xe^x$，则 $g'(x)=-xe^x$．在 $(0,+\\infty)$ 上 $g'(x)<0$，$g(x)$ 递减．又 $g(1)=1>0$，$g(2)=-e^2+1<0$，所以 $g(x)$ 在 $(0,+\\infty)$ 上有唯一零点 $x_0$．当 $x\\in(0,x_0)$ 时 $f'(x)>0$，当 $x\\in(x_0,+\\infty)$ 时 $f'(x)<0$，故 $f(x)$ 在 $(0,+\\infty)$ 上有唯一极大值点 $x_0$．",
+              "pages": [
+                4
+              ]
+            }
+          ],
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q019p2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "若 $f(x)$ 没有零点，求 $a$ 的取值范围．",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\{-1\\}\\cup(0,e^2)$"
+          },
+          "analysis": "由 $f(x)=0$ 等价于 $h(x)=e^x+a-ax=0$，$h'(x)=e^x-a$．当 $a<0$ 时，$h(x)$ 在 $\\mathbb{R}$ 上递增，恰有一个零点，代入可得 $a=-1$；当 $a>0$ 时，$h(x)$ 在 $(-\\infty,\\ln a)$ 上递减，在 $(\\ln a,+\\infty)$ 上递增，$h(x)_{\\min}=h(\\ln a)=2a-a\\ln a$，由 $2a-a\\ln a>0$ 得 $0<a<e^2$．综上，$a\\in\\{-1\\}\\cup(0,e^2)$．",
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "stem": "椭圆 $C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的右顶点为 $B(2,0)$，离心率为 $\\frac12$．",
+      "parts": [
+        {
+          "id": "q020p1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "求椭圆 $C$ 的方程及短轴长；",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{x^2}{4}+\\frac{y^2}{3}=1$；短轴长 $2\\sqrt3$"
+          },
+          "analysis": "由 $a=2$，$e=\\frac ca=\\frac12$，得 $c=1$，故 $b^2=a^2-c^2=3$．椭圆方程为 $\\frac{x^2}{4}+\\frac{y^2}{3}=1$，短轴长 $2b=2\\sqrt3$．",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q020p2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "已知：过定点 $A(2,3)$ 作直线 $l$ 交椭圆 $C$ 于 $D,E$ 两点，过 $E$ 作 $AB$ 的平行线交直线 $DB$ 于点 $F$，设 $EF$ 中点为 $G$，直线 $BG$ 与椭圆的另一点交点为 $M$，若四边形 $BEMF$ 为平行四边形，求 $G$ 点坐标．",
+          "answer": {
+            "source": "question_document",
+            "content": "$G\\left(\\frac12,\\frac34\\right)$"
+          },
+          "analysis": "设直线 $l:y-3=k(x-2)$，与椭圆联立并利用根与系数的关系，可得直线 $BG$ 的斜率为 $-\\frac12$，方程为 $y=-\\frac12x+1$．与椭圆 $3x^2+4y^2-12=0$ 联立得 $x^2-x-2=0$，解得 $x=2$ 或 $x=-1$，故 $M\\left(-1,\\frac32\\right)$．四边形 $BEMF$ 为平行四边形时 $G$ 为 $BM$ 的中点，所以 $G\\left(\\frac12,\\frac34\\right)$．",
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "stem": "已知 $\\{a_n\\}$ 是无穷数列．给出两个性质：\\n①对于 $\\{a_n\\}$ 中任意两项 $a_i,a_j(i>j)$，在 $\\{a_n\\}$ 中都存在一项 $a_m$，使 $\\frac{a_i^2}{a_j}=a_m$；\\n②对于 $\\{a_n\\}$ 中任意项 $a_n(n\\ge3)$，在 $\\{a_n\\}$ 中都存在两项 $a_k,a_l(k>l)$，使得 $a_n=\\frac{a_k^2}{a_l}$．",
+      "parts": [
+        {
+          "id": "q021p1",
+          "label": "(I)",
+          "type": "proof",
+          "stem": "若 $a_n=n(n=1,2,\\cdots)$，判断数列 $\\{a_n\\}$ 是否满足性质①，说明理由；",
+          "answer": {
+            "source": "question_document",
+            "content": "不满足性质①"
+          },
+          "analysis": "$a_2=2,a_3=3$，$\\frac{a_3^2}{a_2}=\\frac92\\notin\\mathbb{Z}$，不是数列中的项，所以 $\\{a_n\\}$ 不具有性质①．",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q021p2",
+          "label": "(II)",
+          "type": "proof",
+          "stem": "若 $a_n=2^{n-1}(n=1,2,\\cdots)$，判断数列 $\\{a_n\\}$ 是否同时满足性质①和性质②，说明理由；",
+          "answer": {
+            "source": "question_document",
+            "content": "同时满足性质①和性质②"
+          },
+          "analysis": "对任意 $i>j$，有 $\\frac{a_i^2}{a_j}=\\frac{2^{2(i-1)}}{2^{j-1}}=2^{2i-j-1}=a_{2i-j}$，故满足性质①．对任意 $n\\ge3$，取 $k=n-1,l=n-2$，则 $\\frac{a_k^2}{a_l}=\\frac{2^{2(n-2)}}{2^{n-3}}=2^{n-1}=a_n$，故满足性质②．",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q021p3",
+          "label": "(III)",
+          "type": "proof",
+          "stem": "若 $\\{a_n\\}$ 是递增数列，且同时满足性质①和性质②，证明：$\\{a_n\\}$ 为等比数列．",
+          "answer": {
+            "source": "question_document",
+            "content": "证明见解析"
+          },
+          "analysis": "先由性质①②及递增性证明数列各项同号；再由性质②取 $n=3$ 得 $a_3=\\frac{a_2^2}{a_1}$．假设前 $k$ 项成等比数列，设 $a_s=a_1q^{s-1}(1\\le s\\le k)$，利用性质①得 $a_k^2/a_{k-1}=a_1q^k$ 在数列中，再利用性质②及递增性可得 $a_{k+1}=a_1q^k$．由数学归纳法知 $\\{a_n\\}$ 为等比数列．",
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    }
+  ]
+}

@@ -1,0 +1,822 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2024|一模|东城|数学|copy-01",
+    "title": "2024北京东城高三一模数学试题及答案",
+    "year": 2024,
+    "kind": "一模",
+    "subject": "数学",
+    "district": "东城",
+    "academic_year": "2023-2024"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2024/一模/math-2024-mock1-dongcheng-copy-01.pdf",
+    "page_count": 12,
+    "sha256": "dcd3254cc08e370ba58dbe1a74670435ce90e3f94c2907884a2b0a236ddc2b83"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "实际核对源PDF第1—11页；第12页为“北京各区高三一模试题下载”广告页，未转录。",
+      "选择题、填空题答案及第16—21题参考答案均来自同卷第6—11页，answer.source统一记为question_document。",
+      "OCR中的公式、角标、题号和图形已对照页图校正；水印、页脚及广告文字已剔除。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "ec880811a90e2e64d73ed1ba82f6feba07d1847829cd889efef5cf50fae351ea",
+      "page": 1,
+      "bbox": [
+        379.7,
+        248.9,
+        482.2,
+        315.7
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "03b3e37256f710ba7127d34551e26e7294497dda9aa8f63bcced5023520ace3e",
+      "page": 2,
+      "bbox": [
+        428.1,
+        88.1,
+        540.8,
+        218.7
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "6a6df62692aca176c54065f382d86538b9b21901aa5768efe3f2ce5b502a1449",
+      "page": 2,
+      "bbox": [
+        92.9,
+        370.9,
+        206.0,
+        513.9
+      ]
+    },
+    "a004": {
+      "path": "assets/a004.png",
+      "kind": "image",
+      "sha256": "aa782e68ca7fde2a4bc52b3f80c2bf261caa1cf4409bd033763e8e756550140f",
+      "page": 2,
+      "bbox": [
+        248.5,
+        404.8,
+        393.5,
+        510.8
+      ]
+    },
+    "a005": {
+      "path": "assets/a005.png",
+      "kind": "image",
+      "sha256": "2e4ca9a887da18ff72866cef656cad1369024be24a1d8164f9647c08159b3b74",
+      "page": 4,
+      "bbox": [
+        53.9,
+        45.4,
+        350.9,
+        229.2
+      ]
+    },
+    "a006": {
+      "path": "assets/a006.png",
+      "kind": "image",
+      "sha256": "3a9059ef789cbf20a9fa99fe9db4f978214fd118baf035912a32be9d05c0068e",
+      "page": 4,
+      "bbox": [
+        368.9,
+        529.4,
+        541.5,
+        632.7
+      ]
+    }
+  },
+  "materials": {},
+  "questions": [
+    {
+      "id": "q001",
+      "label": "（1）",
+      "type": "single_choice",
+      "stem": [
+        "如图所示，\\(U\\)是全集，\\(A\\)，\\(B\\)是\\(U\\)的子集，则阴影部分所表示的集合是",
+        {
+          "asset": "a001",
+          "caption": "题（1）图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "\\(A\\cap B\\)"
+        },
+        {
+          "key": "B",
+          "content": "\\(A\\cup B\\)"
+        },
+        {
+          "key": "C",
+          "content": "\\(\\complement_U(A\\cap B)\\)"
+        },
+        {
+          "key": "D",
+          "content": "\\(\\complement_U(A\\cup B)\\)"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "（2）",
+      "type": "single_choice",
+      "stem": "已知\\(a,b\\in\\mathbf R\\)，\\(ab\\neq 0\\)，且\\(a<b\\)，则",
+      "options": [
+        {
+          "key": "A",
+          "content": "\\(\\frac{1}{a}>\\frac{1}{b}\\)"
+        },
+        {
+          "key": "B",
+          "content": "\\(ab<b^2\\)"
+        },
+        {
+          "key": "C",
+          "content": "\\(a^3<b^3\\)"
+        },
+        {
+          "key": "D",
+          "content": "\\(\\lg|a|<\\lg|b|\\)"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "（3）",
+      "type": "single_choice",
+      "stem": "已知双曲线\\(x^2-my^2=1\\)的离心率为\\(2\\)，则\\(m=\\)",
+      "options": [
+        {
+          "key": "A",
+          "content": "\\(3\\)"
+        },
+        {
+          "key": "B",
+          "content": "\\(\\frac{1}{3}\\)"
+        },
+        {
+          "key": "C",
+          "content": "\\(-3\\)"
+        },
+        {
+          "key": "D",
+          "content": "\\(-\\frac{1}{3}\\)"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "（4）",
+      "type": "single_choice",
+      "stem": "设函数\\(f(x)=\\frac{1}{\\ln x}+1\\)，有",
+      "options": [
+        {
+          "key": "A",
+          "content": "\\(f(x)+f\\left(\\frac{1}{x}\\right)=2\\)"
+        },
+        {
+          "key": "B",
+          "content": "\\(f(x)-f\\left(\\frac{1}{x}\\right)=2\\)"
+        },
+        {
+          "key": "C",
+          "content": "\\(f(x)f\\left(\\frac{1}{x}\\right)=2\\)"
+        },
+        {
+          "key": "D",
+          "content": "\\(f(x)=2f\\left(\\frac{1}{x}\\right)\\)"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "（5）",
+      "type": "single_choice",
+      "stem": "已知函数\\(f(x)=t\\sin\\omega x+\\cos\\omega x(\\omega>0,t>0)\\)的最小正周期为\\(\\pi\\)，最大值为\\(\\sqrt2\\)，则函数\\(f(x)\\)的图象",
+      "options": [
+        {
+          "key": "A",
+          "content": "关于直线\\(x=-\\frac{\\pi}{4}\\)对称"
+        },
+        {
+          "key": "B",
+          "content": "关于点\\(\\left(-\\frac{\\pi}{4},0\\right)\\)对称"
+        },
+        {
+          "key": "C",
+          "content": "关于直线\\(x=\\frac{\\pi}{8}\\)对称"
+        },
+        {
+          "key": "D",
+          "content": "关于点\\(\\left(\\frac{\\pi}{8},0\\right)\\)对称"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "（6）",
+      "type": "single_choice",
+      "stem": "已知\\((x+m)^4=a_4x^4+a_3x^3+a_2x^2+a_1x+a_0\\)，若\\(a_0+a_1+a_2+a_3+a_4=81\\)，则\\(m\\)的取值可以为",
+      "options": [
+        {
+          "key": "A",
+          "content": "\\(2\\)"
+        },
+        {
+          "key": "B",
+          "content": "\\(1\\)"
+        },
+        {
+          "key": "C",
+          "content": "\\(-1\\)"
+        },
+        {
+          "key": "D",
+          "content": "\\(-2\\)"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "（7）",
+      "type": "single_choice",
+      "stem": [
+        "《天工开物》是我国明代科学家宋应星所著的一部综合性科学技术著作，书中记载了一种制造瓦片的方法.某校高一年级计划实践这种方法，为同学们准备了制瓦用的粘土和圆柱形的木质圆桶，圆桶底面外圆的直径为\\(20\\mathrm{cm}\\)，高\\(20\\mathrm{cm}\\).首先，在圆桶的外侧面均匀包上一层厚度为\\(2\\mathrm{cm}\\)的粘土，然后，沿圆桶母线方向将粘土层分割成四等份（如图），等粘土干后，即可得到大小相同的四片瓦.每位同学制作四片瓦，全年级共\\(500\\)人，需要准备的粘土量（不计损耗）与下列哪个数字最接近.（参考数据：\\(\\pi\\approx3.14\\)）",
+        {
+          "asset": "a002",
+          "caption": "题（7）图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "\\(0.8\\mathrm{m}^3\\)"
+        },
+        {
+          "key": "B",
+          "content": "\\(1.4\\mathrm{m}^3\\)"
+        },
+        {
+          "key": "C",
+          "content": "\\(1.8\\mathrm{m}^3\\)"
+        },
+        {
+          "key": "D",
+          "content": "\\(2.2\\mathrm{m}^3\\)"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "（8）",
+      "type": "single_choice",
+      "stem": "设等差数列\\(\\{a_n\\}\\)的公差为\\(d\\)，则“\\(0<a_1<d\\)”是“\\(\\left\\{\\frac{a_n}{n}\\right\\}\\)为递增数列”的",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充分必要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "（9）",
+      "type": "single_choice",
+      "stem": [
+        "如图1，正三角形\\(ABD\\)与以\\(BD\\)为直径的半圆拼在一起，\\(C\\)是\\(BD\\)的中点，\\(O\\)为\\(\\triangle ABD\\)的中心.现将\\(\\triangle ABD\\)沿\\(BD\\)翻折为\\(\\triangle A_1BD\\)，记\\(\\triangle A_1BD\\)的中心为\\(O_1\\)，如图2.设直线\\(CO_1\\)与平面\\(BCD\\)的夹角为\\(\\theta\\)，则\\(\\sin\\theta\\)的最大值为",
+        {
+          "asset": "a003",
+          "caption": "图1"
+        },
+        {
+          "asset": "a004",
+          "caption": "图2"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "\\(\\frac{1}{3}\\)"
+        },
+        {
+          "key": "B",
+          "content": "\\(\\frac{1}{2}\\)"
+        },
+        {
+          "key": "C",
+          "content": "\\(\\frac{\\sqrt3}{3}\\)"
+        },
+        {
+          "key": "D",
+          "content": "\\(\\frac{\\sqrt6}{3}\\)"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "（10）",
+      "type": "single_choice",
+      "stem": "已知\\(f(x)\\)是定义在\\(\\mathbf R\\)上的函数，其图象是一条连续不断的曲线，设函数\\(g_a(x)=\\frac{f(x)-f(a)}{x-a}(a\\in\\mathbf R)\\)，下列说法正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "若\\(f(x)\\)在\\(\\mathbf R\\)上单调递增，则存在实数\\(a\\)，使得\\(g_a(x)\\)在\\((a,+\\infty)\\)上单调递增"
+        },
+        {
+          "key": "B",
+          "content": "对于任意实数\\(a\\)，若\\(g_a(x)\\)在\\((a,+\\infty)\\)上单调递增，则\\(f(x)\\)在\\(\\mathbf R\\)上单调递增"
+        },
+        {
+          "key": "C",
+          "content": "对于任意实数\\(a\\)，若存在实数\\(M_1>0\\)，使得\\(|f(x)|<M_1\\)，则存在实数\\(M_2>0\\)，使得\\(|g_a(x)|<M_2\\)"
+        },
+        {
+          "key": "D",
+          "content": "若函数\\(g_a(x)\\)满足：当\\(x\\in(a,+\\infty)\\)时，\\(g_a(x)\\ge0\\)，当\\(x\\in(-\\infty,a)\\)时，\\(g_a(x)\\le0\\)，则\\(f(a)\\)为\\(f(x)\\)的最小值"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "（11）",
+      "type": "fill_blank",
+      "stem": "若复数\\(z=\\frac{1+i}{i}\\)，则\\(|z|=\\)______.",
+      "answer": {
+        "source": "question_document",
+        "content": "\\(\\sqrt2\\)"
+      },
+      "score": 5,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "（12）",
+      "type": "fill_blank",
+      "stem": "设向量\\(\\boldsymbol a=(1,m)\\)，\\(\\boldsymbol b=(3,-4)\\)，且\\(\\boldsymbol a\\cdot\\boldsymbol b=|\\boldsymbol a||\\boldsymbol b|\\)，则\\(m=\\)______.",
+      "answer": {
+        "source": "question_document",
+        "content": "\\(-\\frac{4}{3}\\)"
+      },
+      "score": 5,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "（13）",
+      "type": "fill_blank",
+      "stem": "已知角\\(\\alpha,\\beta\\)的终边关于直线\\(y=x\\)对称，且\\(\\sin(\\alpha-\\beta)=\\frac{1}{2}\\)，则\\(\\alpha,\\beta\\)的一组取值可以是\\(\\alpha=\\)______，\\(\\beta=\\)______.",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "\\(\\frac{\\pi}{3}\\)",
+          "\\(\\frac{\\pi}{6}\\)"
+        ]
+      },
+      "score": 5,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "（14）",
+      "type": "fill_blank",
+      "stem": "已知抛物线\\(C_1:y^2=4x\\)的焦点为\\(F_1\\)，则\\(F_1\\)的坐标为______；抛物线\\(C_2:y^2=8x\\)的焦点为\\(F_2\\)，若直线\\(y=m(m\\neq0)\\)分别与\\(C_1,C_2\\)交于\\(P,Q\\)两点，且\\(|PF_1|-|QF_2|=1\\)，则\\(|PQ|=\\)______.",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "\\((1,0)\\)",
+          "\\(2\\)"
+        ]
+      },
+      "score": 5,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "（15）",
+      "type": "fill_blank",
+      "stem": "已知数列\\(\\{a_n\\}\\)的各项均为正数，满足\\(a_{n+1}=ca_n^2+a_n\\)，其中常数\\(c\\in\\mathbf R\\).给出下列四个判断：①若\\(a_1=1\\)，\\(c<0\\)，则\\(a_n<\\frac{1}{n+1}(n\\ge2)\\)；②若\\(c=-1\\)，则\\(a_n<\\frac{1}{n+1}(n\\ge2)\\)；③若\\(c=1\\)，\\(a_n>n(n\\ge2)\\)，则\\(a_1>1\\)；④\\(a_1=1\\)，存在实数\\(c\\)，使得\\(a_n>n(n\\ge2)\\).其中所有正确判断的序号是______.",
+      "answer": {
+        "source": "question_document",
+        "content": "②③④"
+      },
+      "score": 5,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "（16）",
+      "type": "composite",
+      "stem": "在\\(\\triangle ABC\\)中，\\(a\\cos C+c\\cos A=\\frac{2\\sqrt3}{3}b\\cos B\\).",
+      "score": 13,
+      "pages": [
+        3
+      ],
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求\\(\\angle B\\)；",
+          "answer": {
+            "source": "question_document",
+            "content": "由正弦定理得\\(\\sin A\\cos C+\\sin C\\cos A=\\frac{2\\sqrt3}{3}\\sin B\\cos B\\)，所以\\(\\sin(A+C)=\\frac{2\\sqrt3}{3}\\sin B\\cos B\\).因为\\(A+B+C=\\pi\\)，所以\\(\\sin B=\\sin(A+C)\\)，从而\\(\\sin B=\\frac{2\\sqrt3}{3}\\sin B\\cos B\\).又因为\\(B\\in(0,\\pi)\\)，所以\\(\\sin B\\neq0\\)，所以\\(\\cos B=\\frac{\\sqrt3}{2}\\)，可得\\(B=\\frac{\\pi}{6}\\)."
+          },
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q016_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "若\\(a=12\\)，\\(D\\)为\\(BC\\)边的中点，且\\(AD=3\\)，求\\(b\\)的值.",
+          "answer": {
+            "source": "question_document",
+            "content": "在\\(\\triangle ABD\\)中，\\(AD=3\\)，\\(BD=\\frac12BC=6\\)，\\(B=\\frac{\\pi}{6}\\).由正弦定理得\\(\\frac{6}{\\sin\\angle BAD}=\\frac{3}{\\sin\\frac{\\pi}{6}}\\)，所以\\(\\sin\\angle BAD=1\\)，\\(\\angle BAD=\\frac{\\pi}{2}\\).所以\\(\\angle ADC=\\angle BAD+\\angle B=\\frac{2\\pi}{3}\\).在\\(\\triangle ADC\\)中，由余弦定理得\\(AC^2=AD^2+DC^2-2AD\\cdot DC\\cos\\frac{2\\pi}{3}=3^2+6^2-2\\times3\\times6\\cos\\frac{2\\pi}{3}=63\\)，所以\\(b=AC=3\\sqrt7\\)."
+          },
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "（17）",
+      "type": "composite",
+      "stem": [
+        "某中学为了解本校高二年级学生阅读水平现状，从该年级学生中随机抽取\\(100\\)人进行一般现代文阅读速度的测试，以每位学生平均每分钟阅读的字数作为该学生的阅读速度，将测试结果整理得到如下频率分布直方图：",
+        {
+          "asset": "a005",
+          "caption": "频率分布直方图"
+        }
+      ],
+      "score": 13,
+      "pages": [
+        3,
+        4
+      ],
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "若该校高二年级有\\(1500\\)人，试估计阅读速度达到\\(620\\)字/分钟及以上的人数；",
+          "answer": {
+            "source": "question_document",
+            "content": "100人的样本中阅读速度达到620字/分钟及以上的频率为\\((0.00375+0.001+0.00025)\\times80=0.4\\)，估计该校高二学生阅读速度达到620字/分钟及以上的频率为0.4，故人数的估计值为\\(1500\\times0.4=600\\)人."
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q017_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "用频率估计概率，从该校高二学生中随机抽取\\(3\\)人，设这\\(3\\)人中阅读速度达到\\(540\\)字/分钟及以上的人数为\\(X\\)，求\\(X\\)的分布列与数学期望\\(E(X)\\)；",
+          "answer": {
+            "source": "question_document",
+            "content": "随机抽取1人，其阅读速度达到540字/分钟及以上的概率为\\(1-(0.00025+0.00225)\\times80=0.8\\).\\(X\\)的可能取值为\\(0,1,2,3\\)，且\\(X\\sim B(3,0.8)\\).\\(P(X=0)=C_3^0\\times0.2^3\\times0.8^0=0.008\\)，\\(P(X=1)=C_3^1\\times0.2^2\\times0.8^1=0.096\\)，\\(P(X=2)=C_3^2\\times0.2^1\\times0.8^2=0.384\\)，\\(P(X=3)=C_3^3\\times0.2^0\\times0.8^3=0.512\\).故\\(X\\)的分布列为：\\(X=0,1,2,3\\)对应概率分别为\\(0.008,0.096,0.384,0.512\\)；数学期望\\(E(X)=3\\times0.8=2.4\\)."
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q017_3",
+          "label": "（Ⅲ）",
+          "type": "short_answer",
+          "stem": "若某班有\\(10\\)名学生参加测试，他们的阅读速度如下：\\(506,516,553,592,617,632,667,693,723,776\\)，从这\\(10\\)名学生中随机抽取\\(3\\)人，设这\\(3\\)人中阅读速度达到\\(540\\)字/分钟及以上的人数为\\(Y\\)，试判断数学期望\\(E(Y)\\)与（Ⅱ）中的\\(E(X)\\)的大小.（结论不要求证明）",
+          "answer": {
+            "source": "question_document",
+            "content": "\\(E(X)=E(Y)\\)."
+          },
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "（18）",
+      "type": "composite",
+      "stem": [
+        "如图，在五面体\\(ABCDEF\\)中，底面\\(ABCD\\)为正方形，\\(AB=4\\)，\\(EF=1\\).",
+        {
+          "asset": "a006",
+          "caption": "题（18）图"
+        }
+      ],
+      "score": 14,
+      "pages": [
+        4
+      ],
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "（Ⅰ）",
+          "type": "proof",
+          "stem": "求证：\\(AB\\parallel EF\\)；",
+          "answer": {
+            "source": "question_document",
+            "content": "因为四边形\\(ABCD\\)是正方形，所以\\(AB\\parallel CD\\).又\\(AB\\not\\subset\\)平面\\(CDEF\\)，\\(CD\\subset\\)平面\\(CDEF\\)，所以\\(AB\\parallel\\)平面\\(CDEF\\).又平面\\(ABFE\\cap\\)平面\\(CDEF=EF\\)，\\(AB\\subset\\)平面\\(ABFE\\)，所以\\(AB\\parallel EF\\)."
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q018_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "若\\(H\\)为\\(CD\\)的中点，\\(M\\)为\\(BH\\)的中点，\\(EM\\perp BH\\)，\\(EM=2\\sqrt3\\)，再从条件①、条件②这两个条件中选择一个作为已知，求直线\\(CF\\)与平面\\(ADE\\)所成角的正弦值.条件①：\\(ED=EA\\)；条件②：\\(AE=5\\).注：如果选择条件①和条件②分别解答，按第一个解答计分.",
+          "answer": {
+            "source": "question_document",
+            "content": "选择条件①或条件②，所得直线\\(CF\\)与平面\\(ADE\\)所成角的正弦值均为\\(\\frac{3\\sqrt7}{14}\\).选择条件①时，取\\(AD\\)的中点\\(N\\)，\\(AB\\)靠近点\\(B\\)的四等分点\\(P\\)，连接\\(MN,MP,NE\\)，可证\\(ME\\perp\\)平面\\(ABCD\\).建立空间直角坐标系\\(M-xyz\\)，得\\(A(3,2,0),C(-1,-2,0),D(3,-2,0),E(0,0,2\\sqrt3),F(-1,0,2\\sqrt3)\\).于是\\(\\overrightarrow{CF}=(0,2,2\\sqrt3)\\)，\\(\\overrightarrow{DA}=(0,4,0)\\)，\\(\\overrightarrow{DE}=(-3,2,2\\sqrt3)\\).设平面\\(ADE\\)的法向量为\\(\\boldsymbol n=(x,y,z)\\)，由\\(\\boldsymbol n\\cdot\\overrightarrow{DA}=0\\)，\\(\\boldsymbol n\\cdot\\overrightarrow{DE}=0\\)可取\\(\\boldsymbol n=(2,0,\\sqrt3)\\).所以\\(\\sin\\alpha=|\\cos\\langle\\boldsymbol n,\\overrightarrow{CF}\\rangle|=\\frac{|\\boldsymbol n\\cdot\\overrightarrow{CF}|}{|\\boldsymbol n||\\overrightarrow{CF}|}=\\frac{6}{4\\sqrt7}=\\frac{3\\sqrt7}{14}\\).选择条件②时，在\\(\\triangle MAB\\)中可得\\(MA=\\sqrt{13}\\)，由\\(AE^2=ME^2+AM^2\\)得\\(ME\\perp AM\\)，再由\\(ME\\perp BH\\)证得\\(ME\\perp\\)平面\\(ABCD\\)，下同条件①，结果仍为\\(\\frac{3\\sqrt7}{14}\\)."
+          },
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "（19）",
+      "type": "composite",
+      "stem": "已知函数\\(f(x)=x\\ln(x-1)\\).",
+      "score": 15,
+      "pages": [
+        5
+      ],
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求曲线\\(y=f(x)\\)在\\(x=2\\)处的切线方程；",
+          "answer": {
+            "source": "question_document",
+            "content": "\\(f'(x)=\\ln(x-1)+\\frac{x}{x-1}=\\ln(x-1)+\\frac{1}{x-1}+1(x>1)\\).曲线\\(y=f(x)\\)在\\(x=2\\)处的切线斜率\\(k=f'(2)=2\\).又\\(f(2)=0\\)，所以切点为\\((2,0)\\)，切线方程为\\(y=2x-4\\)."
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q019_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "设\\(g(x)=f'(x)\\)，求函数\\(g(x)\\)的最小值；",
+          "answer": {
+            "source": "question_document",
+            "content": "设\\(g(x)=f'(x)=\\ln(x-1)+\\frac{1}{x-1}+1(x>1)\\)，则\\(g'(x)=\\frac{1}{x-1}-\\frac{1}{(x-1)^2}=\\frac{x-2}{(x-1)^2}\\).当\\(1<x<2\\)时\\(g'(x)<0\\)，当\\(x>2\\)时\\(g'(x)>0\\)，所以当\\(x=2\\)时\\(f'(x)_{\\min}=2\\)."
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q019_3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "若\\(\\frac{f(x)}{x-a}>2\\)，求实数\\(a\\)的值.",
+          "answer": {
+            "source": "question_document",
+            "content": "若\\(a\\neq2\\)，则\\(\\frac{f(2)}{2-a}=0\\)，不合题意.若\\(a=2\\)，设\\(\\varphi(x)=f(x)-2(x-2)\\)，由（Ⅱ）知\\(\\varphi'(x)=f'(x)-2\\ge0\\)，所以\\(\\varphi(x)\\)在\\((1,+\\infty)\\)上单调递增.又\\(\\varphi(2)=0\\)，所以当\\(x\\in(1,2)\\)时，\\(\\varphi(x)<0\\)，\\(x-2<0\\)，从而\\(\\frac{\\varphi(x)}{x-2}>0\\)，即\\(\\frac{f(x)}{x-2}>2\\)；当\\(x\\in(2,+\\infty)\\)时，\\(\\varphi(x)>0\\)，\\(x-2>0\\)，同样有\\(\\frac{f(x)}{x-2}>2\\).所以\\(a=2\\)符合题意.综上所述\\(a=2\\)."
+          },
+          "pages": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "（20）",
+      "type": "composite",
+      "stem": "已知椭圆\\(C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)\\)的短轴长为\\(2\\sqrt3\\)，离心率\\(e=\\frac{\\sqrt2}{2}\\).",
+      "score": 15,
+      "pages": [
+        5
+      ],
+      "parts": [
+        {
+          "id": "q020_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求椭圆\\(C\\)的方程；",
+          "answer": {
+            "source": "question_document",
+            "content": "由\\(2b=2\\sqrt3\\)，\\(\\frac{c}{a}=\\frac{\\sqrt2}{2}\\)，\\(a^2=b^2+c^2\\)，解得\\(a=\\sqrt6\\)，\\(b=\\sqrt3\\)，所以椭圆\\(C\\)的方程为\\(\\frac{x^2}{6}+\\frac{y^2}{3}=1\\)."
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q020_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "设\\(O\\)为坐标原点，直线\\(l\\)是圆\\(x^2+y^2=1\\)的一条切线，且直线\\(l\\)与椭圆\\(C\\)交于\\(M,N\\)两点，若平行四边形\\(OMPN\\)的顶点\\(P\\)恰好在椭圆\\(C\\)上，求平行四边形\\(OMPN\\)的面积.",
+          "answer": {
+            "source": "question_document",
+            "content": "当直线\\(l\\)斜率存在时，设\\(l:y=kx+m\\).由\\(l\\)与圆\\(x^2+y^2=1\\)相切得\\(\\frac{|m|}{\\sqrt{k^2+1}}=1\\)，即\\(m^2=k^2+1\\).设\\(M(x_1,y_1),N(x_2,y_2)\\)，则\\(P(x_1+x_2,y_1+y_2)\\).联立\\(y=kx+m\\)与\\(x^2+2y^2=6\\)得\\((2k^2+1)x^2+4kmx+2m^2-6=0\\)，故\\(x_1+x_2=-\\frac{4km}{2k^2+1}\\)，\\(y_1+y_2=\\frac{2m}{2k^2+1}\\).由\\(P\\)在椭圆上可得\\(\\left(-\\frac{4km}{2k^2+1}\\right)^2+2\\left(\\frac{2m}{2k^2+1}\\right)^2=6\\)，结合\\(m^2=k^2+1\\)解得\\(k^4=\\frac14\\)，即\\(k=\\pm\\frac{\\sqrt2}{2}\\)，\\(m^2=\\frac32\\).此时弦长\\(|MN|=\\frac{3\\sqrt6}{2}\\)，且\\(O\\)到直线\\(l\\)的距离\\(d=1\\)，所以平行四边形\\(OMPN\\)的面积\\(S=\\frac{3\\sqrt6}{2}\\).当直线\\(l\\)斜率不存在时，不妨设\\(l:x=1\\)，得\\(M\\left(1,-\\frac{\\sqrt{10}}{2}\\right),N\\left(1,\\frac{\\sqrt{10}}{2}\\right)\\)，从而\\(P(2,0)\\)不在椭圆上，不合题意.故所求面积为\\(\\frac{3\\sqrt6}{2}\\)."
+          },
+          "pages": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "（21）",
+      "type": "composite",
+      "stem": "有穷数列\\(a_1,a_2,\\cdots,a_n(n>2)\\)中，令\\(S(p,q)=a_p+a_{p+1}+\\cdots+a_q(1\\le p\\le q\\le n,p,q\\in\\mathbf N^*)\\)，当\\(p=q\\)时规定\\(S(p,q)=a_p\\).",
+      "score": 15,
+      "pages": [
+        5
+      ],
+      "parts": [
+        {
+          "id": "q021_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "已知数列\\(-3,2,-1,3\\)，写出所有的有序数对\\((p,q)\\)，且\\(p<q\\)，使得\\(S(p,q)>0\\)；",
+          "answer": {
+            "source": "question_document",
+            "content": "\\((1,4),(2,3),(2,4),(3,4)\\)."
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q021_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "已知整数列\\(a_1,a_2,\\cdots,a_n\\)，\\(n\\)为偶数.若\\(S(i,n-i+1)(i=1,2,\\cdots,\\frac n2)\\)满足：当\\(i\\)为奇数时，\\(S(i,n-i+1)>0\\)；当\\(i\\)为偶数时，\\(S(i,n-i+1)<0\\).求\\(|a_1|+|a_2|+\\cdots+|a_n|\\)的最小值；",
+          "answer": {
+            "source": "question_document",
+            "content": "由已知得\\(S(k,n-k+1)\\)与\\(S(k+1,n-k)\\)异号，其中\\(k\\in\\mathbf N^*,k\\le\\frac n2-1\\).由于\\(|a_k+a_{n-k+1}|=|S(k,n-k+1)-S(k+1,n-k)|=|S(k,n-k+1)|+|S(k+1,n-k)|\\ge2\\)，因此\\(|a_k|+|a_{n-k+1}|\\ge2\\).又有\\(|a_{\\frac n2}+a_{\\frac n2+1}|\\ge1\\)，所以\\(|a_1|+|a_2|+\\cdots+|a_n|\\ge n-1\\).当\\(n=2m\\)时，分别对\\(m\\)为奇数、偶数可构造相应数列达到下界\\(n-1\\)，综上最小值为\\(n-1\\)."
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q021_3",
+          "label": "（Ⅲ）",
+          "type": "proof",
+          "stem": "已知数列\\(a_1,a_2,\\cdots,a_n\\)满足\\(S(1,n)>0\\)，定义集合\\(A=\\{i\\mid S(i+1,n)>0,i=1,2,\\cdots,n-1\\}\\).若\\(A=\\{i_1,i_2,\\cdots,i_k\\}(k\\in\\mathbf N^*)\\)且为非空集合，求证：\\(S(1,n)>a_{i_1}+a_{i_2}+\\cdots+a_{i_k}\\).",
+          "answer": {
+            "source": "question_document",
+            "content": "对于集合\\(A=\\{i_1,i_2,\\cdots,i_k\\}\\)，不妨设\\(i_1<i_2<\\cdots<i_k\\)，要证\\(S(1,n)>a_{i_1}+a_{i_2}+\\cdots+a_{i_k}\\ge0\\).先考虑各指标间隔不小于2且\\(2\\le i_1\\le i_k\\le n-1\\)的情形，由\\(S(i_1,n)\\le0,S(i_1+1,n)>0\\)得\\(a_{i_1}<0\\)，同理\\(a_{i_2}<0,\\cdots,a_{i_k}<0\\)，再由\\(S(1,n)>0\\)即得结论.若集合中存在连续正整数段，则对每一连续段有\\(S(i_p,n)-S(i_q+1,n)=a_{i_p+1}+\\cdots+a_{i_q}<0\\)，即该连续段各项之和为负；由前一步结论可得\\(S(1,n)>a_{i_1}+a_{i_2}+\\cdots+a_{i_k}\\).若\\(A\\)从1开始连续出现若干项，可由\\(S(m+1,n)>0\\)去掉前\\(m\\)项转化为前述情形；若\\(A=\\{1,2,\\cdots,m\\}(m\\le n-1)\\)，则\\(a_{m+1}+a_{m+2}+\\cdots+a_n>0\\)，同样有\\(S(1,n)>a_{i_1}+a_{i_2}+\\cdots+a_{i_k}\\).综上，结论成立."
+          },
+          "pages": [
+            5
+          ]
+        }
+      ]
+    }
+  ]
+}

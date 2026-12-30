@@ -1,0 +1,1321 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2025|一模|大兴一中|物理|copy-02",
+    "title": "2025届北京市大兴一中高三一模物理试题",
+    "year": 2025,
+    "kind": "一模",
+    "subject": "物理",
+    "district": "大兴",
+    "school": "大兴一中",
+    "academic_year": "2024-2025"
+  },
+  "source": {
+    "file": "../../../../../raw/物理/2025/一模/physics-2025-mock1-daxing-school-daxingyizhong-copy-02.docx",
+    "page_count": 22,
+    "sha256": "70ab5b924ce45659e000b3dcc00472aa71bdfbcdba2f422b9bf2c18d1d8338af"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "实际核对第1—22页页图与文本；卷头标题为“2025年北京市大兴一中高考物理一模试卷”，paper.title按清单保留。",
+      "原卷第14题后标“二、实验题：本大题共2小题，共18分”，但实际题号为15—18；按原卷保留，未改题号或重排。",
+      "第15、17、18题为填空或实验小问；第16题原卷为多项选择。第21题(2)b答案原文为“见解析”，解析中的n_y-y图已按页图引用。",
+      "已剔除页眉页脚及扫描噪声；未补写原卷未明确的每题分值。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "86a9abcefbb33288571f660dee95b36a2f7def51712c0c2bfc62ec65fff03c89",
+      "page": 2,
+      "bbox": [
+        54.8,
+        54.2,
+        210.8,
+        209.1
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "f35c3f322db50e3a60af404e29d3c83e391761ae4a6267821a91e6ad65ae47aa",
+      "page": 3,
+      "bbox": [
+        53.8,
+        434.0,
+        221.4,
+        530.0
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "23cacad52d191986156c3670a80eaa447d451c3fdc9956134edf564d173e0be4",
+      "page": 4,
+      "bbox": [
+        54.8,
+        199.9,
+        184.0,
+        265.7
+      ]
+    },
+    "a004": {
+      "path": "assets/a004.png",
+      "kind": "image",
+      "sha256": "f5a41af666bd37a3756980189ff1d97d2cfc64ae2353a982798295b44ad024d0",
+      "page": 5,
+      "bbox": [
+        63.4,
+        143.3,
+        205.6,
+        226.9
+      ]
+    },
+    "a005": {
+      "path": "assets/a005.png",
+      "kind": "image",
+      "sha256": "71599ef167f8b18c0ec3f1d45e267cfe4ba85c60945bfd71730c908cdde0e6e3",
+      "page": 5,
+      "bbox": [
+        62.7,
+        607.1,
+        203.9,
+        731.2
+      ]
+    },
+    "a006": {
+      "path": "assets/a006.png",
+      "kind": "image",
+      "sha256": "1bcc01b48f9bf421608eb21db16165720b892f8304bd303cd16e5ffb540814c9",
+      "page": 6,
+      "bbox": [
+        51.8,
+        659.2,
+        248.5,
+        741.8
+      ]
+    },
+    "a007": {
+      "path": "assets/a007.png",
+      "kind": "image",
+      "sha256": "51fdea5617219e060ea92268feb16476f7fb6b738e6fa7fe712c312e98251d55",
+      "page": 8,
+      "bbox": [
+        52.4,
+        50.0,
+        268.4,
+        165.2
+      ]
+    },
+    "a008": {
+      "path": "assets/a008.png",
+      "kind": "image",
+      "sha256": "901cc9eba86a03f78f887a02264759be6c008f227e1c0772b40ed0afe760a6a9",
+      "page": 9,
+      "bbox": [
+        53.8,
+        52.8,
+        190.6,
+        162.8
+      ]
+    },
+    "a009": {
+      "path": "assets/a009.png",
+      "kind": "image",
+      "sha256": "bee3aaa8baffaa9794bcdba6710bcf13823fd463603b4efb11af26752478a324",
+      "page": 10,
+      "bbox": [
+        52.4,
+        400.0,
+        193.0,
+        516.9
+      ]
+    },
+    "a010": {
+      "path": "assets/a010.png",
+      "kind": "image",
+      "sha256": "8604fdcbbc8c9bf07581cb9c43e464dcac84aa2f33b2bec1f5eef522b904a824",
+      "page": 11,
+      "bbox": [
+        53.5,
+        207.4,
+        337.6,
+        304.4
+      ]
+    },
+    "a011": {
+      "path": "assets/a011.png",
+      "kind": "image",
+      "sha256": "ab7705d7bf8e480e2ad214baa70abc62c4613dc4e1cb240de289b91337931d67",
+      "page": 12,
+      "bbox": [
+        52.4,
+        117.6,
+        315.0,
+        268.1
+      ]
+    },
+    "a012": {
+      "path": "assets/a012.png",
+      "kind": "image",
+      "sha256": "d8e5747fd3cc9426bccfcb90d8b21371c1dda3a28e21ea2cbe0cba09f0478b1d",
+      "page": 13,
+      "bbox": [
+        59.3,
+        53.1,
+        151.8,
+        163.9
+      ]
+    },
+    "a013": {
+      "path": "assets/a013.png",
+      "kind": "image",
+      "sha256": "50d146c425ce7f55349d8024522547d6d220b87b8b15007b479f1b7c3dd4656a",
+      "page": 14,
+      "bbox": [
+        53.8,
+        54.2,
+        200.5,
+        208.4
+      ]
+    },
+    "a014": {
+      "path": "assets/a014.png",
+      "kind": "image",
+      "sha256": "d0f856b83e69f3b40f4eeb8468460c18d7cbd748a092322a5f5ba3f75a95673f",
+      "page": 14,
+      "bbox": [
+        217.3,
+        111.8,
+        336.9,
+        206.7
+      ]
+    },
+    "a015": {
+      "path": "assets/a015.png",
+      "kind": "image",
+      "sha256": "133d56d49a7d3dfa50090ea36605ecf81f0ace0356250c132383b26922d07a9e",
+      "page": 14,
+      "bbox": [
+        55.5,
+        400.7,
+        172.7,
+        501.9
+      ]
+    },
+    "a016": {
+      "path": "assets/a016.png",
+      "kind": "image",
+      "sha256": "60b70c001e12e698e41d15ea70ad7ff053d348219fcd871a7b5884b06967d9bb",
+      "page": 15,
+      "bbox": [
+        52.1,
+        176.2,
+        296.1,
+        311.6
+      ]
+    },
+    "a017": {
+      "path": "assets/a017.png",
+      "kind": "image",
+      "sha256": "87c78a68da1a3083c86d046632b2771e6f5fdf15f9bc0eda9abe24cc9bc6c9b5",
+      "page": 15,
+      "bbox": [
+        51.8,
+        547.8,
+        503.8,
+        665.4
+      ]
+    },
+    "a018": {
+      "path": "assets/a018.png",
+      "kind": "image",
+      "sha256": "1d16d2bc49fcdb748d576f2269d0cb872bbf91dc4c43e846ea4cfdcf9b33fe1f",
+      "page": 16,
+      "bbox": [
+        56.9,
+        55.9,
+        342.0,
+        120.3
+      ]
+    },
+    "a019": {
+      "path": "assets/a019.png",
+      "kind": "image",
+      "sha256": "0d17d83b7c28dbf6c0037addde5276ac35585599a8c60d4b29230251afd945ec",
+      "page": 16,
+      "bbox": [
+        52.1,
+        201.6,
+        157.7,
+        305.4
+      ]
+    },
+    "a020": {
+      "path": "assets/a020.png",
+      "kind": "image",
+      "sha256": "f6c5df1894febf1c1971b26d7a20c97c232e6bbd21a4eea38cb2d2019c8517aa",
+      "page": 17,
+      "bbox": [
+        52.8,
+        117.2,
+        163.5,
+        223.2
+      ]
+    },
+    "a021": {
+      "path": "assets/a021.png",
+      "kind": "image",
+      "sha256": "5799c62dbe4053f5f47a6f1ae606b9fbc9acddc720752bffdbdd4ab653883fb2",
+      "page": 18,
+      "bbox": [
+        53.1,
+        143.6,
+        180.6,
+        228.0
+      ]
+    },
+    "a022": {
+      "path": "assets/a022.png",
+      "kind": "image",
+      "sha256": "11cb424e374007c9b18d944e239eb176eaa0f2c5bab5157728e173d224bb91ec",
+      "page": 19,
+      "bbox": [
+        60.0,
+        80.6,
+        219.0,
+        164.9
+      ]
+    },
+    "a023": {
+      "path": "assets/a023.png",
+      "kind": "image",
+      "sha256": "973e44e66af12ae5d62849eb459f462f6fb8aa98576aac69db382c27c7ebc1ce",
+      "page": 19,
+      "bbox": [
+        235.8,
+        44.6,
+        362.9,
+        172.4
+      ]
+    },
+    "a024": {
+      "path": "assets/a024.png",
+      "kind": "image",
+      "sha256": "2c48a403ec7eb79b5a569948da4f3032b1c5434400395efd72406bd4185bd044",
+      "page": 19,
+      "bbox": [
+        396.2,
+        98.7,
+        477.1,
+        173.1
+      ]
+    },
+    "a025": {
+      "path": "assets/a025.png",
+      "kind": "image",
+      "sha256": "ce1c338f646134dfad313a2b0e9af3a621055b72902b18db433399000f081305",
+      "page": 20,
+      "bbox": [
+        52.1,
+        247.5,
+        157.0,
+        343.8
+      ]
+    },
+    "a026": {
+      "path": "assets/a026.png",
+      "kind": "image",
+      "sha256": "e1e64df5fcdbabab5c90f92464f3be128c37b8b88231f9101048b3ec3cfdec2d",
+      "page": 20,
+      "bbox": [
+        54.2,
+        423.7,
+        181.0,
+        508.7
+      ]
+    },
+    "a027": {
+      "path": "assets/a027.png",
+      "kind": "image",
+      "sha256": "b881695b379668c2fd2ae7cc86b72e883e62edaae4fc4c69adce742386c836a4",
+      "page": 20,
+      "bbox": [
+        53.5,
+        632.1,
+        170.3,
+        707.5
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "有关核反应方程式，${}^{14}_{7}\\mathrm{N}+{}^{1}_{0}\\mathrm{n}\\rightarrow {}^{14}_{6}\\mathrm{C}+（\\quad ）$ 下列说法正确的是（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "（　）中应该是电子"
+        },
+        {
+          "key": "B",
+          "content": "（　）中应该是质子"
+        },
+        {
+          "key": "C",
+          "content": "该反应是核聚变"
+        },
+        {
+          "key": "D",
+          "content": "该反应是核裂变"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "关于光的应用，下列说法正确的是（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "照相机镜头的增透膜应用了光的衍射原理"
+        },
+        {
+          "key": "B",
+          "content": "光导纤维中内层的折射率小于外层的折射率"
+        },
+        {
+          "key": "C",
+          "content": "拍摄玻璃橱窗内的物品时，在镜头前加一个增透膜应用了全反射现象"
+        },
+        {
+          "key": "D",
+          "content": "光经过刮胡须的刀片的影子边缘模糊不清是由于光的衍射"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": [
+        "如图所示，一定量的理想气体从状态A开始，经历两个过程，先后到达状态B和C，下列说法正确的是（　　）",
+        {
+          "asset": "a001"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "状态A和状态B温度相同，状态C温度最高"
+        },
+        {
+          "key": "B",
+          "content": "状态B和状态C温度相同，状态A温度最高"
+        },
+        {
+          "key": "C",
+          "content": "从状态A到状态B温度升高，气体对外界做功，不断吸热"
+        },
+        {
+          "key": "D",
+          "content": "从状态B到状态C温度升高，气体对外界做功，不断吸热"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": [
+        "一列简谐横波在$t=0$时的波形图如图所示。此时介质中$x=2\\mathrm{m}$处的质点P由平衡位置向$y$轴正方向运动，其振动周期为$0.4\\mathrm{s}$。下列说法正确的是（　　）",
+        {
+          "asset": "a002"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "该列波向右传播"
+        },
+        {
+          "key": "B",
+          "content": "该列波的波长为6m"
+        },
+        {
+          "key": "C",
+          "content": "该列波的波速为5m/s"
+        },
+        {
+          "key": "D",
+          "content": "$t=0$时$x=4\\mathrm{m}$位置的质点尚未运动"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": [
+        "如图所示，将理想变压器原线圈接入电压随时间变化规律为$u=220\\sqrt{2}\\sin(100\\pi t)\\mathrm{V}$的交流电源上，在副线圈两端并联接入规格为“22V，22W”的灯泡5个，灯泡均正常发光。除灯泡外的电阻均不计，下列说法正确的是（　　）",
+        {
+          "asset": "a003"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "变压器原、副线圈匝数比为$10\\sqrt{2}:1$"
+        },
+        {
+          "key": "B",
+          "content": "电流表示数为0.5A"
+        },
+        {
+          "key": "C",
+          "content": "副线圈中电流的频率为25Hz"
+        },
+        {
+          "key": "D",
+          "content": "若副线圈中的灯泡减少一个，其余的灯泡都会变亮"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": [
+        "如图所示，软铁环上绕有M、N两个线圈，线圈M与直流电源、电阻和开关$S_1$相连，线圈N与电流表和开关$S_2$相连。下列说法正确的是（　　）",
+        {
+          "asset": "a004"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "保持$S_1$闭合，软铁环中的磁场为逆时针方向"
+        },
+        {
+          "key": "B",
+          "content": "保持$S_1$闭合，在开关$S_2$闭合的瞬间，通过电流表的电流由$b\\rightarrow a$"
+        },
+        {
+          "key": "C",
+          "content": "保持$S_2$闭合，在开关$S_1$闭合的瞬间，通过电流表的电流由$b\\rightarrow a$"
+        },
+        {
+          "key": "D",
+          "content": "保持$S_2$闭合，在开关$S_1$断开的瞬间，电流表所在回路不会产生电流"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": [
+        "地球静止卫星的发射过程可以简化如下：卫星先在近地圆形轨道I上运动，在点A时点火变轨进入椭圆轨道II，到达轨道的远地点B时，再次点火进入同步轨道III绕地球做匀速圆周运动。设卫星质量保持不变，下列说法中正确的是（　　）",
+        {
+          "asset": "a005"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "卫星在轨道I上运动经过A点时的加速度小于在轨道II上运动经过A点时的加速度"
+        },
+        {
+          "key": "B",
+          "content": "卫星在轨道I上的机械能等于在轨道III上的机械能"
+        },
+        {
+          "key": "C",
+          "content": "卫星在轨道I上和轨道III上的运动周期均与地球自转周期相同"
+        },
+        {
+          "key": "D",
+          "content": "卫星在轨道II上运动经过B点时的速率小于地球的第一宇宙速度"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": [
+        "如图所示，沿水平方向运动的汽车内，一质量为$m_1$的物块紧贴在车厢左侧的竖直内壁上，且与车厢保持相对静止，物块与车厢左壁间的动摩擦因数为$\\mu$，另一质量为$m_2$的小球通过轻质细线与车厢顶部连接，细线与竖直方向的夹角为$\\alpha$。重力加速度为$g$，下列说法正确的是（　　）",
+        {
+          "asset": "a006"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "汽车一定向右加速运动"
+        },
+        {
+          "key": "B",
+          "content": "细线中的拉力大小为$m_2g\\cos\\alpha$"
+        },
+        {
+          "key": "C",
+          "content": "物块与车厢左壁之间的摩擦力大小为$\\mu m_1g\\tan\\alpha$"
+        },
+        {
+          "key": "D",
+          "content": "物块受到车厢左壁的弹力大小为$m_1g\\tan\\alpha$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": [
+        "如图所示，两个带等量正电的点电荷分别位于M、N两点上，P、Q是MN连线上的两点，E、F是MN连线中垂线上的两点，O为EF、MN的交点，$OE=OF$，$OP=PQ$。将一负点电荷在E点静止释放，不计负点电荷重力。下列说法正确的是（　　）",
+        {
+          "asset": "a007"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "负电荷始终做加速运动"
+        },
+        {
+          "key": "B",
+          "content": "从E点到F点电势先增大后减小"
+        },
+        {
+          "key": "C",
+          "content": "OP两点间电势差与PQ两点间电势差相等"
+        },
+        {
+          "key": "D",
+          "content": "仅将M、N两点电荷改为等量带负电，P点电场强度不变"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": [
+        "如图所示，在一个圆形区域内有垂直于圆平面的匀强磁场，现有两个质量相等、所带电荷量大小也相等的带电粒子a和b，先后以不同的速率从圆边沿的A点对准圆形区域的圆心O射入圆形磁场区域，它们穿过磁场区域的运动轨迹如图所示。粒子之间的相互作用力及所受重力和空气阻力均可忽略不计，下列说法中正确的是（　　）",
+        {
+          "asset": "a008"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "a、b两粒子所带电荷的电性可能相同"
+        },
+        {
+          "key": "B",
+          "content": "射入圆形磁场区域时a粒子的速率较大"
+        },
+        {
+          "key": "C",
+          "content": "穿过磁场区域的过程洛伦兹力对a做功较多"
+        },
+        {
+          "key": "D",
+          "content": "穿过磁场区域的过程a粒子运动的时间较长"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "single_choice",
+      "stem": [
+        "在一个很小的厚度为$d$的矩形半导体薄片上，制作四个电极E、F、M、N，它就成了一个霍尔元件，如图所示。在E、F间通入恒定的电流I，同时外加与薄片垂直的磁场B，则薄片中的载流子（形成电流的自由电荷）就在洛伦兹力的作用下，向着与电流和磁场都垂直的方向漂移，使M、N间出现了电压，称为霍尔电压$U_H$。可以证明$U_H=kIB/d$，$k$为霍尔系数，它的大小与薄片的材料有关。下列说法正确的是（　　）",
+        {
+          "asset": "a009"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "若M的电势高于N的电势，则载流子带正电"
+        },
+        {
+          "key": "B",
+          "content": "霍尔系数$k$较大的材料，其内部单位体积内的载流子数目较多"
+        },
+        {
+          "key": "C",
+          "content": "借助霍尔元件能够把电压表改装成磁强计（测定磁感应强度）"
+        },
+        {
+          "key": "D",
+          "content": "霍尔电压$U_H$越大，载流子受到磁场的洛仑兹力越小"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        10
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "single_choice",
+      "stem": [
+        "某同学设计了如图甲所示电路研究电容器充放电过程中的能量转化问题，通过传感器得到的数据做出电容器两端电压U随电荷量Q变化的图像如图乙所示，电容器的电容为C，电源的电动势为E，R为定值电阻。下列说法正确的是（　　）",
+        {
+          "asset": "a010",
+          "caption": "图甲、图乙"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "当电容器两端电压为U时，电容器存储的电能为$CU^2$"
+        },
+        {
+          "key": "B",
+          "content": "充电过程电源非静电力做功为$\\frac{1}{2}CE^2$"
+        },
+        {
+          "key": "C",
+          "content": "充电过程中，电压传感器的示数迅速增大后趋于稳定"
+        },
+        {
+          "key": "D",
+          "content": "放电过程中，电流传感器示数均匀减小至零"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        11
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "single_choice",
+      "stem": [
+        "如图所示为某种光电式烟雾报警器的原理图。在无烟雾时，光源发出的光沿直线传播，光电管接收不到光，报警器处于静默状态；当烟雾通过烟雾入口时，烟雾颗粒会散射光源发出的光，散射的光被光电管接收，从而产生光电流。干簧管是一个磁控开关，用于控制报警电路的通断。当通过烟雾入口的烟雾达到一定浓度时，报警电路被激活，蜂鸣器就会发出报警声。电键S处于闭合状态，下列说法正确的是（　　）",
+        {
+          "asset": "a011"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "干簧管是否导通与$E_3$的电动势大小有关"
+        },
+        {
+          "key": "B",
+          "content": "减小$R_1$的阻值可以提高该报警器的灵敏度"
+        },
+        {
+          "key": "C",
+          "content": "增加干簧管外缠绕线圈的匝数可以降低该报警器的灵敏度"
+        },
+        {
+          "key": "D",
+          "content": "烟雾达到报警浓度时，干簧管外缠绕的线圈中一定无电流"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        11,
+        12
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "single_choice",
+      "stem": [
+        "如图所示，空间中有垂直纸面向里、磁感应强度为B的匀强磁场，MN和PQ是两根互相平行、竖直放置的光滑金属导轨，导轨间距为L，导轨足够长且电阻不计。质量为m的金属杆ab与导轨垂直且接触良好，金属杆ab电阻为R，重力加速度为g。开始时，开关S断开，金属杆ab由静止自由下落，经过一段时间后再闭合开关S。当开关S闭合后，下列说法正确的是（　　）",
+        {
+          "asset": "a012"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "a点电势高于b点电势"
+        },
+        {
+          "key": "B",
+          "content": "导体棒做加速度增大的加速运动"
+        },
+        {
+          "key": "C",
+          "content": "安培力做正功，机械能转化为电能"
+        },
+        {
+          "key": "D",
+          "content": "当下落高度为$\\frac{gm^2R^2}{B^4L^4}$时闭合开关，则金属杆ab会立刻做减速运动"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        12,
+        13
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "stem": [
+        "某同学用多用电表测量电阻。使用前，观察到多用电表指针已经对准表盘左侧的零刻度。使用时，先将选择开关调到欧姆挡“×1”挡，再将红、黑表笔短接，调节图1中的______旋钮（选填“A”“B”或“C”），使指针指到表盘右侧的零刻度处；然后将红、黑表笔接在电阻两端，发现指针的位置如图2所示，则该电阻的阻值约为______Ω。",
+        {
+          "asset": "a013",
+          "caption": "图1"
+        },
+        {
+          "asset": "a014",
+          "caption": "图2"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "C",
+          "6.0"
+        ]
+      },
+      "pages": [
+        13,
+        14
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "multiple_choice",
+      "stem": [
+        "“验证力的平行四边形定则”的实验如图所示，同学们在操作过程中有如下讨论，其中对减小实验误差有益的说法是（　　）",
+        {
+          "asset": "a015"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "两根细绳必须等长"
+        },
+        {
+          "key": "B",
+          "content": "橡皮筋应与两绳夹角的平分线在同一直线上"
+        },
+        {
+          "key": "C",
+          "content": "在使用弹簧秤时要注意使弹簧秤与木板平面平行"
+        },
+        {
+          "key": "D",
+          "content": "拉橡皮筋的细绳要长些，标记同一细绳方向的两点要远些"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C",
+          "D"
+        ]
+      },
+      "pages": [
+        14
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "fill_blank",
+      "stem": [
+        "某同学通过双缝干涉实验测量单色光的波长。该同学调整好实验装置后，保持双缝间的距离不变，分别用图3所示的氢原子在可见光区的四条谱线中的$H_\\beta$、$H_\\gamma$照射双缝。四条谱线的波长$\\lambda$满足\n$$\\frac{1}{\\lambda}=R_\\infty\\left(\\frac{1}{2^2}-\\frac{1}{n^2}\\right)\\quad(n=3,4,5,6，其中n=3对应H_\\alpha)$$\n，式中的$R_\\infty$为里德伯常量。实验形成如图所示的干涉图样，则图甲对应的谱线是___________。（填“$H_\\beta$”，“$H_\\gamma$”）。",
+        {
+          "asset": "a016"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "$H_\\beta$"
+      },
+      "pages": [
+        15
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "stem": "某同学通过实验验证机械能守恒定律。",
+      "parts": [
+        {
+          "id": "q018_p1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": [
+            "该同学用如图所示器材进行实验，下列图中实验操作正确的是_______。",
+            {
+              "asset": "a017"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "B"
+          },
+          "pages": [
+            15
+          ]
+        },
+        {
+          "id": "q018_p2",
+          "label": "（2）",
+          "type": "fill_blank",
+          "stem": [
+            "按正确合理的方法进行操作，打出的一条纸带如图甲所示，在纸带上选取三个连续打出的点A、B、C，测得它们到起始点O的距离分别为$h_1$、$h_2$、$h_3$。已知当地重力加速度为$g$，重物的质量为$m$，交流电的周期为$T$。从O点到B点的过程中，重物的重力势能减小量为__________，动能增加量为___________。",
+            {
+              "asset": "a018",
+              "caption": "图甲"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "$mgh_2$",
+              "$\\frac{m(h_3-h_1)^2}{8T^2}$"
+            ]
+          },
+          "pages": [
+            15,
+            16
+          ]
+        },
+        {
+          "id": "q018_p3",
+          "label": "（3）",
+          "type": "fill_blank",
+          "stem": [
+            "换用两个质量分别为$m_1$、$m_2$的重物进行多次实验，记录下落高度$h$和相应的速度大小$v$，描绘$v^2-h$图像如图乙所示。改变重物质量时，纸带与重物所受阻力不变，请根据图像分析说明两重物质量的大小关系_____________。",
+            {
+              "asset": "a019",
+              "caption": "图乙"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "$m_1>m_2$"
+          },
+          "pages": [
+            16
+          ]
+        }
+      ],
+      "pages": [
+        15,
+        16
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "stem": [
+        "如图所示，光滑水平面内存在一有界匀强磁场，磁感应强度大小为B、方向如图所示。一边长为L正方形单匝导线框位于水平面内，某时刻导线框以垂直磁场边界的初速度$v$从磁场左边缘进入磁场。已知导线框的质量为$m$、电阻为$R$。求线框完全进入磁场的过程中",
+        {
+          "asset": "a020"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q019_p1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "感应电流的最大值$I$；",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{BLv}{R}$"
+          },
+          "pages": [
+            17
+          ]
+        },
+        {
+          "id": "q019_p2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "线框完全进入磁场时的速度；",
+          "answer": {
+            "source": "question_document",
+            "content": "$v-\\frac{B^2L^3}{mR}$"
+          },
+          "pages": [
+            17
+          ]
+        },
+        {
+          "id": "q019_p3",
+          "label": "（3）",
+          "type": "calculation",
+          "stem": "线框进入磁场产生的焦耳热。",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{B^2L^3v}{R}-\\frac{B^4L^6}{2R^2m}$"
+          },
+          "pages": [
+            17
+          ]
+        }
+      ],
+      "pages": [
+        17
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "stem": [
+        "2025年2月第九届亚洲冬季运动会在哈尔滨成功举办，跳台滑雪是极具观赏性的项目之一。某滑道示意图如图所示，长直助滑道AB与弯曲滑道BC平滑衔接，滑道BC高为10m，C是半径为20m圆弧的最低点。质量为60kg的运动员从A处由静止开始匀加速下滑，BC段的阻力忽略不计。AB长为100m，运动员到达B点时速度大小为30m/s，取重力加速度$g=10\\mathrm{m/s^2}$。求：",
+        {
+          "asset": "a021"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q020_p1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "在AB段运动过程中，运动员加速度的大小$a$。",
+          "answer": {
+            "source": "question_document",
+            "content": "$4.5\\mathrm{m/s^2}$"
+          },
+          "pages": [
+            18
+          ]
+        },
+        {
+          "id": "q020_p2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "运动员经过C点时的动能$E_k$。",
+          "answer": {
+            "source": "question_document",
+            "content": "$3.3\\times10^4\\mathrm{J}$"
+          },
+          "pages": [
+            18
+          ]
+        },
+        {
+          "id": "q020_p3",
+          "label": "（3）",
+          "type": "calculation",
+          "stem": "运动员经过C点时所受支持力大小$F_N$。",
+          "answer": {
+            "source": "question_document",
+            "content": "3900N"
+          },
+          "pages": [
+            18
+          ]
+        }
+      ],
+      "pages": [
+        18
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "stem": "2025年1月20日，我国有“人造太阳”之称的全超导托卡马克核聚变实验装置（EAST），首次完成1亿摄氏度1066秒“高质量燃烧”。对人类加快实现聚变发电具有重要意义。EAST通过高速运动的中性粒子束加热等离子体，需要利用将带电离子从混合粒子束中剥离出来。已知所有离子带正电，电荷量均为$q$，质量均为$m$。所有粒子的重力及粒子间的相互作用均可忽略不计。",
+      "parts": [
+        {
+          "id": "q021_p1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": [
+            "“偏转系统”的原理简图如图1所示，包含中性粒子和带电离子的混合粒子进入由一对平行带电极板构成的匀强电场区域，混合粒子进入电场时速度方向与极板平行，离子在电场区域发生偏转，中性粒子继续沿原方向运动。已知两极板间电压为$U$，间距为$d$，若所有离子速度均为$v$，且都被下极板吞噬，求偏转极板的最短长度$L$。",
+            {
+              "asset": "a022",
+              "caption": "图1"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "$vd\\sqrt{\\frac{2m}{qU}}$"
+          },
+          "pages": [
+            19
+          ]
+        },
+        {
+          "id": "q021_p2",
+          "label": "（2）",
+          "type": "composite",
+          "stem": [
+            "“偏转系统”还可以利用磁偏转进行带电离子的剥离，如图2所示。吞噬板MN的长度为$2d$，混合粒子束宽度为$d$，垂直于吞噬板射入匀强磁场，磁感应强度大小为$B$，且范围足够大。",
+            {
+              "asset": "a023",
+              "caption": "图2"
+            }
+          ],
+          "parts": [
+            {
+              "id": "q021_p2_a",
+              "label": "a.",
+              "type": "calculation",
+              "stem": "要使所有离子都打到吞噬板上，求带电离子速度大小的范围：",
+              "answer": {
+                "source": "question_document",
+                "content": "$\\frac{qBd}{2m}\\le v\\le\\frac{qBd}{m}$"
+              },
+              "pages": [
+                19,
+                20
+              ]
+            },
+            {
+              "id": "q021_p2_b",
+              "label": "b.",
+              "type": "short_answer",
+              "stem": [
+                "以吞噬板上端点为坐标原点，竖直向下为$y$轴正方向建立坐标系，如图2所示。单位时间内通过$y$轴单位长度进入磁场的离子数为$n$。假设不同速度的离子在混合粒子束中都是均匀分布的，则落在吞噬板上的数量分布呈现一定的规律。设单位时间内落在吞噬板$y$位置附近单位长度上的离子数量为$n_y$，写出$n_y$随$y$变化规律的表达式（不要求推导过程），并在图3中作出$n_y-y$图像。",
+                {
+                  "asset": "a024",
+                  "caption": "图3"
+                }
+              ],
+              "answer": {
+                "source": "question_document",
+                "content": "见解析"
+              },
+              "analysis": [
+                "b.①当$y\\le d$时，能打到$y$处的离子，源自混合粒子中居于上部宽度为$y$中的离子，所以$n_y=\\frac{y}{d}n$\n②当$d<y\\le 2d$时，能打到$y$处的离子，源自混合粒子中居于下部宽度为$2d-y$中的离子，所以$n_y=\\frac{2d-y}{d}n$\n由以上分析可得，图线如图所示。",
+                {
+                  "asset": "a025"
+                }
+              ],
+              "pages": [
+                19,
+                20
+              ]
+            }
+          ],
+          "pages": [
+            19,
+            20
+          ]
+        }
+      ],
+      "pages": [
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "id": "q022",
+      "label": "22",
+      "type": "composite",
+      "stem": "构建物理模型是一种研究物理问题的科学思维方法。",
+      "parts": [
+        {
+          "id": "q022_p1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": [
+            "如图甲所示，一个质量为0.18kg的垒球，以25m/s的水平速度飞向球棒，被球棒击打后，反向水平飞回，速度的大小为45m/s。若球棒与垒球的作用时间为0.002s，求球棒对垒球的平均作用力大小$F$。",
+            {
+              "asset": "a026",
+              "caption": "图甲"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "6300N"
+          },
+          "pages": [
+            20
+          ]
+        },
+        {
+          "id": "q022_p2",
+          "label": "（2）",
+          "type": "composite",
+          "stem": [
+            "我们一般认为，飞船在远离星球的宇宙深处航行时，其他星体对飞船的万有引力作用很微弱，可忽略不计。此时飞船将不受外力作用而做匀速直线运动。设想有一质量为$M$的宇宙飞船，正以速度$v_0$在宇宙中飞行。如图乙所示，飞船可视为横截面积为$S$的圆柱体。某时刻飞船监测到前面有一片尘埃云，已知尘埃云分布均匀，密度为$\\rho$。",
+            {
+              "asset": "a027",
+              "caption": "图乙"
+            }
+          ],
+          "parts": [
+            {
+              "id": "q022_p2_a",
+              "label": "a、",
+              "type": "calculation",
+              "stem": "假设尘埃碰到飞船时，立即吸附在飞船表面，若不采取任何措施，飞船将不断减速。求飞船的速度由$v_0$减小1%的过程中发生的位移大小$x$。",
+              "answer": {
+                "source": "question_document",
+                "content": "$x=\\frac{M}{99\\rho S}$"
+              },
+              "pages": [
+                20,
+                21
+              ]
+            },
+            {
+              "id": "q022_p2_b",
+              "label": "b、",
+              "type": "calculation",
+              "stem": "假设尘埃与飞船发生的是弹性碰撞，且不考虑尘埃间的相互作用。为了保证飞船能以速度$v_0$匀速穿过尘埃云，在刚进入尘埃云时，飞船立即开启内置的离子加速器。已知该离子加速器是利用电场加速带电粒子，形成向外发射的高速（远大于飞船速度）粒子流，从而对飞行器产生推力。喷射粒子过程中，飞船的加速度很小，可视为惯性系。若发射的是一价阳离子，每个阳离子的质量为$m$，加速电压为$U$，元电荷为$e$。在加速过程中飞行器质量的变化可忽略，求单位时间内射出的阳离子数$N$。",
+              "answer": {
+                "source": "question_document",
+                "content": "$N=\\sqrt{\\frac{2}{eUm}}\\rho S v_0^2$"
+              },
+              "pages": [
+                21,
+                22
+              ]
+            }
+          ],
+          "pages": [
+            20,
+            21,
+            22
+          ]
+        }
+      ],
+      "pages": [
+        20,
+        21,
+        22
+      ]
+    }
+  ]
+}

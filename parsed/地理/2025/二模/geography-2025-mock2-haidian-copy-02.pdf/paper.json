@@ -1,0 +1,1154 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2025|二模|海淀|地理|copy-02",
+    "title": "2025北京海淀高三二模地理试题及答案",
+    "year": 2025,
+    "kind": "二模",
+    "subject": "地理",
+    "district": "海淀",
+    "academic_year": "2024-2025"
+  },
+  "source": {
+    "file": "../../../../../raw/地理/2025/二模/geography-2025-mock2-haidian-copy-02.pdf",
+    "page_count": 10,
+    "sha256": "ce4973d86727bde62dfdee4f6df18a9231e8465f7acefaa4501fe0d6d8a2a8e2"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "卷头学科为地理，与清单一致；实际核对第1—10页页图及文本。",
+      "第1页图1、图2及第7页图13、图14原候选区包含多图，已拆分为独立图；第8页图15按整图裁切。",
+      "选择题答案取自第9页参考答案表，综合题答案取自第9—10页参考答案。",
+      "第9页16（3）参考答案中“恶性循环”的“恶”受OCR/水印影响未识别，已结合页图补全。",
+      "已剔除扫描水印、页眉页脚等噪声。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "6fa8ceefda24038ddc5f443185c86ed5f3c1bf06069b4877177dab488047c07a",
+      "page": 1,
+      "bbox": [
+        53.9,
+        256.1,
+        395.0,
+        407.1
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "d601800def5ff5eccb6cd82a6b1929bcb610078832867b8a651beb63311cd0e1",
+      "page": 1,
+      "bbox": [
+        395.0,
+        256.1,
+        541.5,
+        407.1
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "e0abeb1a47b6cae4ac53865536cf6f192db1b58a9ec3077e2b0e9a8c301742a7",
+      "page": 1,
+      "bbox": [
+        53.9,
+        536.1,
+        541.5,
+        732.4
+      ]
+    },
+    "a004": {
+      "path": "assets/a004.png",
+      "kind": "image",
+      "sha256": "96847de5b80e2bc609cfdc10300296ab26a7f0918f2be44f74b413a3b8f46385",
+      "page": 2,
+      "bbox": [
+        108.7,
+        167.9,
+        486.6,
+        352.2
+      ]
+    },
+    "a005": {
+      "path": "assets/a005.png",
+      "kind": "image",
+      "sha256": "c0316d047981eec21c78ec79c0ae4efe6454233c67b561df37b3b2bc2be30c0b",
+      "page": 2,
+      "bbox": [
+        209.9,
+        542.3,
+        385.1,
+        763.7
+      ]
+    },
+    "a006": {
+      "path": "assets/a006.png",
+      "kind": "image",
+      "sha256": "d94df4aebb4ef105b7e8e9f7f6261c70498f52c73ddfc7dfc95caa17de156ae8",
+      "page": 3,
+      "bbox": [
+        53.9,
+        392.6,
+        541.5,
+        642.7
+      ]
+    },
+    "a007": {
+      "path": "assets/a007.png",
+      "kind": "image",
+      "sha256": "62d718150685d1701e8ff896d6a8bac7827724dae412f9fdd09a251305b6ea35",
+      "page": 4,
+      "bbox": [
+        53.9,
+        65.8,
+        214.8,
+        188.0
+      ]
+    },
+    "a008": {
+      "path": "assets/a008.png",
+      "kind": "image",
+      "sha256": "d8c38dcc83609fc7a9453d8c56df92fe03f0b796b4c3bdf0690cddab6e55cc41",
+      "page": 4,
+      "bbox": [
+        95.7,
+        357.5,
+        499.6,
+        592.1
+      ]
+    },
+    "a009": {
+      "path": "assets/a009.png",
+      "kind": "image",
+      "sha256": "e830f1015311b243899ff28efee0888604e2c4eccfc2c29927d4bed2e78a4d41",
+      "page": 5,
+      "bbox": [
+        128.1,
+        106.6,
+        467.2,
+        279.3
+      ]
+    },
+    "a010": {
+      "path": "assets/a010.png",
+      "kind": "image",
+      "sha256": "94fec5762756fdcd1d5144ea28719cb1e03383f7340e6e53361d2d85a59fde4d",
+      "page": 5,
+      "bbox": [
+        53.9,
+        487.3,
+        541.5,
+        587.0
+      ]
+    },
+    "a011": {
+      "path": "assets/a011.png",
+      "kind": "image",
+      "sha256": "14ba7813ce32a6c77f92c108eeb0d3e8ce839924c6e17c208bfb7363c4cf11d9",
+      "page": 6,
+      "bbox": [
+        134.2,
+        45.4,
+        460.6,
+        294.5
+      ]
+    },
+    "a012": {
+      "path": "assets/a012.png",
+      "kind": "image",
+      "sha256": "fc6e6ab4322c7d3c3839839fc0adb5db4d2c77d635a12e66e20c4349b3ff0a0b",
+      "page": 6,
+      "bbox": [
+        131.9,
+        379.9,
+        463.1,
+        545.1
+      ]
+    },
+    "a013": {
+      "path": "assets/a013.png",
+      "kind": "image",
+      "sha256": "c884c0e8b3e91927c7c77f21c4accc990b4b227fc74388d98ec9b12e8a1a73ee",
+      "page": 7,
+      "bbox": [
+        95.9,
+        285.8,
+        295.0,
+        492.3
+      ]
+    },
+    "a014": {
+      "path": "assets/a014.png",
+      "kind": "image",
+      "sha256": "b5125f2fe0e9567a9daea7706a6413dbd3cfc3ed8ccc2f32cc15a88e8d1f57c4",
+      "page": 7,
+      "bbox": [
+        295.0,
+        285.8,
+        499.1,
+        492.3
+      ]
+    },
+    "a015": {
+      "path": "assets/a015.png",
+      "kind": "image",
+      "sha256": "26f2eaa8217faf9b85fad4302f0c0b1448fca27e5c2ed3683701c1d5912f57ab",
+      "page": 8,
+      "bbox": [
+        53.9,
+        86.2,
+        541.5,
+        605.9
+      ]
+    }
+  },
+  "materials": {
+    "m001": {
+      "kind": "data",
+      "content": [
+        "艾比湖位于天山北麓，是新疆最大的咸水湖。图1为艾比湖流域图，图2为2010—2020年各月湖泊面积距平图。读图，回答第1、2题。",
+        {
+          "asset": "a001",
+          "caption": "图1"
+        },
+        {
+          "asset": "a002",
+          "caption": "图2"
+        }
+      ]
+    },
+    "m002": {
+      "kind": "data",
+      "content": [
+        "图3为我国某区域地质剖面图及地质年代表（部分）示意。读图，回答第3、4题。",
+        {
+          "asset": "a003",
+          "caption": "图3"
+        }
+      ]
+    },
+    "m003": {
+      "kind": "data",
+      "content": [
+        "图4为我国某山地垂直自然带分布及三种乔木林下土壤有机碳含量（g/kg）示意图。读图，回答第5、6题。",
+        {
+          "asset": "a004",
+          "caption": "图4"
+        }
+      ]
+    },
+    "m004": {
+      "kind": "data",
+      "content": [
+        "秘鲁南部太平洋沿海地区气候干旱。沿岸山地有持续性浓雾，为当地特有的动植物群落提供生命所需水源。图5为秘鲁地形图。读图，回答第7~9题。",
+        {
+          "asset": "a005",
+          "caption": "图5"
+        }
+      ]
+    },
+    "m005": {
+      "kind": "data",
+      "content": [
+        "东梓关村曾是古徽杭水路重要关隘。村内有明清时期的合院民居、20世纪50年代以来的自建民居和2014年以来建造的新杭派民居。图6为东梓关村民居分布及新杭派民居景观图。读图，回答第10、11题。",
+        {
+          "asset": "a006",
+          "caption": "图6"
+        }
+      ]
+    },
+    "m006": {
+      "kind": "data",
+      "content": [
+        "阳畦是我国一种传统的农业设施，通过合理利用自然条件保障作物生长，主要应用于早春作物育苗。图7为阳畦结构示意图。读图，回答第12、13题。",
+        {
+          "asset": "a007",
+          "caption": "图7"
+        }
+      ]
+    },
+    "m007": {
+      "kind": "data",
+      "content": [
+        "图8为北京主要高速公路分布及通车年份示意图。读图，回答第14、15题。",
+        {
+          "asset": "a008",
+          "caption": "图8"
+        }
+      ]
+    },
+    "m008": {
+      "kind": "data",
+      "content": [
+        "萨赫勒地区通常是指撒哈拉沙漠南缘东西延伸的过渡地带，年降水量100—500毫米。图9为萨赫勒地区示意图及津德尔气温曲线和降水量柱状图。",
+        {
+          "asset": "a009",
+          "caption": "图9"
+        }
+      ]
+    },
+    "m009": {
+      "kind": "data",
+      "content": [
+        "萨赫勒地区的传统经济以自给性游牧业为主。20世纪以来，随着人口、经济的发展及交通条件的改善，游牧业逐渐向商品性定居牧业转变。表1示意两种方式的主要特点。",
+        {
+          "table": {
+            "caption": "表1",
+            "header": [
+              "自给性游牧业",
+              "商品性定居牧业"
+            ],
+            "rows": [
+              [
+                "牲畜品种多样 分散的小规模经营 季节游牧",
+                "牲畜品种单一 集中的规模经营 掘井定居"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    "m010": {
+      "kind": "data",
+      "content": [
+        "20世纪50年代以来，萨赫勒地区人口急剧增长，导致人地矛盾突出。",
+        {
+          "asset": "a010",
+          "caption": "图10"
+        }
+      ]
+    },
+    "m011": {
+      "kind": "data",
+      "content": [
+        "湟水流域位于青藏高原东北部边缘，近年来流域面临污染风险。图11为湟水流域部分区域人类活动强度空间分布及污染物采样点位置示意图。",
+        {
+          "asset": "a011",
+          "caption": "图11"
+        }
+      ]
+    },
+    "m012": {
+      "kind": "data",
+      "content": [
+        "氨氮是水体中的主要耗氧污染物。图12为采样点500米缓冲区土地利用结构及采样点氨氮浓度统计图。",
+        {
+          "asset": "a012",
+          "caption": "图12"
+        },
+        "研究表明，河流氨氮浓度与河流径流量变化及人类活动相关。"
+      ]
+    },
+    "m013": {
+      "kind": "data",
+      "content": [
+        "为了更全面评估农业活动对水质的影响，需将农业活动的相关内容作为研究指标，如灌溉方式、耕作方式等。灌溉方式包括漫灌、滴灌、喷灌等，耕作方式包括传统翻耕和休耕、免耕等保护性耕作方式。"
+      ]
+    },
+    "m014": {
+      "kind": "data",
+      "content": [
+        "某电动车企业在上海自由贸易试验区临港新片区设立生产基地，是该企业全球最高产的汽车生产基地，成为全球出口中心，产品在满足国内需求的同时，还出口至亚太、欧洲及北美市场。"
+      ]
+    },
+    "m015": {
+      "kind": "data",
+      "content": [
+        "该企业在上海和北京设立研发与设计中心，并向上游扩展寻找原材料和零部件供应商，推动供应链本地化；上海生产基地实现整车制造；下游采用由企业直接管理的直营模式高效管理订单，全国设立门店和服务中心超过100家，形成全产业链模式。"
+      ]
+    },
+    "m016": {
+      "kind": "data",
+      "content": [
+        "新质生产力是以新产业为主导的生产力，特点是创新，关键在质优，本质是先进生产力。"
+      ]
+    },
+    "m017": {
+      "kind": "data",
+      "content": [
+        "米埔湿地位于香港特别行政区西北部，是香港滨海生态系统的重要组成部分，也是东亚—澳大利西亚候鸟迁徙途中的重要停歇地。1983年，香港米埔沼泽湿地自然保护区正式成立。图13为米埔自然保护区用地示意图，图14为米埔自然保护区候鸟迁徙指示牌。",
+        {
+          "asset": "a013",
+          "caption": "图13"
+        },
+        {
+          "asset": "a014",
+          "caption": "图14"
+        }
+      ]
+    },
+    "m018": {
+      "kind": "data",
+      "content": [
+        "米埔自然保护区候鸟以鱼、虾、蟹为食，因体型与习性差异呈现多样化需求，部分偏好浅水区觅食，部分回避高草丛环境。米埔自然保护区建设过程中，工作人员对传统基围（历史上基围虾塘区域）进行一系列科学改造，通过挖掘堆砌建造人工小岛，并机械平整底部形成阶梯状泥滩；保留边缘红树林带，定期修剪其幼苗，并在基堤种植低矮草本；进行季节性水位调整，并利用智能闸门控制潮汐水流交换；周期性地使用挖泥船清除淤泥，并采用黏土结合红树根系的生态工法修复基堤。"
+      ]
+    },
+    "m019": {
+      "kind": "data",
+      "content": [
+        "米埔湿地实施游客限流管理，划定特定区域向公众开放。"
+      ]
+    },
+    "m020": {
+      "kind": "data",
+      "content": [
+        "北京某校地理小组计划前往门头沟区斋堂镇爨底下村，以“地形对京西古道和古村落发展的影响”为主题，开展为期一天的地理野外考察。图15为考察设计方案节选。",
+        {
+          "asset": "a015",
+          "caption": "图15"
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "据图判断艾比湖为咸水湖的主要依据是",
+      "options": [
+        {
+          "key": "A",
+          "content": "深居内陆，气候干旱"
+        },
+        {
+          "key": "B",
+          "content": "冻土面积大，下渗量少"
+        },
+        {
+          "key": "C",
+          "content": "湖泊狭小，呈条带状"
+        },
+        {
+          "key": "D",
+          "content": "地处洼地，无径流流出"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "影响4—9月湖泊面积变化的主要因素是",
+      "options": [
+        {
+          "key": "A",
+          "content": "大气降水"
+        },
+        {
+          "key": "B",
+          "content": "冰雪融化"
+        },
+        {
+          "key": "C",
+          "content": "农业灌溉"
+        },
+        {
+          "key": "D",
+          "content": "工业耗水"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "图中位于向斜构造的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "甲"
+        },
+        {
+          "key": "B",
+          "content": "乙"
+        },
+        {
+          "key": "C",
+          "content": "丙"
+        },
+        {
+          "key": "D",
+          "content": "丁"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "据图推断",
+      "options": [
+        {
+          "key": "A",
+          "content": "甲山形成晚于志留纪"
+        },
+        {
+          "key": "B",
+          "content": "丙山侵蚀作用最弱"
+        },
+        {
+          "key": "C",
+          "content": "乙地因断裂下陷形成"
+        },
+        {
+          "key": "D",
+          "content": "区域只经历过一次地壳抬升"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": "该山地东坡与西坡垂直自然带差异的主要影响因素是",
+      "options": [
+        {
+          "key": "A",
+          "content": "热量"
+        },
+        {
+          "key": "B",
+          "content": "相对高差"
+        },
+        {
+          "key": "C",
+          "content": "水分"
+        },
+        {
+          "key": "D",
+          "content": "土壤类型"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": "灰榆林下土壤有机碳含量比云杉低，主要原因是\n①降水较少，地表植被量少\n②树木常绿，枯枝落叶较少\n③海拔较低，风化作用较弱\n④热量较高，有机质分解快",
+      "options": [
+        {
+          "key": "A",
+          "content": "①②"
+        },
+        {
+          "key": "B",
+          "content": "③④"
+        },
+        {
+          "key": "C",
+          "content": "①④"
+        },
+        {
+          "key": "D",
+          "content": "②③"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": "秘鲁南部沿海地区气候干旱的主要原因是\n①位于东南信风背风坡\n②山脉阻挡太平洋水汽\n③沿岸寒流增强大气稳定性\n④厄尔尼诺加剧沿岸下沉气流",
+      "options": [
+        {
+          "key": "A",
+          "content": "①②"
+        },
+        {
+          "key": "B",
+          "content": "③④"
+        },
+        {
+          "key": "C",
+          "content": "①③"
+        },
+        {
+          "key": "D",
+          "content": "②④"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": "该地区特定海拔多雾的主要形成过程是",
+      "options": [
+        {
+          "key": "A",
+          "content": "近地面空气对流上升冷却"
+        },
+        {
+          "key": "B",
+          "content": "沿岸寒流导致空气降温不易饱和"
+        },
+        {
+          "key": "C",
+          "content": "沿岸气流遇山地抬升冷却凝结"
+        },
+        {
+          "key": "D",
+          "content": "夜间山谷空气辐射冷却凝结"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": "为利用独特水源，当地植物最可能具有的适应性特征是",
+      "options": [
+        {
+          "key": "A",
+          "content": "树干高大，储存水分"
+        },
+        {
+          "key": "B",
+          "content": "叶片发育绒毛利于附着雾滴"
+        },
+        {
+          "key": "C",
+          "content": "花朵鲜艳，减少蒸腾"
+        },
+        {
+          "key": "D",
+          "content": "发达的根系汲取深层地下水"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": "东梓关村早期形成的主要因素是",
+      "options": [
+        {
+          "key": "A",
+          "content": "公路"
+        },
+        {
+          "key": "B",
+          "content": "河流"
+        },
+        {
+          "key": "C",
+          "content": "农业生产"
+        },
+        {
+          "key": "D",
+          "content": "军事防御"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "single_choice",
+      "stem": "新杭派民居的特征是",
+      "options": [
+        {
+          "key": "A",
+          "content": "统一规划，布局规整"
+        },
+        {
+          "key": "B",
+          "content": "院落开放，公共空间面积大"
+        },
+        {
+          "key": "C",
+          "content": "临近河流，便于取水"
+        },
+        {
+          "key": "D",
+          "content": "高低错落，有效利用地形特征"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "single_choice",
+      "stem": "南畦框低于北畦框，可以",
+      "options": [
+        {
+          "key": "A",
+          "content": "削弱西北季风，减少土壤侵蚀"
+        },
+        {
+          "key": "B",
+          "content": "利于阳光照射，提高畦内温度"
+        },
+        {
+          "key": "C",
+          "content": "促进南侧排水，避免畦内涝渍"
+        },
+        {
+          "key": "D",
+          "content": "方便雨水流入，增加土壤湿度"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "single_choice",
+      "stem": "推测阳畦最适宜应用于",
+      "options": [
+        {
+          "key": "A",
+          "content": "华北平原"
+        },
+        {
+          "key": "B",
+          "content": "四川盆地"
+        },
+        {
+          "key": "C",
+          "content": "珠江三角洲"
+        },
+        {
+          "key": "D",
+          "content": "东北平原"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "single_choice",
+      "stem": "北京高速路起点位置随建设年份变化，主要目的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "降低市区土地开发成本"
+        },
+        {
+          "key": "B",
+          "content": "改善市中心的大气环境质量"
+        },
+        {
+          "key": "C",
+          "content": "增加高速公路总里程数"
+        },
+        {
+          "key": "D",
+          "content": "实现城市内外交通有效分离"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "single_choice",
+      "stem": "图中高速公路网格局的变化，可以",
+      "options": [
+        {
+          "key": "A",
+          "content": "促进城市功能区均衡布局"
+        },
+        {
+          "key": "B",
+          "content": "增强北京城市辐射功能"
+        },
+        {
+          "key": "C",
+          "content": "扩大中心城区的人口规模"
+        },
+        {
+          "key": "D",
+          "content": "阻碍城市新区向外扩展"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "stem": "阅读图文资料，回答下列问题。",
+      "score": 12,
+      "pages": [
+        5
+      ],
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "（1）",
+          "type": "short_answer",
+          "stem": "从地理环境过渡性的角度，分析萨赫勒地区荒漠化的自然原因。",
+          "answer": {
+            "source": "question_document",
+            "content": "地处干旱区与半干旱区、热带沙漠气候与热带草原气候过渡地带，降水变率大，植被覆盖度较低，土壤较贫瘠，生态系统抗干扰能力弱等。"
+          },
+          "score": 4,
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q016_2",
+          "label": "（2）",
+          "type": "short_answer",
+          "stem": "评价自给性游牧业和商品性定居牧业对萨赫勒地区生态环境的影响。",
+          "answer": {
+            "source": "question_document",
+            "content": "从对草场资源、水资源、生物多样性、影响范围等角度进行辩证评价，合理即可。"
+          },
+          "score": 4,
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q016_3",
+          "label": "（3）",
+          "type": "short_answer",
+          "stem": "运用图10中词语，绘制萨赫勒地区人地矛盾恶性循环结构示意图。",
+          "answer": {
+            "source": "question_document",
+            "content": "能够体现人口快速增长、不合理的人类活动与资源、生态环境问题之间的恶性循环关系，合理即可。"
+          },
+          "score": 4,
+          "pages": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "stem": "阅读图文资料，回答下列问题。",
+      "score": 14,
+      "pages": [
+        5,
+        6
+      ],
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "（1）",
+          "type": "short_answer",
+          "stem": "描述图示区域人类活动强度的分布特征，并说出主要自然影响因素。",
+          "answer": {
+            "source": "question_document",
+            "content": "分布特征：人类活动强度西部低，中部和东部较高；河谷地区最高等；\n影响因素：地形、河流（水源）等。"
+          },
+          "score": 4,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q017_2",
+          "label": "（2）",
+          "type": "short_answer",
+          "stem": "指出图中能够支持上述结论的相关信息，并说明推断理由。",
+          "answer": {
+            "source": "question_document",
+            "content": "结合图中信息，说明氨氮浓度与河流径流量及人类活动的关系，合理即可。\n例如：甲地与乙、丙两地相比，氨氮浓度整体较低，因为甲地位于河流上游，以草地为主，人类活动强度低；乙、丙两地位于河流下游，以耕地和建设用地为主，人类活动较多，可能通过化肥施用和污水排放等方式增加氨氮浓度等。"
+          },
+          "score": 6,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q017_3",
+          "label": "（3）",
+          "type": "short_answer",
+          "stem": "说明选用灌溉方式和耕作方式作为研究指标的理由。",
+          "answer": {
+            "source": "question_document",
+            "content": "灌溉方式和耕作方式是农业生产的重要活动。不同灌溉方式可影响径流量，从而调控进入水体的化肥、农药等污染物总量；不同耕作方式可以改变土壤抗侵蚀能力，从而影响进入水体的土壤污染物的量等。"
+          },
+          "score": 4,
+          "pages": [
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "stem": "阅读图文资料，回答下列问题。",
+      "score": 10,
+      "pages": [
+        6,
+        7
+      ],
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "（1）",
+          "type": "short_answer",
+          "stem": "说明上海作为该企业全球出口中心的竞争优势。",
+          "answer": {
+            "source": "question_document",
+            "content": "依托港口，便于产品对外运输；产量大，市场供应能力强；有上海自由贸易区的政策支持等。"
+          },
+          "score": 3,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q018_2",
+          "label": "（2）",
+          "type": "short_answer",
+          "stem": "说明该企业采用全产业链模式的优势。",
+          "answer": {
+            "source": "question_document",
+            "content": "供应链本地化可降低运输与关税成本；在京沪设立研发和设计中心，与生产基地联动，加速技术转化；直营模式精准对接需求，缩短交付周期，提升服务水平；增强自主调控能力，减少外部依赖等。"
+          },
+          "score": 4,
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "q018_3",
+          "label": "（3）",
+          "type": "short_answer",
+          "stem": "说明我国大力培育新能源汽车产业对发展新质生产力的意义。",
+          "answer": {
+            "source": "question_document",
+            "content": "推动技术创新与产业升级；提升国际竞争优势；促进向绿色低碳经济转型；培育新的经济增长点等。"
+          },
+          "score": 3,
+          "pages": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "stem": "阅读图文资料，回答下列问题。",
+      "score": 12,
+      "pages": [
+        7
+      ],
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "（1）",
+          "type": "short_answer",
+          "stem": "说明米埔滨海湿地成为东亚—澳大利西亚候鸟迁徙途中重要停歇地的原因。",
+          "answer": {
+            "source": "question_document",
+            "content": "米埔滨海湿地位于候鸟迁徙途中的中间点；湿地生物群落丰富，为候鸟提供充足食物；湿地生态环境为鸟类提供栖息、停歇的场所；自然保护区的建设减少了人类活动的干扰等。"
+          },
+          "score": 4,
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "q019_2",
+          "label": "（2）",
+          "type": "short_answer",
+          "stem": "结合实例，阐述基围改造措施对营造多样的候鸟生存环境的意义。",
+          "answer": {
+            "source": "question_document",
+            "content": "营造不同水深的生存环境，适应不同体型禽类的活动需求；建造人工小岛，保留和维护红树林，扩大候鸟栖息地面积，创造多样化的栖息环境，适应候鸟迁徙周期，提升候鸟生存质量；\n控制潮汐水流交换，周期性清淤与生态工法修复基堤结合，有效抵御海浪侵蚀，维持湿地生态系统稳定性等。"
+          },
+          "score": 4,
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "q019_3",
+          "label": "（3）",
+          "type": "short_answer",
+          "stem": "讨论米埔湿地向公众开放的利弊。",
+          "answer": {
+            "source": "question_document",
+            "content": "利：利于公民环境教育，提升公众环保意识；生态旅游增加经济效益；开放与保护并重，优化资源利用效率；\n弊：可能导致对候鸟的人为干扰，带来湿地环境污染的风险等。"
+          },
+          "score": 4,
+          "pages": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "short_answer",
+      "stem": "野外考察是地理学习的重要方式。阅读图文资料，回答下列问题。\n从多角度评价该野外考察设计方案的合理性。",
+      "answer": {
+        "source": "question_document",
+        "content": "结合材料，从目标可行性、过程合理性、内容完整性、环境保护、安全性等多角度评价野外考察设计方案的合理性，逻辑合理、语言清晰即可。"
+      },
+      "score": 7,
+      "pages": [
+        7,
+        8
+      ]
+    }
+  ]
+}

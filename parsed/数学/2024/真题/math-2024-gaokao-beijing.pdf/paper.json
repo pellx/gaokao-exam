@@ -1,0 +1,770 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2024|真题|北京|数学|",
+    "title": "2024北京高考数学真题及答案",
+    "year": 2024,
+    "kind": "真题",
+    "subject": "数学",
+    "district": "北京",
+    "academic_year": "2023-2024"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2024/真题/math-2024-gaokao-beijing.pdf",
+    "sha256": "fe91257042db6f0bf77dac5c15bccf4621e3ced801f9a5aef1d8ed993d192bd5",
+    "page_count": 2,
+    "answer_files": [
+      {
+        "file": "../../../../../raw/数学/2024/真题/math-2024-gaokao-beijing-answers.pdf",
+        "sha256": "f0e01355b6e2c78b2393c3c3ab6ad05a66e3fbf68dc773fff7e4488e97e02359"
+      }
+    ]
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "题面按源1第1—2页核对；答案取自独立答案PDF（源2第5—20页），已剔除答案PDF中的水印、公众号及广告页。",
+      "第8、17题引用源1页图中的几何图；第18题按源1原表转录。",
+      "原卷未明确标出各题分值，故未添加score。",
+      "第13题答案原卷注明不唯一；第16题第（2）问按原卷保留选条件及计分说明。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "5424b747f210f1a1ba1bb357c7381d6eb98c897fa060f2680592703639e42114",
+      "page": 1,
+      "bbox": [
+        185.5,
+        626.6,
+        287.3,
+        685.6
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "82e2249279f725f320535bd6f63c2371fb835efc0ce004ccf4adc084280de2f4",
+      "page": 1,
+      "bbox": [
+        994.5,
+        127.5,
+        1146.7,
+        253.0
+      ]
+    }
+  },
+  "materials": {},
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "已知集合 $M=\\{x\\mid -3<x<1\\}$，$N=\\{x\\mid -1\\le x<4\\}$，则 $M\\cup N=$（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\{x\\mid -1\\le x<1\\}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\{x\\mid x>-3\\}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\{x\\mid -3<x<4\\}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\{x\\mid x<4\\}$"
+        }
+      ],
+      "answer": {
+        "source": "answer_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "若复数 $z$ 满足 $\\dfrac{z}{i}=-1-i$，则 $z=$（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-1-i$"
+        },
+        {
+          "key": "B",
+          "content": "$-1+i$"
+        },
+        {
+          "key": "C",
+          "content": "$1-i$"
+        },
+        {
+          "key": "D",
+          "content": "$1+i$"
+        }
+      ],
+      "answer": {
+        "source": "answer_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "圆 $x^2+y^2-2x+6y=0$ 的圆心到直线 $x-y+2=0$ 的距离为（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\sqrt{2}$"
+        },
+        {
+          "key": "B",
+          "content": "$2$"
+        },
+        {
+          "key": "C",
+          "content": "$3$"
+        },
+        {
+          "key": "D",
+          "content": "$3\\sqrt{2}$"
+        }
+      ],
+      "answer": {
+        "source": "answer_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "在 $(x-\\sqrt{x})^4$ 的展开式中，$x^3$ 的系数为（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$6$"
+        },
+        {
+          "key": "B",
+          "content": "$-6$"
+        },
+        {
+          "key": "C",
+          "content": "$12$"
+        },
+        {
+          "key": "D",
+          "content": "$-12$"
+        }
+      ],
+      "answer": {
+        "source": "answer_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": "设 $\\vec a,\\vec b$ 是向量，则“$(\\vec a+\\vec b)\\cdot(\\vec a-\\vec b)=0$”是“$\\vec a=-\\vec b$ 或 $\\vec a=\\vec b$”的（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "answer_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": "设函数 $f(x)=\\sin\\omega x$（$\\omega>0$）。已知 $f(x_1)=-1$，$f(x_2)=1$，且 $|x_1-x_2|$ 的最小值为 $\\dfrac{\\pi}{2}$，则 $\\omega=$（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$1$"
+        },
+        {
+          "key": "B",
+          "content": "$2$"
+        },
+        {
+          "key": "C",
+          "content": "$3$"
+        },
+        {
+          "key": "D",
+          "content": "$4$"
+        }
+      ],
+      "answer": {
+        "source": "answer_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": "生物丰富度指数 $d=\\dfrac{S-1}{\\ln N}$ 是河流水质的一个评价指标，其中 $S,N$ 分别表示河流中的生物种类数与生物个体总数。生物丰富度指数 $d$ 越大，水质越好。如果某河流治理前后的生物种类数 $S$ 没有变化，生物个体总数由 $N_1$ 变为 $N_2$，生物丰富度指数由 $2.1$ 提高到 $3.15$，则（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$3N_2=2N_1$"
+        },
+        {
+          "key": "B",
+          "content": "$2N_2=3N_1$"
+        },
+        {
+          "key": "C",
+          "content": "$N_2^2=N_1^3$"
+        },
+        {
+          "key": "D",
+          "content": "$N_2^3=N_1^2$"
+        }
+      ],
+      "answer": {
+        "source": "answer_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": [
+        "如图，在四棱锥 $P-ABCD$ 中，底面 $ABCD$ 是边长为 $4$ 的正方形，$PA=PB=4$，$PC=PD=2\\sqrt{2}$，该棱锥的高为（　　）",
+        {
+          "asset": "a001",
+          "caption": "图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$1$"
+        },
+        {
+          "key": "B",
+          "content": "$2$"
+        },
+        {
+          "key": "C",
+          "content": "$\\sqrt{2}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\sqrt{3}$"
+        }
+      ],
+      "answer": {
+        "source": "answer_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": "已知 $(x_1,y_1)$，$(x_2,y_2)$ 是函数 $y=2^x$ 的图象上两个不同的点，则（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\log_2\\dfrac{y_1+y_2}{2}<\\dfrac{x_1+x_2}{2}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\log_2\\dfrac{y_1+y_2}{2}>\\dfrac{x_1+x_2}{2}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\log_2\\dfrac{y_1+y_2}{2}<x_1+x_2$"
+        },
+        {
+          "key": "D",
+          "content": "$\\log_2\\dfrac{y_1+y_2}{2}>x_1+x_2$"
+        }
+      ],
+      "answer": {
+        "source": "answer_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": "已知 $M=\\{(x,y)\\mid y=x+t(x^2-x),1\\le x\\le2,0\\le t\\le1\\}$ 是平面直角坐标系中的点集。设 $d$ 是 $M$ 中两点间距离的最大值，$S$ 是 $M$ 表示的图形的面积，则（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$d=3,\\ S<1$"
+        },
+        {
+          "key": "B",
+          "content": "$d=3,\\ S>1$"
+        },
+        {
+          "key": "C",
+          "content": "$d=\\sqrt{10},\\ S<1$"
+        },
+        {
+          "key": "D",
+          "content": "$d=\\sqrt{10},\\ S>1$"
+        }
+      ],
+      "answer": {
+        "source": "answer_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "stem": "抛物线 $y^2=16x$ 的焦点坐标为 ______。",
+      "answer": {
+        "source": "answer_document",
+        "content": "$(4,0)$"
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "stem": "在平面直角坐标系 $xOy$ 中，角 $\\alpha$ 与角 $\\beta$ 均以 $Ox$ 为始边，它们的终边关于原点对称。若 $\\alpha\\in\\left[\\dfrac{\\pi}{6},\\dfrac{\\pi}{3}\\right]$，则 $\\cos\\beta$ 的最大值为 ______。",
+      "answer": {
+        "source": "answer_document",
+        "content": "$-\\dfrac{1}{2}$"
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "stem": "若直线 $y=k(x-3)$ 与双曲线 $\\dfrac{x^2}{4}-y^2=1$ 只有一个公共点，则 $k$ 的一个取值为 ______。",
+      "answer": {
+        "source": "answer_document",
+        "content": "$\\dfrac{1}{2}$（或$-\\dfrac{1}{2}$，答案不唯一）"
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "stem": "汉代刘歆设计的“铜嘉量”是龠、合、升、斗、斛五量合一的标准量器，其中升量器、斗量器、斛量器的形状均可视为圆柱。若升、斗、斛量器的容积成公比为 $10$ 的等比数列，底面直径依次为 $65\\,\\mathrm{mm},325\\,\\mathrm{mm},325\\,\\mathrm{mm}$，且斛量器的高为 $230\\,\\mathrm{mm}$，则斗量器的高为 ______ $\\mathrm{mm}$，升量器的高为 ______ $\\mathrm{mm}$。（不计量器的厚度）",
+      "answer": {
+        "source": "answer_document",
+        "content": [
+          "23",
+          "$\\dfrac{115}{2}$"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "stem": "设 $\\{a_n\\}$ 与 $\\{b_n\\}$ 是两个不同的无穷数列，且都不是常数列。记集合 $M=\\{k\\mid a_k=b_k,k\\in\\mathbf N^*\\}$，给出下列四个结论：\n①若 $\\{a_n\\}$ 与 $\\{b_n\\}$ 均为等差数列，则 $M$ 中最多有 $1$ 个元素；\n②若 $\\{a_n\\}$ 与 $\\{b_n\\}$ 均为等比数列，则 $M$ 中最多有 $2$ 个元素；\n③若 $\\{a_n\\}$ 为等差数列，$\\{b_n\\}$ 为等比数列，则 $M$ 中最多有 $3$ 个元素；\n④若 $\\{a_n\\}$ 为递增数列，$\\{b_n\\}$ 为递减数列，则 $M$ 中最多有 $1$ 个元素。\n其中正确结论的序号是 ______。",
+      "answer": {
+        "source": "answer_document",
+        "content": "①③④"
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "stem": "在 $\\triangle ABC$ 中，$\\angle A$ 为钝角，$a=7$，$\\sin2B=\\dfrac{\\sqrt3}{7}b\\cos B$。",
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "(1)",
+          "type": "short_answer",
+          "stem": "求 $\\angle A$；",
+          "answer": {
+            "source": "answer_document",
+            "content": "$\\angle A=\\dfrac{2\\pi}{3}$"
+          },
+          "pages": [
+            1
+          ]
+        },
+        {
+          "id": "q016_2",
+          "label": "(2)",
+          "type": "short_answer",
+          "stem": "从条件①、条件②、条件③这三个条件中选择一个作为已知，使得 $\\triangle ABC$ 存在，求 $\\triangle ABC$ 的面积。\n条件①：$b=7$；条件②：$\\cos B=\\dfrac{13}{14}$；条件③：$c\\sin A=\\dfrac{5\\sqrt3}{2}$。\n注：如果选择的条件不符合要求，第（2）问得 $0$ 分；如果选择多个符合要求的条件分别解答，按第一个解答计分。",
+          "answer": {
+            "source": "answer_document",
+            "content": "选择①无解；选择②和③，$\\triangle ABC$ 的面积均为 $\\dfrac{15\\sqrt3}{4}$。"
+          },
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "stem": [
+        "如图，在四棱锥 $P-ABCD$ 中，$BC\\parallel AD$，$AB=BC=1$，$AD=3$。点 $E$ 在 $AD$ 上，且 $PE\\perp AD$，$PE=DE=2$。",
+        {
+          "asset": "a002",
+          "caption": "图"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "(1)",
+          "type": "proof",
+          "stem": "若 $F$ 为线段 $PE$ 的中点，求证：$BF\\parallel$ 平面 $PCD$；",
+          "answer": {
+            "source": "answer_document",
+            "content": "见解析"
+          },
+          "pages": [
+            1
+          ]
+        },
+        {
+          "id": "q017_2",
+          "label": "(2)",
+          "type": "short_answer",
+          "stem": "若 $AB\\perp$ 平面 $PAD$，求平面 $PAB$ 与平面 $PCD$ 夹角的余弦值。",
+          "answer": {
+            "source": "answer_document",
+            "content": "$\\dfrac{\\sqrt{30}}{30}$"
+          },
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "stem": [
+        "某保险公司为了解该公司某种保险产品的索赔情况，从合同保险期限届满的保单中随机抽取 $1000$ 份，记录并整理这些保单的索赔情况，获得数据如下表：",
+        {
+          "table": {
+            "caption": "索赔情况统计表",
+            "header": [
+              "索赔次数",
+              "0",
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "rows": [
+              [
+                "保单份数",
+                "800",
+                "100",
+                "60",
+                "30",
+                "10"
+              ]
+            ]
+          }
+        },
+        "假设：一份保单的保费为 $0.4$ 万元；前三次索赔时，保险公司每次赔偿 $0.8$ 万元；第四次索赔时，保险公司赔偿 $0.6$ 万元。\n假设不同保单的索赔次数相互独立。用频率估计概率。"
+      ],
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "(1)",
+          "type": "short_answer",
+          "stem": "估计一份保单索赔次数不少于 $2$ 的概率；",
+          "answer": {
+            "source": "answer_document",
+            "content": "$\\dfrac{1}{10}$"
+          },
+          "pages": [
+            1
+          ]
+        },
+        {
+          "id": "q018_2",
+          "label": "(2)",
+          "type": "composite",
+          "stem": "一份保单的毛利润定义为这份保单的保费与赔偿总金额之差。",
+          "parts": [
+            {
+              "id": "q018_2_1",
+              "label": "①",
+              "type": "short_answer",
+              "stem": "记 $X$ 为一份保单的毛利润，估计 $X$ 的数学期望 $EX$；",
+              "answer": {
+                "source": "answer_document",
+                "content": "$0.122$ 万元"
+              },
+              "pages": [
+                1
+              ]
+            },
+            {
+              "id": "q018_2_2",
+              "label": "②",
+              "type": "short_answer",
+              "stem": "如果无索赔的保单的保费减少 $4\\%$，有索赔的保单的保费增加 $20\\%$，试比较这种情况下—份保单毛利润的数学期望估计值与①中 $EX$ 估计值的大小。（结论不要求证明）",
+              "answer": {
+                "source": "answer_document",
+                "content": "这种情况下一份保单毛利润的数学期望估计值大于（①）中 $E(X)$ 估计值。"
+              },
+              "pages": [
+                1
+              ]
+            }
+          ],
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "stem": "已知椭圆 $E:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1(a>b>0)$，以椭圆 $E$ 的焦点和短轴端点为顶点的四边形是边长为 $2$ 的正方形。过点 $(0,t)(t>\\sqrt2)$ 且斜率存在的直线与椭圆 $E$ 交于不同的两点 $A,B$，过点 $A$ 和 $C(0,1)$ 的直线 $AC$ 与椭圆 $E$ 的另一个交点为 $D$。",
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "(1)",
+          "type": "short_answer",
+          "stem": "求椭圆 $E$ 的方程及离心率；",
+          "answer": {
+            "source": "answer_document",
+            "content": "$\\dfrac{x^2}{4}+\\dfrac{y^2}{2}=1$，$e=\\dfrac{\\sqrt2}{2}$"
+          },
+          "pages": [
+            2
+          ]
+        },
+        {
+          "id": "q019_2",
+          "label": "(2)",
+          "type": "short_answer",
+          "stem": "若直线 $BD$ 的斜率为 $0$，求 $t$ 的值。",
+          "answer": {
+            "source": "answer_document",
+            "content": "$t=2$"
+          },
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "stem": "设函数 $f(x)=x+k\\ln(1+x)$（$k\\ne0$），直线 $l$ 是曲线 $y=f(x)$ 在点 $(t,f(t))(t>0)$ 处的切线。",
+      "parts": [
+        {
+          "id": "q020_1",
+          "label": "(1)",
+          "type": "short_answer",
+          "stem": "当 $k=-1$ 时，求 $f(x)$ 的单调区间；",
+          "answer": {
+            "source": "answer_document",
+            "content": "单调递减区间为 $(-1,0)$，单调递增区间为 $(0,+\\infty)$。"
+          },
+          "pages": [
+            2
+          ]
+        },
+        {
+          "id": "q020_2",
+          "label": "(2)",
+          "type": "proof",
+          "stem": "求证：$l$ 不经过点 $(0,0)$；",
+          "answer": {
+            "source": "answer_document",
+            "content": "见解析"
+          },
+          "pages": [
+            2
+          ]
+        },
+        {
+          "id": "q020_3",
+          "label": "(3)",
+          "type": "short_answer",
+          "stem": "当 $k=1$ 时，设点 $A(t,f(t))(t>0)$，$C(0,f(t))$，$O(0,0)$，$B$ 为 $l$ 与 $y$ 轴的交点，$S_{\\triangle ACO}$ 与 $S_{\\triangle ABO}$ 分别表示 $\\triangle ACO$ 与 $\\triangle ABO$ 的面积。是否存在点 $A$ 使得 $2S_{\\triangle ACO}=15S_{\\triangle ABO}$ 成立？若存在，这样的点 $A$ 有几个？\n（参考数据：$1.09<\\ln3<1.10$，$1.60<\\ln5<1.61$，$1.94<\\ln7<1.95$）",
+          "answer": {
+            "source": "answer_document",
+            "content": "存在，这样的点 $A$ 有 $2$ 个。"
+          },
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "stem": "已知集合 $M=\\{(i,j,k,w)\\mid i\\in\\{1,2\\},j\\in\\{3,4\\},k\\in\\{5,6\\},w\\in\\{7,8\\},\\text{且 }i+j+k+w\\text{ 为偶数}\\}$。给定数列 $A:a_1,a_2,\\cdots,a_8$ 和序列 $\\Omega:T_1,T_2,\\cdots,T_s$，其中 $T_t=(i_t,j_t,k_t,w_t)\\in M(t=1,2,\\cdots,s)$，对数列 $A$ 进行如下变换：将 $A$ 的第 $i_1,j_1,k_1,w_1$ 项均加 $1$，其余项不变，得到的数列记作 $T_1(A)$；将 $T_1(A)$ 的第 $i_2,j_2,k_2,w_2$ 项均加 $1$，其余项不变，得到的数列记作 $T_2T_1(A)$；……；以此类推，得到数列 $T_s\\cdots T_2T_1(A)$，简记为 $\\Omega(A)$。",
+      "parts": [
+        {
+          "id": "q021_1",
+          "label": "(1)",
+          "type": "short_answer",
+          "stem": "给定数列 $A:1,3,2,4,6,3,1,9$ 和序列 $\\Omega:(1,3,5,7),(2,4,6,8),(1,3,5,7)$，写出 $\\Omega(A)$；",
+          "answer": {
+            "source": "answer_document",
+            "content": "$\\Omega(A):3,4,4,5,8,4,3,10$"
+          },
+          "pages": [
+            2
+          ]
+        },
+        {
+          "id": "q021_2",
+          "label": "(2)",
+          "type": "short_answer",
+          "stem": "是否存在序列 $\\Omega$，使得 $\\Omega(A)$ 为 $a_1+2,a_2+6,a_3+4,a_4+2,a_5+8,a_6+2,a_7+4,a_8+4$？若存在，写出一个 $\\Omega$，若不存在，说明理由；",
+          "answer": {
+            "source": "answer_document",
+            "content": "不存在符合条件的 $\\Omega$。"
+          },
+          "pages": [
+            2
+          ]
+        },
+        {
+          "id": "q021_3",
+          "label": "(3)",
+          "type": "proof",
+          "stem": "若数列 $A$ 的各项均为正整数，且 $a_1+a_3+a_5+a_7$ 为偶数，求证：“存在序列 $\\Omega$，使得 $\\Omega(A)$ 的各项都相等”的充要条件为“$a_1+a_2=a_3+a_4=a_5+a_6=a_7+a_8$”。",
+          "answer": {
+            "source": "answer_document",
+            "content": "见解析"
+          },
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "pages": [
+        2
+      ]
+    }
+  ]
+}

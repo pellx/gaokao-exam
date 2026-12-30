@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>北京高三 · 模考试卷收录情况</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f7fa;color:#182e42;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1170px;margin:auto;padding:32px 20px}h1,h2,p{margin:0 0 10px}h1{font-size:28px}h2{font-size:18px}
+p,small{color:#526779}header,.filters,.cards,.legend{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+header{justify-content:space-between}button,select,input{font:inherit;border:1px solid #d2dde5;border-radius:8px;background:white;color:inherit;padding:7px 12px;cursor:pointer}
+input{cursor:text;max-width:100%}button:hover,button[aria-pressed=true]{outline:2px solid #176859;outline-offset:-2px}
+.filters{margin:18px 0}.cards button{flex:1;min-width:104px;text-align:left;padding:12px 16px}
+strong{display:block;font-size:27px;font-variant-numeric:tabular-nums}
+section{background:white;border:1px solid #dee6ec;border-radius:14px;padding:18px;margin-top:20px}
+.scroll{overflow:auto;max-height:65vh}table{border-collapse:separate;border-spacing:4px;width:100%;text-align:left;white-space:nowrap;font-size:14px}
+th,td{padding:6px 10px;background:white}th{position:sticky;top:0;z-index:2;background:#f0f4f7}
+td:first-child,th:first-child{position:sticky;left:0;z-index:1}th:first-child{z-index:3}
+#grid td:not(:first-child),#grid th:not(:first-child){text-align:center}#grid td{padding:0}
+#grid button{width:100%;border:none;padding:6px;font-size:14px}#grid td:first-child button{text-align:left;font-weight:600}
+.done{background:#d3f2e4;color:#095841}.ready{background:#deebff;color:#174c93}.todo{background:#fff0c9;color:#805200}.miss{background:#ffe1db;color:#a32a1c}.none{background:#f3f6f9;color:#768a9b}
+.legend{font-size:13px;margin-bottom:12px}span{border-radius:5px;padding:3px 8px}
+#list td{border-bottom:1px solid #edf1f4}a{color:#116354;margin-right:8px}#list td:nth-child(2){white-space:normal;min-width:220px}
+@media(max-width:650px){main{padding:18px 10px}section{padding:10px}.cards button{min-width:28%;padding:8px}h1{font-size:22px}}
+</style>
+<main>
+<header><h1>北京高三 · 模考试卷收录情况</h1><button id="all">查看全部年份与批次</button></header>
+<p id="overview"></p>
+<div class="filters">
+<select id="year" aria-label="年份"></select><select id="kind" aria-label="批次"></select>
+<select id="district" aria-label="区"></select><select id="school" aria-label="区统考或学校"></select>
+<select id="subject" aria-label="学科"></select><input id="search" placeholder="搜索试卷标题" aria-label="搜索试卷标题">
+</div>
+<div id="cards" class="cards"></div>
+<section>
+<h2>区与学校 × 学科</h2>
+<div class="legend"><span class="done">已验收</span><span class="ready">已处理，待验收</span><span class="todo">有原卷，待处理</span><span class="miss">缺原卷</span><span class="none">— 未收录，是否出卷待确认</span></div>
+<p>点击数字卡片或表格查看明细。多卷格显示「已获取 / 已知」，颜色按最需跟进的卷目显示。</p>
+<div class="scroll"><table id="grid"></table></div>
+</section>
+<section id="details">
+<header><h2 id="caption"></h2><button id="clear">清除明细筛选</button></header>
+<div class="scroll"><table id="list"></table></div>
+</section>
+<p style="margin-top:16px">仅统计现有北京模考卷目，真题和未匹配结果见 <a href="metadata/progress.json">处理明细</a>。<a href="metadata/import-review.json">查看本批待修记录</a>。按年份、批次、区或学校、学科及版本去重。同卷多附件只计一次。获取状态依据原卷清单，当前电脑可能没有原件。仅有来源网页计为缺原卷。燕山沿用来源清单分组。</p>
+</main>
+<script type="application/json" id="data"><!--INDEX--></script>
+<script>
+const el=id=>document.getElementById(id), data=JSON.parse(el('data').textContent), rows=data.papers;
+const unique=a=>[...new Set(a)], fields=['year','kind','district','region_or_school','subject'];
+const controls=['year','kind','district','school','subject'].map(el);
+const names=['全部年份','全部批次','全部区','全部区统考和学校','全部学科'];
+const subjects=['语文','数学','英语','物理','化学','生物','政治','历史','地理'];
+const colors={'已验收':'done','已处理':'ready','待处理':'todo','缺原卷':'miss'};
+const summary=data.summary;
+el('overview').textContent='北京已知 '+summary.total+' 个卷目，已获取 '+summary.downloaded+'，缺原卷 '+summary.missing+'，已处理 '+summary.processed+'（含已验收 '+summary.verified+'）。';
+function options(i,values){
+ const c=controls[i];c.replaceChildren(new Option(names[i],''));
+ for(const v of values)c.add(new Option(v,v));
+}
+function schools(){
+ options(3,unique(rows.filter(r=>!el('district').value||r.district===el('district').value).map(r=>r.region_or_school)));
+}
+controls.forEach((c,i)=>{
+ let values=unique(rows.map(r=>r[fields[i]]));
+ if(i===0)values.sort((a,b)=>b-a);
+ if(i===4)values=unique([...subjects,...values]);
+ options(i,values);
+ c.onchange=()=>{if(i===2)schools();render()};
+});
+el('year').value='2026';el('kind').value='一模';
+el('all').onclick=()=>{controls.forEach(c=>c.value='');schools();el('search').value='';render()};
+el('search').oninput=render;
+function button(text,cls,fn){
+ const b=document.createElement('button');b.textContent=text;b.className=cls;b.onclick=fn;return b;
+}
+function table(id,labels){
+ const t=el(id);t.replaceChildren();const head=t.createTHead().insertRow();
+ for(const label of labels){const th=document.createElement('th');th.textContent=label;head.append(th)}
+ return t.createTBody();
+}
+function details(items,label,jump=true){
+ el('caption').textContent=label+' · '+items.length+' 份';
+ const body=table('list',['状态','试卷','所属区','学科','记录与结果']);
+ for(const r of [...items].sort((a,b)=>priority(a)-priority(b))){
+  const tr=body.insertRow(),tag=document.createElement('span');tag.className=colors[r.status];tag.textContent=r.status;
+  tr.insertCell().append(tag);
+  for(const v of [r.title,r.district,r.subject])tr.insertCell().textContent=v;
+  const cell=tr.insertCell();
+  cell.textContent=r.downloaded?'有原卷 ':r.source_page?'仅有网页':'未获取';
+  r.results.forEach((path,i)=>{if(!path.startsWith('parsed/'))return;
+   const a=document.createElement('a');a.href=path.split('/').map(encodeURIComponent).join('/');a.rel='noopener';a.textContent='结果'+(i+1);a.target='_blank';cell.append(a)});
+ }
+ if(jump)el('details').scrollIntoView({block:'start'});
+}
+const priority=r=>['缺原卷','待处理','已处理','已验收'].indexOf(r.status);
+function render(){
+ const query=el('search').value.trim();
+ const matches=(r,i)=>!controls[i].value||String(r[fields[i]])===controls[i].value;
+ const base=rows.filter(r=>matches(r,2)&&matches(r,3)&&r.title.includes(query));
+ const selected=base.filter(r=>matches(r,0)&&matches(r,1)&&matches(r,4));
+ const cards=el('cards');cards.replaceChildren();
+ const stats=[['已知卷目','',selected],['已获取','',selected.filter(r=>r.downloaded)],['缺原卷','miss',selected.filter(r=>!r.downloaded)],['待处理','todo',selected.filter(r=>r.downloaded&&!r.processed)],['已处理（含验收）','ready',selected.filter(r=>r.processed)],['已验收','done',selected.filter(r=>r.verified)]];
+ for(const [label,cls,items] of stats){
+  const b=button(label,cls,()=>details(items,label)),n=document.createElement('strong');n.textContent=items.length;b.append(n);cards.append(b);
+ }
+ const cols=el('subject').value?[el('subject').value]:unique([...subjects,...rows.map(r=>r.subject)]);
+ const body=table('grid',['区 / 学校',...cols,'已获取 / 已知']);
+ const groups=unique(selected.map(r=>r.region_or_school));
+ const district=name=>selected.find(r=>r.region_or_school===name).district;
+ groups.sort((a,b)=>district(a).localeCompare(district(b),'zh')||Number(b===district(b))-Number(a===district(a)));
+ for(const name of groups){
+  const items=selected.filter(r=>r.region_or_school===name);
+
+  const tr=body.insertRow(),label=name===district(name)?name+' · 区卷':district(name)+' / '+name;
+  tr.insertCell().append(button(label,'',()=>details(items,label)));
+  const ratio=a=>a.filter(r=>r.downloaded).length+' / '+a.length;
+  for(const col of cols){
+   const a=items.filter(r=>r.subject===col).sort((x,y)=>priority(x)-priority(y)),cell=tr.insertCell();
+   if(!a.length){cell.textContent='—';cell.className='none';continue}
+   const b=button(a.length===1?a[0].status:ratio(a),colors[a[0].status],()=>details(a,label+' · '+col));
+   b.title=a.map(r=>r.title+' · '+r.status).join('；');cell.append(b);
+  }
+  tr.insertCell().textContent=ratio(items);
+ }
+ if(!selected.length){const cell=body.insertRow().insertCell();cell.colSpan=cols.length+2;cell.textContent='没有符合筛选条件的卷目'}
+ el('clear').onclick=()=>details(selected,'试卷明细',false);
+ details(selected,'试卷明细',false);
+}
+render();
+</script>
+</html>

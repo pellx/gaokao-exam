@@ -1,0 +1,833 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2026|三模|理工大附中|数学|三模",
+    "title": "2026北京理工大附中高三三模数学试题及答案",
+    "year": 2026,
+    "kind": "三模",
+    "subject": "数学",
+    "district": "海淀",
+    "school": "理工大附中",
+    "variant": "三模",
+    "academic_year": "2025-2026"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2026/三模/math-2026-mock3-haidian-school-ligongdafuzhong.pdf",
+    "page_count": 18,
+    "sha256": "f313015bb44c93c1afeb66139dd045e1f17fb06490835ee597845d7317951763"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "卷头科目为“数学”，与清单一致。",
+      "已核对第1—17页题面与参考答案；第18页为平台广告页，未转录。",
+      "文本层部分数学公式缺失或串行，已按页图补录为 LaTeX。",
+      "第7题常用对数表跨第1—2页，已合并为一张表；第18题调查数据表按页图转录。",
+      "第16题题干图在第3页，分问在第4页；第19题题干跨第4—5页。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "8b0ee2ef07b617f78b7eae871f6e44e69eb14233312ec7d7121b0df01c08cb52",
+      "page": 3,
+      "bbox": [
+        53.9,
+        486.3,
+        171.6,
+        607.0
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "ef14a364413935a40fbdf1e947ffc2de01db87307cdefda158a26afe7d40609f",
+      "page": 3,
+      "bbox": [
+        53.9,
+        683.4,
+        171.6,
+        753.1
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "已知集合 $P=\\{x\\mid x^2\\le 1\\}$，$M=\\{a\\}$，若 $P\\cap M=M$，则实数 $a$ 的取值范围是（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$(-\\infty,-1]$"
+        },
+        {
+          "key": "B",
+          "content": "$[-1,1]$"
+        },
+        {
+          "key": "C",
+          "content": "$[1,+\\infty)$"
+        },
+        {
+          "key": "D",
+          "content": "$(-\\infty,-1]\\cup[1,+\\infty)$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "已知向量 $\\vec a=(1,1)$，$\\vec b=(1,-1)$，若 $(\\vec a+\\lambda\\vec b)\\perp(\\vec a+\\mu\\vec b)$，则（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\lambda+\\mu=1$"
+        },
+        {
+          "key": "B",
+          "content": "$\\lambda+\\mu=-1$"
+        },
+        {
+          "key": "C",
+          "content": "$\\lambda\\mu=1$"
+        },
+        {
+          "key": "D",
+          "content": "$\\lambda\\mu=-1$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "已知 $\\left(\\frac{2}{\\sqrt{x}}-x\\right)^n$ 的二项式系数之和为 $64$，则其展开式的常数项为（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-240$"
+        },
+        {
+          "key": "B",
+          "content": "$240$"
+        },
+        {
+          "key": "C",
+          "content": "$60$"
+        },
+        {
+          "key": "D",
+          "content": "$-60$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "已知 $x,y\\in\\mathbf R$，且 $x>y$，则（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac1x-\\frac1y<0$"
+        },
+        {
+          "key": "B",
+          "content": "$\\tan x-\\tan y>0$"
+        },
+        {
+          "key": "C",
+          "content": "$\\left(\\frac1e\\right)^x-\\left(\\frac1e\\right)^y<0$"
+        },
+        {
+          "key": "D",
+          "content": "$\\ln|x|-\\ln|y|>0$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": "已知函数 $f(x)=\\begin{cases}-1,&x<0\\\\1,&x\\ge0\\end{cases}$，则不等式 $xf(x-1)\\le1$ 的解集为（　　）．",
+      "options": [
+        {
+          "key": "A",
+          "content": "$[-1,+\\infty)$"
+        },
+        {
+          "key": "B",
+          "content": "$(-\\infty,1]$"
+        },
+        {
+          "key": "C",
+          "content": "$[1,2]$"
+        },
+        {
+          "key": "D",
+          "content": "$[-1,1]$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": "已知 $A(-1,0),B(1,0)$，若点 $P$ 满足 $PA\\perp PB$，则点 $P$ 到直线 $l:m(x-\\sqrt3)+n(y-1)=0$ 的距离的最大值为（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$1$"
+        },
+        {
+          "key": "B",
+          "content": "$2$"
+        },
+        {
+          "key": "C",
+          "content": "$3$"
+        },
+        {
+          "key": "D",
+          "content": "$4$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": [
+        "一位速算大师事前贴出的广告说，他能当着大家的面在几秒钟之内把一个几十位数的几十次方根迅速算出来.当然，涉及的全体数都是整数.某个观众准备的题目是“计算一个35位正整数的31次方根”，速算大师很快就给出正确答案.事实上速算大师仅用了部分数的常用对数近似值（如下表）.",
+        {
+          "table": {
+            "header": [
+              "$a$",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15",
+              "16",
+              "17",
+              "18"
+            ],
+            "rows": [
+              [
+                "$\\lg a$",
+                "1.04",
+                "1.08",
+                "1.11",
+                "1.15",
+                "1.18",
+                "1.20",
+                "1.23",
+                "1.26"
+              ]
+            ]
+          }
+        },
+        "那么，观众准备的题目的正确答案为（　　）"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$13$"
+        },
+        {
+          "key": "B",
+          "content": "$14$"
+        },
+        {
+          "key": "C",
+          "content": "$15$"
+        },
+        {
+          "key": "D",
+          "content": "$16$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": "已知数列 $\\{a_n\\}$ 为无穷等比数列，$S_n$ 为其前 $n$ 项和，“存在 $M_1>0$，对于任意的 $n\\in\\mathbf N^*$，$|a_n|<M_1$”是“存在 $M_2>0$，对于任意的 $n\\in\\mathbf N^*$，$|S_n|<M_2$”的（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分而不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要而不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充分必要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": "设 $m\\in\\mathbf R$. 定义点 $P\\left(m,\\frac12m-1\\right)$ 的 $t$-相伴集合为 $A_{P,t}=\\{(x,y)\\mid |x-m|\\le t\\ \\text{且}\\ |y-\\left(\\frac12m-1\\right)|\\le t\\}$，其中 $t$ 为正实数. 给出以下两个命题：①若 $m=0$，则其 $1$-相伴集合 $A_{P,1}$ 所对应平面图形的面积为 $2$；②设 $t_0>0$，若对任意实数 $m$ 及任意 $t\\le t_0$，集合 $A_{P,t}$ 所对应平面图形与抛物线 $x^2=2y$ 均无公共点，则 $t_0<\\frac{7}{12}$. 则正确的选项是（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "①是真命题，②是真命题"
+        },
+        {
+          "key": "B",
+          "content": "①是假命题，②是假命题"
+        },
+        {
+          "key": "C",
+          "content": "①是真命题，②是假命题"
+        },
+        {
+          "key": "D",
+          "content": "①是假命题，②是真命题"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": "已知数列 $\\{a_n\\}$ 的各项均为正数，且满足 $a_{n+1}^2-a_n=\\lambda$（$\\lambda$ 是常数，$n=1,2,3,\\cdots$），则下列四个结论中正确的是（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "若 $\\lambda=0$，则数列 $\\{\\ln a_n\\}$ 是等比数列"
+        },
+        {
+          "key": "B",
+          "content": "若 $\\lambda>0$，则数列 $\\{a_n\\}$ 是递增数列"
+        },
+        {
+          "key": "C",
+          "content": "若数列 $\\{a_n\\}$ 是常数列，则 $\\lambda\\ge-\\frac14$"
+        },
+        {
+          "key": "D",
+          "content": "若数列 $\\{a_n\\}$ 是周期数列，则最小正周期可能为 $2$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "stem": "若 $\\frac{2+i}{1-ai}$ 是纯虚数，则实数 $a$ 的值为______.",
+      "answer": {
+        "source": "question_document",
+        "content": "2"
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "stem": "使 $\\lg a+\\lg b=\\lg(a+b)$ 成立的一组 $a,b$ 的值为 $a=$______，$b=$______.",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "2（答案不唯一）",
+          "2（答案不唯一）"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "stem": "已知抛物线 $C:y^2=4x$ 的焦点为 $F$，准线与 $x$ 轴的交点为 $A$，点 $B$ 在 $C$ 上.若 $|FB|=2$，则直线 $AB$ 的方程为______.",
+      "answer": {
+        "source": "question_document",
+        "content": "$x-y+1=0$ 或 $x+y+1=0$"
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "stem": [
+        "海水受日月引力会产生潮汐，以海底平面为基准，涨潮时水面升高，退潮时水面降低，现测得某港口某天不同时间的水深情况如下表所示（3.1时即为凌晨3点06分）：",
+        {
+          "table": {
+            "header": [
+              "时间 $x$/时",
+              "0",
+              "3.1",
+              "6.2",
+              "9.3",
+              "12.4",
+              "15.5",
+              "18.6",
+              "21.7",
+              "24"
+            ],
+            "rows": [
+              [
+                "水深 $y$/米",
+                "5.0",
+                "7.4",
+                "5.0",
+                "2.6",
+                "5.0",
+                "7.4",
+                "5.0",
+                "2.6",
+                "4.0"
+              ]
+            ]
+          }
+        },
+        "根据以上数据，可以用函数 $y=A\\sin(\\omega x+\\varphi)+b$（$\\omega>0$，$|\\varphi|<\\frac\\pi2$）来近似描述这一天内港口水深与时间的关系，则这个函数的解析式为______．若某条货船的吃水深度（水面高于船底的距离）为4.2米，根据安全条例规定，船只在本港口进港和在港口停靠时，船底至少高于海底平面2米，这条货船一天中可以在港口中停靠的最长时长为______．"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$y=2.4\\sin\\left(\\frac{5\\pi}{31}x\\right)+5$",
+          "$\\frac{62}{15}$"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "stem": [
+        "我国南北朝时期的数学家祖暅提出体积的计算原理（祖暅原理）：“幂势既同，则积不容异．”“势”即是几何体的高，“幂”是截面积，意思是：如果两等高的几何体在同高处的截面积相等，那么这两个几何体的体积相等．已知双曲线 $C$ 的焦点在 $x$ 轴上，离心率为 $\\sqrt5$，且过点 $(2,2\\sqrt3)$，则双曲线的渐近线方程为______．若直线 $y=0$ 与 $y=6$ 在第一象限内与双曲线及其渐近线围成如图阴影部分所示的图形，则该图形绕 $y$ 轴旋转一周所得几何体的体积为______．",
+        {
+          "asset": "a001",
+          "caption": "第15题图"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$y=\\pm2x$",
+          "$6\\pi$"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "stem": [
+        "如图，四边形 $ABCD$ 为菱形，$\\angle ABC=\\frac\\pi3$，$AB=2$，把 $\\triangle ABC$ 沿着 $BC$ 折起，使 $A$ 到 $A_1$ 位置.",
+        {
+          "asset": "a002",
+          "caption": "第16题图"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "（1）",
+          "type": "proof",
+          "stem": "证明：$BC\\perp AA_1$；",
+          "answer": {
+            "source": "question_document",
+            "content": "证明见解析"
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q016_2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "若 $AA_1=\\sqrt6$，求直线 $DA_1$ 与平面 $ABA_1$ 所成角的正弦值；",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{\\sqrt6}{5}$"
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q016_3",
+          "label": "（3）",
+          "type": "calculation",
+          "stem": "在（2）的条件下，求点 $D$ 到平面 $ABA_1$ 的距离.",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{2\\sqrt{15}}5$"
+          },
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "stem": "已知函数 $f(x)=2\\sqrt3\\sin\\omega x\\cos\\omega x+2\\cos^2\\omega x$，$(\\omega>0)$ 的最小正周期为 $\\pi$.",
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "求 $\\omega$ 的值；",
+          "answer": {
+            "source": "question_document",
+            "content": "1"
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q017_2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "在锐角 $\\triangle ABC$ 中，角 $A,B,C$ 所对的边分别为 $a,b,c$. $c$ 为 $f(x)$ 在 $\\left[0,\\frac\\pi2\\right]$ 上的最大值，再从条件①、条件②、条件③这三个条件中选择一个作为已知，求 $a-b$ 的取值范围.条件①：$a\\cos B+b\\cos A=2c\\cos C$；条件②：$2a\\sin A\\cos B+b\\sin2A=\\sqrt3a$；条件③：$\\triangle ABC$ 的面积为 $S$，且 $S=\\frac{\\sqrt3(a^2+b^2-c^2)}4$. 注：如果选择多个条件分别解答，按第一个条件计分.",
+          "answer": {
+            "source": "question_document",
+            "content": "$(-\\sqrt3,\\sqrt3)$"
+          },
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "stem": [
+        "教育部最新文件指出，要确保中小学生每天校内校外综合体育活动时间不少于2小时．为了提升学生体质，养成运动习惯，某中学对学生进行了周末两天运动时长的问卷调查，将运动时长不少于4小时的学生视为“运动达标”，运动时长不足4小时的学生视为“运动不达标”．现随机抽取200名学生的问卷，获得数据如下表：",
+        {
+          "table": {
+            "header": [
+              " ",
+              "男生（人）",
+              "女生（人）",
+              "合计（人）"
+            ],
+            "rows": [
+              [
+                "运动达标",
+                "80",
+                "40",
+                "120"
+              ],
+              [
+                "运动不达标",
+                "20",
+                "60",
+                "80"
+              ],
+              [
+                "合计",
+                "100",
+                "100",
+                "200"
+              ]
+            ]
+          }
+        },
+        "用频率估计概率．"
+      ],
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "从该校的男生中任选两人，求这两人均为“运动不达标”的概率；",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac1{25}$"
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q018_2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "从该校男生和女生中各随机抽取一人，设 $X$ 为“运动达标”的人数，求 $X$ 的分布列和数学期望；",
+          "answer": {
+            "source": "question_document",
+            "content": "$X$ 的分布列为 $P(X=0)=\\frac3{25}$，$P(X=1)=\\frac{14}{25}$，$P(X=2)=\\frac8{25}$；数学期望 $E(X)=\\frac65$."
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q018_3",
+          "label": "（3）",
+          "type": "calculation",
+          "stem": "从该校随机抽取20名学生，记其中“运动达标”的人数为 $Y$．求使概率 $P(Y=k)$ 取得最大值时的 $k$ 的值．（直接写出结论）",
+          "answer": {
+            "source": "question_document",
+            "content": "12"
+          },
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "stem": "已知椭圆 $C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的左右焦点分别为 $F_1,F_2$，以线段 $F_1F_2$ 为直径的圆过 $C$ 的上下顶点，点 $(1,e)$ 在 $C$ 上，其中 $e$ 为 $C$ 的离心率.",
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "求椭圆 $C$ 的方程和短轴长；",
+          "answer": {
+            "source": "question_document",
+            "content": "$C:\\frac{x^2}{2}+y^2=1$；短轴长为 $2$."
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q019_2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "点 $A,B$ 在 $C$ 上，且在 $x$ 轴的上方，满足 $AF_1\\parallel BF_2$，$|AF_1|=2|BF_2|$，直线 $AF_2$ 与直线 $BF_1$ 的交点为 $P$，求 $\\triangle PF_1F_2$ 的面积.",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{\\sqrt{14}}{12}$"
+          },
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "stem": "已知函数 $f(x)=\\frac{x+t}{e^x}(t\\in\\mathbf R)$ 的最大值为 $\\frac1e$，设函数 $y=f(x)$ 的图象在点 $P(m,f(m))$ 处的切线为 $l$.",
+      "parts": [
+        {
+          "id": "q020_1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "求 $t$ 的值；",
+          "answer": {
+            "source": "question_document",
+            "content": "0"
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q020_2",
+          "label": "（2）",
+          "type": "proof",
+          "stem": "证明：当 $m>2$ 时，切线 $l$ 与函数 $y=f(x)$ 的图象有另一交点 $Q(n,f(n))$，且 $n<m$.",
+          "answer": {
+            "source": "question_document",
+            "content": "证明见解析"
+          },
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "stem": "给定正整数 $n\\ge2$，设数列 $\\{a_n\\}:a_1,a_2,\\ldots,a_n$ 是 $1,2,\\ldots,n$ 的一个排列.从数列 $\\{a_n\\}$ 中选取第 $i_1$ 项、第 $i_2$ 项、…、第 $i_m$ 项（$i_1<i_2<\\cdots<i_m$），$a_{i_1}<a_{i_2}<\\cdots<a_{i_m}$，则称新数列 $a_{i_1},a_{i_2},\\ldots,a_{i_m}$ 为 $\\{a_n\\}$ 的长度为 $m$ 的递增子列.若 $a_{i_1}>a_{i_2}>\\cdots>a_{i_m}$，则称新数列 $a_{i_1},a_{i_2},\\ldots,a_{i_m}$ 为 $\\{a_n\\}$ 的递减子列.对 $i\\in\\{1,2,\\ldots,n\\}$，$x_i$ 表示以 $a_i$ 为首项的递增子列的最大长度，$y_i$ 表示以 $a_i$ 为首项的递减子列的最大长度.",
+      "parts": [
+        {
+          "id": "q021_1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "若 $n=4$，$a_1=1$，$a_2=4$，$a_3=2$，$a_4=3$，求 $x_1$ 和 $y_2$；",
+          "answer": {
+            "source": "question_document",
+            "content": "$x_1=3$，$y_2=2$."
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q021_2",
+          "label": "（2）",
+          "type": "proof",
+          "stem": "求证：$\\forall i\\in\\{1,2,\\cdots,n-1\\}$，$(x_i-y_i)^2+(x_{i+1}-y_{i+1})^2\\ne0$；",
+          "answer": {
+            "source": "question_document",
+            "content": "由于 $a_1,a_2,\\cdots,a_n$ 是 $1,2,\\ldots,n$ 的一个排列，故对 $i\\in\\{1,2,\\ldots,n-1\\}$ 有 $a_i\\ne a_{i+1}$。若 $a_i<a_{i+1}$，则每个以 $a_{i+1}$ 为首项的递增子列都可以在前面加一个 $a_i$，得到一个以 $a_i$ 为首项的更长的递增子列，所以 $x_i>x_{i+1}$；而每个以 $a_i$ 为首项的递减子列都不包含 $a_{i+1}$，且 $a_i<a_{i+1}$，故可将 $a_i$ 替换为 $a_{i+1}$，得到一个长度相同的递减子列，所以 $y_i\\le y_{i+1}$，从而有 $x_i-y_i>x_{i+1}-y_{i+1}$。若 $a_i>a_{i+1}$，则每个以 $a_{i+1}$ 为首项的递减子列都可以在前面加一个 $a_i$，得到一个以 $a_i$ 为首项的更长的递减子列，所以 $y_i>y_{i+1}$；而每个以 $a_i$ 为首项的递增子列都不包含 $a_{i+1}$，且 $a_i>a_{i+1}$，故可将 $a_i$ 替换为 $a_{i+1}$，得到一个长度相同的递增子列，所以 $x_i\\le x_{i+1}$，从而有 $x_i-y_i<x_{i+1}-y_{i+1}$。综上有 $x_i-y_i\\ne x_{i+1}-y_{i+1}$，这也意味着 $x_i-y_i$ 和 $x_{i+1}-y_{i+1}$ 不能同时为零，故 $(x_i-y_i)^2+(x_{i+1}-y_{i+1})^2\\ne0$."
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q021_3",
+          "label": "（3）",
+          "type": "calculation",
+          "stem": "求 $\\sum_{i=1}^n|x_i-y_i|$ 的最小值.",
+          "answer": {
+            "source": "question_document",
+            "content": "当 $n$ 为偶数时，$\\sum_{i=1}^n|x_i-y_i|$ 的最小值是 $\\frac n2$；当 $n$ 为奇数时，$\\sum_{i=1}^n|x_i-y_i|$ 的最小值是 $\\frac{n-1}{2}$."
+          },
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    }
+  ]
+}

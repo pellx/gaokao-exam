@@ -1,0 +1,1129 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2024|二模|西城|数学|copy-02",
+    "title": "2024北京高三西城二模数学试题及答案",
+    "year": 2024,
+    "kind": "二模",
+    "subject": "数学",
+    "district": "西城",
+    "academic_year": "2023-2024"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2024/二模/math-2024-mock2-xicheng-copy-02.pdf",
+    "page_count": 10,
+    "sha256": "85eab1f55fca8fcd54848c9136c2ab60ec2d86d09aceb0cf970b45a4009cb44c"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "逐页核对PDF第1—10页：第1—5页为试题，第6—10页为参考答案及分步给分。",
+      "已剔除各页右上角二维码水印及页脚噪声；OCR模糊处按页图订正，如第1题 $z\\cdot\\overline z$、第7题选项、第13题区间、第20题直线斜率等。",
+      "第8题题图、第13题函数图引用候选图；第17题正方体题图按第3页页图新裁。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "8476d26dfc18ba92c2ab39a64c0ea5ebd6a7f9147d0e0a038279c28e83c6cdd0",
+      "page": 2,
+      "bbox": [
+        333.1,
+        64.8,
+        465.8,
+        142.6
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "2ef563e9190b252906bd882381c477117223c9574079ddc0cfd249a19c92b102",
+      "page": 2,
+      "bbox": [
+        406.5,
+        564.3,
+        542.9,
+        632.1
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "1d9e6f97b0ef4d9cc2b0590d91a2f3d99b236598428d3a90b12f3c98c31494ab",
+      "page": 3,
+      "bbox": [
+        335.0,
+        490.0,
+        485.0,
+        615.0
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "（1）",
+      "type": "single_choice",
+      "stem": "在复平面内，复数 $z$ 对应的点的坐标是 $(\\sqrt{3},-1)$，则 $z\\cdot\\overline{z}=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$1$"
+        },
+        {
+          "key": "B",
+          "content": "$2$"
+        },
+        {
+          "key": "C",
+          "content": "$3$"
+        },
+        {
+          "key": "D",
+          "content": "$4$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "（2）",
+      "type": "single_choice",
+      "stem": "已知向量 $\\boldsymbol a,\\boldsymbol b$ 满足 $\\boldsymbol a=(4,3)$，$\\boldsymbol a-2\\boldsymbol b=(10,-5)$，则",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\boldsymbol a+\\boldsymbol b=\\boldsymbol 0$"
+        },
+        {
+          "key": "B",
+          "content": "$\\boldsymbol a\\cdot\\boldsymbol b=0$"
+        },
+        {
+          "key": "C",
+          "content": "$|\\boldsymbol a|>|\\boldsymbol b|$"
+        },
+        {
+          "key": "D",
+          "content": "$\\boldsymbol a\\parallel\\boldsymbol b$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "（3）",
+      "type": "single_choice",
+      "stem": "已知集合 $A=\\{-1,0,1\\}$，$B=\\{x\\mid x>c\\}$．若 $A\\cap B=\\{0,1\\}$，则 $c$ 的最小值是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$1$"
+        },
+        {
+          "key": "B",
+          "content": "$0$"
+        },
+        {
+          "key": "C",
+          "content": "$-1$"
+        },
+        {
+          "key": "D",
+          "content": "$-2$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "（4）",
+      "type": "single_choice",
+      "stem": "设 $(2x-1)^4=a_4x^4+a_3x^3+a_2x^2+a_1x+a_0$，则 $a_1+a_2+a_3+a_4=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-1$"
+        },
+        {
+          "key": "B",
+          "content": "$0$"
+        },
+        {
+          "key": "C",
+          "content": "$1$"
+        },
+        {
+          "key": "D",
+          "content": "$2$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "（5）",
+      "type": "single_choice",
+      "stem": "已知 $a\\in\\mathbf R$，$b\\in\\mathbf R$．则“$ab>1$”是“$a^2+b^2>2$”的",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "（6）",
+      "type": "single_choice",
+      "stem": "已知双曲线 $C:mx^2+ny^2=1$ 的焦点在 $y$ 轴上，且 $C$ 的离心率为 $2$，则",
+      "options": [
+        {
+          "key": "A",
+          "content": "$3m-n=0$"
+        },
+        {
+          "key": "B",
+          "content": "$m-3n=0$"
+        },
+        {
+          "key": "C",
+          "content": "$3m+n=0$"
+        },
+        {
+          "key": "D",
+          "content": "$m+3n=0$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "（7）",
+      "type": "single_choice",
+      "stem": "将函数 $f(x)=\\tan x$ 的图象向右平移 $1$ 个单位长度，所得图象再关于 $y$ 轴对称，得到函数 $g(x)$ 的图象，则 $g(x)=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$1-\\tan x$"
+        },
+        {
+          "key": "B",
+          "content": "$-1-\\tan x$"
+        },
+        {
+          "key": "C",
+          "content": "$-\\tan(x-1)$"
+        },
+        {
+          "key": "D",
+          "content": "$-\\tan(x+1)$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "（8）",
+      "type": "single_choice",
+      "stem": [
+        "楔体形构件在建筑工程上有广泛的应用．如图，某楔体形构件可视为一个五面体 $ABCDEF$，其中面 $ABCD$ 为正方形．若 $AB=6\\mathrm{cm}$，$EF=3\\mathrm{cm}$，且 $EF$ 与面 $ABCD$ 的距离为 $2\\mathrm{cm}$，则该楔体形构件的体积为",
+        {
+          "asset": "a001",
+          "caption": "图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$18\\mathrm{cm}^3$"
+        },
+        {
+          "key": "B",
+          "content": "$24\\mathrm{cm}^3$"
+        },
+        {
+          "key": "C",
+          "content": "$30\\mathrm{cm}^3$"
+        },
+        {
+          "key": "D",
+          "content": "$48\\mathrm{cm}^3$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "（9）",
+      "type": "single_choice",
+      "stem": "已知 $\\{a_n\\}$ 是无穷等比数列，其前 $n$ 项和为 $S_n$，$a_1=3$，$S_2=\\frac32$．若对任意正整数 $n$，都有 $S_n-(-1)^n\\cdot A>0$，则 $A$ 的取值范围是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$(-3,1)$"
+        },
+        {
+          "key": "B",
+          "content": "$[-2,1)$"
+        },
+        {
+          "key": "C",
+          "content": "$\\left(-3,\\frac32\\right)$"
+        },
+        {
+          "key": "D",
+          "content": "$\\left[-2,\\frac32\\right)$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "（10）",
+      "type": "single_choice",
+      "stem": "一组学生站成一排．若任意相邻的 $3$ 人中都至少有 $2$ 名男生，且任意相邻的 $5$ 人中至多有 $3$ 名男生，则这组学生人数的最大值是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$5$"
+        },
+        {
+          "key": "B",
+          "content": "$6$"
+        },
+        {
+          "key": "C",
+          "content": "$7$"
+        },
+        {
+          "key": "D",
+          "content": "$8$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "（11）",
+      "type": "fill_blank",
+      "stem": "函数 $f(x)=\\sqrt{1+\\log_3x}$ 的定义域是______．",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\left[\\frac13,+\\infty\\right)$"
+      },
+      "score": 5,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "（12）",
+      "type": "fill_blank",
+      "stem": "已知圆 $C$ 经过点 $(-1,0)$ 和 $(3,0)$，且与直线 $y=2$ 相切，则圆 $C$ 的方程为______．",
+      "answer": {
+        "source": "question_document",
+        "content": "$(x-1)^2+y^2=4$"
+      },
+      "score": 5,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "（13）",
+      "type": "fill_blank",
+      "stem": [
+        "已知函数 $f(x)=\\sin(\\omega x+\\varphi)$（$\\omega>0$，$|\\varphi|<\\frac{\\pi}{2}$）．直线 $y=\\frac{\\sqrt2}{2}$ 与曲线 $y=f(x)$ 的两个交点 $A,B$ 如图所示．若 $|AB|=\\frac{\\pi}{4}$，且 $f(x)$ 在区间 $\\left(\\frac{5\\pi}{12},\\frac{11\\pi}{12}\\right)$ 上单调递减，则 $\\omega=$______；$\\varphi=$______．",
+        {
+          "asset": "a002",
+          "caption": "图"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$2$",
+          "$-\\frac{\\pi}{3}$"
+        ]
+      },
+      "score": 5,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "（14）",
+      "type": "fill_blank",
+      "stem": "已知函数 $f(x)=\\begin{cases}x^2+2x,&x<-2\\text{ 或 }x>1,\\\\ \\sqrt{12-3x^2},&-2\\le x\\le1,\\end{cases}$ $g(x)=f(x)-a$，其中 $a\\in\\mathbf R$．\\n①若函数 $g(x)$ 无零点，则 $a$ 的一个取值为______；\\n②若函数 $g(x)$ 有 $4$ 个零点 $x_i(i=1,2,3,4)$，则 $x_1+x_2+x_3+x_4=$______．",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$-1$（答案不唯一）",
+          "$-2$"
+        ]
+      },
+      "score": 5,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "（15）",
+      "type": "fill_blank",
+      "stem": "在数列 $\\{a_n\\}$ 中，$a_1=\\frac{16}{3}$，$a_n=\\frac{3a_{n-1}+4}{-a_{n-1}+7}$（$n=2,3,\\cdots$）．给出下列三个结论：\\n①存在正整数 $N$，当 $n\\ge N$ 时，$a_n>2$；\\n②存在正整数 $N$，当 $n\\ge N$ 时，$a_n>a_{n-1}$；\\n③存在正整数 $N$，当 $n\\ge N$ 时，$a_n>\\frac{a_{n-1}+a_{n+1}}{2}$．\\n其中所有正确结论的序号是______．",
+      "answer": {
+        "source": "question_document",
+        "content": "②③"
+      },
+      "score": 5,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "（16）",
+      "type": "composite",
+      "score": 13,
+      "stem": "已知函数 $f(x)=\\sqrt3\\sin x+2\\cos^2\\frac{x}{2}$．在 $\\triangle ABC$ 中，$f(A)=f(B)$，且 $a\\ne b$．",
+      "pages": [
+        3
+      ],
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求 $\\angle C$ 的大小；",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\angle C=\\frac{\\pi}{3}$",
+            "rubric": [
+              {
+                "content": "$f(x)=\\sqrt3\\sin x+2\\cos^2\\frac{x}{2}=\\sqrt3\\sin x+\\cos x+1=2\\sin\\left(x+\\frac{\\pi}{6}\\right)+1$．由 $f(A)=f(B)$，得 $\\sin\\left(A+\\frac{\\pi}{6}\\right)=\\sin\\left(B+\\frac{\\pi}{6}\\right)$．",
+                "score": 2
+              },
+              {
+                "content": "在 $\\triangle ABC$ 中，$A,B\\in(0,\\pi)$，所以 $A+\\frac{\\pi}{6}\\in\\left(\\frac{\\pi}{6},\\frac{7\\pi}{6}\\right)$，$B+\\frac{\\pi}{6}\\in\\left(\\frac{\\pi}{6},\\frac{7\\pi}{6}\\right)$．又 $a\\ne b$，所以 $A\\ne B$．",
+                "score": 4
+              },
+              {
+                "content": "所以 $\\left(A+\\frac{\\pi}{6}\\right)+\\left(B+\\frac{\\pi}{6}\\right)=\\pi$，即 $A+B=\\frac{2\\pi}{3}$．",
+                "score": 5
+              },
+              {
+                "content": "所以 $\\angle C=\\frac{\\pi}{3}$．",
+                "score": 6
+              }
+            ]
+          },
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q016_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "若 $c=5$，且 $\\triangle ABC$ 的面积为 $2\\sqrt3$，求 $\\triangle ABC$ 的周长．",
+          "answer": {
+            "source": "question_document",
+            "content": "$12$",
+            "rubric": [
+              {
+                "content": "因为 $\\triangle ABC$ 的面积为 $S_{\\triangle ABC}=\\frac12ab\\sin C=2\\sqrt3$．",
+                "score": 7
+              },
+              {
+                "content": "所以 $ab=8$．",
+                "score": 8
+              },
+              {
+                "content": "在 $\\triangle ABC$ 中，由余弦定理得 $c^2=a^2+b^2-2ab\\cos C$．",
+                "score": 9
+              },
+              {
+                "content": "即 $25=a^2+b^2-2ab\\cdot\\cos\\frac{\\pi}{3}$，整理得 $a^2+b^2-ab=25$．",
+                "score": 10
+              },
+              {
+                "content": "所以 $(a+b)^2=25+3ab=49$，所以 $a+b=7$．",
+                "score": 12
+              },
+              {
+                "content": "故 $\\triangle ABC$ 的周长为 $a+b+c=12$．",
+                "score": 13
+              }
+            ]
+          },
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "（17）",
+      "type": "composite",
+      "score": 14,
+      "stem": [
+        "如图，正方体 $ABCD-A_1B_1C_1D_1$ 的棱长为 $2$，$E$ 为 $BC$ 的中点，点 $M$ 在 $BD_1$ 上．再从下列三个条件中选择一个作为已知，使点 $M$ 唯一确定，并解答问题．\\n条件①：$MA=MC$；\\n条件②：$EM\\perp AD$；\\n条件③：$EM\\parallel$ 平面 $CDD_1C_1$．",
+        {
+          "asset": "a003",
+          "caption": "图"
+        },
+        "注：如果选择的条件不符合要求，第（Ⅰ）问得 $0$ 分；如果选择多个符合要求的条件分别解答，按第一个解答计分．"
+      ],
+      "pages": [
+        3
+      ],
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "（Ⅰ）",
+          "type": "proof",
+          "stem": "求证：$M$ 为 $BD_1$ 的中点；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "选条件②：$EM\\perp AD$．连接 $CD_1$．",
+                "score": 1
+              },
+              {
+                "content": "在正方体 $ABCD-A_1B_1C_1D_1$ 中，因为 $BC\\perp$ 平面 $CDD_1C_1$，所以 $BC\\perp CD_1$．",
+                "score": 3
+              },
+              {
+                "content": "因为 $EM\\perp AD$，$AD\\parallel BC$，所以 $EM\\perp BC$，所以 $EM\\parallel CD_1$．",
+                "score": 4
+              },
+              {
+                "content": "因为 $E$ 为 $BC$ 的中点，所以 $M$ 为 $BD_1$ 的中点．",
+                "score": 5
+              },
+              {
+                "content": "选择条件③：$EM\\parallel$ 平面 $CDD_1C_1$．连接 $CD_1$．",
+                "score": 1
+              },
+              {
+                "content": "因为 $EM\\parallel$ 平面 $CDD_1C_1$，$EM\\subset$ 平面 $BCD_1$，平面 $BCD_1\\cap$ 平面 $CDD_1C_1=CD_1$，所以 $EM\\parallel CD_1$．",
+                "score": 4
+              },
+              {
+                "content": "因为 $E$ 为 $BC$ 的中点，所以 $M$ 为 $BD_1$ 的中点．",
+                "score": 5
+              }
+            ]
+          },
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q017_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "求直线 $EM$ 与平面 $MCD$ 所成角的大小，及点 $E$ 到平面 $MCD$ 的距离．",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "直线 $EM$ 与平面 $MCD$ 所成角的大小为 $30^\\circ$",
+              "点 $E$ 到平面 $MCD$ 的距离为 $\\frac{\\sqrt2}{2}$"
+            ],
+            "rubric": [
+              {
+                "content": "在正方体 $ABCD-A_1B_1C_1D_1$ 中，$DA,DC,DD_1$ 两两互相垂直，如图建立空间直角坐标系 $D-xyz$．",
+                "score": 6
+              },
+              {
+                "content": "则 $D(0,0,0)$，$C(0,2,0)$，$E(1,2,0)$，$M(1,1,1)$．所以 $\\overrightarrow{DC}=(0,2,0)$，$\\overrightarrow{DM}=(1,1,1)$，$\\overrightarrow{EM}=(0,-1,1)$．设平面 $MCD$ 的法向量为 $\\boldsymbol m=(x,y,z)$，则 $\\begin{cases}\\boldsymbol m\\cdot\\overrightarrow{DC}=0,\\\\ \\boldsymbol m\\cdot\\overrightarrow{DM}=0,\\end{cases}$ 即 $\\begin{cases}y=0,\\\\x+y+z=0.\\end{cases}$ 令 $x=1$，则 $z=-1$．于是 $\\boldsymbol m=(1,0,-1)$．",
+                "score": 9
+              },
+              {
+                "content": "设直线 $EM$ 与平面 $MCD$ 所成的角为 $\\theta$，则 $\\sin\\theta=|\\cos\\langle\\boldsymbol m,\\overrightarrow{EM}\\rangle|=\\frac{|\\boldsymbol m\\cdot\\overrightarrow{EM}|}{|\\boldsymbol m||\\overrightarrow{EM}|}=\\frac12$．",
+                "score": 11
+              },
+              {
+                "content": "所以直线 $EM$ 与平面 $MCD$ 所成角的大小为 $30^\\circ$．",
+                "score": 12
+              },
+              {
+                "content": "点 $E$ 到平面 $MCD$ 的距离为 $d=|\\overrightarrow{EM}|\\sin\\theta=\\frac{\\sqrt2}{2}$．",
+                "score": 14
+              }
+            ]
+          },
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "（18）",
+      "type": "composite",
+      "score": 13,
+      "stem": [
+        "为研究中国工业机器人产量和销量的变化规律，收集得到了 $2015-2023$ 年工业机器人的产量和销量数据，如下表所示．",
+        {
+          "table": {
+            "caption": "2015—2023年工业机器人产量和销量数据",
+            "header": [
+              "年份",
+              "2015",
+              "2016",
+              "2017",
+              "2018",
+              "2019",
+              "2020",
+              "2021",
+              "2022",
+              "2023"
+            ],
+            "rows": [
+              [
+                "产量（万台）",
+                "3.3",
+                "7.2",
+                "13.1",
+                "14.8",
+                "18.7",
+                "23.7",
+                "36.6",
+                "44.3",
+                "43.0"
+              ],
+              [
+                "销量（万台）",
+                "6.9",
+                "8.7",
+                "13.8",
+                "15.4",
+                "14.0",
+                "15.6",
+                "27.1",
+                "29.7",
+                "31.6"
+              ]
+            ]
+          }
+        },
+        "记 $2015-2023$ 年工业机器人产量的中位数为 $a$，销量的中位数为 $b$．定义产销率为“产销率$=\\frac{\\text{销量}}{\\text{产量}}\\times100\\%$”．"
+      ],
+      "pages": [
+        4
+      ],
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "从 $2015-2023$ 年中随机取 $1$ 年，求工业机器人的产销率大于 $100\\%$ 的概率；",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac49$",
+            "rubric": [
+              {
+                "content": "记事件 $A$ 为“工业机器人的产销率大于 $100\\%$”．由表中数据，工业机器人的产销率大于 $100\\%$ 的年份为 $2015$ 年，$2016$ 年，$2017$ 年，$2018$ 年，共 $4$ 年．",
+                "score": 2
+              },
+              {
+                "content": "所以 $P(A)=\\frac49$．",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q018_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "从 $2018-2023$ 年这 $6$ 年中随机取 $2$ 年，这 $2$ 年中有 $X$ 年工业机器人的产量不小于 $a$，有 $Y$ 年工业机器人的销量不小于 $b$．记 $Z=X+Y$，求 $Z$ 的分布列和数学期望 $EZ$；",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "所以 $Z$ 的分布列为：",
+              {
+                "table": {
+                  "header": [
+                    "$Z$",
+                    "2",
+                    "3",
+                    "4"
+                  ],
+                  "rows": [
+                    [
+                      "$P$",
+                      "$\\frac1{15}$",
+                      "$\\frac8{15}$",
+                      "$\\frac25$"
+                    ]
+                  ]
+                }
+              },
+              "$EZ=\\frac{10}{3}$"
+            ],
+            "rubric": [
+              {
+                "content": "因为 $a=18.7$，$b=15.4$．",
+                "score": 4
+              },
+              {
+                "content": "所以 $X$ 的所有可能的取值为 $1,2$；$Y$ 的所有可能的取值为 $1,2$．所以 $Z$ 的所有可能的取值为 $2,3,4$．",
+                "score": 5
+              },
+              {
+                "content": "$P(Z=2)=\\frac{\\mathrm C_2^2}{\\mathrm C_6^2}=\\frac1{15}$，$P(Z=3)=\\frac{\\mathrm C_2^1\\mathrm C_4^1}{\\mathrm C_6^2}=\\frac8{15}$，$P(Z=4)=\\frac{\\mathrm C_4^2}{\\mathrm C_6^2}=\\frac25$．",
+                "score": 8
+              },
+              {
+                "content": "故 $Z$ 的数学期望 $EZ=2\\times\\frac1{15}+3\\times\\frac8{15}+4\\times\\frac25=\\frac{10}{3}$．",
+                "score": 10
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q018_3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "从哪年开始的连续 $5$ 年中随机取 $1$ 年，工业机器人的产销率超过 $70\\%$ 的概率最小．（结论不要求证明）",
+          "answer": {
+            "source": "question_document",
+            "content": "$2018$ 年和 $2019$ 年．",
+            "rubric": [
+              {
+                "content": "$2018$ 年和 $2019$ 年．",
+                "score": 13
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "（19）",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知函数 $f(x)=4a\\sin x+(a^2+1)x^2$，其中 $a\\ge0$．",
+      "pages": [
+        4
+      ],
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "若 $f(x)$ 在 $x=0$ 处取得极小值，求 $a$ 的值；",
+          "answer": {
+            "source": "question_document",
+            "content": "$a=0$",
+            "rubric": [
+              {
+                "content": "$f'(x)=4a\\cos x+2(a^2+1)x$．",
+                "score": 2
+              },
+              {
+                "content": "由题设，$f'(0)=0$，解得 $a=0$．",
+                "score": 3
+              },
+              {
+                "content": "当 $a=0$ 时，$f(x)=x^2$．$f(x)$ 在 $(-\\infty,0)$ 上单调递减，在 $(0,+\\infty)$ 上单调递增，适合题意．所以 $a=0$．",
+                "score": 4
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q019_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "当 $a=1$ 时，求 $f(x)$ 在区间 $\\left[\\frac{\\pi}{2},\\pi\\right]$ 上的最大值；",
+          "answer": {
+            "source": "question_document",
+            "content": "$2\\pi^2$",
+            "rubric": [
+              {
+                "content": "当 $a=1$ 时，$f(x)=4\\sin x+2x^2$．$f'(x)=4\\cos x+4x=4(\\cos x+x)$．",
+                "score": 6
+              },
+              {
+                "content": "因为 $\\frac{\\pi}{2}\\le x\\le\\pi$，所以 $-1\\le\\cos x\\le0$，$f'(x)=4(\\cos x+x)>0$．所以 $f(x)$ 在区间 $\\left[\\frac{\\pi}{2},\\pi\\right]$ 上单调递增．",
+                "score": 8
+              },
+              {
+                "content": "所以 $f(x)$ 的最大值为 $f(\\pi)=2\\pi^2$．",
+                "score": 9
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q019_3",
+          "label": "（Ⅲ）",
+          "type": "proof",
+          "stem": "证明：$f(x)$ 有且只有一个极值点．",
+          "answer": {
+            "source": "question_document",
+            "content": "当 $a\\ge0$ 时，$f(x)$ 有且只有一个极值点．",
+            "rubric": [
+              {
+                "content": "$f'(x)=4a\\cos x+2(a^2+1)x$．当 $a=0$ 时，$f(x)=x^2$．此时 $f(x)$ 在 $(-\\infty,0)$ 上单调递减，在 $(0,+\\infty)$ 上单调递增，所以 $f(x)$ 恰有一个极值点．",
+                "score": 10
+              },
+              {
+                "content": "当 $a>0$ 时，设 $g(x)=f'(x)$．则 $g'(x)=-4a\\sin x+2(a^2+1)=-4a\\left(\\sin x-\\frac{a^2+1}{2a}\\right)$．因为 $\\frac{a^2+1}{2a}=\\frac a2+\\frac1{2a}\\ge1$，且 $\\sin x\\le1$，所以 $g'(x)\\ge0$，即 $g(x)$ 在 $(-\\infty,+\\infty)$ 上单调递增．",
+                "score": 12
+              },
+              {
+                "content": "因为 $g\\left(-\\frac{\\pi}{2}\\right)=-(a^2+1)\\pi<0$，$g(0)=4a>0$，所以存在 $x_0\\in\\left(-\\frac{\\pi}{2},0\\right)$，使 $g(x_0)=f'(x_0)=0$．",
+                "score": 15
+              },
+              {
+                "content": "所以 $f(x)$ 在 $(-\\infty,x_0)$ 上单调递减，在 $(x_0,+\\infty)$ 上单调递增，所以 $f(x)$ 恰有一个极值点．综上，当 $a\\ge0$ 时，$f(x)$ 有且只有一个极值点．",
+                "score": 15
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "（20）",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知椭圆 $E:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的一个顶点为 $D(2,0)$，焦距为 $2\\sqrt2$．",
+      "pages": [
+        4
+      ],
+      "parts": [
+        {
+          "id": "q020_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求椭圆 $E$ 的方程；",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{x^2}{4}+\\frac{y^2}{2}=1$",
+            "rubric": [
+              {
+                "content": "由题设，$\\begin{cases}a=2,\\\\2c=2\\sqrt2,\\\\a^2-b^2=c^2,\\end{cases}$",
+                "score": 3
+              },
+              {
+                "content": "解得 $a^2=4$，$b^2=2$．所以椭圆 $E$ 的方程为 $\\frac{x^2}{4}+\\frac{y^2}{2}=1$．",
+                "score": 4
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q020_2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "设点 $P$ 是第一象限内椭圆 $E$ 上一点，过 $P$ 作 $y$ 轴的垂线，垂足为 $Q$．点 $P$ 关于原点的对称点为 $A$，直线 $DQ$ 与椭圆的另一个交点为 $B$，直线 $DP$ 与 $y$ 轴的交点为 $C$．求证：$A,B,C$ 三点共线．",
+          "answer": {
+            "source": "question_document",
+            "content": "$A,B,C$ 三点共线．",
+            "rubric": [
+              {
+                "content": "设 $P(m,n)$，则 $Q(0,n)$，$A(-m,-n)$．",
+                "score": 5
+              },
+              {
+                "content": "其中 $m^2+2n^2=4$，$m>0,n>0$．",
+                "score": 6
+              },
+              {
+                "content": "直线 $DP$ 的方程为 $y=\\frac{n}{m-2}(x-2)$，所以 $C\\left(0,\\frac{-2n}{m-2}\\right)$．",
+                "score": 7
+              },
+              {
+                "content": "直线 $DQ$ 的方程为 $y=-\\frac n2(x-2)$．由 $\\begin{cases}y=-\\frac n2(x-2),\\\\x^2+2y^2=4,\\end{cases}$ 得 $(n^2+2)x^2-4n^2x+4n^2-8=0$．",
+                "score": 8
+              },
+              {
+                "content": "设 $B(x_B,y_B)$，所以 $x_Bx_D=\\frac{4n^2-8}{n^2+2}$，解得 $x_B=\\frac{2n^2-4}{n^2+2}$．",
+                "score": 9
+              },
+              {
+                "content": "由 $y_B=-\\frac n2(x_B-2)=\\frac{4n}{n^2+2}$，得 $B\\left(\\frac{2n^2-4}{n^2+2},\\frac{4n}{n^2+2}\\right)$．",
+                "score": 10
+              },
+              {
+                "content": "由题意，点 $A,B$ 均不在 $y$ 轴上，所以直线 $AC,BC$ 的斜率均存在，且 $k_{AC}-k_{BC}=\\frac{-\\frac{2n}{m-2}+n}{m}-\\frac{\\frac{4n}{n^2+2}+\\frac{2n}{m-2}}{\\frac{2n^2-4}{n^2+2}}$．",
+                "score": 11
+              },
+              {
+                "content": "$k_{AC}-k_{BC}=\\frac{mn-4n}{m(m-2)}-\\frac{4n(m-2)+2n(n^2+2)}{(2n^2-4)(m-2)}=\\frac{n}{m(m-2)(2n^2-4)}[(m-4)(2n^2-4)-2m(n^2+2m-2)]=\\frac{-4n}{m(m-2)(2n^2-4)}(2n^2+m^2-4)=0$．",
+                "score": 14
+              },
+              {
+                "content": "所以 $A,B,C$ 三点共线．",
+                "score": 15
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "（21）",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知数列 $A:a_1,a_2,\\cdots,a_n$，从 $A$ 中选取第 $i_1$ 项、第 $i_2$ 项、$\\cdots$、第 $i_k$ 项（$i_1<i_2<\\cdots<i_k$）构成数列 $B:a_{i_1},a_{i_2},\\cdots,a_{i_k}$，$B$ 称为 $A$ 的 $k$ 项子列．记数列 $B$ 的所有项的和为 $T(B)$．\\n当 $k\\ge2$ 时，若 $B$ 满足：对任意 $s\\in\\{1,2,\\cdots,k-1\\}$，$i_{s+1}-i_s=1$，则称 $B$ 具有性质 $P$．\\n规定：$A$ 的任意一项都是 $A$ 的 $1$ 项子列，且具有性质 $P$．",
+      "pages": [
+        5
+      ],
+      "parts": [
+        {
+          "id": "q021_1",
+          "label": "（Ⅰ）",
+          "type": "proof",
+          "stem": "当 $n=4$ 时，比较 $A$ 的具有性质 $P$ 的子列个数与不具有性质 $P$ 的子列个数的大小，并说明理由；",
+          "answer": {
+            "source": "question_document",
+            "content": "$A$ 的具有性质 $P$ 的子列个数大于不具有性质 $P$ 的子列个数．",
+            "rubric": [
+              {
+                "content": "当 $n=4$ 时，$A$ 共有 $2^4-1=15$ 个子列．",
+                "score": 1
+              },
+              {
+                "content": "其中具有性质 $P$ 的子列有 $4+3+2+1=10$ 个．",
+                "score": 2
+              },
+              {
+                "content": "故不具有性质 $P$ 的子列有 $5$ 个．",
+                "score": 3
+              },
+              {
+                "content": "所以 $A$ 的具有性质 $P$ 的子列个数大于不具有性质 $P$ 的子列个数．",
+                "score": 4
+              }
+            ]
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q021_2",
+          "label": "（Ⅱ）",
+          "type": "composite",
+          "stem": "已知数列 $A:1,2,3,\\cdots,n(n\\ge2)$．",
+          "pages": [
+            5
+          ],
+          "parts": [
+            {
+              "id": "q021_2_1",
+              "label": "（i）",
+              "type": "calculation",
+              "stem": "给定正整数 $k\\le\\frac n2$，对 $A$ 的 $k$ 项子列 $B$，求所有 $T(B)$ 的算术平均值；",
+              "answer": {
+                "source": "question_document",
+                "content": "$\\frac{k(n+1)}2$",
+                "rubric": [
+                  {
+                    "content": "若 $B:a_{i_1},a_{i_2},\\cdots,a_{i_k}$ 是 $A$ 的 $k\\left(k\\le\\frac n2\\right)$ 项子列，则 $B':n+1-a_{i_1},n+1-a_{i_2},\\cdots,n+1-a_{i_k}$ 也是 $A$ 的 $k\\left(k\\le\\frac n2\\right)$ 项子列．",
+                    "score": 5
+                  },
+                  {
+                    "content": "所以 $T(B)+T(B')=\\sum_{j=1}^ka_{i_j}+\\sum_{j=1}^k(n+1-a_{i_j})=k(n+1)$．",
+                    "score": 7
+                  },
+                  {
+                    "content": "因为给定正整数 $k\\le\\frac n2$，$A$ 有 $\\mathrm C_n^k$ 个 $k$ 项子列，所以所有 $T(B)$ 的算术平均值为 $\\frac1{\\mathrm C_n^k}\\cdot\\frac12\\cdot\\mathrm C_n^k\\cdot k(n+1)=\\frac{k(n+1)}2$．",
+                    "score": 9
+                  }
+                ]
+              },
+              "pages": [
+                5
+              ]
+            },
+            {
+              "id": "q021_2_2",
+              "label": "（ii）",
+              "type": "proof",
+              "stem": "若 $A$ 有 $m$ 个不同的具有性质 $P$ 的子列 $B_1,B_2,\\cdots,B_m$，满足：$\\forall 1\\le i<j\\le m$，$B_i$ 与 $B_j$ 都有公共项，且公共项构成 $A$ 的具有性质 $P$ 的子列，求 $m$ 的最大值．",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "$n$ 为奇数时，$m$ 的最大值为 $\\frac{(n+1)^2}{4}$；",
+                  "$n$ 为偶数时，$m$ 的最大值为 $\\frac{n^2+2n}{4}$．"
+                ],
+                "rubric": [
+                  {
+                    "content": "设 $B_k(k=1,2,\\cdots,m)$ 的首项为 $x_k$，末项为 $y_k$，记 $x_{k_0}=\\max\\{x_k\\}$．若存在 $j=1,2,\\cdots,m$，使 $y_j<x_{k_0}$，则 $B_j$ 与 $B_{k_0}$ 没有公共项，与已知矛盾．所以，对任意 $j=1,2,\\cdots,m$，都有 $y_j\\ge x_{k_0}$．",
+                    "score": 10
+                  },
+                  {
+                    "content": "因为对于 $k=1,2,\\cdots,m$，$x_k\\in\\{1,2,\\cdots,x_{k_0}\\}$，$y_k\\in\\{x_{k_0},x_{k_0}+1,\\cdots,n\\}$，所以共有 $x_{k_0}(n+1-x_{k_0})$ 种不同的情况．因为 $B_1,B_2,\\cdots,B_m$ 互不相同，所以对于不同的子列 $B_i,B_j$，$x_i=x_j$ 与 $y_i=y_j$ 中至多一个等式成立．所以 $x_{k_0}(n+1-x_{k_0})\\ge m$．",
+                    "score": 13
+                  },
+                  {
+                    "content": "①当 $n$ 是奇数时，取 $x_k\\in\\left\\{1,2,\\cdots,\\frac{n+1}{2}\\right\\}$，$y_k\\in\\left\\{\\frac{n+1}{2},\\frac{n+3}{2},\\cdots,n\\right\\}$，共有 $\\frac{n+1}{2}\\cdot\\left(n+1-\\frac{n+1}{2}\\right)=\\frac{(n+1)^2}{4}$ 个满足条件的子列．",
+                    "score": 14
+                  },
+                  {
+                    "content": "②当 $n$ 是偶数时，取 $x_k\\in\\left\\{1,2,\\cdots,\\frac n2\\right\\}$，$y_k\\in\\left\\{\\frac n2,\\frac n2+1,\\cdots,n\\right\\}$，共有 $\\frac n2\\cdot\\left(n+1-\\frac n2\\right)=\\frac{n^2+2n}{4}$ 个满足条件的子列．",
+                    "score": 15
+                  },
+                  {
+                    "content": "综上，$n$ 为奇数时，$m$ 的最大值为 $\\frac{(n+1)^2}{4}$；$n$ 为偶数时，$m$ 的最大值为 $\\frac{n^2+2n}{4}$．",
+                    "score": 15
+                  }
+                ]
+              },
+              "pages": [
+                5
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

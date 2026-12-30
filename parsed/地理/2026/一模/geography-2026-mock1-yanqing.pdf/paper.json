@@ -1,0 +1,1207 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2026|一模|延庆|地理|",
+    "title": "2026北京延庆高三一模地理试题及答案",
+    "year": 2026,
+    "kind": "一模",
+    "subject": "地理",
+    "district": "延庆",
+    "academic_year": "2025-2026"
+  },
+  "source": {
+    "file": "../../../../../raw/地理/2026/一模/geography-2026-mock1-yanqing.pdf",
+    "page_count": 11,
+    "sha256": "8057ccc3f4de0780c7219b0c34692e7b77242f705386990b108a0c5f62d7881b"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "已核对第1—10页页图与第10页参考答案；第11页为北京高考在线平台简介及二维码广告，已剔除。",
+      "选择题集中答案表已按题拆分至各题；综合题答案按小问拆分；第17（2）为绘图题，答案以原参考答案框图模块及流程文字转录。",
+      "配图归属按原页核对：第3页上部为图4、下部为图5；候选q_hint与页图位置不一致时以页图为准。",
+      "图内细小文字、图例及地图要素以所引用页图裁切为准。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "206b9d7d7b1d8c0961f888802ea3316e29e950b5096faefec8450185f0a93625",
+      "page": 1,
+      "bbox": [
+        144.3,
+        387.7,
+        429.8,
+        557.1
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "02bcffeeb6c8bb2b5d47cac2c5968c6d0c8ab43f69536468e2d936b37746b3e5",
+      "page": 2,
+      "bbox": [
+        151.8,
+        108.3,
+        407.5,
+        328.1
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "ef7d087ac4fdaa0974358fbb68f1dc5d36f16657ff0e13f72f84bac68d5b81ed",
+      "page": 2,
+      "bbox": [
+        130.2,
+        500.2,
+        406.9,
+        668.2
+      ]
+    },
+    "a004": {
+      "path": "assets/a004.png",
+      "kind": "image",
+      "sha256": "ced157f989b790d780845f7305e326a0a3e043802592159746b86abd96dc7c39",
+      "page": 3,
+      "bbox": [
+        202.6,
+        134.0,
+        406.5,
+        273.2
+      ]
+    },
+    "a005": {
+      "path": "assets/a005.png",
+      "kind": "image",
+      "sha256": "cd8f7fff9f4d798b4927a46331a4a08c9dc5e963811c81c7d8ca634c6a2e12ae",
+      "page": 3,
+      "bbox": [
+        125.5,
+        463.0,
+        498.0,
+        613.5
+      ]
+    },
+    "a006": {
+      "path": "assets/a006.png",
+      "kind": "image",
+      "sha256": "1364a6bb9a42ab3b34e77b7e188663b1101e2443349a50434d43f3fe5206e26b",
+      "page": 4,
+      "bbox": [
+        353.7,
+        156.3,
+        525.8,
+        346.2
+      ]
+    },
+    "a007": {
+      "path": "assets/a007.png",
+      "kind": "image",
+      "sha256": "fe6b101bf35b6e3efcdc792dce78f29d14bad4c00b8807224b3151eac403c159",
+      "page": 4,
+      "bbox": [
+        221.8,
+        464.7,
+        410.3,
+        567.9
+      ]
+    },
+    "a008": {
+      "path": "assets/a008.png",
+      "kind": "image",
+      "sha256": "9475ee2718b768d2d4b753e1acb82562f08a8aac5cf7a276ec75301aef37a0fd",
+      "page": 5,
+      "bbox": [
+        118.9,
+        107.0,
+        486.7,
+        357.6
+      ]
+    },
+    "a009": {
+      "path": "assets/a009.png",
+      "kind": "image",
+      "sha256": "dc49c16957f6bfe0640b27ebf29cc1fcdfeebb416dee0be9d9394063ba62e54e",
+      "page": 6,
+      "bbox": [
+        125.5,
+        136.4,
+        484.7,
+        260.6
+      ]
+    },
+    "a010": {
+      "path": "assets/a010.png",
+      "kind": "image",
+      "sha256": "422ad6c04ba6db01bdbbdfdb11db05e3abf14dd27380dbb18eefbb6347887b7b",
+      "page": 6,
+      "bbox": [
+        181.0,
+        413.8,
+        417.8,
+        547.8
+      ]
+    },
+    "a011": {
+      "path": "assets/a011.png",
+      "kind": "image",
+      "sha256": "cdbdf9ae3937bb759bedb3fde84aaffa374109272a1f3fac7fb02f324733bb25",
+      "page": 7,
+      "bbox": [
+        90.1,
+        158.0,
+        517.2,
+        338.3
+      ]
+    },
+    "a012": {
+      "path": "assets/a012.png",
+      "kind": "image",
+      "sha256": "72f3c00efb9c8c4f25a540f9911089e2e68e2e24345e9c8144eccb00e040ef45",
+      "page": 8,
+      "bbox": [
+        191.3,
+        137.8,
+        426.1,
+        292.3
+      ]
+    },
+    "a013": {
+      "path": "assets/a013.png",
+      "kind": "image",
+      "sha256": "22e8587c2729421a960e2d52c8e59d2ea49dd13a875e41f3eb78b533ffa6d9dd",
+      "page": 8,
+      "bbox": [
+        145.0,
+        428.8,
+        459.6,
+        517.2
+      ]
+    },
+    "a014": {
+      "path": "assets/a014.png",
+      "kind": "image",
+      "sha256": "caabb3778092e032722293cac58b27fc1cba0e73b4e2d7cb717b21461ef9fb73",
+      "page": 9,
+      "bbox": [
+        54.2,
+        140.6,
+        520.7,
+        583.2
+      ]
+    }
+  },
+  "materials": {
+    "m01": {
+      "kind": "data",
+      "content": [
+        "某中学到北京郊区开展以“土豆生长”为主题的跨学科学习活动。了解到土豆是我国五大主食之一，本地土豆的种植期是4月初，收获期是7月初，该作物喜凉喜光、忌涝耐旱，适宜在疏松肥沃的土壤中生长。据此，回答第1-2题。"
+      ]
+    },
+    "m02": {
+      "kind": "data",
+      "content": [
+        "图1为某地地质剖面图。读图，回答3-4题。",
+        {
+          "asset": "a001",
+          "caption": "图1"
+        }
+      ]
+    },
+    "m03": {
+      "kind": "data",
+      "content": [
+        "图2为北京时间2025年12月11日亚洲局部地区海平面气压分布图。此时我国正经历一次较强的天气过程。据此完成5-6题。",
+        {
+          "asset": "a002",
+          "caption": "图2"
+        }
+      ]
+    },
+    "m04": {
+      "kind": "data",
+      "content": [
+        "图3为某村景观示意图，据图回答第7题。",
+        {
+          "asset": "a003",
+          "caption": "图3"
+        }
+      ]
+    },
+    "m05": {
+      "kind": "data",
+      "content": [
+        "位于上海浦东新区世博文化公园内的上海大歌剧院，以“中国扇”为设计灵感，建筑形体采用螺旋上升的白色阶梯造型，阶梯通向顶层观景平台，成为黄浦江畔极具辨识度的新文化地标。图4为上海大歌剧院景观图。据此，回答8-9题。",
+        {
+          "asset": "a004",
+          "caption": "图4"
+        }
+      ]
+    },
+    "m06": {
+      "kind": "data",
+      "content": [
+        "纽埃岛是世界著名的环形珊瑚岛，中部是海拔60米的中央高原。纽埃是被国际黑暗天空协会授予的全球首个暗夜天空国家，是世界最佳观星基地之一，最佳观星时间是5—10月。图5为纽埃位置图。据此，回答10-11题。",
+        {
+          "asset": "a005",
+          "caption": "图5"
+        }
+      ]
+    },
+    "m07": {
+      "kind": "data",
+      "content": [
+        "2025年12月，世界最长高速公路隧道——天山胜利隧道及其所在的乌尉高速全线通车，乌鲁木齐至尉犁的车程从12小时骤降至3小时。面对永久冻土层、富水断裂带、高温岩层等复杂环境，天山胜利隧道创造了世界首例“竖井+平导+主洞”的接力通风系统，保障施工进度。图6为乌尉高速公路示意图。据此，回答12-13题。",
+        {
+          "asset": "a006",
+          "caption": "图6"
+        }
+      ]
+    },
+    "m08": {
+      "kind": "data",
+      "content": [
+        "2025年9月，某户外品牌在西藏江孜县进行艺术烟花活动，对当地生态环境造成严重影响。该地地表是以草本植物根茎和细颗粒物混杂而成的草毡层结构，厚度约20～30厘米，随地表起伏无明显变化。草毡层中的细颗粒物与下伏物质的矿物、化学成分显著不同。图7为烟花艺术活动景观图。据此完成14-15题。",
+        {
+          "asset": "a007",
+          "caption": "图7"
+        }
+      ]
+    },
+    "m16": {
+      "kind": "data",
+      "content": [
+        {
+          "asset": "a008",
+          "caption": "图8"
+        },
+        "沙颍河是淮河最大的支流，总长619km。流域内西部为伏牛山—秦岭余脉的低山丘陵，中部、东部则以平原和洼地为主，平原区海拔多在50m以下。历史上沙颍河流域水旱灾害频繁。"
+      ]
+    },
+    "m16_2": {
+      "kind": "data",
+      "content": [
+        "河南周口港是河南省规模最大的内河港口，通过沙颍河航道可直达长江、连接沿海地区，是中原城市群对接长三角的水运门户。近年来，河南省推动“公转水”运输结构调整，完善港口运输体系，2025年货物吞吐量达五千万吨。"
+      ]
+    },
+    "m16_3": {
+      "kind": "data",
+      "content": [
+        "沙颍河上建有多个拦河船闸，通过启闭闸门控制水位，在防洪、灌溉、航运等方面起到重要作用。"
+      ]
+    },
+    "m17": {
+      "kind": "data",
+      "content": [
+        "淤地坝是黄土高原地区重要的沟道治理措施，淤地坝能通过“物理拦截+生物固碳”双重机制实现碳汇，淤地坝碳汇是小流域水土保持生态产品的重要组成部分。图9是淤地坝的保土保碳、减蚀减排和增绿增汇等碳汇作用示意。",
+        {
+          "asset": "a009",
+          "caption": "图9"
+        }
+      ]
+    },
+    "m17_2": {
+      "kind": "data",
+      "content": [
+        "淤地坝碳汇量可以利用无人机遥感监测、地理信息系统、地面取样试验等方法测算。图10为碳汇监测系统的相关模块。",
+        {
+          "asset": "a010",
+          "caption": "图10"
+        }
+      ]
+    },
+    "m17_3": {
+      "kind": "data",
+      "content": [
+        "高西沟位于榆林市米脂县，属典型黄土丘陵沟壑区，村内建设有5座大中型淤地坝。淤地坝碳汇是我国在国际上首次提出的碳减排方法。2025年1月，全国首单淤地坝碳汇交易落地高西沟村，交易淤地坝碳汇量2万吨，总金额150万元。"
+      ]
+    },
+    "m18": {
+      "kind": "data",
+      "content": [
+        "我国是全球铁矿石进口第一大国，约占全球铁矿进口总量的72%，绝大部分进口铁矿石来自巴西、澳大利亚两国。位于非洲几内亚东南部的西芒杜铁矿，铁矿石总储量超过100亿吨，铁矿石平均品位超过65%，是世界级的大型优质露天赤铁矿。2025年11月，由我国主导的西芒杜铁矿开发项目正式投产。图11为几内亚略图。",
+        {
+          "asset": "a011",
+          "caption": "图11"
+        }
+      ]
+    },
+    "m18_2": {
+      "kind": "data",
+      "content": [
+        "2025年12月，首船满载20万吨高品位铁矿石的远洋货轮从马瑞巴亚港拔锚启航，绕过好望角，历经约1.1万海里航程，于2026年1月抵达中国。货轮经过甲海域遭遇了数天的大雾天气，对航行造成了不利影响。"
+      ]
+    },
+    "m18_3": {
+      "kind": "data",
+      "content": [
+        "预计到2026年，从西芒杜矿区进口的铁矿石占我国进口量的10%。研究表明，使用高品位铁矿炼钢，每吨钢可减少15%的煤炭消耗，成为推动我国钢铁工业迈向高端化、绿色化、可持续发展的重要引擎。"
+      ]
+    },
+    "m19": {
+      "kind": "data",
+      "content": [
+        "广西崇左市地处北回归线附近，自古就是我国重要甘蔗产区。20世纪90年代，我国蔗糖产业重心从广东转移到广西，自2003年起，崇左甘蔗种植面积和食糖产量连续多年居全国首位，被誉为“中国糖都”。图12是崇左市位置示意图。",
+        {
+          "asset": "a012",
+          "caption": "图12"
+        }
+      ]
+    },
+    "m19_2": {
+      "kind": "data",
+      "content": [
+        "近年来，崇左市推动糖业从“传统加工”向“绿色智造”转型，在城市边缘区建设“糖业循环经济产业园”，吸引生物材料、酵母制药、新能源企业入驻。2025年，当地糖业循环经济产值突破千亿元，副产品综合利用率高达98.6%。图13为崇左市糖业循环经济示意图。",
+        {
+          "asset": "a013",
+          "caption": "图13"
+        }
+      ]
+    },
+    "m19_3": {
+      "kind": "data",
+      "content": [
+        "2015年前，当地制糖企业用工人员90%为本地蔗农兼业者。近年来，糖业循环经济产业园规模发展，吸引高端研发人才落户、带动青年返乡、外来务工人员迁入。城市“空心村”变为“产城融合社区”。崇左市城镇化率从2015年的42%提升至2024年的58%。"
+      ]
+    },
+    "m20": {
+      "kind": "data",
+      "content": [
+        "新疆地处我国西北边疆，是我国少数民族聚居区之一，是国家实施西部大开发战略的重点地区。某中学开展主题为“新疆高质量发展”的调研，同学们搜集了新疆近年来发展的相关资料。图14为同学们的调查记录。读图，回答问题。",
+        {
+          "asset": "a014",
+          "caption": "图14"
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "materials": [
+        "m01"
+      ],
+      "stem": "土豆种植时，临近",
+      "options": [
+        {
+          "key": "A",
+          "content": "春分"
+        },
+        {
+          "key": "B",
+          "content": "清明"
+        },
+        {
+          "key": "C",
+          "content": "小满"
+        },
+        {
+          "key": "D",
+          "content": "夏至"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "materials": [
+        "m01"
+      ],
+      "stem": "土豆生长期间，同学们可观察的现象是",
+      "options": [
+        {
+          "key": "A",
+          "content": "白昼变短，日出东北"
+        },
+        {
+          "key": "B",
+          "content": "气温升高，降水增多"
+        },
+        {
+          "key": "C",
+          "content": "积雪融化，出现凌汛"
+        },
+        {
+          "key": "D",
+          "content": "土壤肥沃，黑土广布"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "materials": [
+        "m02"
+      ],
+      "stem": "图中",
+      "options": [
+        {
+          "key": "A",
+          "content": "甲处物质直接来自软流层"
+        },
+        {
+          "key": "B",
+          "content": "甲处比丙处更易发育成地下溶洞"
+        },
+        {
+          "key": "C",
+          "content": "乙处可能发掘出恐龙化石"
+        },
+        {
+          "key": "D",
+          "content": "大理岩与花岗岩形成于同一时期"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "materials": [
+        "m02"
+      ],
+      "stem": "图中地貌形成的主要地质过程是",
+      "options": [
+        {
+          "key": "A",
+          "content": "固结成岩—内力挤压—断裂抬升—岩浆侵入—风化侵蚀"
+        },
+        {
+          "key": "B",
+          "content": "内力挤压—固结成岩—风化侵蚀—断裂抬升—岩浆侵入"
+        },
+        {
+          "key": "C",
+          "content": "断裂抬升—风化侵蚀—岩浆侵入—内力挤压—固结成岩"
+        },
+        {
+          "key": "D",
+          "content": "固结成岩—岩浆侵入—风化侵蚀—内力挤压—断裂抬升"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "materials": [
+        "m03"
+      ],
+      "stem": "此时",
+      "options": [
+        {
+          "key": "A",
+          "content": "太原盛行偏南风"
+        },
+        {
+          "key": "B",
+          "content": "北京风力明显大于大连"
+        },
+        {
+          "key": "C",
+          "content": "南昌被高压控制"
+        },
+        {
+          "key": "D",
+          "content": "呼和浩特气温低于济南"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "materials": [
+        "m03"
+      ],
+      "stem": "未来两天可能",
+      "options": [
+        {
+          "key": "A",
+          "content": "东南沿海台风登陆"
+        },
+        {
+          "key": "B",
+          "content": "东北地区将持续大范围雾霾"
+        },
+        {
+          "key": "C",
+          "content": "四川盆地升温明显"
+        },
+        {
+          "key": "D",
+          "content": "内蒙古牧区做防寒防冻准备"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "materials": [
+        "m04"
+      ],
+      "stem": "该村适宜规模发展",
+      "options": [
+        {
+          "key": "A",
+          "content": "生态旅游业"
+        },
+        {
+          "key": "B",
+          "content": "畜牧业"
+        },
+        {
+          "key": "C",
+          "content": "商贸服务业"
+        },
+        {
+          "key": "D",
+          "content": "高新技术产业"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "materials": [
+        "m05"
+      ],
+      "stem": "“中国扇”设计",
+      "options": [
+        {
+          "key": "A",
+          "content": "因地制宜适应当地地形特征"
+        },
+        {
+          "key": "B",
+          "content": "融合传统文化与城市景观"
+        },
+        {
+          "key": "C",
+          "content": "降低施工过程中的资金投入"
+        },
+        {
+          "key": "D",
+          "content": "适应当地高温多雨的气候"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "materials": [
+        "m05"
+      ],
+      "stem": "上海大歌剧院",
+      "options": [
+        {
+          "key": "A",
+          "content": "提升城市的规模等级"
+        },
+        {
+          "key": "B",
+          "content": "增加城市的产业类型"
+        },
+        {
+          "key": "C",
+          "content": "提升城市的服务功能"
+        },
+        {
+          "key": "D",
+          "content": "增加城市的人口数量"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "materials": [
+        "m06"
+      ],
+      "stem": "纽埃岛",
+      "options": [
+        {
+          "key": "A",
+          "content": "地跨东西半球"
+        },
+        {
+          "key": "B",
+          "content": "最早进入新的一天"
+        },
+        {
+          "key": "C",
+          "content": "河流径流量大"
+        },
+        {
+          "key": "D",
+          "content": "受飓风影响比较大"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "single_choice",
+      "materials": [
+        "m06"
+      ],
+      "stem": "纽埃岛是世界观星基地的原因",
+      "options": [
+        {
+          "key": "A",
+          "content": "地势高，视野更开阔"
+        },
+        {
+          "key": "B",
+          "content": "光污染少，星空可见度高"
+        },
+        {
+          "key": "C",
+          "content": "纬度低，观星时间长"
+        },
+        {
+          "key": "D",
+          "content": "面积广大，观星地点众多"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "single_choice",
+      "materials": [
+        "m07"
+      ],
+      "stem": "该通风系统在施工中的主要作用是",
+      "options": [
+        {
+          "key": "A",
+          "content": "降低高温岩层温度，防止岩爆影响施工"
+        },
+        {
+          "key": "B",
+          "content": "排出隧道内积水，保障施工环境干燥"
+        },
+        {
+          "key": "C",
+          "content": "改善隧道内空气质量，保障施工人员健康"
+        },
+        {
+          "key": "D",
+          "content": "减少隧道内冰积物，降低施工难度"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "single_choice",
+      "materials": [
+        "m07"
+      ],
+      "stem": "乌尉高速公路的建设对区域发展的直接影响是",
+      "options": [
+        {
+          "key": "A",
+          "content": "促进区域产业结构的优化升级"
+        },
+        {
+          "key": "B",
+          "content": "加强区域之间的经济联系"
+        },
+        {
+          "key": "C",
+          "content": "推动区域城市化进程的加快"
+        },
+        {
+          "key": "D",
+          "content": "提高区域资源环境承载力"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "single_choice",
+      "materials": [
+        "m08"
+      ],
+      "stem": "青藏高原草毡层中的细颗粒物主要来自",
+      "options": [
+        {
+          "key": "A",
+          "content": "基岩风化"
+        },
+        {
+          "key": "B",
+          "content": "流水搬运"
+        },
+        {
+          "key": "C",
+          "content": "冰川搬运"
+        },
+        {
+          "key": "D",
+          "content": "风力搬运"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "single_choice",
+      "materials": [
+        "m08"
+      ],
+      "stem": "此次烟花活动对当地自然环境造成的影响有\n①踩踏碾压破坏草原植被\n②声响光照影响野生动物\n③释放热量导致冻土融化\n④产生烟尘造成大气污染",
+      "options": [
+        {
+          "key": "A",
+          "content": "①②③"
+        },
+        {
+          "key": "B",
+          "content": "②③④"
+        },
+        {
+          "key": "C",
+          "content": "①②④"
+        },
+        {
+          "key": "D",
+          "content": "①③④"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 3,
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "stem": "阅读图文资料，完成下列问题。",
+      "materials": [
+        "m16"
+      ],
+      "score": 13,
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "（1）",
+          "type": "short_answer",
+          "stem": "分析沙颍河流域洪涝灾害频发的自然原因。",
+          "answer": {
+            "source": "question_document",
+            "content": "温带季风气候，夏季降水集中多暴雨；沙颍河流经地区上游地势起伏大，流速快，下游地区地势平坦，水流速度慢，上游来水不能及时排走；上游地区流域面积大，暴雨时汇水量大；沙颍河段河道弯曲，排水不畅。"
+          },
+          "score": 4,
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q016_2",
+          "label": "（2）",
+          "type": "short_answer",
+          "materials": [
+            "m16_2"
+          ],
+          "stem": "简述周口港成为河南省最大内河港口的地理条件。",
+          "answer": {
+            "source": "question_document",
+            "content": "位于沙颍河干流流量大，通航能力强；地处中原城市群，地理位置优越，经济腹地宽广，货运需求量大；沙颍河通过水系通江达海，交通便利，便于客货流集散中转；中原地区，劳动力丰富；政策支持。"
+          },
+          "score": 5,
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q016_3",
+          "label": "（3）",
+          "type": "short_answer",
+          "materials": [
+            "m16_3"
+          ],
+          "stem": "分别说明沙颍河上的拦河闸在防洪、灌溉、航运中所起的作用。",
+          "answer": {
+            "source": "question_document",
+            "content": "防洪：洪水期开启闸门泄洪，降低河流水位，减轻河流沿岸的洪涝灾害；灌溉：闸门关闭蓄水，为农业提供灌溉水源；航运：枯水期开闸调节下游径流量，提升通航安全性，保障航运通畅。"
+          },
+          "score": 4,
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "stem": "阅读图文资料，完成下列问题。",
+      "materials": [
+        "m17"
+      ],
+      "score": 13,
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "（1）",
+          "type": "short_answer",
+          "stem": "结合淤地坝的碳汇作用示意图，说明其进行碳汇作用的过程。",
+          "answer": {
+            "source": "question_document",
+            "content": "淤地坝通过拦截上游泥沙，使泥沙中的有机碳被拦截在坝内，实现物理固碳；同时，拦截的泥沙，形成平坦的土地，为植物生长提供条件，植物生长吸收二氧化碳，实现生物固碳；植被覆盖率提高，减缓地表径流，减少水土流失，增强固碳效果。"
+          },
+          "score": 4,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q017_2",
+          "label": "（2）",
+          "type": "short_answer",
+          "materials": [
+            "m17_2"
+          ],
+          "stem": "根据图10，绘制淤地坝碳汇监测系统结构框图。",
+          "answer": {
+            "source": "question_document",
+            "content": "遥感监测影像、地面数据采集→遥感地面数据整合→空间分析与模型计算（淤地减蚀固碳量、植被增绿固碳量）→专题制图与野外验证→碳汇总量监测报告。"
+          },
+          "score": 5,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q017_3",
+          "label": "（3）",
+          "type": "short_answer",
+          "materials": [
+            "m17_3"
+          ],
+          "stem": "简述本次碳交易在不同区域尺度下的生态效益。",
+          "answer": {
+            "source": "question_document",
+            "content": "小流域内提高植被覆盖率，调节局部地区小气候，减少流域内水土流失，改善当地生态环境；在黄土高原地区推广该技术和方法减轻水土流失，河流含沙量下降，减轻黄河下游的淤积，减轻洪涝灾害；在全国该技术的推广，维护生物多样性，减少碳排放量，缓解气候变暖。"
+          },
+          "score": 4,
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "stem": "阅读图文资料，完成下列问题。",
+      "materials": [
+        "m18"
+      ],
+      "score": 9,
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "（1）",
+          "type": "short_answer",
+          "stem": "说出西芒杜铁矿资源的特点。",
+          "answer": {
+            "source": "question_document",
+            "content": "储量大，品位高，易开采。"
+          },
+          "score": 3,
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "q018_2",
+          "label": "（2）",
+          "type": "short_answer",
+          "materials": [
+            "m18_2"
+          ],
+          "stem": "分析货轮经过甲海域时，该地出现大雾的原因。",
+          "answer": {
+            "source": "question_document",
+            "content": "南半球夏季，气温高，海水蒸发量大，空气湿度大；有寒流流经，气温较低，遇暖湿气流，水汽凝结；寒流流经形成逆温层，大气稳定无风。"
+          },
+          "score": 3,
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "q018_3",
+          "label": "（3）",
+          "type": "short_answer",
+          "materials": [
+            "m18_3"
+          ],
+          "stem": "从国家安全的角度简述投资该铁矿对我国的意义。",
+          "answer": {
+            "source": "question_document",
+            "content": "进口渠道更多，保证我国铁矿资源供应安全；冶炼时减少煤炭消耗，缓解能源紧张，保障我国能源安全；减少碳排放和污染物排放，助力双碳目标的实现，保障我国生态环境安全；保障钢铁供应，推动我国钢铁工业发展，维护国家经济安全。"
+          },
+          "score": 3,
+          "pages": [
+            7
+          ]
+        }
+      ],
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "stem": "阅读图文资料，完成下列问题。",
+      "materials": [
+        "m19"
+      ],
+      "score": 13,
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "（1）",
+          "type": "short_answer",
+          "stem": "说明广西承接广东糖产业转移的社会经济因素。",
+          "answer": {
+            "source": "question_document",
+            "content": "劳动力丰富成本低；种植甘蔗和制糖历史悠久，经验丰富；土地资源多，土地租金低；政策支持；产业基础好。"
+          },
+          "score": 4,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q019_2",
+          "label": "（2）",
+          "type": "short_answer",
+          "materials": [
+            "m19_2"
+          ],
+          "stem": "简述崇左市糖业循环经济模式对当地社会经济发展的有利影响。",
+          "answer": {
+            "source": "question_document",
+            "content": "促进产业结构升级，延长产业链，提高附加值；带动相关产业发展；增加就业机会，增加收入；促进基础设施建设；促进制糖及相关产业技术创新等。"
+          },
+          "score": 6,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q019_3",
+          "label": "（3）",
+          "type": "short_answer",
+          "materials": [
+            "m19_3"
+          ],
+          "stem": "简述产城融合社区促进崇左市城镇化的过程。",
+          "answer": {
+            "source": "question_document",
+            "content": "产城融合社区通过产业集聚创造就业机会，吸引人口迁入定居，城镇人口数量增加；产城融合社区，使城镇用地规模扩大，加速农村居民就地城镇化；促进基础设施和服务不断完善，促进城市化的发展。"
+          },
+          "score": 3,
+          "pages": [
+            8
+          ]
+        }
+      ],
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "short_answer",
+      "materials": [
+        "m20"
+      ],
+      "stem": "结合实例，论述新疆高质量发展对国家持续稳定发展的重要意义。",
+      "answer": {
+        "source": "question_document",
+        "content": "从保障粮食安全、能源安全、经济发展、生态环境安全等方面回答问题。"
+      },
+      "score": 7,
+      "pages": [
+        9
+      ]
+    }
+  ]
+}

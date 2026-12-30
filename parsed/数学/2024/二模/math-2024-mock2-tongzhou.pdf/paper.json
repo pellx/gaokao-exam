@@ -1,0 +1,900 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2024|二模|通州|数学|",
+    "title": "2024北京高三通州二模数学试题及答案",
+    "year": 2024,
+    "kind": "二模",
+    "subject": "数学",
+    "district": "通州",
+    "academic_year": "2023-2024"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2024/二模/math-2024-mock2-tongzhou.pdf",
+    "page_count": 10,
+    "sha256": "bd2a0e91f89ab6616c34fecd65ac842e014a6a040244b31957e07b048017c5ff"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "实际核对第1—9页题目、答案及页图；第10页为广告页，未转录。",
+      "已据页图修正第1、10题等OCR错字，剔除“北京高考在线/京考一点通”等水印广告。",
+      "答案来自本卷第5—9页参考答案及评分标准。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "126ce5854e23371636bb82f5a65399e16ef2cb5339bfb6bb1356c8542e914e35",
+      "page": 1,
+      "bbox": [
+        857.6,
+        1122.7,
+        1009.1,
+        1330.8
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "c8ba59d07f2b29b75b8eacec878b1511dce4b46eb1bdaaf197f19b51989e991c",
+      "page": 2,
+      "bbox": [
+        792.1,
+        798.5,
+        1002.9,
+        986.7
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "300a14956beeb056f5e63bc3b7d4bdcfd76a4330c21ab441723240142ac50885",
+      "page": 2,
+      "bbox": [
+        789.4,
+        1138.9,
+        1003.9,
+        1289.4
+      ]
+    },
+    "a004": {
+      "path": "assets/a004.png",
+      "kind": "image",
+      "sha256": "1164367ff36aebd36402e8af0209218c466d26bb97614244d5b810aa403f9978",
+      "page": 3,
+      "bbox": [
+        607.4,
+        714.4,
+        995.0,
+        936.2
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "(1)",
+      "type": "single_choice",
+      "stem": "已知集合 $U=\\{-1,0,1,2,3\\}$，$A=\\{1,2\\}$，$B=\\{0,2,3\\}$，则 $(\\complement_U A)\\cap B=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\{3\\}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\{0,3\\}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\{1,2,3\\}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\{0,1,2,3\\}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "(2)",
+      "type": "single_choice",
+      "stem": "在复平面内，复数 $z$ 对应的点的坐标为 $(1,-1)$，则 $\\frac{2i}{z}=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-1+i$"
+        },
+        {
+          "key": "B",
+          "content": "$-2+2i$"
+        },
+        {
+          "key": "C",
+          "content": "$1-i$"
+        },
+        {
+          "key": "D",
+          "content": "$2-2i$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "(3)",
+      "type": "single_choice",
+      "stem": "在 $(x^2-\\frac{2}{x})^5$ 的展开式中，常数项为",
+      "options": [
+        {
+          "key": "A",
+          "content": "60"
+        },
+        {
+          "key": "B",
+          "content": "120"
+        },
+        {
+          "key": "C",
+          "content": "180"
+        },
+        {
+          "key": "D",
+          "content": "240"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "(4)",
+      "type": "single_choice",
+      "stem": "下列函数中，是奇函数且在区间 $(0,+\\infty)$ 上单调递减的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$f(x)=\\frac{1}{x+1}$"
+        },
+        {
+          "key": "B",
+          "content": "$f(x)=-x^3$"
+        },
+        {
+          "key": "C",
+          "content": "$f(x)=\\tan x$"
+        },
+        {
+          "key": "D",
+          "content": "$f(x)=\\log_{\\frac12}|x|$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "(5)",
+      "type": "single_choice",
+      "stem": "在梯形 $ABCD$ 中，$AB//CD$，$AD=DC=BC=2$，$AB=4$，则 $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$4\\sqrt3$"
+        },
+        {
+          "key": "B",
+          "content": "$8$"
+        },
+        {
+          "key": "C",
+          "content": "$12$"
+        },
+        {
+          "key": "D",
+          "content": "$8\\sqrt3$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "(6)",
+      "type": "single_choice",
+      "stem": "在平面直角坐标系 $xOy$ 中，角 $\\alpha$ 的顶点与原点重合，始边与 $x$ 轴的非负半轴重合，终边与单位圆交于点 $P(\\frac45,-\\frac35)$，则 $\\cos(\\pi-2\\alpha)=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-\\frac9{25}$"
+        },
+        {
+          "key": "B",
+          "content": "$-\\frac7{25}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac7{25}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\frac9{25}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "(7)",
+      "type": "single_choice",
+      "stem": "已知圆心为 $C$ 的圆 $(x+2)^2+(y-4)^2=16$ 与双曲线 $E:\\frac{x^2}{4}-\\frac{y^2}{b^2}=1(b>0)$ 交于 $A$，$B$ 两点，且 $CA\\perp CB$，则双曲线 $E$ 的渐近线方程为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$y=\\pm\\frac{\\sqrt2}{2}x$"
+        },
+        {
+          "key": "B",
+          "content": "$y=\\pm\\frac12x$"
+        },
+        {
+          "key": "C",
+          "content": "$y=\\pm\\sqrt2x$"
+        },
+        {
+          "key": "D",
+          "content": "$y=\\pm2x$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "(8)",
+      "type": "single_choice",
+      "stem": [
+        "某池塘里原有一块浮萍，浮萍蔓延后的面积 $S$（单位：平方米）与时间 $t$（单位：月）的关系式为 $S=a^{t+1}(a>0，且a\\neq1)$，图象如图所示.则下列结论正确的个数为",
+        "①浮萍每个月增长的面积都相等；②浮萍蔓延4个月后，面积超过30平方米；③浮萍面积每个月的增长率均为50%；④若浮萍蔓延到3平方米、4平方米、12平方米所经过的时间分别是 $t_1,t_2,t_3$，则 $t_1+t_2=t_3$.",
+        {
+          "asset": "a001",
+          "caption": "图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$0$"
+        },
+        {
+          "key": "B",
+          "content": "$1$"
+        },
+        {
+          "key": "C",
+          "content": "$2$"
+        },
+        {
+          "key": "D",
+          "content": "$3$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "(9)",
+      "type": "single_choice",
+      "stem": "已知等差数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，则“$S_2-2a_2<0$”是“$nS_{n+1}>(n+1)S_n$”的",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充分必要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "(10)",
+      "type": "single_choice",
+      "stem": "已知函数 $f(x)=\\begin{cases}|x|-1,&x\\le1,\\\\ \\log_2x+1,&x>1.\\end{cases}$，$g(x)=x\\ln x$，若关于 $x$ 的方程 $(f(x)-2)(g(x)-m)=0$ 恰有3个不同的实数根，则实数 $m$ 的取值范围是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$(-\\frac1e,0)$"
+        },
+        {
+          "key": "B",
+          "content": "$(-\\frac1e,1)$"
+        },
+        {
+          "key": "C",
+          "content": "$(0,+\\infty)$"
+        },
+        {
+          "key": "D",
+          "content": "$(1,+\\infty)$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "(11)",
+      "type": "fill_blank",
+      "stem": "已知函数 $f(x)=x^{\\frac12}+\\lg(x-2)$ 的定义域为______.",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\{x|x>2\\}$"
+      },
+      "score": 5,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "(12)",
+      "type": "fill_blank",
+      "stem": "已知点 $P(1,-2\\sqrt2)$ 为抛物线 $C:y^2=2px(p>0)$ 上一点，则点 $P$ 到抛物线 $C$ 的焦点的距离为______.",
+      "answer": {
+        "source": "question_document",
+        "content": "3"
+      },
+      "score": 5,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "(13)",
+      "type": "fill_blank",
+      "stem": "已知数列 $\\{a_n\\}$ 为等比数列，$a_1=1$，$a_3=3a_2$，则 $a_5=$______；数列 $\\{a_n+2\\}$ 的前4项和为______.",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "81",
+          "48"
+        ]
+      },
+      "score": 5,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "(14)",
+      "type": "fill_blank",
+      "stem": "已知函数 $f(x)=\\sin(\\omega x+\\frac{\\pi}{6})(\\omega>0)$，若 $f(x)$ 的最小正周期为 $\\pi$，$f(x)$ 的图象向左平移 $\\frac{\\pi}{6}$ 个单位长度后，再把图象上各点的横坐标变为原来的2倍(纵坐标不变)得到函数 $g(x)$ 的图象，则 $g(x)=$______；若 $f(x)$ 在区间 $(0,\\frac{\\pi}{2})$ 上有3个零点，则 $\\omega$ 的一个取值为______.",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$\\cos x$ 或 $\\sin(x+\\frac{\\pi}{2})$",
+          "6（答案不唯一）"
+        ]
+      },
+      "score": 5,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "(15)",
+      "type": "fill_blank",
+      "stem": [
+        "如图，几何体是以正方形 $ABCD$ 的一边 $BC$ 所在直线为旋转轴，其余三边旋转 $90^\\circ$ 形成的面所围成的几何体，点 $G$ 是圆弧 $DF$ 的中点，点 $H$ 是圆弧 $AE$ 上的动点，$AB=2$，给出四个结论：",
+        "①不存在点 $H$，使得平面 $BDH//$平面 $CEG$；②存在点 $H$，使得 $FH\\perp$平面 $CEG$；③不存在点 $H$，使得点 $H$ 到平面 $CEG$ 的距离大于 $\\frac{4\\sqrt3}{3}$；④存在点 $H$，使得直线 $DH$ 与平面 $CEG$ 所成角的正弦值为 $\\frac{\\sqrt2}{3}$.",
+        "其中所有正确结论的序号是______.",
+        {
+          "asset": "a002",
+          "caption": "图"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "②③④"
+      },
+      "score": 5,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "(16)",
+      "type": "composite",
+      "score": 13,
+      "stem": [
+        "如图，几何体 $ABCDE$ 中，$AC\\perp BC$，四边形 $ABDE$ 是矩形，$BD\\perp BC$，点 $F$ 为 $CE$ 的中点，$BC=BD=1$，$AC=2$。",
+        {
+          "asset": "a003",
+          "caption": "图"
+        }
+      ],
+      "pages": [
+        2
+      ],
+      "parts": [
+        {
+          "id": "q016-1",
+          "label": "(I)",
+          "type": "proof",
+          "stem": "求证：$BC//$平面 $ADF$；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "证明：连结 $BE$ 交 $AD$ 于 $G$，连结 $FG$。因为四边形 $ABDE$ 是矩形，所以点 $G$ 为 $BE$ 的中点。因为点 $F$ 为 $CE$ 的中点，所以 $FG$ 是 $\\triangle BCE$ 的中位线。所以 $FG//BC$。因为 $BC\\not\\subset$平面 $ADF$，$FG\\subset$平面 $ADF$，所以 $BC//$平面 $ADF$。",
+                "score": 5
+              }
+            ]
+          },
+          "pages": [
+            2
+          ]
+        },
+        {
+          "id": "q016-2",
+          "label": "(II)",
+          "type": "calculation",
+          "stem": "求平面 $BCD$ 与平面 $ADF$ 所成角的余弦值。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "因为四边形 $ABDE$ 是矩形，所以 $BD\\perp AB$。因为 $BD\\perp BC$，$AB\\cap BC=B$，所以 $BD\\perp$平面 $ABC$，所以 $AE\\perp$平面 $ABC$。以 $A$ 为原点，分别以 $AC$、$AE$ 所在直线为 $y$ 轴、$z$ 轴建立空间直角坐标系 $A-xyz$，得 $A(0,0,0)$，$B(1,2,0)$，$C(0,2,0)$，$D(1,2,1)$，$F(0,1,\\frac12)$。所以 $\\overrightarrow{AD}=(1,2,1)$，$\\overrightarrow{AF}=(0,1,\\frac12)$。设平面 $ADF$ 的法向量为 $\\mathbf n=(x,y,z)$，由 $\\overrightarrow{AD}\\cdot\\mathbf n=0$，$\\overrightarrow{AF}\\cdot\\mathbf n=0$，得 $\\begin{cases}x+2y+z=0,\\\\ y+\\frac12z=0.\\end{cases}$ 令 $z=-2$，得 $y=1$，$x=0$，所以 $\\mathbf n=(0,1,-2)$。因为 $BD\\perp$平面 $ABC$，所以 $AC\\perp BD$。因为 $AC\\perp BC$，$BD\\cap BC=B$，所以 $AC\\perp$平面 $BCD$，所以 $\\overrightarrow{AC}=(0,2,0)$ 为平面 $BCD$ 的一个法向量。所以 $|\\cos\\langle\\overrightarrow{AC},\\mathbf n\\rangle|=\\frac{|\\overrightarrow{AC}\\cdot\\mathbf n|}{|\\overrightarrow{AC}||\\mathbf n|}=\\frac{2}{2\\times\\sqrt5}=\\frac{\\sqrt5}{5}$。所以平面 $BCD$ 与平面 $ADF$ 所成角的余弦值为 $\\frac{\\sqrt5}{5}$。",
+                "score": 13
+              }
+            ]
+          },
+          "pages": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "(17)",
+      "type": "composite",
+      "score": 13,
+      "stem": [
+        "在 $\\triangle ABC$ 中，角 $A$，$B$，$C$ 所对的边分别为 $a$，$b$，$c$，且 $\\frac{\\cos C}{\\cos A}=\\frac{2b-c}{a}$。",
+        "条件①：$\\overrightarrow{AD}=\\frac12(\\overrightarrow{AB}+\\overrightarrow{AC})$；条件②：$\\angle BAD=\\angle CAD$。",
+        "注：如果选择多个条件分别解答，按第一个解答计分。"
+      ],
+      "pages": [
+        3
+      ],
+      "parts": [
+        {
+          "id": "q017-1",
+          "label": "(I)",
+          "type": "calculation",
+          "stem": "求角 $A$ 的大小；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "因为 $\\frac{\\cos C}{\\cos A}=\\frac{2b-c}{a}$，所以由正弦定理可得 $\\frac{\\cos C}{\\cos A}=\\frac{2\\sin B-\\sin C}{\\sin A}$，即 $\\sin A\\cos C=2\\cos A\\sin B-\\cos A\\sin C$。所以 $\\sin A\\cos C+\\cos A\\sin C=2\\cos A\\sin B$。所以 $\\sin(A+C)=2\\cos A\\sin B$。所以 $\\sin B=2\\cos A\\sin B$。因为 $B\\in(0,\\pi)$，所以 $\\sin B\\neq0$。所以 $\\cos A=\\frac12$。因为 $A\\in(0,\\pi)$，所以 $A=\\frac{\\pi}{3}$。",
+                "score": 6
+              }
+            ]
+          },
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q017-2",
+          "label": "(II)",
+          "type": "calculation",
+          "stem": "若 $a=2\\sqrt3,b=2$，$D$ 为 $BC$ 边上的一点，再从下面给出的条件①、②这两个条件中选择一个作为已知，求 $\\triangle ABD$ 的面积。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "若选条件①：由 $\\overrightarrow{AD}=\\frac12(\\overrightarrow{AB}+\\overrightarrow{AC})$，所以 $D$ 为 $BC$ 中点，所以 $BD=CD=\\sqrt3$。因为 $a=2\\sqrt3,b=2,A=\\frac{\\pi}{3}$，所以由余弦定理得 $12=4+c^2-2\\times2\\cdot c\\cdot\\frac12$，即 $c^2-2c-8=0$，所以 $c=4$。所以 $\\triangle ABC$ 为直角三角形，所以 $B=\\frac{\\pi}{6}$。所以 $S_{\\triangle ABD}=\\frac12\\times4\\times\\sqrt3\\times\\frac12=\\sqrt3$。所以 $\\triangle ABD$ 的面积为 $\\sqrt3$。若选条件②：$\\angle BAD=\\angle CAD$，所以 $\\angle BAD=\\angle CAD=\\frac{\\pi}{6}$。因为 $a=2\\sqrt3,b=2,A=\\frac{\\pi}{3}$，所以由余弦定理得 $12=4+c^2-2\\times2\\cdot c\\cdot\\frac12$，即 $c^2-2c-8=0$，所以 $c=4$。所以 $\\triangle ABC$ 为直角三角形，所以 $B=\\frac{\\pi}{6}$，所以 $AD=BD$。所以 $S_{\\triangle ABD}=\\frac12\\times4\\times\\frac{2\\sqrt3}{3}=\\frac{4\\sqrt3}{3}$。所以 $\\triangle ABD$ 的面积为 $\\frac{4\\sqrt3}{3}$。",
+                "score": 13
+              }
+            ]
+          },
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "(18)",
+      "type": "composite",
+      "score": 14,
+      "stem": [
+        "随着生活水平的不断提高，人们对于身体健康越来越重视.为了解人们的健康情况，某地区体检机构统计了2023年20岁到100岁来体检的人数及年龄在 $[20,40)$，$[40,60)$，$[60,80)$，$[80,100]$ 的体检人数的频率分布情况，如下表.该体检机构进一步分析体检数据发现：60岁到80岁(不含80岁)体检人群随着年龄的增长，所需面对的健康问题越多，具体统计情况如下图.",
+        {
+          "table": {
+            "caption": "体检人群年龄与频率分布",
+            "header": [
+              "组别",
+              "年龄（岁）",
+              "频率"
+            ],
+            "rows": [
+              [
+                "第一组",
+                "[20,40)",
+                "37%"
+              ],
+              [
+                "第二组",
+                "[40,60)",
+                "43%"
+              ],
+              [
+                "第三组",
+                "[60,80)",
+                "17%"
+              ],
+              [
+                "第四组",
+                "[80,100]",
+                "3%"
+              ]
+            ]
+          }
+        },
+        {
+          "asset": "a004",
+          "caption": "60岁到80岁（不含80岁）体检人群健康问题个数统计"
+        },
+        "注：健康问题是指高血压、糖尿病、高血脂、肥胖、甲状腺结节等60余种常见健康问题."
+      ],
+      "pages": [
+        3
+      ],
+      "parts": [
+        {
+          "id": "q018-1",
+          "label": "(I)",
+          "type": "calculation",
+          "stem": "根据上表，求从2023年该体检机构20岁到100岁体检人群中随机抽取1人，此人年龄不低于60岁的频率；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "从2023年该体检机构20岁到100岁体检人群中抽取1人，此人年龄不低于60岁的频率为 $17\\%+3\\%=20\\%$。",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q018-2",
+          "label": "(II)",
+          "type": "calculation",
+          "stem": "用频率估计概率，从2023年该地区20岁到100岁体检人群中随机抽取3人，其中不低于60岁的人数记为 $X$，求 $X$ 的分布列及数学期望；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "用频率估计概率，从2023年该地区20岁到100岁体检人群中随机抽取1人，此人年龄不低于60岁的概率为 $\\frac15$。依题意 $X$ 的可能取值为 $0,1,2,3$。所以 $P(X=0)=C_3^0(\\frac15)^0(\\frac45)^3=\\frac{64}{125}$，$P(X=1)=C_3^1(\\frac15)^1(\\frac45)^2=\\frac{48}{125}$，$P(X=2)=C_3^2(\\frac15)^2(\\frac45)^1=\\frac{12}{125}$，$P(X=3)=C_3^3(\\frac15)^3(\\frac45)^0=\\frac{1}{125}$。随机变量 $X$ 的分布列为：$X$ 取 $0,1,2,3$ 时，$P$ 分别为 $\\frac{64}{125},\\frac{48}{125},\\frac{12}{125},\\frac{1}{125}$。所以随机变量 $X$ 的数学期望为 $E(X)=0\\times\\frac{64}{125}+1\\times\\frac{48}{125}+2\\times\\frac{12}{125}+3\\times\\frac{1}{125}=\\frac35$。",
+                "score": 11
+              }
+            ]
+          },
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q018-3",
+          "label": "(III)",
+          "type": "proof",
+          "stem": "根据上图的统计结果，有人认为“该体检机构2023年60岁到80岁(不含80岁)体检人群健康问题个数平均值一定大于9.3个，且小于9.8个”，判断这种说法是否正确，并说明理由.",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "不正确。理由如下：若在60岁到80岁(不含80岁)中，$[60,65)$、$[65,70)$、$[70,75)$、$[75,80)$ 体检人群的频率分别为 $70\\%$、$10\\%$、$10\\%$、$10\\%$，则60岁到80岁(不含80岁)体检人群健康问题平均值为 $0.7\\times8.7+0.1\\times9.3+0.1\\times9.8+0.1\\times10.1=9.01$ 个，所以该判断是不正确的。",
+                "score": 14
+              }
+            ]
+          },
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "(19)",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知函数 $f(x)=\\frac{ax^2+x-1}{e^x},a\\in\\mathbb R$。",
+      "pages": [
+        4
+      ],
+      "parts": [
+        {
+          "id": "q019-1",
+          "label": "(I)",
+          "type": "calculation",
+          "stem": "当 $a=0$ 时，求曲线 $y=f(x)$ 在点 $(0,f(0))$ 处的切线方程；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "因为 $a=0$，所以 $f(x)=\\frac{x-1}{e^x}$，所以 $f'(x)=\\frac{-x+2}{e^x}$。所以 $f(0)=-1$，$f'(0)=2$。所以曲线 $y=f(x)$ 在点 $(0,f(0))$ 处的切线方程为 $y+1=2x$，即 $2x-y-1=0$。",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q019-2",
+          "label": "(II)",
+          "type": "calculation",
+          "stem": "当 $a>0$ 时，求 $f(x)$ 的单调区间；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "因为 $f(x)=\\frac{ax^2+x-1}{e^x}$，定义域为 $\\mathbb R$，所以 $f'(x)=-\\frac{ax^2-2ax+x-2}{e^x}=-\\frac{(ax+1)(x-2)}{e^x}$。因为 $a>0$，令 $f'(x)=0$，即 $(ax+1)(x-2)=0$，解得 $x_1=-\\frac1a,x_2=2$。所以 $-\\frac1a<0<2$。当 $x$ 变化时，在 $(-\\infty,-\\frac1a)$ 上 $f'(x)<0$，$f(x)$ 单调递减；在 $(-\\frac1a,2)$ 上 $f'(x)>0$，$f(x)$ 单调递增；在 $(2,+\\infty)$ 上 $f'(x)<0$，$f(x)$ 单调递减。所以 $f(x)$ 的单调递减区间为 $(-\\infty,-\\frac1a)$ 和 $(2,+\\infty)$，单调递增区间为 $(-\\frac1a,2)$。",
+                "score": 8
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q019-3",
+          "label": "(III)",
+          "type": "calculation",
+          "stem": "在（II）的条件下，若对于任意 $x\\in[1,3]$，不等式 $\\frac12\\le f(x)\\le1+\\frac1{e^2}$ 成立，求 $a$ 的取值范围。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "在（II）的条件下，$x\\in[1,3]$，所以 $f(x)$ 在区间 $[1,2)$ 上单调递增，在区间 $(2,3]$ 上单调递减。因为对于任意 $x\\in[1,3]$，不等式 $\\frac12\\le f(x)\\le1+\\frac1{e^2}$ 成立，所以 $f(1)\\ge\\frac12$，$f(3)\\ge\\frac12$，$f(2)\\le1+\\frac1{e^2}$。所以 $f(1)=\\frac ae\\ge\\frac12$，得 $a\\ge\\frac e2$；$f(3)=\\frac{9a+2}{e^3}\\ge\\frac12$，得 $a\\ge\\frac{e^3-4}{18}$；$f(2)=\\frac{4a+1}{e^2}\\le1+\\frac1{e^2}$，得 $a\\le\\frac{e^2}{4}$。因为 $\\frac e2-\\frac{e^3-4}{18}=\\frac{9e-e^3+4}{18}>\\frac{9e-e^3}{18}>0$，所以 $\\frac e2>\\frac{e^3-4}{18}$。所以 $a$ 的取值范围是 $[\\frac e2,\\frac{e^2}{4}]$。",
+                "score": 15
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "(20)",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知椭圆 $E:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的长轴长为4，离心率为 $\\frac12$。",
+      "pages": [
+        4
+      ],
+      "parts": [
+        {
+          "id": "q020-1",
+          "label": "(I)",
+          "type": "calculation",
+          "stem": "求椭圆 $E$ 的方程；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "因为椭圆 $E$ 的长轴长为4，离心率为 $\\frac12$，所以 $2a=4,\\frac ca=\\frac12$。所以 $a=2,c=1$，所以 $b^2=3$。所以椭圆 $E$ 的方程为 $\\frac{x^2}{4}+\\frac{y^2}{3}=1$。",
+                "score": 4
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q020-2",
+          "label": "(II)",
+          "type": "calculation",
+          "stem": "直线 $l$ 过椭圆 $E$ 的左焦点 $F$，且与 $E$ 交于 $M,N$ 两点(不与左右顶点重合)，点 $T(t,0)$ 在 $x$ 轴正半轴上，直线 $TM$ 交 $y$ 轴于点 $P$，直线 $TN$ 交 $y$ 轴于点 $Q$，问是否存在 $t$，使得 $\\overrightarrow{TP}\\cdot\\overrightarrow{TQ}$ 为定值？若存在，求出 $t$ 的值及定值；若不存在，请说明理由。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "若直线 $l$ 的斜率存在，设为 $k$，所以直线 $l$ 的方程为 $y=k(x+1)$，$k\\neq0$。联立 $\\begin{cases}y=k(x+1),\\\\ \\frac{x^2}{4}+\\frac{y^2}{3}=1,\\end{cases}$ 消去 $y$，化简得 $(4k^2+3)x^2+8k^2x+4k^2-12=0$。设 $M(x_1,y_1),N(x_2,y_2)$，则 $x_1+x_2=\\frac{-8k^2}{4k^2+3}$，$x_1x_2=\\frac{4k^2-12}{4k^2+3}$。直线 $TM$ 的方程为 $y=\\frac{y_1}{x_1-t}(x-t)$，直线 $TN$ 的方程为 $y=\\frac{y_2}{x_2-t}(x-t)$。所以 $P(0,\\frac{-ty_1}{x_1-t})$，$Q(0,\\frac{-ty_2}{x_2-t})$。所以 $\\overrightarrow{TP}=(-t,\\frac{-ty_1}{x_1-t})$，$\\overrightarrow{TQ}=(-t,\\frac{-ty_2}{x_2-t})$。所以 $\\overrightarrow{TP}\\cdot\\overrightarrow{TQ}=t^2+\\frac{t^2k^2(x_1+1)(x_2+1)}{(x_1-t)(x_2-t)}$。代入化简得 $\\overrightarrow{TP}\\cdot\\overrightarrow{TQ}=t^2+t^2k^2\\frac{-9}{(4t^2+8t+4)k^2+3t^2-12}$。所以当 $3t^2-12=0$ 时，$\\overrightarrow{TP}\\cdot\\overrightarrow{TQ}$ 为定值，即 $t=2$（负值舍）时，$\\overrightarrow{TP}\\cdot\\overrightarrow{TQ}$ 有定值3。当 $t=2$ 时，若直线 $l$ 斜率不存在，不妨设 $M(-1,\\frac32),N(-1,-\\frac32)$，所以 $P(0,1),Q(0,-1)$，所以 $\\overrightarrow{TP}\\cdot\\overrightarrow{TQ}=3$。综上，当 $t=2$ 时，$\\overrightarrow{TP}\\cdot\\overrightarrow{TQ}$ 有定值3。",
+                "score": 15
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "(21)",
+      "type": "composite",
+      "score": 15,
+      "stem": "从数列 $\\{a_n\\}$ 中选取第 $i_1$ 项，第 $i_2$ 项，…，第 $i_m$ 项($1\\le i_1<i_2<\\cdots<i_m$)，若数列 $a_{i_1},a_{i_2},\\cdots,a_{i_m}$ 是递增数列或递减数列（规定 $m=1$ 时，该数列既是递增数列，也是递减数列），称 $a_{i_1},a_{i_2},\\cdots,a_{i_m}$ 为数列 $\\{a_n\\}$ 的长度为 $m$ 的单调子列。已知有穷数列 $A:a_1,a_2,\\cdots,a_n(n\\ge3)$，任意两项均不相同，现以 $A$ 的每一项 $a_i$ 为首项选取长度最大的递增的单调子列，设其共有 $b_i$ 项，则 $b_1,b_2,\\cdots,b_n$ 构成一个新数列 $B$。",
+      "pages": [
+        4
+      ],
+      "parts": [
+        {
+          "id": "q021-1",
+          "label": "(I)",
+          "type": "short_answer",
+          "stem": "当数列 $A$ 分别为以下数列时，直接写出相应的数列 $B$：(i) $1,3,5,7$；(ii) $4,1,2,6,3$。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "（i）$4,3,2,1$；（ii）$2,3,2,1,1$。",
+                "score": 4
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q021-2",
+          "label": "(II)",
+          "type": "proof",
+          "stem": "若数列 $A$ 为等差数列，求证：数列 $B$ 为等差数列；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "证明：设数列 $A$ 的公差为 $d$，因为 $d\\neq0$。当 $d<0$ 时，数列 $A$ 为单调递减数列，所以 $b_1=b_2=\\cdots=b_n=1$。所以 $B$ 为等差数列。当 $d>0$ 时，数列 $A$ 为单调递增数列，以 $A$ 的每一项 $a_i$ 为首项选取长度最大的递增的单调子列为 $a_i,a_{i+1},a_{i+2},\\cdots,a_n$。所以 $b_i=n-i+1(i=1,2,3,\\cdots,n)$。所以 $B$ 为等差数列。综上，当数列 $A$ 为等差数列时，数列 $B$ 也为等差数列。",
+                "score": 8
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q021-3",
+          "label": "(III)",
+          "type": "proof",
+          "stem": "若数列 $A$ 共有 $t^2+1(t\\in\\mathbb N^*)$ 项，求证：$A$ 必存在一个长度为 $t+1$ 的单调子列。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "证明：（1）若 $b_1,b_2,\\cdots,b_{t^2+1}$ 中有一个 $b_i\\ge t+1$，那么数列 $A$ 存在一个长度为 $t+1$ 的递增子列。所以 $A$ 存在一个长度为 $t+1$ 的单调子列。（2）若数列 $A$ 不存在长度超过 $t$ 的递增子列，即 $0<b_j\\le t,j=1,2,3,\\cdots,t^2+1$。所以在 $b_1,b_2,\\cdots,b_{t^2+1}$ 中，至少有 $t+1$ 个数是相等的。取其中 $t+1$ 项，不妨设为 $b_{k_1}=b_{k_2}=\\cdots=b_{k_{t+1}}=b$，其中 $k_1<k_2<\\cdots<k_{t+1}$。下面证明当 $b_{k_s}=b_{k_r}$，且 $k_s<k_r$ 时，$a_{k_s}>a_{k_r}$。假设 $a_{k_s}<a_{k_r}$，将 $a_{k_s}$ 加到以 $a_{k_r}$ 为首项长度为 $b$ 的递增子列前面，构成了以 $a_{k_s}$ 为首项长度为 $b+1$ 的递增子列，与以 $a_{k_s}$ 为首项的最长递增子列的项数为 $b$ 矛盾，假设不成立。所以 $a_{k_s}>a_{k_r}$。由此可知 $a_{k_1}>a_{k_2}>\\cdots>a_{k_{t+1}}$。所以 $a_{k_1},a_{k_2},\\cdots,a_{k_{t+1}}$ 构成了一个长度为 $t+1$ 的递减子列。综上，$A$ 必存在一个长度为 $t+1$ 的单调子列。",
+                "score": 15
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2275 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2025|三模|海淀|数学|三模",
+    "title": "2025年北京海淀高三三模数学试题及答案",
+    "year": 2025,
+    "kind": "三模",
+    "subject": "数学",
+    "district": "海淀",
+    "variant": "三模",
+    "academic_year": "2024-2025"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2025/三模/math-2025-mock3-haidian-copy.pdf",
+    "page_count": 21,
+    "sha256": "8fc6eefaf87cf3cc8cb7b2f216d613a96080da1538dfb5877fbc8e4e5f763112"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "实际核对第1—20页页图与文本层；第21页为广告页，已剔除。",
+      "原卷为多套题目拼合，题号存在重复、跳号与乱序，均按原卷保留，未重排。",
+      "答案页标注“无”的题目未写入answer；答案页未给出答案的题目省略answer。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "64f6af7f4a81d7d99ebb7c7952b54a281fc08ef3c14107fa089c3fd2a2d8c1d2",
+      "page": 1,
+      "bbox": [
+        360.0,
+        340.0,
+        530.0,
+        470.0
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "7ac1bab4cd1a3dd5cb2753ab2a45c5cd430e1087857d473bb4022c77c0e6dc11",
+      "page": 1,
+      "bbox": [
+        377.3,
+        511.1,
+        527.8,
+        651.3
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "8198c360c42c2c552c42414591e943e7ae7ef9b313f9a4da4df0944f0989a02c",
+      "page": 4,
+      "bbox": [
+        363.3,
+        43.9,
+        463.7,
+        186.1
+      ]
+    },
+    "a004": {
+      "path": "assets/a004.png",
+      "kind": "image",
+      "sha256": "2448204f3ae4ac5a621d830a3f840cc48ffc8bcef42e9a4c732fe50b3c9e5e27",
+      "page": 4,
+      "bbox": [
+        427.7,
+        308.5,
+        528.1,
+        382.2
+      ]
+    },
+    "a005": {
+      "path": "assets/a005.png",
+      "kind": "image",
+      "sha256": "7c60c30e4bbead46da15f88932f0a2703cce1012a9b1ab1fad7239491f65b2ad",
+      "page": 5,
+      "bbox": [
+        323.9,
+        142.9,
+        467.8,
+        250.2
+      ]
+    },
+    "a006": {
+      "path": "assets/a006.png",
+      "kind": "image",
+      "sha256": "493b9821a076e6e386f830f18c6bb95a011525419fa08d583a3b55909385e738",
+      "page": 6,
+      "bbox": [
+        404.9,
+        106.5,
+        541.0,
+        198.9
+      ]
+    },
+    "a007": {
+      "path": "assets/a007.png",
+      "kind": "image",
+      "sha256": "4a42a42b4849f2c6d3d94fd35027330b7c7c193c7e8b6de8226edae9c9a85ddf",
+      "page": 8,
+      "bbox": [
+        390.0,
+        80.0,
+        540.0,
+        285.0
+      ]
+    },
+    "a008": {
+      "path": "assets/a008.png",
+      "kind": "image",
+      "sha256": "4e1edfcefb3f7d74d41bbcef86cefb71d5dc993396e8cf98b6d074d3868045ac",
+      "page": 8,
+      "bbox": [
+        60.0,
+        390.0,
+        540.0,
+        570.0
+      ]
+    },
+    "a009": {
+      "path": "assets/a009.png",
+      "kind": "image",
+      "sha256": "ccab651c56749cff2e82bd5f0c219195ce8fb77297d50cbbae3dbc0955e2fc1e",
+      "page": 8,
+      "bbox": [
+        60.0,
+        630.0,
+        460.0,
+        755.0
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "在$(0,2\\pi)$内，使$\\sin x>\\cos x$成立的$x$的取值范围为（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$(\\frac{\\pi}{4},\\frac{\\pi}{2})\\cup(\\pi,\\frac{5\\pi}{4})$"
+        },
+        {
+          "key": "B",
+          "content": "$(\\frac{\\pi}{4},\\pi)$"
+        },
+        {
+          "key": "C",
+          "content": "$(\\frac{\\pi}{4},\\frac{5\\pi}{4})$"
+        },
+        {
+          "key": "D",
+          "content": "$(\\frac{\\pi}{4},\\pi)\\cup(\\frac{5\\pi}{4},\\frac{3\\pi}{2})$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": [
+        "在平面坐标系中，$\\widehat{AB}$，$\\widehat{CD}$，$\\widehat{EF}$，$\\widehat{GH}$是圆$x^2+y^2=1$上的四段弧（如图），点$P$在其中一段上，角$\\alpha$以$Ox$为始边，$OP$为终边，若$\\tan\\alpha<\\cos\\alpha<\\sin\\alpha$，则$P$所在的圆弧是（　）",
+        {
+          "asset": "a001",
+          "caption": "图2"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\widehat{AB}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\widehat{CD}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\widehat{EF}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\widehat{GH}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "（14）",
+      "type": "fill_blank",
+      "stem": [
+        "如图，单位圆被点$A_1,A_2,\\cdots,A_{12}$分为12等份，其中$A_1(1,0)$。角$\\alpha$的始边与$x$轴的非负半轴重合，角$\\alpha$的终边经过点$A_5$，则$\\cos\\alpha=$______；若$\\sin\\alpha=\\sin(\\alpha+\\frac{\\pi}{3})$，则角$\\alpha$的终边与单位圆交于点______。（从$A_1,A_2,\\cdots,A_{12}$中选择，写出所有满足要求的点）",
+        {
+          "asset": "a002",
+          "caption": "图"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$-\\frac{1}{2}$",
+          "$A_3，A_9$"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "（4）",
+      "type": "single_choice",
+      "stem": "命题“$\\exists x\\in\\mathbf{R}$，$x-1>0$”的否定是（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\forall x\\in\\mathbf{R}$，$x-1\\le0$"
+        },
+        {
+          "key": "B",
+          "content": "$\\exists x\\in\\mathbf{R}$，$x-1\\le0$"
+        },
+        {
+          "key": "C",
+          "content": "$\\forall x\\in\\mathbf{R}$，$x-1<0$"
+        },
+        {
+          "key": "D",
+          "content": "$\\exists x\\in\\mathbf{R}$，$x-1<0$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "函数$y=-\\cos^2x+\\sin x$的值域为（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$[-1,1]$"
+        },
+        {
+          "key": "B",
+          "content": "$[-\\frac{5}{4},-1]$"
+        },
+        {
+          "key": "C",
+          "content": "$[-\\frac{5}{4},1]$"
+        },
+        {
+          "key": "D",
+          "content": "$[-1,-\\frac{5}{4}]$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "4",
+      "type": "fill_blank",
+      "stem": "函数$y=\\frac{\\sin x}{|\\sin x|}+\\frac{\\cos x}{|\\cos x|}+\\frac{\\tan x}{|\\tan x|}$的值域是______",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$\\{-1,3\\}$"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "5",
+      "type": "single_choice",
+      "stem": "下列函数中，最小正周期为$2\\pi$的是（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$y=\\sin\\frac{x}{2}$"
+        },
+        {
+          "key": "B",
+          "content": "$y=\\sin2x$"
+        },
+        {
+          "key": "C",
+          "content": "$y=|\\sin\\frac{x}{2}|$"
+        },
+        {
+          "key": "D",
+          "content": "$y=|\\sin x|$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "6",
+      "type": "single_choice",
+      "stem": "为了得到函数$y=\\sin(2x-\\frac{\\pi}{3})$的图象，只需把函数$y=\\sin(2x+\\frac{\\pi}{6})$的图象（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "向左平移$\\frac{\\pi}{4}$个单位长度"
+        },
+        {
+          "key": "B",
+          "content": "向右平移$\\frac{\\pi}{4}$个单位长度"
+        },
+        {
+          "key": "C",
+          "content": "向左平移$\\frac{\\pi}{2}$个单位长度"
+        },
+        {
+          "key": "D",
+          "content": "向右平移$\\frac{\\pi}{2}$个单位长度"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "（2023·北京西城·统考一模）已知$P$为$\\triangle ABC$所在平面内一点，$\\vec{BC}=2\\vec{CP}$，则（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\vec{AP}=-\\frac{1}{2}\\vec{AB}+\\frac{3}{2}\\vec{AC}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\vec{AP}=\\frac{1}{3}\\vec{AB}+\\frac{2}{3}\\vec{AC}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\vec{AP}=\\frac{3}{2}\\vec{AB}-\\frac{1}{2}\\vec{AC}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\vec{AP}=\\frac{2}{3}\\vec{AB}+\\frac{1}{3}\\vec{AC}$"
+        }
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "（2023·北京朝阳·统考一模）设$(1+x)^n=a_0+a_1x+a_2x^2+\\cdots+a_nx^n$，若$a_2=a_3$，则$n=$（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "5"
+        },
+        {
+          "key": "B",
+          "content": "6"
+        },
+        {
+          "key": "C",
+          "content": "7"
+        },
+        {
+          "key": "D",
+          "content": "8"
+        }
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "2",
+      "type": "composite",
+      "stem": "（2023·北京海淀·统考一模）在$\\triangle ABC$中，$b\\sin2A=\\sqrt{3}a\\sin B$。\\n注：如果选择的条件不符合要求，第（2）问得0分；如果选择多个符合要求的条件分别解答，按第一个解答计分。",
+      "parts": [
+        {
+          "id": "q011_p1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "求$\\angle A$；",
+          "pages": [
+            2
+          ]
+        },
+        {
+          "id": "q011_p2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "若$\\triangle ABC$的面积为$3\\sqrt3$，再从条件①、条件②、条件③这三个条件中选择一个作为已知，使$\\triangle ABC$存在且唯一确定，求$a$的值。\\n条件①：$\\sin C=\\frac{2\\sqrt7}{7}$；条件②：$\\frac{b}{c}=\\frac{3\\sqrt3}{4}$；条件③：$\\cos C=\\frac{\\sqrt{21}}{7}$。",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "5",
+      "type": "fill_blank",
+      "stem": "（2023·北京房山·统考一模）在$\\triangle ABC$中，$\\sin A=\\sin2A$，$2a=\\sqrt3 b$，则$\\angle A=$______；$\\frac{b}{c}$的值为______。",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "5",
+      "type": "fill_blank",
+      "stem": "不等式$\\frac{2x-1}{x+2}>1$的解集为______。",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "6",
+      "type": "fill_blank",
+      "stem": "（2023·北京丰台·统考一模）若复数$\\frac{a+i}{1+i}(a\\in\\mathbf{R})$是纯虚数，则$a=$______。",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "（2023·北京朝阳·统考一模）声音是由于物体的振动产生的能引起听觉的波，我们听到的声音多为复合音。若一个复合音的数学模型是函数$f(x)=\\sin x+\\frac{1}{2}\\sin2x(x\\in\\mathbf{R})$，则下列结论正确的是（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$f(x)$的一个周期为$\\pi$"
+        },
+        {
+          "key": "B",
+          "content": "$f(x)$的最大值为$\\frac{3}{2}$"
+        },
+        {
+          "key": "C",
+          "content": "$f(x)$的图象关于直线$x=\\pi$对称"
+        },
+        {
+          "key": "D",
+          "content": "$f(x)$在区间$[0,2\\pi]$上有3个零点"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "（2023·北京石景山·统考一模）已知数列$\\{a_n\\}$满足：对任意的$m,n\\in\\mathbf{N}^*$，都有$a_ma_n=a_{m+n}$，且$a_2=3$，则$a_{10}=$（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$3^4$"
+        },
+        {
+          "key": "B",
+          "content": "$3^5$"
+        },
+        {
+          "key": "C",
+          "content": "$3^6$"
+        },
+        {
+          "key": "D",
+          "content": "$3^{10}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "12",
+      "type": "fill_blank",
+      "stem": "（2023·北京海淀·统考一模）设函数$f(x)=\\begin{cases}(x-a+1)(x+1),&x<1\\\\ \\lg x-a,&x\\ge1\\end{cases}$。\\n①当$a=0$时，$f(f(1))=$______；\\n②若$f(x)$恰有2个零点，则$a$的取值范围是______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$1$",
+          "$(-\\infty,0]\\cup[2,+\\infty)$"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "（3）",
+      "type": "single_choice",
+      "stem": "$\\vec{AB}-\\vec{AD}+\\vec{CD}$化简后等于（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\vec{BC}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\vec{CB}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\vec{BD}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\vec{DB}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "（4）",
+      "type": "single_choice",
+      "stem": "已知偶函数$f(x)$在区间$(-\\infty,-1]$上单调递减，则下列关系式中成立的是（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$f(-\\frac{5}{2})<f(-3)<f(2)$"
+        },
+        {
+          "key": "B",
+          "content": "$f(-3)<f(-\\frac{5}{2})<f(2)$"
+        },
+        {
+          "key": "C",
+          "content": "$f(2)<f(-3)<f(-\\frac{5}{2})$"
+        },
+        {
+          "key": "D",
+          "content": "$f(2)<f(-\\frac{5}{2})<f(-3)$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "（8）",
+      "type": "single_choice",
+      "stem": "已知$a=\\log_{0.6}0.5$，$b=0.5^{0.6}$，$c=0.5$，则$a,b,c$的大小关系为（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$a>b>c$"
+        },
+        {
+          "key": "B",
+          "content": "$a>c>b$"
+        },
+        {
+          "key": "C",
+          "content": "$c>a>b$"
+        },
+        {
+          "key": "D",
+          "content": "$c>b>a$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "（13）",
+      "type": "fill_blank",
+      "stem": "在平面直角坐标系$xOy$中，角$\\alpha$与角$\\beta$均以$Ox$为始边，若角$\\alpha$的终边经过点$P(-\\frac{4}{5},\\frac{3}{5})$，角$\\beta$的终边与角$\\alpha$的终边关于原点对称，则$\\sin\\alpha=$______，$\\cos\\beta=$______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$\\frac{3}{5}$",
+          "$\\frac{4}{5}$"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q022",
+      "label": "（15）",
+      "type": "fill_blank",
+      "stem": "将函数$f(x)=\\sin2x$的图象向左平移$\\varphi(\\varphi>0)$个单位长度，得到函数$g(x)$的图象。若函数$g(x)$的图象关于$y$轴对称，则$\\varphi$的一个取值为______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$\\frac{\\pi}{4}$（答案不唯一）"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q023",
+      "label": "（16）",
+      "type": "fill_blank",
+      "stem": "已知函数$f(x)=2x+b$，$g(x)$为偶函数，且当$x\\ge0$时，$g(x)=x^2-4x$。记函数$T(x)=\\begin{cases}f(x),&f(x)\\ge g(x)\\\\ g(x),&f(x)<g(x)\\end{cases}$，给出下列四个结论：\\n①当$b=0$时，$T(x)$在区间$[-2,+\\infty)$上单调递增；\\n②当$b=-8$时，$T(x)$是偶函数；\\n③当$b<0$时，$T(x)$有3个零点；\\n④当$b\\ge8$时，对任意$x\\in\\mathbf{R}$，都有$T(x)>0$。\\n其中所有正确结论的序号是______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "①③"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q024",
+      "label": "（4）",
+      "type": "single_choice",
+      "stem": "若$\\sin\\alpha=\\frac{3}{5}$，且$\\alpha\\in(\\frac{\\pi}{2},\\pi)$，则$\\tan(\\frac{\\pi}{4}-\\alpha)=$（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-\\frac{3}{4}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{1}{7}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac{3}{4}$"
+        },
+        {
+          "key": "D",
+          "content": "7"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q025",
+      "label": "（5）",
+      "type": "single_choice",
+      "stem": "在$\\triangle ABC$中，点$D$满足$\\vec{BD}=\\lambda\\vec{BC}$。若$\\vec{AD}=\\frac{3}{4}\\vec{AB}+\\frac{1}{4}\\vec{AC}$，则$\\lambda=$（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{1}{3}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{1}{4}$"
+        },
+        {
+          "key": "C",
+          "content": "3"
+        },
+        {
+          "key": "D",
+          "content": "4"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q026",
+      "label": "（7）",
+      "type": "single_choice",
+      "stem": "已知$z_1,z_2$是两个复数，则“$z_1,z_2$互为共轭复数”是“$z_1,z_2$的差为纯虚数”的（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分而不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要而不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充分必要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q027",
+      "label": "（9）",
+      "type": "single_choice",
+      "stem": [
+        "函数$f(x)=A\\tan(\\omega x+\\phi)(\\omega>0,|\\phi|<\\frac{\\pi}{2})$的部分图象如图所示，则$f(\\frac{13\\pi}{12})=$（　）",
+        {
+          "asset": "a003",
+          "caption": "图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "1"
+        },
+        {
+          "key": "B",
+          "content": "$\\sqrt3$"
+        },
+        {
+          "key": "C",
+          "content": "3"
+        },
+        {
+          "key": "D",
+          "content": "$3\\sqrt3$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "q028",
+      "label": "7",
+      "type": "single_choice",
+      "stem": "若$\\cos(\\frac{\\pi}{4}-\\alpha)=\\frac{3}{5}$，则$\\sin2\\alpha=$（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{7}{25}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{1}{5}$"
+        },
+        {
+          "key": "C",
+          "content": "$-\\frac{1}{5}$"
+        },
+        {
+          "key": "D",
+          "content": "$-\\frac{7}{25}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q029",
+      "label": "12",
+      "type": "fill_blank",
+      "stem": "若$\\tan\\theta=\\frac{1}{3}$，则$\\cos2\\theta=$______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$\\frac{4}{5}$"
+        ]
+      },
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q030",
+      "label": "9",
+      "type": "single_choice",
+      "stem": "已知直线$a,b$与平面$\\alpha,\\beta,\\gamma$，下列说法正确的是（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "若$a//\\alpha$，$a\\perp\\beta$，则$\\alpha\\perp\\beta$"
+        },
+        {
+          "key": "B",
+          "content": "若$a//\\alpha$，$a//\\beta$，则$\\alpha//\\beta$"
+        },
+        {
+          "key": "C",
+          "content": "若$\\alpha\\perp\\gamma$，$\\beta\\perp\\gamma$，则$\\alpha//\\beta$"
+        },
+        {
+          "key": "D",
+          "content": "若$\\alpha\\cap\\beta=a$，$b\\perp a$，$b\\subset\\beta$，则$\\alpha\\perp\\beta$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q031",
+      "label": "20",
+      "type": "composite",
+      "stem": [
+        "如图，在三棱柱$ABC-A_1B_1C_1$中，$\\angle ABC=90^\\circ$，$AA_1=AB=1$，平面$ABB_1A_1\\perp$平面$ABC$。\\n条件①：$AC_1=A_1C$；条件②：$A_1B=\\sqrt2$。\\n注：如果选择条件①和条件②分别解答，按第一个解答计分。",
+        {
+          "asset": "a004",
+          "caption": "图"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q031_p1",
+          "label": "（Ⅰ）",
+          "type": "proof",
+          "stem": "求证：$AB_1\\perp A_1C$；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "因为$\\angle ABC=90^\\circ$，所以$AB\\perp BC$，因为平面$ABB_1A_1\\perp$平面$ABC$，平面$ABB_1A_1\\cap$平面$ABC=AB$，$BC\\subset$平面$ABC$，所以$BC\\perp$平面$ABB_1A_1$，因为$AB_1\\subset$平面$ABB_1A_1$，所以$BC\\perp AB_1$，因为三棱柱$ABC-A_1B_1C_1$，所以四边形$ABB_1A_1$是平行四边形，因为$AA_1=AB$，所以$ABB_1A_1$是菱形，所以$AB_1\\perp A_1B$，因为$A_1B\\cap BC=B$，$A_1B，BC\\subset$平面$A_1BC$，所以$AB_1\\perp$平面$A_1BC$，因为$A_1C\\subset$平面$A_1BC$，所以$AB_1\\perp A_1C$。",
+                "score": 6
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q031_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "从条件①、条件②这两个条件中选择一个作为已知，当直线$A_1C$与平面$ABC$所成角为$30^\\circ$时，（ⅰ）求证：平面$ABC\\perp$平面$ACC_1A_1$；（ⅱ）求二面角$B-A_1C-A$的正弦值。",
+          "answer": {
+            "source": "question_document",
+            "content": "选条件①：\\n（ⅰ）因为$AC_1=A_1C$，所以平行四边形$ACC_1A_1$为矩形，所以$AA_1\\perp AC$，由（Ⅰ）知，$AA_1\\perp BC$，因为$AC\\cap BC=C$，$BC，AC\\subset$平面$ABC$，所以$AA_1\\perp$平面$ABC$，因为$AA_1\\subset$平面$ACC_1A_1$，所以平面$ACC_1A_1\\perp$平面$ABC$。……11分\\n（ⅱ）因为$AA_1\\perp$平面$ABC$，$A_1C\\cap$平面$ABC=C$，所以直线$A_1C$与平面$ABC$所成的角为$\\angle A_1CA$，所以$\\angle A_1CA=30^\\circ$，因为$AA_1=AB=1$，所以$A_1C=2$，$AC=\\sqrt3$，$BC=\\sqrt2$，$A_1B=\\sqrt2$。作$BD\\perp AC$于$D$，因为平面$ACC_1A_1\\perp$平面$ABC$，平面$ACC_1A_1\\cap$平面$ABC=AC$，$BD\\subset$平面$ABC$，所以$BD\\perp$平面$ACC_1A_1$，所以$BD\\perp A_1C$。作$DE\\perp A_1C$于$E$，连接$BE$，因为$BD\\cap DE=D$，$BD，DE\\subset$平面$BDE$，所以$A_1C\\perp$平面$BDE$，因为$BE\\subset$平面$BDE$，所以$A_1C\\perp BE$，所以$\\angle BED$是二面角$B-A_1C-A$的平面角。因为$AC\\cdot BD=AB\\cdot BC$，所以$BD=\\frac{\\sqrt6}{3}$，因为$A_1C\\cdot BE=A_1B\\cdot BC$，所以$BE=1$，所以$\\sin\\angle BED=\\frac{BD}{BE}=\\frac{\\sqrt6}{3}$，所以二面角$B-A_1C-A$的正弦值为$\\frac{\\sqrt6}{3}$。……15分\\n条件②：$A_1B=\\sqrt2AB$，因为$AA_1=AB$，所以$AA_1^2+AB^2=A_1B^2$，所以$AA_1\\perp AB$，由（Ⅰ）知，$AA_1\\perp BC$，因为$AB\\cap BC=B$，$BC，AB\\subset$平面$ABC$，所以$AA_1\\perp$平面$ABC$，以下同条件①。",
+            "rubric": [
+              {
+                "content": "（ⅰ）证明平面$ACC_1A_1\\perp$平面$ABC$",
+                "score": 11
+              },
+              {
+                "content": "（ⅱ）求得二面角$B-A_1C-A$的正弦值为$\\frac{\\sqrt6}{3}$",
+                "score": 15
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q032",
+      "label": "（4）",
+      "type": "single_choice",
+      "stem": "在$\\triangle ABC$中，$\\frac{b}{\\cos B}=\\frac{c}{\\sin C}$，则$\\angle B=$（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{\\pi}{6}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{\\pi}{4}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac{\\pi}{3}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\frac{\\pi}{2}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q033",
+      "label": "（7）",
+      "type": "single_choice",
+      "stem": "将函数$y=\\sin(2x+\\frac{\\pi}{3})$的图象向右平移$\\varphi$个单位长度，得到的图象关于点$(\\varphi,0)$对称，则$|\\varphi|$的最小值为（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{\\pi}{6}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{\\pi}{4}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac{\\pi}{3}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\frac{\\pi}{2}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q034",
+      "label": "（10）",
+      "type": "single_choice",
+      "stem": "已知$|\\vec{AM}|=2$，$\\vec{AM}=2\\vec{MB}$，若动点$P,Q$与点$A,M$共面，且满足$|\\vec{AP}|=|\\vec{AM}|$，$|\\vec{BQ}|=|\\vec{BM}|$，则$\\vec{MP}\\cdot\\vec{MQ}$的最大值为（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "0"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{1}{2}$"
+        },
+        {
+          "key": "C",
+          "content": "1"
+        },
+        {
+          "key": "D",
+          "content": "2"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q035",
+      "label": "（13）",
+      "type": "fill_blank",
+      "stem": "在$\\triangle ABC$中，点$D,E$满足$\\vec{BD}=\\vec{DC}$，$\\vec{AE}=\\lambda\\vec{AC}$，若$\\vec{DE}=\\frac{1}{6}\\vec{AC}-\\frac{1}{2}\\vec{AB}$，则$\\lambda=$______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$\\frac{2}{3}$"
+        ]
+      },
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q036",
+      "label": "（14）",
+      "type": "fill_blank",
+      "stem": "在$\\triangle ABC$中，$\\angle A=\\frac{\\pi}{6}$，$a=\\frac{5}{2}$，若$\\triangle ABC$存在且唯一，则$b(b\\in\\mathbf{Z})$的一个取值为______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "5（答案不唯一）"
+        ]
+      },
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q037",
+      "label": "（1）",
+      "type": "single_choice",
+      "stem": "在复平面内，复数$z$对应的点的坐标是$(-1,\\sqrt3)$，则$z$的共轭复数$\\bar z=$（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$1+\\sqrt3i$"
+        },
+        {
+          "key": "B",
+          "content": "$1-\\sqrt3i$"
+        },
+        {
+          "key": "C",
+          "content": "$-1+\\sqrt3i$"
+        },
+        {
+          "key": "D",
+          "content": "$-1-\\sqrt3i$"
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q038",
+      "label": "（12）",
+      "type": "fill_blank",
+      "stem": "已知函数$f(x)=\\cos2x$。若非零实数$a,b$，使得$f(x+a)=bf(x)$对$x\\in\\mathbf{R}$都成立，则满足条件的一组值可以是$a=$______，$b=$______。（只需写出一组）",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$a=\\pi$",
+          "$b=1$（答案不唯一）"
+        ]
+      },
+      "pages": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "q039",
+      "label": "（18）",
+      "type": "composite",
+      "stem": [
+        "如图，在三棱柱$ABC-A_1B_1C_1$中，点$E、F$分别为$A_1C_1、BC$的中点。\\n条件①：$AC_1=A_1C$；条件②：$C_1C\\perp AC$；条件③：$AC=2$。\\n注：如果选择的条件不符合要求，第（Ⅱ）问得0分；如果选择多个符合要求的条件分别解答，按第一个解答计分。",
+        {
+          "asset": "a005",
+          "caption": "图"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q039_p1",
+          "label": "（Ⅰ）",
+          "type": "proof",
+          "stem": "求证：$FC_1\\parallel$平面$ABE$；",
+          "answer": {
+            "source": "question_document",
+            "content": "设$M$为$AB$的中点，连接$ME，MF$，因为$M$为$AB$的中点，$F$为$BC$的中点，所以$MF//AC$，$MF=\\frac{1}{2}AC$。因为$AC//A_1C_1$，$AC=A_1C_1$，$E$为$A_1C_1$的中点，所以$MF//EC_1$，$MF=EC_1$。所以$EMFC_1$为平行四边形，所以$FC_1//ME$。又因为$ME\\subset$平面$ABE$，$FC_1\\not\\subset$平面$ABE$，所以$FC_1//$面$ABE$。",
+            "rubric": [
+              {
+                "content": "证明$MF//AC$，$MF=\\frac12 AC$",
+                "score": 1
+              },
+              {
+                "content": "证明$MF//EC_1$，$MF=EC_1$",
+                "score": 2
+              },
+              {
+                "content": "证明$FC_1//ME$",
+                "score": 3
+              },
+              {
+                "content": "证明$FC_1//$面$ABE$",
+                "score": 5
+              }
+            ]
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q039_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "已知$C_1C\\perp BC$，$AB=\\sqrt3$，$BC=1$，$A_1A=2$，从条件①、条件②、条件③这三个条件中选择两个作为已知，使得三棱柱唯一确定，并求解下列问题：（ⅰ）求证：$AB\\perp FC_1$；（ⅱ）求三棱锥$B_1-AFC_1$的体积。",
+          "answer": {
+            "source": "question_document",
+            "content": "选择②③：\\n（ⅰ）由$AB=\\sqrt3$，$BC=1$，$AC=2$，得$AC^2=AB^2+BC^2$，则$AB\\perp BC$。因为$C_1C\\perp BC$，$C_1C\\perp AC$，$AC\\cap BC=C$，所以$C_1C\\perp$平面$ABC$。所以$C_1C\\perp AB$。又因为$AB\\perp BC$，$C_1C\\cap BC=C$，所以$AB\\perp$平面$B_1BCC_1$。又因为$FC_1\\subset$平面$B_1BCC_1$，所以$AB\\perp FC_1$。\\n（ⅱ）三棱锥$B_1-AFC_1$的体积就是三棱锥$A-B_1FC_1$的体积。因为$AB\\perp$平面$B_1BCC_1$，所以三棱锥$A-B_1FC_1$的体积是$V=\\frac13\\times AB\\times S_{\\triangle B_1C_1F}=\\frac13\\times AB\\times\\frac12\\times B_1C_1\\times A_1A=\\frac13\\times\\sqrt3\\times\\frac12\\times1\\times2=\\frac{\\sqrt3}{3}$。\\n选择①③：在三棱柱$ABC-A_1B_1C_1$中，因为$A_1ACC_1$是平行四边形，$AC_1=A_1C$，所以$AA_1\\perp AC$。以下同选择②③。",
+            "rubric": [
+              {
+                "content": "选②③，证得$AB\\perp BC$",
+                "score": 6
+              },
+              {
+                "content": "证得$C_1C\\perp$平面$ABC$",
+                "score": 7
+              },
+              {
+                "content": "证得$C_1C\\perp AB$",
+                "score": 8
+              },
+              {
+                "content": "证得$AB\\perp$平面$B_1BCC_1$",
+                "score": 9
+              },
+              {
+                "content": "证得$AB\\perp FC_1$",
+                "score": 10
+              },
+              {
+                "content": "求得三棱锥$B_1-AFC_1$的体积为$\\frac{\\sqrt3}{3}$",
+                "score": 14
+              }
+            ]
+          },
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q040",
+      "label": "（4）",
+      "type": "single_choice",
+      "stem": "袋中有10个大小相同的小球，其中7个黄球，3个红球。每次从袋子中随机摸出一个球，摸出的球不再放回。则在第一次摸到黄球的前提下，第二次又摸到黄球的概率为（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{2}{3}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{1}{2}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac{1}{3}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\frac{3}{10}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q041",
+      "label": "（5）",
+      "type": "single_choice",
+      "stem": "已知$2^a=3$，$\\log_45=b$，则$2^{a-2b}$的值为（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "15"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{5}{3}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac{3}{5}$"
+        },
+        {
+          "key": "D",
+          "content": "$-2$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q042",
+      "label": "（6）",
+      "type": "single_choice",
+      "stem": "$A，B，C$三所大学发布了面向高二学生的夏令营招生计划，每位学生只能报一所大学。某中学现有四位学生报名。若每所大学都有该中学的学生报名，则不同的报名方法共有（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "30种"
+        },
+        {
+          "key": "B",
+          "content": "36种"
+        },
+        {
+          "key": "C",
+          "content": "72种"
+        },
+        {
+          "key": "D",
+          "content": "81种"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q043",
+      "label": "（13）",
+      "type": "fill_blank",
+      "stem": "已知二项式$(2x+1)^n=a_nx^n+a_{n-1}x^{n-1}+\\cdots+a_1x+a_0$的所有项的系数和为243，则$n=$______；$a_2=$______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "5",
+          "40"
+        ]
+      },
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q044",
+      "label": "（20）",
+      "type": "composite",
+      "stem": "（本小题15分）已知函数$f(x)=x^2-a\\ln x-1(a\\in\\mathbf{R})$。",
+      "parts": [
+        {
+          "id": "q044_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "当$a=2$时，求$f(x)$的极值；",
+          "answer": {
+            "source": "question_document",
+            "content": "函数$f(x)$的定义域为$(0,+\\infty)$。当$a=2$时，$f'(x)=2x-\\frac{2}{x}=\\frac{2(x^2-1)}{x}$。令$f'(x)=0$，解得$x=1$，或$x=-1$（舍）。当$x$变化时，$f'(x)$，$f(x)$的变化情况如下表所示：\\n$x$：$(0,1)$，$1$，$(1,+\\infty)$；$f'(x)$：$-$，$0$，$+$；$f(x)$：单调递减，0，单调递增。\\n因此，当$x=1$时，$f(x)$有极小值，极小值为$f(1)=0$。"
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q044_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "若对$\\forall x\\in(1,+\\infty)$，$f(x)>0$恒成立，求$a$的取值范围；",
+          "answer": {
+            "source": "question_document",
+            "content": "$f'(x)=2x-\\frac{a}{x}=\\frac{2x^2-a}{x}$。\\n（1）当$a\\le2$时，因为$x\\in(1,+\\infty)$，所以$2x^2-a>0$，所以$f'(x)>0$，所以$f(x)$在区间$(1,+\\infty)$上单调递增。故$f(x)>f(1)=0$，满足题意。\\n（2）当$a>2$时，令$f'(x)<0$，得$1<x<\\frac{\\sqrt{2a}}{2}$。所以$f(x)$在区间$(1,\\frac{\\sqrt{2a}}{2})$上单调递减。所以$f(\\frac{\\sqrt{2a}}{2})<f(1)=0$，不符合题意。\\n综上可知，$a\\in(-\\infty,2]$。",
+            "rubric": [
+              {
+                "content": "求得$a\\in(-\\infty,2]$",
+                "score": 9
+              }
+            ]
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q044_p3",
+          "label": "（Ⅲ）",
+          "type": "proof",
+          "stem": "证明：若$f(x)$在区间$(1,+\\infty)$上存在唯一零点$x_0$，则$x_0<e^{a-2}$（其中$e=2.71828\\cdots$）。",
+          "answer": {
+            "source": "question_document",
+            "content": "当$a\\le2$时，由（Ⅱ）知，对任意$x\\in(1,+\\infty)$，$f(x)>0$恒成立，所以$f(x)$在区间$(1,+\\infty)$没有零点，不符合题意。\\n当$a>2$时，因为$f(x)$在区间$(1,\\frac{\\sqrt{2a}}{2})$上单调递减，且$f(1)=0$，所以$f(x)$在区间$(1,\\frac{\\sqrt{2a}}{2}]$上无零点。因为$f(x)$在区间$(1,+\\infty)$上存在唯一零点$x_0$，所以$x_0>\\frac{\\sqrt{2a}}{2}$。因为当$x>\\frac{\\sqrt{2a}}{2}$时，$f'(x)>0$，所以函数$f(x)$在$(\\frac{\\sqrt{2a}}{2},+\\infty)$上单调递增。要证$x_0<e^{a-2}$，只要证$f(x_0)<f(e^{a-2})$，即只要证$f(e^{a-2})>0$。$f(e^{a-2})=e^{2a-4}-a(a-2)-1$，令$t=a-2>0$，只要证$e^{2t}-t(t+2)-1>0$。令$g(x)=e^{2x}-x(x+2)-1(x>0)$，$g'(x)=2e^{2x}-2x-2$。令$h(x)=2e^{2x}-2x-2$，当$x>0$时，$h'(x)=4e^{2x}-2>0$，所以$g'(x)$在区间$(0,+\\infty)$上单调递增，则有$g'(x)>g'(0)=0$。所以$g(x)$在区间$(0,+\\infty)$上单调递增，则有$g(x)>g(0)=0$，于是$f(e^{a-2})>0$得证。故$x_0<e^{a-2}$。",
+            "rubric": [
+              {
+                "content": "证明$x_0<e^{a-2}$",
+                "score": 15
+              }
+            ]
+          },
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q045",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "已知事件$A，B$相互独立，$P(A)=0.8$，$P(B)=0.4$，则$P(B|A)$等于（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "0.32"
+        },
+        {
+          "key": "B",
+          "content": "0.4"
+        },
+        {
+          "key": "C",
+          "content": "0.5"
+        },
+        {
+          "key": "D",
+          "content": "0.8"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "q046",
+      "label": "9",
+      "type": "single_choice",
+      "stem": [
+        "某研究所开发一种新药，据监测，一次性服药$t(0\\le t\\le12)$小时后每毫升血液中的含药量$y$（毫克）与时间$t$（小时）之间近似满足图中所示的曲线关系。据测定，每毫升血液中含药量不少于4毫克时治疗疾病有效，则12小时内药物在体内对治疗疾病一直有效所持续的时长为（　）",
+        {
+          "asset": "a006",
+          "caption": "图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "4小时"
+        },
+        {
+          "key": "B",
+          "content": "5小时"
+        },
+        {
+          "key": "C",
+          "content": "6小时"
+        },
+        {
+          "key": "D",
+          "content": "7小时"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "q047",
+      "label": "（19）",
+      "type": "composite",
+      "stem": "（本小题10分）已知椭圆$E:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$的焦距为2，长轴长为4。",
+      "parts": [
+        {
+          "id": "q047_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求椭圆$E$的方程；",
+          "answer": {
+            "source": "question_document",
+            "content": "因为椭圆$E$的焦距为2，长轴长为4，所以$c=1$，$a=2$。所以$b^2=a^2-c^2=3$。所以椭圆$E$的方程为$\\frac{x^2}{4}+\\frac{y^2}{3}=1$。",
+            "rubric": [
+              {
+                "content": "求得椭圆方程",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q047_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "过点$M(-3,0)$且与$x$轴不重合的直线$l$与椭圆$E$交于不同的两点$B，C$，点$B$关于$x$轴的对称点为$B'$。问：平面内是否存在定点$P$，使得$B'$恒在直线$PC$上？若存在，求出点$P$的坐标；若不存在，说明理由。",
+          "answer": {
+            "source": "question_document",
+            "content": "存在定点$P(-\\frac{4}{3},0)$，使得$B'$恒在直线$PC$上。理由如下：设直线$l:x=my-3$，$B(x_1,y_1)$，$C(x_2,y_2)$，则$B'(x_1,-y_1)$。所以$\\vec{PC}=(x_2+\\frac43,y_2)$，$\\vec{PB'}=(x_1+\\frac43,-y_1)$。由$\\begin{cases}\\frac{x^2}{4}+\\frac{y^2}{3}=1,\\\\ x=my-3\\end{cases}$得$(3m^2+4)y^2-18my+15=0$。所以$\\Delta=48(3m^2-5)>0$，$y_1+y_2=\\frac{18m}{3m^2+4}$，$y_1y_2=\\frac{15}{3m^2+4}$。因为$x_1=my_1-3$，$x_2=my_2-3$，所以$(x_1+\\frac43)y_2+(x_2+\\frac43)y_1=2my_1y_2-\\frac53(y_1+y_2)=2m\\times\\frac{15}{3m^2+4}-\\frac53\\times\\frac{18m}{3m^2+4}=0$。所以$PC//PB'$。所以点$B'，P，C$共线。",
+            "rubric": [
+              {
+                "content": "存在定点$P(-\\frac43,0)$",
+                "score": 4
+              },
+              {
+                "content": "联立方程得$(3m^2+4)y^2-18my+15=0$",
+                "score": 6
+              },
+              {
+                "content": "由根与系数关系求得$y_1+y_2$，$y_1y_2$",
+                "score": 8
+              },
+              {
+                "content": "证明$B'，P，C$共线",
+                "score": 10
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "q048",
+      "label": "（10）",
+      "type": "single_choice",
+      "stem": "设点$A(1,0)$，$N(-2,3)$，直线$l:x+ay+2a-1=0$，$AM\\perp l$于点$M$，则$|MN|$的最大值为（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\sqrt{34}$"
+        },
+        {
+          "key": "B",
+          "content": "6"
+        },
+        {
+          "key": "C",
+          "content": "4"
+        },
+        {
+          "key": "D",
+          "content": "$3\\sqrt2+1$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "q049",
+      "label": "（14）",
+      "type": "fill_blank",
+      "stem": "设双曲线$C:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$的离心率为$e$，则满足“直线$y=2x$与双曲线$C$无公共点”的$e$的一个值是______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "答案不唯一，如2。（注：$e\\in(1,\\sqrt5]$）"
+        ]
+      },
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "q050",
+      "label": "（10）",
+      "type": "single_choice",
+      "stem": "在平面直角坐标系$xOy$中，方程$\\sqrt{(x+3)^2+y^2}\\cdot\\sqrt{(x-3)^2+y^2}=13$对应的曲线记为$C$，给出下列结论：\\n①$(0,0)$是曲线$C$上的点；\\n②曲线$C$是中心对称图形；\\n③记$A(-3,0),B(3,0)$，$P$为曲线$C$上任意一点，则$\\triangle PAB$面积的最大值为6。\\n其中正确结论的个数为（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "0"
+        },
+        {
+          "key": "B",
+          "content": "1"
+        },
+        {
+          "key": "C",
+          "content": "2"
+        },
+        {
+          "key": "D",
+          "content": "3"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "q051",
+      "label": "（18）",
+      "type": "composite",
+      "stem": [
+        "（本小题14分）某公司为了了解$A,B$两个地区用户对其产品的满意程度，从$A$地区随机抽取400名用户，从$B$地区随机抽取100名用户，通过问卷的形式请用户对公司产品评分。该公司将收集的数据按照$[20,40)$，$[40,60)$，$[60,80)$，$[80,100]$分组，绘制成评分分布表如下：",
+        {
+          "table": {
+            "caption": "评分分布表",
+            "header": [
+              " ",
+              "A地区",
+              "B地区"
+            ],
+            "rows": [
+              [
+                "$[20,40)$",
+                "40",
+                "30"
+              ],
+              [
+                "$[40,60)$",
+                "120",
+                "20"
+              ],
+              [
+                "$[60,80)$",
+                "160",
+                "40"
+              ],
+              [
+                "$[80,100]$",
+                "80",
+                "10"
+              ],
+              [
+                "合计",
+                "400",
+                "100"
+              ]
+            ]
+          }
+        }
+      ],
+      "parts": [
+        {
+          "id": "q051_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "采取按组分层随机抽样的方法，从$A$地区抽取的400名用户中抽取10名用户参加座谈活动。求参加座谈的用户中，对公司产品的评分不低于60分的用户有多少名？",
+          "answer": {
+            "source": "question_document",
+            "content": "设从$A$地区抽取的用户中抽取的10名参加座谈的用户中，对公司产品的评分不低于60分的用户有$m$名，则$\\frac{m}{10}=\\frac{240}{400}$，所以$m=6$。",
+            "rubric": [
+              {
+                "content": "求得$m=6$",
+                "score": 4
+              }
+            ]
+          },
+          "pages": [
+            6,
+            7
+          ]
+        },
+        {
+          "id": "q051_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "从（Ⅰ）中参加座谈的且评分不低于60分的用户中随机选取2名用户，求这2名用户的评分恰有1名低于80分的概率；",
+          "answer": {
+            "source": "question_document",
+            "content": "将从（Ⅰ）中参加座谈的且评分不低于60分的6名用户中，评分为$[60,80)$的4名用户编号为1，2，3，4，评分为$[80,100]$的2名用户编号为$a,b$，从6人中随机选取2名用户的样本空间$\\Omega=\\{(1,2),(1,3),(1,4),(1,a),(1,b),(2,3),(2,4),(2,a),(2,b),(3,4),(3,a),(3,b),(4,a),(4,b),(a,b)\\}$。设事件$M=$“这两名用户的评分恰有一名低于80分”，则$M=\\{(1,a),(1,b),(2,a),(2,b),(3,a),(3,b),(4,a),(4,b)\\}$。则$P(M)=\\frac{n(M)}{n(\\Omega)}=\\frac{8}{15}$。所以这两名用户的评分恰有一名低于80分的概率为$\\frac{8}{15}$。",
+            "rubric": [
+              {
+                "content": "求得概率为$\\frac{8}{15}$",
+                "score": 11
+              }
+            ]
+          },
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "q051_p3",
+          "label": "（Ⅲ）",
+          "type": "short_answer",
+          "stem": "若$A$地区用户对该公司产品的评分的平均值为$\\mu_1$，$B$地区用户对该公司产品的评分的平均值为$\\mu_2$，两个地区的所有用户对该公司产品的评分的平均值为$\\mu_0$，试比较$\\mu_0$和$\\frac{\\mu_1+\\mu_2}{2}$的大小，并说明理由。",
+          "answer": {
+            "source": "question_document",
+            "content": "结论1：$\\mu_0>\\frac{\\mu_1+\\mu_2}{2}$，用样本估计总体。\\n方法一：计算$\\mu_1=30\\times\\frac{1}{10}+50\\times\\frac{3}{10}+70\\times\\frac{4}{10}+90\\times\\frac{2}{10}=64$，$\\mu_2=30\\times\\frac{3}{10}+50\\times\\frac{2}{10}+70\\times\\frac{4}{10}+90\\times\\frac{1}{10}=56$，计算$\\mu_0=30\\times\\frac{7}{50}+50\\times\\frac{14}{50}+70\\times\\frac{20}{50}+90\\times\\frac{9}{50}=62.4$。所以$\\mu_0>\\frac{\\mu_1+\\mu_2}{2}$。\\n方法二：依据$A,B$两个地区调查后各组数据的频率对比，易知$\\mu_1>\\mu_2$，因为$A,B$两个地区抽取的样本容量不同$n(A):n(B)=4:1$，所以$\\mu_0=\\frac45\\mu_1+\\frac15\\mu_2>\\frac{\\mu_1+\\mu_2}{2}$。\\n结论2：无法判断$\\mu_0$与$\\frac{\\mu_1+\\mu_2}{2}$的大小关系。\\n理由一：因为样本的抽样具有随机性，样本不一定能完全代表总体，所以无法比较。\\n理由二：因为抽取样本时在两个地区中的抽样的权重不知道，所以无法确定$\\mu_0$的值，所以无法比较。\\n注意：只判断大小，不说明理由不给分。",
+            "rubric": [
+              {
+                "content": "比较大小并说明理由",
+                "score": 14
+              }
+            ]
+          },
+          "pages": [
+            7
+          ]
+        }
+      ],
+      "pages": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "q052",
+      "label": "19",
+      "type": "composite",
+      "stem": "已知抛物线$C:y^2=2px(p>0)$过点$A(1,2)$。",
+      "parts": [
+        {
+          "id": "q052_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求抛物线$C$的方程及其焦点坐标；",
+          "answer": {
+            "source": "question_document",
+            "content": "因为抛物线$C:y^2=2px$经过点$A(1,2)$，所以$2p=4$，即$p=2$。故抛物线$C$的方程为$y^2=4x$，焦点坐标为$(1,0)$。",
+            "rubric": [
+              {
+                "content": "求得抛物线方程及焦点坐标",
+                "score": 5
+              }
+            ]
+          },
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "q052_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "过点$A$的直线$l$与抛物线$C$的另一个交点为$B$，若$\\triangle OAB$的面积为2，其中$O$为坐标原点，求点$B$的坐标。",
+          "answer": {
+            "source": "question_document",
+            "content": "因为$|OA|=\\sqrt{1^2+2^2}=\\sqrt5$，$S_{\\triangle OAB}=2$，所以点$B$到直线$OA$的距离$d=\\frac{2S_{\\triangle OAB}}{|OA|}=\\frac4{\\sqrt5}=\\frac{4\\sqrt5}{5}$。因为直线$OA$的方程为$2x-y=0$，设点$B$坐标为$B(\\frac{t^2}{4},t)$，所以点$B$到直线$OA$的距离又可以表示为$d=\\frac{|2\\times\\frac{t^2}{4}-t|}{\\sqrt{2^2+(-1)^2}}=\\frac{|\\frac{t^2}{2}-t|}{\\sqrt5}=\\frac{|t^2-2t|}{2\\sqrt5}$，所以$|\\frac{t^2}{2}-t|=4$，解得$t=-2$或$t=4$。所以点$B$的坐标为$(1,-2)$或$(4,4)$。",
+            "rubric": [
+              {
+                "content": "求得点$B$的坐标为$(1,-2)$或$(4,4)$",
+                "score": 5
+              }
+            ]
+          },
+          "pages": [
+            7
+          ]
+        }
+      ],
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "q053",
+      "label": "5",
+      "type": "composite",
+      "stem": "（2023·北京石景山·统考一模）已知椭圆$C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$过点$(0,\\sqrt3)$，且离心率为$\\frac{1}{2}$。",
+      "parts": [
+        {
+          "id": "q053_p1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "求椭圆$C$的方程；",
+          "answer": {
+            "source": "question_document",
+            "content": "椭圆$C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$过点$(0,\\sqrt3)$，且离心率为$\\frac12$，所以$\\begin{cases}b=\\sqrt3,\\\\ \\frac{c}{a}=\\frac12,\\\\ a^2=b^2+c^2\\end{cases}$，解得$\\begin{cases}b=\\sqrt3,\\\\ c=1,\\\\ a=2\\end{cases}$，所以椭圆$C$的方程为$\\frac{x^2}{4}+\\frac{y^2}{3}=1$。"
+          },
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "q053_p2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "过点$P(-1,1)$且互相垂直的直线$l_1,l_2$分别交椭圆$C$于$M,N$两点及$S,T$两点。求$\\frac{|PM||PN|}{|PS||PT|}$的取值范围。",
+          "answer": {
+            "source": "question_document",
+            "content": "当直线$l_1$的斜率不存在时，则直线$l_1:x=-1$，代入椭圆方程得$y=\\pm\\frac32$，所以$M(-1,\\frac32),N(-1,-\\frac32)$；直线$l_2:y=1$，代入椭圆方程得$x=\\pm\\frac{2\\sqrt6}{3}$，所以$S(\\frac{2\\sqrt6}{3},1),N(-\\frac{2\\sqrt6}{3},1)$，所以$\\frac{|PM||PN|}{|PS||PT|}=\\frac{|\\frac32-1|\\cdot|-\\frac32-1|}{|\\frac{2\\sqrt6}{3}+1|\\cdot|\\frac{2\\sqrt6}{3}-1|}=\\frac34$；当直线$l_2$的斜率不存在时，同理可得$\\frac{|PM||PN|}{|PS||PT|}=\\frac43$；当直线$l_1,l_2$的斜率均存在，不妨设直线$l_1$的方程为$y=k(x+1)+1$，则直线$l_2$的方程为$y=-\\frac1k(x+1)+1$，$M(x_1,y_1),N(x_2,y_2),S(x_3,y_3),T(x_4,y_4)$，则$\\begin{cases}y=k(x+1)+1,\\\\ \\frac{x^2}{4}+\\frac{y^2}{3}=1\\end{cases}$，消去$y$得$(3+4k^2)x^2+8k(k+1)x+4(k+1)^2-12=0$，$\\Delta>0$恒成立，所以$x_1+x_2=-\\frac{8k(k+1)}{3+4k^2}$，$x_1x_2=\\frac{4(k+1)^2-12}{3+4k^2}$，所以$|PM||PN|=\\sqrt{1+k^2}|x_1+1|\\cdot\\sqrt{1+k^2}|x_2+1|=(1+k^2)|x_1x_2+(x_1+x_2)+1|=(1+k^2)|\\frac{4(k+1)^2-12}{3+4k^2}+\\frac{-8k(k+1)}{3+4k^2}+1|=(1+k^2)\\cdot\\frac5{3+4k^2}$；同理可得，将$k$换成$-\\frac1k$可得$|PS||PT|=[1+(-\\frac1k)^2]\\cdot\\frac5{3+4(-\\frac1k)^2}=(1+\\frac1{k^2})\\cdot\\frac{5k^2}{3k^2+4}$。所以$\\frac{|PM||PN|}{|PS||PT|}=\\frac{(1+k^2)\\cdot\\frac5{3+4k^2}}{(1+\\frac1{k^2})\\cdot\\frac{5k^2}{3k^2+4}}=\\frac{3k^2+4}{3+4k^2}=\\frac{3(4k^2+3)+7}{4(3+4k^2)}=\\frac34+\\frac7{4(3+4k^2)}\\in(\\frac34,\\frac43)$，综上所述，$\\frac{|PM||PN|}{|PS||PT|}$的取值范围是$[\\frac34,\\frac43]$。"
+          },
+          "pages": [
+            7
+          ]
+        }
+      ],
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "q054",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "已知数列$\\{a_n\\}$为无穷多项的等比数列，则“$\\{a_n\\}$无最值”是“$q<-1$”的（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "q055",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "已知数列$\\{a_n\\}$满足$a_{n+2}-a_n=2d(n=1,2,\\cdots)$，其中$d$为常数，则“$a_4-a_1=3d$”是“$\\{a_n\\}$是等差数列”的（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "q056",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "已知$S_n$是数列$\\{a_n\\}$的前$n$项和，则“$S_n=na_n$”是“$\\{a_n\\}$是公比为1的等比数列”的（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "q057",
+      "label": "4",
+      "type": "composite",
+      "stem": [
+        "如图，矩形$ACFE$，$AE=1$，$AE\\perp$平面$ABCD$，$AB//CD$，$\\angle BAD=90^\\circ$，$AB=1$，$CD=2$，平面$ADF$与棱$BE$交于点$G$。再从条件①、条件②、条件③，这三个条件中选择一个作为已知。\\n条件①：$AD=1$；条件②：$AD=2$；条件③：$AD=3$。",
+        {
+          "asset": "a007",
+          "caption": "图"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q057_p1",
+          "label": "（Ⅰ）",
+          "type": "proof",
+          "stem": "求证：$AG//DF$；",
+          "answer": {
+            "source": "question_document",
+            "content": "选择条件①。因为$CD//AB$，$CF//AE$，且$AB\\cap AE=A$，又因为$AB,AE\\subset$平面$ABE$，$CD,CF\\subset$平面$CDF$，所以平面$ABE//$平面$CDF$。又因为$DF\\subset$平面$CDF$，所以$DF//$平面$ABE$。因为$DF\\subset$平面$ADF$，平面$ADF\\cap$平面$ABE=AG$，所以$DF//AG$，即$AG//DF$。"
+          },
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q057_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "求直线$CF$与平面$ADF$夹角的正弦值；",
+          "answer": {
+            "source": "question_document",
+            "content": "选择条件①。因为$AE\\perp$平面$ABCD$，$AB,AD\\subset$平面$ABCD$，所以$AE\\perp AB$，$AE\\perp AD$。又$AB\\perp AD$。如图，以$A$为原点，分别以$AB,AD,AE$所在直线为$x$轴，$y$轴，$z$轴建立空间直角坐标系$A-xyz$，则$A(0,0,0)$，$B(1,0,0)$，$C(2,1,0)$，$D(0,1,0)$，$E(0,0,1)$，$F(2,1,1)$。所以$\\vec{CF}=(0,0,1)$，$\\vec{AD}=(0,1,0)$，$\\vec{DF}=(2,0,1)$。设平面$ADF$的一个法向量为$n=(x,y,z)$，则$\\begin{cases}\\vec{AD}\\cdot n=0,\\\\ \\vec{DF}\\cdot n=0\\end{cases}$，即$\\begin{cases}y=0,\\\\ 2x+z=0\\end{cases}$。不妨令$x=1$，则$y=0$，$z=-2$，所以$n=(1,0,-2)$。$\\cos<\\vec{CF},n>=\\frac{\\vec{CF}\\cdot n}{|\\vec{CF}||n|}=\\frac{-2}{\\sqrt5}=-\\frac{2\\sqrt5}{5}$，所以直线$CF$与平面$ADF$夹角的正弦值为$\\frac{2\\sqrt5}{5}$。"
+          },
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q057_p3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "求$\\frac{BG}{BE}$的值。",
+          "answer": {
+            "source": "question_document",
+            "content": "选择条件①。设$\\vec{BG}=\\lambda\\vec{BE}$，$\\lambda\\in[0,1]$，则$\\vec{BG}=\\lambda(-1,0,1)=(-\\lambda,0,\\lambda)$，$\\vec{AG}=\\vec{AB}+\\vec{BG}=(1,0,0)+(-\\lambda,0,\\lambda)=(1-\\lambda,0,\\lambda)$。又$\\vec{DF}=(2,0,1)$。由（Ⅰ）知$AG//DF$，所以$\\vec{AG}//\\vec{DF}$，所以$\\frac{1-\\lambda}{2}=\\frac{\\lambda}{1}$，解得$\\lambda=\\frac13\\in[0,1]$。所以$\\frac{BG}{BE}=\\frac13$。"
+          },
+          "pages": [
+            8
+          ]
+        }
+      ],
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "q058",
+      "label": "5",
+      "type": "composite",
+      "stem": [
+        "在某地区，某项职业的从业者共约8.5万人，其中约3.4万人患有某种职业病。为了解这种职业病与某项身体指标（检测值为不超过6的正整数）间的关系，依据是否患有职业病，使用分层抽样的方法随机抽取了100名从业者，记录他们该项身体指标的检测值，整理得到如下统计图：",
+        {
+          "asset": "a008",
+          "caption": "图"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q058_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求样本中患病者的人数和图中$a,b$的值；",
+          "answer": {
+            "source": "question_document",
+            "content": "根据分层抽样原则，容量为100的样本中，患病者的人数为$100\\times\\frac{3.4}{8.5}=40$人。$a=1-0.10-0.35-0.25-0.15-0.10=0.05$，$b=1-0.10-0.20-0.30=0.40$。"
+          },
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q058_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "在该指标检测值为4的样本中随机选取2人，求这2人中有患病者的概率；",
+          "answer": {
+            "source": "question_document",
+            "content": "指标检测数据为4的样本中，有患病者$40\\times0.20=8$人，未患病者$60\\times0.15=9$人。设事件$A$为“从中随机选择2人，其中有患病者”，则$P(\\bar A)=\\frac{C_9^2}{C_{17}^2}=\\frac9{34}$，所以$P(A)=1-P(\\bar A)=\\frac{25}{34}$。"
+          },
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q058_p3",
+          "label": "（Ⅲ）",
+          "type": "short_answer",
+          "stem": "某研究机构提出，可以选取常数$X_0=n+0.5(n\\in\\mathbf{N}^*)$，若一名从业者该项身体指标检测值大于$X_0$，则判断其患有这种职业病；若检测值小于$X_0$，则判断其未患有这种职业病。从样本中随机选择一名从业者，按照这种方式判断其是否患有职业病。写出使得判断错误的概率最小的$X_0$的值及相应的概率（只需写出结论）。",
+          "answer": {
+            "source": "question_document",
+            "content": "使得判断错误的概率最小的$X_0=4.5$。当$X_0=4.5$时，判断错误的概率为$\\frac{21}{100}$。"
+          },
+          "pages": [
+            8
+          ]
+        }
+      ],
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "q059",
+      "label": "6",
+      "type": "composite",
+      "stem": [
+        "为迎接2022年北京冬季奥运会，普及冬奥知识，某地区的小学学校联合开展了“冰雪答题王”冬奥知识竞赛活动。现从参加冬奥知识竞赛活动的学生中随机抽取了30名学生，将他们的比赛成绩（单位：分）用茎叶图记录如图：",
+        {
+          "asset": "a009",
+          "caption": "茎叶图"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q059_p1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "求这组数据的中位数；",
+          "answer": {
+            "source": "question_document",
+            "content": "将30个数字从小到大排序：58，60，66，68，69，70，75，75，76，76，76，78，78，78，79，82，84，86，86，86，87，88，90，92，92，95，96，98，98，98。则中位数是$\\frac{79+82}{2}=80.5$。"
+          },
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q059_p2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "从选出的15名女生中随机抽取2人，记其中测试成绩在90分以上的人数为$X$，求$X$的分布列和数学期望；",
+          "answer": {
+            "source": "question_document",
+            "content": "选出的15名女生中90分以上的有3人，则$X$的取值范围为$\\{0,1,2\\}$。$P(X=0)=\\frac{C_{12}^2}{C_{15}^2}=\\frac{22}{35}$，$P(X=1)=\\frac{C_{12}^1C_3^1}{C_{15}^2}=\\frac{12}{35}$，$P(X=2)=\\frac{C_3^2}{C_{15}^2}=\\frac{1}{35}$。故$X$的分布列为：$X$：0，1，2；$P$：$\\frac{22}{35}$，$\\frac{12}{35}$，$\\frac{1}{35}$。$X$的数学期望$E(X)=0\\times\\frac{22}{35}+1\\times\\frac{12}{35}+2\\times\\frac{1}{35}=\\frac{2}{5}$。"
+          },
+          "pages": [
+            8,
+            9
+          ]
+        },
+        {
+          "id": "q059_p3",
+          "label": "（3）",
+          "type": "short_answer",
+          "stem": "为便于普及冬奥知识，现从每所小学参加冬奥知识竞赛活动的学生中随机选取$m$个人作为冬奥宣传志愿者，要求每所学校的志愿者中至少有1人的“冰雪答题王”的测试成绩在80分以上的概率大于0.99。根据图表中数据，以频率作为概率，给出$m$的最小值。（只需写出结论）",
+          "answer": {
+            "source": "question_document",
+            "content": "$m$的最小值为7。根据图表中数据，30人中有15人的成绩在80分以上，由频率估计概率，随机抽取1人，该人成绩在80分以上的概率为$\\frac{15}{30}=\\frac12$。设每所学校的志愿者中至少有1人的“冰雪答题王”的测试成绩在80分以上为事件$A$，则$P(A)=1-(\\frac12)^m>0.99$，则$m\\ge7$。故$m$的最小值为7。"
+          },
+          "pages": [
+            9
+          ]
+        }
+      ],
+      "pages": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "q060",
+      "label": "7",
+      "type": "composite",
+      "stem": "已知函数$f(x)=ax^2+(x^2-2x+2)e^x$。",
+      "parts": [
+        {
+          "id": "q060_p1",
+          "label": "（Ⅰ）",
+          "type": "proof",
+          "stem": "证明：不论$a$取何值，曲线$y=f(x)$均与一条定直线相切，并求出该切线方程；",
+          "answer": {
+            "source": "question_document",
+            "content": "$f'(x)=2ax+(x^2-2x+2+2x-2)e^x=2ax+x^2e^x$。易得$f'(0)=0$，$f(0)=2$均与$a$无关，所以不论$a$取何值，曲线$y=f(x)$都与定直线$y=2$相切。"
+          },
+          "pages": [
+            9
+          ]
+        },
+        {
+          "id": "q060_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "若0为函数$f(x)$的极小值点，求$a$的取值范围；",
+          "answer": {
+            "source": "question_document",
+            "content": "$f'(x)=2ax+x^2e^x=x(2a+xe^x)$。\\n设$g(x)=xe^x$，则$g'(x)=(x+1)e^x$。当$x\\ge-1$时$g'(x)\\ge0$，即函数$g(x)$在$[-1,+\\infty)$上单调递增，且$g(0)=0$。\\n①当$a=0$时$f'(x)=x^2e^x\\ge0$，函数$f(x)$在$R$上单调递增，无极值，不符；\\n②当$a<0$时，由函数$g(x)$的性质可知：存在$x_1>0$，当$x\\in(0,x_1)$时，$f'(x)<0$，函数$f(x)$单调递减，与0为函数$f(x)$的极小值点矛盾，不符；\\n③当$a>0$时，由函数$g(x)$的性质可知：存在$x_2<0$，当$x\\in(x_2,0)$时，$f'(x)<0$，$f(x)$单调递减，又因为当$x\\in(0,+\\infty)$时，$f'(x)>0$，$f(x)$单调递增，所以0为函数$f(x)$的极小值点，符合。\\n综上有$a\\in(0,+\\infty)$。"
+          },
+          "pages": [
+            9
+          ]
+        },
+        {
+          "id": "q060_p3",
+          "label": "（Ⅲ）",
+          "type": "short_answer",
+          "stem": "曲线$y=f(x)$是否存在两个不同的点关于$y$轴对称，若存在，请给出这两个点的坐标及此时$a$的值，若不存在，请说明理由。",
+          "answer": {
+            "source": "question_document",
+            "content": "不存在，理由如下：设$h(x)=(x^2-2x+2)e^x$，由（Ⅱ）可知函数$h(x)$在$R$上单调递增。假设曲线$y=f(x)$存在两个不同的点关于$y$轴对称，设其坐标分别为$(x_0,y_0),(-x_0,y_0)$，其中$x_0\\ne0$。由$f(x_0)=f(-x_0)$得：$h(x_0)=h(-x_0)$，与$h(x)$在$R$上单调递增矛盾，所以曲线$y=f(x)$不存在两个不同的点关于$y$轴对称。"
+          },
+          "pages": [
+            9
+          ]
+        }
+      ],
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "q061",
+      "label": "5",
+      "type": "composite",
+      "stem": "椭圆$C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$的右顶点为$B(2,0)$，离心率为$\\frac{1}{2}$。",
+      "parts": [
+        {
+          "id": "q061_p1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "求椭圆$C$的方程及短轴长；",
+          "answer": {
+            "source": "question_document",
+            "content": "易得椭圆方程为$\\frac{x^2}{4}+\\frac{y^2}{3}=1$，短轴长$2\\sqrt3$。"
+          },
+          "pages": [
+            9
+          ]
+        },
+        {
+          "id": "q061_p2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "已知：过定点$A(2,3)$作直线$l$交椭圆$C$于$D,E$两点，过$E$作$AB$的平行线交直线$DB$于点$F$，设$EF$中点为$G$，直线$BG$与椭圆的另一点交点为$M$，若四边形$BEMF$为平行四边形，求$G$点坐标。",
+          "answer": {
+            "source": "question_document",
+            "content": "由已知，直线$DE$的斜率存在，设直线$DE$为$y=k(x-2)+3$，$E(x_1,y_1),D(x_2,y_2)$。由$\\begin{cases}y=k(x-2)+3,\\\\ 3x^2+4y^2=12\\end{cases}$得$(3+4k^2)x^2+8k(3-2k)x+4(3-2k)^2-12=0$。令$\\Delta=64k^2(3-2k)^2-4(3+4k^2)(4(3-2k)^2-12)>0$，可得$k>\\frac12$。于是$x_1+x_2=-\\frac{8k(3-2k)}{3+4k^2}$，$x_1x_2=\\frac{4(3-2k)^2-12}{3+4k^2}$。直线$DB$方程为$y=\\frac{y_2}{x_2-2}(x-2)$，令$x=x_1$，得$y=\\frac{y_2(x_1-2)}{x_2-2}$，于是$F(x_1,\\frac{y_2(x_1-2)}{x_2-2})$，所以$EF$中点$G(x_1,\\frac{y_1(x_2-2)+y_2(x_1-2)}{2(x_2-2)})$。$k_{BG}=\\frac{y_1(x_2-2)+y_2(x_1-2)}{2(x_2-2)(x_1-2)}=k+\\frac{3(x_1+x_2-4)}{2(x_1x_2-2(x_1+x_2)+4)}=-\\frac12$。于是$GB$直线方程为$y=-\\frac12(x-2)$，由$\\begin{cases}y=-\\frac12(x-2),\\\\ 3x^2+4y^2=12\\end{cases}$可解得$M(-1,\\frac32)$，于是$G(\\frac12,\\frac34)$。此时可得$E(\\frac12,\\pm\\frac{3\\sqrt5}{4})$，$k=2\\pm\\frac{\\sqrt5}{2}$满足$k>\\frac12$，即这样的平行四边形有两个。"
+          },
+          "pages": [
+            9
+          ]
+        }
+      ],
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "q062",
+      "label": "6",
+      "type": "composite",
+      "stem": "椭圆$C:\\frac{x^2}{4}+\\frac{y^2}{3}=1$的左、右焦点分别为$F_1,F_2$，点$D(-4,0)$。",
+      "parts": [
+        {
+          "id": "q062_p1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "过点$D$与椭圆相切的直线为$l$，求$l$的方程；",
+          "answer": {
+            "source": "question_document",
+            "content": "由已知，直线$l$斜率存在，设$l:y=k(x+4)$。联立$\\begin{cases}y=k(x+4),\\\\ 3x^2+4y^2=12\\end{cases}$，消$y$得$3x^2+4k^2(x+4)^2=12$，即$(4k^2+3)x^2+32k^2x+64k^2-12=0$。$\\Delta=32k^2\\cdot32k^2-4(4k^2+3)(64k^2-12)=-144(4k^2-1)$。令$\\Delta=0$，得$k=\\pm\\frac12$。所以$l$的方程为：$x+2y+4=0$或者$x-2y+4=0$。"
+          },
+          "pages": [
+            9,
+            10
+          ]
+        },
+        {
+          "id": "q062_p2",
+          "label": "（2）",
+          "type": "proof",
+          "stem": "过$F_1$且与不垂直坐标轴的直线交椭圆于$A,B$，设直线$AD$与椭圆$C$的另一个交点为$E$，连接$EF$，求证：$F_1D$平分$\\angle BF_1E$。",
+          "answer": {
+            "source": "question_document",
+            "content": "设$DA:y=k(x+4)$，$E(x_1,y_1),A(x_2,y_2)$，则当$\\Delta>0$时，$\\begin{cases}x_1+x_2=-\\frac{32k^2}{4k^2+3},\\\\ x_1\\cdot x_2=\\frac{64k^2-12}{4k^2+3}\\end{cases}$。此时：$k_{F_1A}+k_{F_1E}=\\frac{y_1}{x_1+1}+\\frac{y_2}{x_2+1}=\\frac{k(x_1+4)}{x_1+1}+\\frac{k(x_2+4)}{x_2+1}=\\frac{k(x_1+4)(x_2+1)+k(x_2+4)(x_1+1)}{(x_1+1)(x_2+1)}=\\frac{k[2x_1x_2+5(x_1+x_2)+8]}{(x_1+1)(x_2+1)}=\\frac{k[2\\frac{64k^2-12}{4k^2+3}-5\\frac{32k^2}{4k^2+3}+8]}{(x_1+1)(x_2+1)}=0$。所以：$\\angle DF_1E=\\angle AF_1F_2$，$F_1D$平分$\\angle BF_1E$。"
+          },
+          "pages": [
+            10
+          ]
+        }
+      ],
+      "pages": [
+        9,
+        10
+      ]
+    },
+    {
+      "id": "q063",
+      "label": "4",
+      "type": "composite",
+      "stem": "已知$\\triangle ABC$的内角$A,B,C$的对边分别为$a,b,c$，且$\\sqrt3\\sin(B+\\frac{\\pi}{6})=-\\cos(B+\\frac{\\pi}{6})$。",
+      "parts": [
+        {
+          "id": "q063_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求$\\angle B$的值；",
+          "answer": {
+            "source": "question_document",
+            "content": "由$\\sqrt3\\sin(B+\\frac{\\pi}{6})=-\\cos(B+\\frac{\\pi}{6})$，得$\\tan(B+\\frac{\\pi}{6})=-\\frac{\\sqrt3}{3}$。因为$B\\in(0,\\pi)$，所以$B=\\frac{2\\pi}{3}$。"
+          },
+          "pages": [
+            9
+          ]
+        },
+        {
+          "id": "q063_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "给出以下三个条件：①$a^2-b^2+c^2+3c=0$；②$a=\\sqrt3,b=1$；③$S_{\\triangle ABC}=\\frac{15\\sqrt3}{4}$。这三个条件中仅有两个正确，请选出正确的条件并回答下面的问题：（ⅰ）求$\\sin A$的值；（ⅱ）求$\\angle ABC$的角平分线$BD$的长。",
+          "answer": {
+            "source": "question_document",
+            "content": "显然$B>A$，所以$b>a$，所以条件②错误，所以①③正确。\\n（ⅰ）由③可得$S_{\\triangle ABC}=\\frac12ac\\sin B=\\frac{15\\sqrt3}{4}$，所以$ac=15$。由①可得$\\cos B=\\frac{a^2+c^2-b^2}{2ac}=\\frac{-3c}{2ac}=\\frac{-3}{2a}=-\\frac12$，所以$a=3$，$c=5$。代入$a^2-b^2+c^2+3c=0$，解得$b=7$。由$\\frac{a}{\\sin A}=\\frac{b}{\\sin B}$，解得$\\sin A=\\frac{3\\sqrt3}{14}$。\\n（ⅱ）由正弦定理$\\frac{AD}{\\sin60^\\circ}=\\frac{AB}{\\sin\\angle ADB}$，$\\frac{CD}{\\sin60^\\circ}=\\frac{BC}{\\sin\\angle BDC}$，所以$\\frac{AD}{CD}=\\frac{AB}{BC}$，解得$AD=\\frac{35}{8}$。在$\\triangle ADB$中，由正弦定理$\\frac{BD}{\\sin A}=\\frac{AD}{\\sin60^\\circ}$，所以$BD=\\frac{15}{8}$。"
+          },
+          "pages": [
+            9
+          ]
+        }
+      ],
+      "pages": [
+        9
+      ]
+    }
+  ]
+}

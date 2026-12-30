@@ -1,0 +1,622 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2024|三模|北京五十五中|数学|三模",
+    "title": "2024北京五十五中高三三模数学试题及答案",
+    "year": 2024,
+    "kind": "三模",
+    "subject": "数学",
+    "district": "东城",
+    "school": "北京五十五中",
+    "variant": "三模",
+    "academic_year": "2023-2024"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2024/三模/math-2024-mock3-dongcheng-school-beijingwushiwuzhong.pdf",
+    "page_count": 7,
+    "sha256": "e3ad96e299c89d11ce72d13c95e65ba3319fc8e78c3cb0d29fe7c5a9d0795d00"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "卷头标“本试卷共8页”，PDF实际7页；第1—6页为试题（页脚标第1—6页，共6页），第7页为北京高考在线广告页，未转录。",
+      "源PDF第4页第17题数据表以结构化 table 转录；空白单元格以“______”占位，原表合并的类别单元格已按行重复填写。",
+      "第18题配图引用候选资产 a_s01_p005_f01。",
+      "本卷没有答案或评分参考来源，故所有题目均未写答案。",
+      "已剔除北京高考在线、京考一点通、bjgkzx、gaokzx、扫码、关注等水印和广告噪声。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "fc39e15e7481f10d0c709c70d91e0b3f3948da1c68b65887a6f55a74d218db6e",
+      "page": 5,
+      "bbox": [
+        287.3,
+        195.4,
+        448.5,
+        330.5
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "若全集 $U=\\mathbf{R}$，$A=\\{x\\mid x<1\\}$，$B=\\{x\\mid x^2+3x+2>0\\}$，则",
+      "options": [
+        {
+          "key": "A",
+          "content": "$A\\subseteq B$"
+        },
+        {
+          "key": "B",
+          "content": "$B\\subseteq A$"
+        },
+        {
+          "key": "C",
+          "content": "$B\\subseteq\\complement_U A$"
+        },
+        {
+          "key": "D",
+          "content": "$\\complement_U A\\subseteq B$"
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知复数 $1+i=\\dfrac{i-2}{z}$，则 $\\overline{z}$ 在复平面上对应的点位于",
+      "options": [
+        {
+          "key": "A",
+          "content": "第一象限"
+        },
+        {
+          "key": "B",
+          "content": "第二象限"
+        },
+        {
+          "key": "C",
+          "content": "第三象限"
+        },
+        {
+          "key": "D",
+          "content": "第四象限"
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "设 $0<a<b$，则下列不等式中正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$a<b<\\sqrt{ab}<\\dfrac{a+b}{2}$"
+        },
+        {
+          "key": "B",
+          "content": "$a<\\sqrt{ab}<\\dfrac{a+b}{2}<b$"
+        },
+        {
+          "key": "C",
+          "content": "$a<\\sqrt{ab}<b<\\dfrac{a+b}{2}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\sqrt{ab}<a<\\dfrac{a+b}{2}<b$"
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "直线 $l$ 过抛物线 $y^2=2x$ 的焦点 $F$，且 $l$ 与该抛物线交于不同的两点 $A(x_1,y_1)$，$B(x_2,y_2)$．若 $x_1+x_2=3$，则弦 $AB$ 的长是",
+      "options": [
+        {
+          "key": "A",
+          "content": "4"
+        },
+        {
+          "key": "B",
+          "content": "5"
+        },
+        {
+          "key": "C",
+          "content": "6"
+        },
+        {
+          "key": "D",
+          "content": "8"
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知 $A(-1,0)$，$B(1,0)$，若直线 $y=k(x-3)$ 上存在点 $P$ 使得 $\\angle APB=90^\\circ$，则实数 $k$ 的取值范围为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\left[-\\dfrac{\\sqrt2}{4},\\dfrac{\\sqrt2}{4}\\right]$"
+        },
+        {
+          "key": "B",
+          "content": "$\\left[-\\dfrac{\\sqrt2}{4},0\\right)\\cup\\left(0,\\dfrac{\\sqrt2}{4}\\right]$"
+        },
+        {
+          "key": "C",
+          "content": "$\\left(-\\dfrac{\\sqrt3}{3},\\dfrac{\\sqrt3}{3}\\right)$"
+        },
+        {
+          "key": "D",
+          "content": "$\\left(-\\infty,-\\dfrac{\\sqrt2}{4}\\right]\\cup\\left[\\dfrac{\\sqrt2}{4},+\\infty\\right)$"
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "若点 $M\\left(\\cos\\dfrac{5\\pi}{6},\\sin\\dfrac{5\\pi}{6}\\right)$ 在角 $\\alpha$ 的终边上，则 $\\tan 2\\alpha=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\dfrac{\\sqrt3}{3}$"
+        },
+        {
+          "key": "B",
+          "content": "$-\\dfrac{\\sqrt3}{3}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\sqrt3$"
+        },
+        {
+          "key": "D",
+          "content": "$-\\sqrt3$"
+        }
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "在 $\\triangle ABC$ 中，内角 $A,B,C$ 所对的边分别为 $a,b,c$，若 $a\\sin A=c\\sin C+(b-c)\\sin B$，角 $A$ 的角平分线交 $BC$ 于点 $D$，且 $AD=2\\sqrt3,c=3b$，则 $a$ 的值为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\dfrac{7}{2}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\dfrac{4\\sqrt7}{3}$"
+        },
+        {
+          "key": "C",
+          "content": "3"
+        },
+        {
+          "key": "D",
+          "content": "$\\dfrac{8\\sqrt7}{3}$"
+        }
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知函数 $f(x)=\\begin{cases}x^2-ax+2,&x\\ge a\\\\|x+a|,&x<a\\end{cases}$，若对任意正数 $k$，关于 $x$ 的方程 $f(x)=k$ 恰有两个不相等的实数根，则满足条件的实数 $a$ 有",
+      "options": [
+        {
+          "key": "A",
+          "content": "0个"
+        },
+        {
+          "key": "B",
+          "content": "1个"
+        },
+        {
+          "key": "C",
+          "content": "2个"
+        },
+        {
+          "key": "D",
+          "content": "无数个"
+        }
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知公比不为1的等比数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，$m,r,t\\in\\mathbf{N}^*$，记 $p:S_m,S_r,S_t$ 为等差数列；$q$：对于任意的自然数 $k$，$a_{m+k},a_{r+k},a_{t+k}$ 为等差数列，则 $p$ 是 $q$ 的",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "中国古代近似计算方法源远流长，早在八世纪，我国著名数学家、天文学家张隧（法号：一行）为编制《大衍历》发明了一种近似计算的方法——二次插值算法（又称一行算法，牛顿也创造了此算法，但是比我国张隧晚了上千年）：函数 $y=f(x)$ 在 $x=x_1$，$x=x_2$，$x=x_3$（$x_1<x_2<x_3$）处的函数值分别为 $y_1=f(x_1)$，$y_2=f(x_2)$，$y_3=f(x_3)$，则在区间 $[x_1,x_3]$ 上 $f(x)$ 可以用二次函数来近似代替：$$f(x)=y_1+k_1(x-x_1)+k_2(x-x_1)(x-x_2)，$$其中 $k_1=\\dfrac{y_2-y_1}{x_2-x_1}$，$k=\\dfrac{y_3-y_2}{x_3-x_2}$，$k_2=\\dfrac{k-k_1}{x_3-x_1}$，若令 $x_1=0$，$x_2=\\dfrac{\\pi}{2}$，$x_3=\\pi$，请依据上述算法，估算 $\\sin\\dfrac{2\\pi}{5}$ 是（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\dfrac{3}{5}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\dfrac{16}{25}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\dfrac{17}{25}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\dfrac{24}{25}$"
+        }
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "已知函数 $f(x)=\\log_3 x$．若正数 $a,b$ 满足 $\\dfrac{a}{b}=\\dfrac{1}{9}$，则 $f(a)-f(b)=$______．",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "在二项式 $(\\sqrt{2}+x)^9$ 的展开式中，常数项是______，系数为有理数的项的个数是______．",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "已知菱形 $ABCD$ 的边长为1，$\\angle BAD=60^\\circ$，$\\overrightarrow{AP}=\\lambda\\overrightarrow{AB}(\\lambda>0)$．当 $\\lambda=\\dfrac12$ 时，$\\overrightarrow{AC}\\cdot\\overrightarrow{PD}=$______；当 $\\overrightarrow{AP}\\cdot\\overrightarrow{DP}$ 取得最小值时，$\\lambda=$______．",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "已知两点 $F_1(-1,0)$，$F_2(1,0)$．点 $P(\\cos\\theta,\\sin\\theta)$ 满足 $|PF_1|-|PF_2|=\\sqrt2$，则 $\\triangle PF_1F_2$ 的面积是______；$\\theta$ 的一个取值为______．",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "在数列 $\\{x_n\\}$ 中，$x_1=1,x_2=2$．设向量 $\\boldsymbol{a}_n=(x_n,x_{n+1})$，已知 $\\boldsymbol{a}_n\\cdot(\\boldsymbol{a}_{n+1}-\\boldsymbol{a}_n)=0(n=1,2,\\cdots)$，给出下列四个结论：① $x_3=3$；② $\\forall n\\in\\mathbf{N}^*,x_n>0$；③ $\\forall n\\in\\mathbf{N}^*,x_{n+1}\\ne x_n$；④ $\\forall n\\in\\mathbf{N}^*,x_{n+2}>x_n$．其中所有正确结论的序号是______．",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "score": 13,
+      "stem": "已知函数 $f(x)=\\sin\\left(x-\\dfrac{\\pi}{4}\\right)$．",
+      "parts": [
+        {
+          "id": "q016-p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "若 $f(x_0)=\\dfrac12$，$x_0\\in[0,2\\pi]$，求 $x_0$ 的值；"
+        },
+        {
+          "id": "q016-p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "设 $g(x)=f(x)\\cos x$，求 $g(x)$ 在区间 $\\left[0,\\dfrac{\\pi}{2}\\right]$ 上的最大值和最小值．"
+        }
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "score": 13,
+      "stem": [
+        "某地区教育研究部门为了解当前本地区中小学教师在教育教学中运用人工智能的态度、经验、困难等情况，从该地区2000名中小学教师中随机抽取100名进行了访谈．在整理访谈结果的过程中，统计他们对“人工智能助力教学”作用的认识，得到的部分数据如下表所示：",
+        {
+          "table": {
+            "caption": "对“人工智能助力教学”作用的认识（部分数据）",
+            "header": [
+              "人数／类别／观点",
+              " ",
+              "没有帮助",
+              "有一些帮助",
+              "很有帮助",
+              "合计"
+            ],
+            "rows": [
+              [
+                "性别",
+                "男",
+                "2",
+                "10",
+                "______",
+                "20"
+              ],
+              [
+                "性别",
+                "女",
+                "______",
+                "35",
+                "40",
+                "80"
+              ],
+              [
+                "年龄",
+                "40岁以下（含40岁）",
+                "1",
+                "______",
+                "35",
+                "______"
+              ],
+              [
+                "年龄",
+                "40岁以上",
+                "6",
+                "26",
+                "______",
+                "45"
+              ]
+            ]
+          }
+        },
+        "假设用频率估计概率，且每位教师对“人工智能助力教学”作用的认识相互独立．"
+      ],
+      "parts": [
+        {
+          "id": "q017-p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "估计该地区中小学教师中认为人工智能对于教学“没有帮助”的人数；"
+        },
+        {
+          "id": "q017-p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "现按性别进行分层抽样，从该地区抽取了5名教师，求这5名教师中恰有1人认为人工智能对于教学“很有帮助”的概率；"
+        },
+        {
+          "id": "q017-p3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "对受访教师关于“人工智能助力教学”的观点进行赋分：“没有帮助”记0分，“有一些帮助”记2分，“很有帮助”记4分．统计受访教师的得分，将这100名教师得分的平均值记为 $\\mu_0$，其中年龄在40岁以下（含40岁）教师得分的平均值记为 $\\mu_1$，年龄在40岁以上教师得分的平均值记为 $\\mu_2$，请直接写出 $\\mu_0,\\mu_1,\\mu_2$ 的大小关系．（结论不要求证明）"
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "score": 14,
+      "stem": [
+        "如图，在四棱锥 $P-ABCD$ 中，底面 $ABCD$ 是边长为2的菱形，$\\angle ABC=60^\\circ$，$PA=PC$，$M$ 为 $PA$ 中点，$PC=3NC$．",
+        {
+          "asset": "a001",
+          "caption": "第18题图"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q018-p1",
+          "label": "（Ⅰ）",
+          "type": "proof",
+          "stem": "设平面 $PAB\\cap$ 平面 $PCD=l$，求证：$AB\\parallel l$；"
+        },
+        {
+          "id": "q018-p2",
+          "label": "（Ⅱ）",
+          "type": "composite",
+          "stem": "从条件①，条件②，条件③中选择两个作为已知，使四棱锥 $P-ABCD$ 存在且唯一确定．条件①：平面 $PAC\\perp$ 平面 $ABCD$；条件②：$PB=PD$；条件③：四棱锥 $P-ABCD$ 的体积为 $\\dfrac{4\\sqrt3}{3}$．",
+          "parts": [
+            {
+              "id": "q018-p2-i",
+              "label": "（i）",
+              "type": "calculation",
+              "stem": "求平面 $MND$ 与平面 $ABCD$ 所成角的余弦值；"
+            },
+            {
+              "id": "q018-p2-ii",
+              "label": "（ii）",
+              "type": "calculation",
+              "stem": "平面 $MND$ 交直线 $PB$ 于点 $Q$，求线段 $PQ$ 的长度．"
+            }
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知椭圆 $C:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1(a>b>0)$ 过点 $C\\left(1,\\dfrac32\\right)$，右焦点为 $F(1,0)$．",
+      "parts": [
+        {
+          "id": "q019-p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求椭圆 $C$ 的方程；"
+        },
+        {
+          "id": "q019-p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "过点 $F$ 的直线 $l$（不与 $x$ 轴重合）交椭圆 $C$ 于点 $M$、$N$，点 $A$ 是右顶点，直线 $MA$、$NA$ 分别与直线 $x=4$ 交于点 $P$、$Q$，求 $\\angle PFQ$ 的大小．"
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知 $f(x)=(x+1)e^{kx}$．",
+      "parts": [
+        {
+          "id": "q020-p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "若 $k=1$，求 $f(x)$ 在 $(0,f(0))$ 处的切线方程；"
+        },
+        {
+          "id": "q020-p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "设 $g(x)=f'(x)$，求 $g(x)$ 的单调递增区间；"
+        },
+        {
+          "id": "q020-p3",
+          "label": "（Ⅲ）",
+          "type": "proof",
+          "stem": "证明：当 $k>0$ 时，$\\forall m,n\\in(0,+\\infty)$，$f(m+n)+1>f(m)+f(n)$．"
+        }
+      ],
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知 $\\{a_n\\}$ 和 $\\{b_n\\}$ 是各项均为正整数的无穷数列，如果同时满足下面两个条件：① $\\{a_n\\}$ 和 $\\{b_n\\}$ 都是递增数列；② $\\{a_n\\}$ 中任意两个不同的项的和不是 $\\{b_n\\}$ 中的项．则称 $\\{a_n\\}$ 被 $\\{b_n\\}$ 屏蔽，记作 $\\{a_n\\}\\propto\\{b_n\\}$．",
+      "parts": [
+        {
+          "id": "q021-p1",
+          "label": "（1）",
+          "type": "composite",
+          "stem": "若 $a_n=2n-1$，$b_n=2n$．",
+          "parts": [
+            {
+              "id": "q021-p1-i",
+              "label": "（i）",
+              "type": "proof",
+              "stem": "判断 $\\{a_n\\}\\propto\\{b_n\\}$ 是否成立，并说明理由；"
+            },
+            {
+              "id": "q021-p1-ii",
+              "label": "（ii）",
+              "type": "proof",
+              "stem": "判断 $\\{b_n\\}\\propto\\{a_n\\}$ 是否成立，并说明理由．"
+            }
+          ]
+        },
+        {
+          "id": "q021-p2",
+          "label": "（2）",
+          "type": "proof",
+          "stem": "设 $\\{b_n\\}$ 是首项为正偶数，公差是2的无穷等差数列，判断是否存在数列 $\\{a_n\\}$，使得 $\\{a_n\\}\\propto\\{b_n\\}$．如果存在，写出一个符合要求的数列 $\\{a_n\\}$；如果不存在，说明理由；"
+        },
+        {
+          "id": "q021-p3",
+          "label": "（3）",
+          "type": "proof",
+          "stem": "设 $\\{b_n\\}$ 是取值于正整数集的无穷递增数列，且对任意正整数 $M$，存在正整数 $f(M)$，使得 $b_{f(M)+1}-b_{f(M)}\\ge M$．证明：存在数列 $\\{a_n\\}$，使得 $\\{a_n\\}\\propto\\{b_n\\}$．"
+        }
+      ],
+      "pages": [
+        6
+      ]
+    }
+  ]
+}

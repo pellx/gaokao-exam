@@ -1,0 +1,905 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2026|一模|房山|数学|",
+    "title": "2026北京房山高三一模数学试题及答案",
+    "year": 2026,
+    "kind": "一模",
+    "subject": "数学",
+    "district": "房山",
+    "academic_year": "2025-2026"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2026/一模/math-2026-mock1-fangshan.pdf",
+    "page_count": 11,
+    "sha256": "9df390f6696bd0b517d5f922fa8616b7bfb4082ecfdafd44d70e04bfe1ca138f"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "核对第1-10页试题与参考答案，第11页平台广告已剔除；PDF共11页，原卷页脚标注共10页。",
+      "第18题数据表已按第3页页图逐格核对；第17题条件③在参考答案中未列出解答。",
+      "第15题与第17题配图已引用；参考答案页中的坐标系图、函数图、椭圆图未引用。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "3d228561e068f2da929443d45092a356059a43aea404d576a6c5fcaaf8be1710",
+      "page": 2,
+      "bbox": [
+        524.1,
+        998.3,
+        682.4,
+        1148.2
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "a0a13ceca572ea772939db4e3f4a16a9f332ea9ecd64fe6e6a83e0c9a80e962e",
+      "page": 3,
+      "bbox": [
+        540.2,
+        575.3,
+        717.8,
+        713.8
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知集合 $M=\\{x\\mid -5<x<3\\}$，$N=\\{x\\mid x^2<16\\}$，则集合 $M\\cap N=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\{x\\mid -4<x<3\\}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\{x\\mid -5<x<3\\}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\{x\\mid -4<x<4\\}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\{x\\mid -5<x<4\\}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "若复数 $z$ 满足 $i\\cdot z=1+i$，则 $|z|=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$1$"
+        },
+        {
+          "key": "B",
+          "content": "$2$"
+        },
+        {
+          "key": "C",
+          "content": "$\\sqrt{2}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\frac{\\sqrt{2}}{2}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "$(1+x)^6$ 的二项展开式中的一项是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$x^2$"
+        },
+        {
+          "key": "B",
+          "content": "$15x^3$"
+        },
+        {
+          "key": "C",
+          "content": "$6x^2$"
+        },
+        {
+          "key": "D",
+          "content": "$20x^3$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "若直线 $2x-my+6=0$ 是圆 $(x-1)^2+(y-2)^2=4$ 的一条对称轴，则实数 $m=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$2$"
+        },
+        {
+          "key": "B",
+          "content": "$4$"
+        },
+        {
+          "key": "C",
+          "content": "$6$"
+        },
+        {
+          "key": "D",
+          "content": "$8$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "若 $\\{a_n\\}$ 是以 $d$ 为公差的等差数列，$b_n=-2a_n+1(n\\in\\mathbf{N}^{*})$，则等差数列 $\\{b_n\\}$ 的公差为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-2$"
+        },
+        {
+          "key": "B",
+          "content": "$-2d+1$"
+        },
+        {
+          "key": "C",
+          "content": "$d$"
+        },
+        {
+          "key": "D",
+          "content": "$-2d$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知抛物线 $C:y^2=4x$ 的焦点为 $F$，过点 $F$ 的直线与抛物线交于 $M,N$ 两点，若 $|MF|=2$，则 $|MN|=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$4$"
+        },
+        {
+          "key": "B",
+          "content": "$5$"
+        },
+        {
+          "key": "C",
+          "content": "$6$"
+        },
+        {
+          "key": "D",
+          "content": "$7$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "设 $\\alpha,\\beta$ 是两个不同的平面，$l,m,n$ 是三条不同的直线，$\\alpha\\perp\\beta$，$\\alpha\\cap\\beta=l$，$m\\subset\\alpha$，$n\\subset\\beta$，则“$m\\perp n$”是“$l\\perp m$ 或 $l\\perp n$”的",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "2025年我国新能源汽车产量突破1600万辆。某车企研发了一款新型电池，使用 $t(t\\le15)$ 年后的容量为 $h(t)=0.25e^{-\\lambda t}+0.75$，其中 $\\lambda$ 为常数。已知该电池使用3年后容量衰减为初始（$t=0$ 时）容量的 $90\\%$，若要保证电池容量不低于初始容量的 $80\\%$，则该电池最长可使用约（参考数据：$\\ln3\\approx1.10$，$\\ln5\\approx1.61$）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$7$年"
+        },
+        {
+          "key": "B",
+          "content": "$8$年"
+        },
+        {
+          "key": "C",
+          "content": "$9$年"
+        },
+        {
+          "key": "D",
+          "content": "$10$年"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "设 $0<a<1$，函数 $f(x)=\\begin{cases}a(x+2),&x<-a,\\\\\\sqrt{a^2-x^2},&-a\\le x\\le a,\\\\-a(x-2),&x>a.\\end{cases}$ 则 $f(x)$",
+      "options": [
+        {
+          "key": "A",
+          "content": "是偶函数，且有最大值"
+        },
+        {
+          "key": "B",
+          "content": "是偶函数，且没有最大值"
+        },
+        {
+          "key": "C",
+          "content": "是奇函数，且有最大值"
+        },
+        {
+          "key": "D",
+          "content": "是奇函数，且没有最大值"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知平面直角坐标系 $xOy$ 中，$\\overrightarrow{OA}\\cdot\\overrightarrow{OB}=0$，$|\\overrightarrow{AB}|=2$，$C(3,4)$，则 $\\overrightarrow{CA}\\cdot\\overrightarrow{CB}$ 的取值范围是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$[15,35]$"
+        },
+        {
+          "key": "B",
+          "content": "$[-15,35]$"
+        },
+        {
+          "key": "C",
+          "content": "$[16,36]$"
+        },
+        {
+          "key": "D",
+          "content": "$[-16,36]$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "双曲线 $\\frac{x^2}{9}-\\frac{y^2}{7}=1$ 的离心率为______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$\\frac{4}{3}$"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "在平面直角坐标系 $xOy$ 中，角 $\\alpha$ 以 $Ox$ 为始边，终边过点 $M\\left(\\frac{1}{2},\\frac{\\sqrt{3}}{2}\\right)$，则 $\\sin\\alpha=$______；将点 $M$ 绕着原点 $O$ 逆时针旋转 $\\frac{\\pi}{3}$ 得到点 $N$，则点 $N$ 的纵坐标为______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$\\frac{\\sqrt{3}}{2}$",
+          "$\\frac{\\sqrt{3}}{2}$"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "人工智能在社会生活中的应用越来越广泛，某AI科技公司开发了一套人机交互软件，它会针对用户输入的问题从数据库中自动检索并生成答案。统计表明，当输入的问题无语法错误时，软件生成正确答案的概率为 $0.8$；当输入的问题存在语法错误时，软件生成正确答案的概率为 $0.3$，且每次生成答案相互独立。已知某用户每次输入的问题无语法错误的概率为 $0.9$，估计对于该用户此软件生成正确答案的概率为______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$0.75$"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "设函数 $f(x)=\\cos\\left(\\omega x-\\frac{\\pi}{3}\\right)(\\omega>0)$，若 $f(x)$ 在区间 $(0,\\pi)$ 上有且只有一条对称轴，则 $\\omega$ 的一个取值为______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$1$（答案不唯一）"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": [
+        "如图，在正方体 $ABCD-A_1B_1C_1D_1$ 中，$|AB|=2$，点 $E$ 满足 $\\overrightarrow{AE}=x\\overrightarrow{AB}+y\\overrightarrow{AD_1}(0\\le x\\le1,0\\le y\\le1)$，$F$ 为 $AB$ 的中点，给出下列四个结论：",
+        {
+          "asset": "a001",
+          "caption": "图"
+        },
+        "①若 $|AE|=|CE|$，则点 $E$ 的轨迹的长度为 $2\\sqrt{3}$；②若 $CE\\perp BD_1$，则点 $E$ 的轨迹的长度为 $\\sqrt{6}$；③若 $|AE|+|BE|=6$，则 $|EF|$ 的最小值为 $2\\sqrt{2}$；④若 $|AE|-|BE|=1$，则 $|EF|$ 的最小值为 $1$。其中正确结论的序号是______。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "①②③"
+        ]
+      },
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "score": 13,
+      "stem": "已知函数 $f(x)=2\\sqrt{3}\\sin x\\cos x-\\cos2x$。",
+      "pages": [
+        3
+      ],
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求 $f(x)$ 的最小正周期和值域；",
+          "answer": {
+            "source": "question_document",
+            "content": "最小正周期为 $\\pi$，值域为 $[-2,2]$。",
+            "rubric": [
+              {
+                "content": "$f(x)=\\sqrt{3}\\sin2x-\\cos2x=2\\sin\\left(2x-\\frac{\\pi}{6}\\right)$，故最小正周期 $T=\\frac{2\\pi}{2}=\\pi$；由 $-1\\le\\sin\\left(2x-\\frac{\\pi}{6}\\right)\\le1$，得值域为 $[-2,2]$。",
+                "score": 6
+              }
+            ]
+          },
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q016_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "设 $\\triangle ABC$ 中，$f(B)=2$，$a=5$，$b=7$，求 $\\triangle ABC$ 的面积。",
+          "answer": {
+            "source": "question_document",
+            "content": "$B=\\frac{\\pi}{3}$，$c=8$，$S_{\\triangle ABC}=10\\sqrt{3}$。",
+            "rubric": [
+              {
+                "content": "由 $f(B)=2$ 得 $2\\sin\\left(2B-\\frac{\\pi}{6}\\right)=2$，结合 $0<B<\\pi$ 得 $B=\\frac{\\pi}{3}$；由余弦定理得 $7^2=5^2+c^2-2\\times5\\times c\\cos\\frac{\\pi}{3}$，即 $c^2-5c-24=0$，解得 $c=8$（$c=-3$ 舍）；所以面积 $S=\\frac12 ac\\sin B=\\frac12\\times5\\times8\\times\\frac{\\sqrt3}{2}=10\\sqrt3$。",
+                "score": 13
+              }
+            ]
+          },
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "score": 14,
+      "stem": [
+        "如图，在五面体 $ABCDEF$ 中，$ABCD$ 为正方形，$CDEF$ 为矩形，$AD=3$，$DE=2$。",
+        {
+          "asset": "a002",
+          "caption": "图"
+        }
+      ],
+      "pages": [
+        3
+      ],
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "（Ⅰ）",
+          "type": "proof",
+          "stem": "求证：$BF\\parallel$ 平面 $ACE$；",
+          "answer": {
+            "source": "question_document",
+            "content": "$BF\\parallel$ 平面 $ACE$。",
+            "rubric": [
+              {
+                "content": "由 $ABCD$ 为正方形得 $AB\\parallel CD$ 且 $AB=CD$；由 $CDEF$ 为矩形得 $CD\\parallel EF$ 且 $CD=EF$，故 $AB\\parallel EF$ 且 $AB=EF$，四边形 $ABFE$ 是平行四边形，所以 $AE\\parallel BF$。又 $AE\\subset$ 平面 $ACE$，$BF\\not\\subset$ 平面 $ACE$，所以 $BF\\parallel$ 平面 $ACE$。",
+                "score": 6
+              }
+            ]
+          },
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q017_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "再从条件①、条件②、条件③这三个条件中选择一个作为已知，使五面体 $ABCDEF$ 存在且唯一确定，求直线 $AB$ 与平面 $AEC$ 所成角的正弦值。条件①：$DE\\perp AC$；条件②：$AE=EC$；条件③：$\\tan\\angle DAE=\\frac{2}{3}$。注：如果选择的条件不符合要求，第（Ⅱ）问得 $0$ 分；如果选择多个符合要求的条件分别解答，按第一个解答计分。",
+          "answer": {
+            "source": "question_document",
+            "content": "选择条件①或条件②，均可求得直线 $AB$ 与平面 $AEC$ 所成角的正弦值为 $\\frac{2\\sqrt{17}}{17}$。参考答案未列出条件③的解答。",
+            "rubric": [
+              {
+                "content": "选择条件①：由 $DE\\perp AC$、$DE\\perp DC$ 得 $DE\\perp$ 平面 $ABCD$，故 $DE\\perp AD$，且 $DE,AD,DC$ 两两垂直。建立空间直角坐标系 $D-xyz$，得 $A(3,0,0),B(3,3,0),C(0,3,0),E(0,0,2)$，$\\overrightarrow{AC}=(-3,3,0)$，$\\overrightarrow{AE}=(-3,0,2)$，$\\overrightarrow{AB}=(0,3,0)$；平面 $ACE$ 的法向量可取 $\\boldsymbol n=(2,2,3)$；故 $\\sin\\theta=|\\cos\\langle\\overrightarrow{AB},\\boldsymbol n\\rangle|=\\frac{|\\overrightarrow{AB}\\cdot\\boldsymbol n|}{|\\overrightarrow{AB}||\\boldsymbol n|}=\\frac{6}{3\\sqrt{17}}=\\frac{2\\sqrt{17}}{17}$。选择条件②可化得与条件①相同的垂直关系，接下来同条件①。",
+                "score": 14
+              }
+            ]
+          },
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "score": 13,
+      "stem": [
+        "消费者信心指数是反映消费者信心强弱的指标。某市为了解消费者对于当前经济生活的评价以及对未来一段时期经济前景的预期，在全市范围内抽取2000名城乡居民进行调查，并运用数学方法对调查数据进行量化处理，编制成消费者信心指数。该市2023—2025年各季度消费者信心指数数据如下：",
+        {
+          "table": {
+            "caption": "该市2023—2025年各季度消费者信心指数",
+            "header": [
+              " ",
+              "第一季度",
+              "第二季度",
+              "第三季度",
+              "第四季度"
+            ],
+            "rows": [
+              [
+                "2023年消费者信心指数",
+                "115.1",
+                "114.6",
+                "109.0",
+                "108.4"
+              ],
+              [
+                "2024年消费者信心指数",
+                "108.4",
+                "105.9",
+                "95.5",
+                "94.7"
+              ],
+              [
+                "2025年消费者信心指数",
+                "99.1",
+                "95.3",
+                "95.8",
+                "103.3"
+              ]
+            ]
+          }
+        },
+        "消费者信心指数越大，表明消费者信心越强。信心指数 $t\\in[0,100)$ 时，消费者信心处于弱信心区间，信心指数 $t\\in[100,200)$ 时，消费者信心处于强信心区间。假设每个季度消费者信心指数相互独立，用频率估计概率。"
+      ],
+      "pages": [
+        3
+      ],
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "从上述12个季度中随机抽取1个季度，估计该季度消费者信心处于强信心区间的概率；",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{7}{12}$。",
+            "rubric": [
+              {
+                "content": "记事件 $A$ 为“从上述12个季度中随机抽取1个季度，该季度消费者信心处于强信心区间”。12个季度中处于强信心区间的有2023年4个、2024年2个、2025年1个，共7个；估计 $P(A)=\\frac{7}{12}$。",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q018_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "从2024年和2025年各随机抽取1个季度，记这2个季度中消费者信心处于强信心区间的个数为 $X$，求 $X$ 的分布列和数学期望；",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "所以 $X$ 的分布列为：",
+              {
+                "table": {
+                  "header": [
+                    "$X$",
+                    "0",
+                    "1",
+                    "2"
+                  ],
+                  "rows": [
+                    [
+                      "$P$",
+                      "$\\frac{3}{8}$",
+                      "$\\frac{1}{2}$",
+                      "$\\frac{1}{8}$"
+                    ]
+                  ]
+                }
+              },
+              "数学期望 $E(X)=\\frac{3}{4}$。"
+            ],
+            "rubric": [
+              {
+                "content": "$X$ 的取值范围为 $\\{0,1,2\\}$。2024年抽取季度处于强信心区间的概率为 $P_1=\\frac{2}{4}=\\frac12$，2025年的概率为 $P_2=\\frac14$。$P(X=0)=\\frac38$，$P(X=1)=\\frac12$，$P(X=2)=\\frac18$。$E(X)=0\\times\\frac38+1\\times\\frac12+2\\times\\frac18=\\frac34$。",
+                "score": 10
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q018_3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "2025年3月国家发布《提振消费专项行动方案》。记2025年第 $i$ 季度消费者信心指数较上一季度的增长率为 $x_i(i=1,2,3,4)$。据估计：2026年第一季度消费者信心指数较上一季度的增长率约等于 $x_1,x_2,x_3,x_4$ 中的最大值，写出2026年第一季度消费者信心指数的估计值。（结论不要求证明）",
+          "answer": {
+            "source": "question_document",
+            "content": "$111.4$。",
+            "rubric": [
+              {
+                "content": "2026年第一季度消费者信心指数的估计值为 $111.4$。",
+                "score": 13
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知函数 $f(x)=-xe^{1-x}$。",
+      "pages": [
+        4
+      ],
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求曲线 $y=f(x)$ 在点 $(2,f(2))$ 处的切线方程；",
+          "answer": {
+            "source": "question_document",
+            "content": "$y=\\frac{1}{e}x-\\frac{4}{e}$，即 $x-ey-4=0$。",
+            "rubric": [
+              {
+                "content": "$f(2)=-2e^{-1}=-\\frac2e$；$f'(x)=(-xe^{1-x})'=-e^{1-x}+xe^{1-x}=(x-1)e^{1-x}$，故切线斜率 $k=f'(2)=\\frac1e$。切线方程为 $y=\\frac1e x-\\frac4e$，即 $x-ey-4=0$。",
+                "score": 5
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q019_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "设 $g(x)=f'(x)$，分别讨论函数 $f(x)$ 与 $g(x)$ 在 $(-\\infty,+\\infty)$ 上的单调性；",
+          "answer": {
+            "source": "question_document",
+            "content": "$f(x)$ 在 $(1,+\\infty)$ 上单调递增，在 $(-\\infty,1)$ 上单调递减；$g(x)$ 在 $(-\\infty,2)$ 上单调递增，在 $(2,+\\infty)$ 上单调递减。",
+            "rubric": [
+              {
+                "content": "由 $f'(x)>0$ 得 $x>1$，由 $f'(x)<0$ 得 $x<1$，故 $f(x)$ 的单调性如上。又 $g(x)=f'(x)=(x-1)e^{1-x}$，$g'(x)=(2-x)e^{1-x}$；由 $g'(x)>0$ 得 $x<2$，由 $g'(x)<0$ 得 $x>2$，故 $g(x)$ 的单调性如上。",
+                "score": 10
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q019_3",
+          "label": "（Ⅲ）",
+          "type": "proof",
+          "stem": "证明：当 $0<t<x$ 时，$f(t)+f(x)<f(t+x)$。",
+          "answer": {
+            "source": "question_document",
+            "content": "当 $0<t<x$ 时，$f(t)+f(x)<f(t+x)$。",
+            "rubric": [
+              {
+                "content": "因为 $0<t<x$，所以 $x<x+t$。①当 $x\\ge1$ 时，由（Ⅱ）知 $f(x)$ 在 $[1,+\\infty)$ 上单调递增，所以 $f(x)<f(x+t)$；又 $t>0$，$f(t)=-te^{1-t}<0$，所以 $f(t)+f(x)<f(t+x)$。②当 $0<x<1$ 时，令 $h(x)=f(t)+f(x)-f(x+t)$，则 $h'(x)=f'(x)-f'(x+t)$。由（Ⅱ）知 $g(x)=f'(x)$ 在 $(0,2)$ 上单调递增，且 $0<x<x+t<2$，所以 $f'(x)<f'(x+t)$，故 $h'(x)<0$，$h(x)$ 在 $(0,1)$ 上单调递减。于是 $h(x)<h(0)=f(0)=0$，即 $f(t)+f(x)-f(x+t)<0$。综上，当 $0<t<x$ 时，$f(t)+f(x)<f(t+x)$。",
+                "score": 15
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知椭圆 $E:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的离心率为 $\\frac{\\sqrt6}{3}$，$A,C$ 分别是 $E$ 的上、下顶点，$B,D$ 分别是 $E$ 的左、右顶点，且 $|BD|=2\\sqrt3$。设 $P(x_0,y_0)(x_0\\ne0,y_0\\ne0)$ 为椭圆 $E$ 上的动点，过点 $P$ 的直线 $l$ 与椭圆有且只有一个公共点，直线 $l$ 与直线 $x=a$ 交于点 $M$，直线 $AP$ 与直线 $CD$ 交于点 $N$。",
+      "pages": [
+        4
+      ],
+      "parts": [
+        {
+          "id": "q020_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求椭圆 $E$ 的方程；",
+          "answer": {
+            "source": "question_document",
+            "content": "$E:\\frac{x^2}{3}+y^2=1$。",
+            "rubric": [
+              {
+                "content": "由题设得 $\\begin{cases}4\\sqrt{a^2+b^2}=8,\\\\\\frac ca=\\frac{\\sqrt6}{3},\\\\a^2=b^2+c^2,\\end{cases}$ 解得 $a=\\sqrt3,b=1$，所以椭圆 $E$ 的方程为 $\\frac{x^2}{3}+y^2=1$。",
+                "score": 5
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q020_2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "求证：直线 $MN$ 与 $CD$ 的夹角为定值。",
+          "answer": {
+            "source": "question_document",
+            "content": "直线 $MN$ 与 $CD$ 的夹角为定值 $\\frac{\\pi}{6}$。",
+            "rubric": [
+              {
+                "content": "由 $P(x_0,y_0)$ 在椭圆上得 $x_0^2+3y_0^2=3$。设切线 $l:y=kx+m$，则 $m=y_0-kx_0$。联立切线条件得 $3k^2+1-m^2=0$，结合椭圆方程可解得 $k=-\\frac{x_0}{3y_0}$，$m=\\frac1{y_0}$。进而求得 $M$ 点坐标及 $y_M$，将直线 $AP$ 与 $CD$ 联立求得 $y_N$；化简得 $y_M=y_N$，故 $MN\\parallel x$ 轴。又直线 $CD$ 的斜率为 $\\frac{\\sqrt3}{3}$，所以直线 $MN$ 与直线 $CD$ 的夹角为 $\\frac{\\pi}{6}$，为定值。",
+                "score": 15
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知数列 $\\{a_n\\}:a_1,a_2,a_3,\\cdots,a_k$，$k\\in\\mathbf{N}^{*}$，若集合 $\\{i_1,i_2,i_3,\\cdots,i_k\\}=\\{1,2,3,\\cdots,k\\}$，则称数列 $a_{i_1},a_{i_2},a_{i_3},\\cdots,a_{i_k}$ 为数列 $\\{a_n\\}$ 的一个置换。",
+      "pages": [
+        4
+      ],
+      "parts": [
+        {
+          "id": "q021_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求数列 $\\{a_n\\}:1,2,4,8,16,32,64,128$ 的任意置换的前6项和的最大值；",
+          "answer": {
+            "source": "question_document",
+            "content": "最大值为 $252$。",
+            "rubric": [
+              {
+                "content": "每个置换的前6项和 $S_6=S_8-a_j-a_l\\le S_8-1-2=252$。当置换为 $4,8,16,32,64,128,1,2$ 时，$S_6=252$，所以 $S_6$ 的最大值为 $252$。",
+                "score": 4
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q021_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "已知数列 $\\{a_n\\}:1,2,3,4,5,6,7$。写出 $\\{a_n\\}$ 的一个置换，使得该置换的前 $n$ 项的和 $S_n$ 满足：存在 $m\\in\\mathbf{N}^{*}$，$S_6=2S_m$。对任意 $p,q\\in\\mathbf{R}$，数列 $\\{pa_n+q\\}$ 是否也存在一个置换，使得该置换的前 $n$ 项的和 $S_n$ 满足：存在 $r\\in\\mathbf{N}^{*}$，$S_6=2S_r$？说明理由；",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\{a_n\\}$ 的一个置换为 $1,3,7,2,4,5,6$，存在 $m=3$ 使 $S_6=2S_3$。对任意 $p,q\\in\\mathbf{R}$，数列 $\\{pa_n+q\\}$ 也存在置换 $p+q,3p+q,7p+q,2p+q,4p+q,5p+q,6p+q$，存在 $r=3$，使 $S_6=22p+6q=2S_3$。",
+            "rubric": [
+              {
+                "content": "写出一个置换：$1,3,7,2,4,5,6$，存在 $m=3$，使得 $S_6=2S_m$。对任意 $p,q\\in\\mathbf{R}$，可取置换 $p+q,3p+q,7p+q,2p+q,4p+q,5p+q,6p+q$，存在 $r=3$，使得 $S_6=22p+6q=2S_r$。",
+                "score": 8
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q021_3",
+          "label": "（Ⅲ）",
+          "type": "proof",
+          "stem": "在项数为 $2k+1(k\\in\\mathbf{N}^{*})$ 的数列 $\\{c_n\\}$ 中，$c_n\\in\\mathbf{N}^{*}$，$n=1,2,\\cdots,2k+1$，证明：“数列 $\\{c_n\\}$ 为常数列”的充要条件为“在数列 $\\{c_n\\}$ 的以任意项为末项的所有置换中，都存在置换，使得 $S_{2k}=2S_k$”。",
+          "answer": {
+            "source": "question_document",
+            "content": "“数列 $\\{c_n\\}$ 为常数列”的充要条件为“在数列 $\\{c_n\\}$ 的以任意项为末项的所有置换中，都存在置换，使得 $S_{2k}=2S_k$”。",
+            "rubric": [
+              {
+                "content": "必要性：若 $\\{c_n\\}$ 为常数列，则每个置换都是常数列，存在 $m=k$，使 $S_{2k}=2kc_1=2S_k$。充分性：把“$\\{c_n\\}$ 的以任意项为末项的所有置换中，都存在置换，使得 $S_{2k}=2S_k$”称为性质 $P$。由 $c_i+S_{2k}=S_{2k+1}$ 得 $c_i+2S_k=S_{2k+1}$；因 $2S_k$ 为偶数，$S_{2k+1}$ 为定值，故数列各项奇偶性相同，称其为性质 $Q$。对具有性质 $Q$ 的数列施加变换 $M$：若各项均为偶数，令 $b_n=\\frac12 a_n$；若各项均为奇数，令 $b_n=\\frac12(a_n+1)$，得到数列 $\\{b_n\\}$。两种情形下“$\\{a_n\\}$ 具有性质 $P$”等价于“$\\{b_n\\}$ 具有性质 $P$”，且 $\\{b_n\\}$ 仍具有性质 $Q$，并且各项不增（奇数情形当且仅当 $a_n=1$ 时取等号）。反复施加变换 $M$，最终得到常数列 $1,1,\\cdots,1$；再经相反变换，每次得到的数列都是常数列，最终得到数列 $\\{c_n\\}$，故 $\\{c_n\\}$ 为常数列。",
+                "score": 15
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        }
+      ]
+    }
+  ]
+}

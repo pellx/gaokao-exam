@@ -1,0 +1,1548 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2025|一模|延庆|物理|copy-02",
+    "title": "2025年北京延庆区高三一模物理试题及答案",
+    "year": 2025,
+    "kind": "一模",
+    "subject": "物理",
+    "district": "延庆",
+    "academic_year": "2024-2025"
+  },
+  "source": {
+    "file": "../../../../../raw/物理/2025/一模/physics-2025-mock1-yanqing-copy-02.pdf",
+    "page_count": 11,
+    "sha256": "eb0f3dbd636bf0daa996fc607a1217523004c9e0d9d09f0b8c64f7c393b5fd9a"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "已核对第1—11页；第1—8页为试题，第9—11页为参考答案。",
+      "第11页为图像OCR，公式、单位和图线说明已按页图核对。",
+      "图5、图6、图14、图20候选框未覆盖，已列入_crops待裁。",
+      "已剔除页眉页脚及扫描水印等噪声；选择题答案由第9页集中答案表拆分至各题。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "757f5d384220cbcd8e0fef622d9eb59d06590366c0014cc03b7549d7b08d6728",
+      "page": 1,
+      "bbox": [
+        406.2,
+        363.8,
+        541.2,
+        458.3
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "84a0152342aafa3dbc01271f7835544a2d5d28eb28dc70ff27a7451dec5d8fa4",
+      "page": 1,
+      "bbox": [
+        311.0,
+        647.2,
+        541.5,
+        748.9
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "2d7db54fed43b1fc733b43a9a157dfc55645766cf45beb2d7b58def92b1a350e",
+      "page": 2,
+      "bbox": [
+        431.0,
+        108.6,
+        541.5,
+        185.0
+      ]
+    },
+    "a004": {
+      "path": "assets/a004.png",
+      "kind": "image",
+      "sha256": "0a61bf9aed3becaab85d280e0fde680c878706c6f4b5f18af11428daad642e4e",
+      "page": 2,
+      "bbox": [
+        333.9,
+        332.9,
+        446.6,
+        387.9
+      ]
+    },
+    "a005": {
+      "path": "assets/a005.png",
+      "kind": "image",
+      "sha256": "1e3252f1705ff17e532c1affa5a89e528be60e65de8f7aa5179a2d0d1de59591",
+      "page": 2,
+      "bbox": [
+        405.0,
+        410.0,
+        542.0,
+        510.0
+      ]
+    },
+    "a006": {
+      "path": "assets/a006.png",
+      "kind": "image",
+      "sha256": "00a6c05d4c99e83b3555edfc9de1182f300051f96b350bebe5790d247fc0a5d1",
+      "page": 2,
+      "bbox": [
+        315.0,
+        535.0,
+        485.0,
+        625.0
+      ]
+    },
+    "a007": {
+      "path": "assets/a007.png",
+      "kind": "image",
+      "sha256": "546d73fdb56ee78622d04711a31affe005fe3eee8739782e8df5b23b03ec719b",
+      "page": 2,
+      "bbox": [
+        495.4,
+        672.7,
+        535.8,
+        742.2
+      ]
+    },
+    "a008": {
+      "path": "assets/a008.png",
+      "kind": "image",
+      "sha256": "2e76d7c9bdd2b416353903be2e1cd9f7fc01e4672d18da88d71d8f4c8fc6c00d",
+      "page": 3,
+      "bbox": [
+        368.6,
+        166.2,
+        448.6,
+        218.2
+      ]
+    },
+    "a009": {
+      "path": "assets/a009.png",
+      "kind": "image",
+      "sha256": "a82405dc4719d89f8fea04c011847ed8cea564c5d56296cf4f7c037099ea861d",
+      "page": 3,
+      "bbox": [
+        393.2,
+        419.2,
+        532.5,
+        493.5
+      ]
+    },
+    "a010": {
+      "path": "assets/a010.png",
+      "kind": "image",
+      "sha256": "e128f1d2ad7b339731b9dce7ef160bc4f6b421b80a82c9c30a9bdac6ef7b6a31",
+      "page": 3,
+      "bbox": [
+        359.0,
+        598.5,
+        541.6,
+        683.5
+      ]
+    },
+    "a011": {
+      "path": "assets/a011.png",
+      "kind": "image",
+      "sha256": "41dee7ecc0381d8c60c55f72383def41f0ebe4d07bb0d5bf334942d39ef4ba4c",
+      "page": 4,
+      "bbox": [
+        75.0,
+        167.9,
+        398.4,
+        264.1
+      ]
+    },
+    "a012": {
+      "path": "assets/a012.png",
+      "kind": "image",
+      "sha256": "88e884ccf3f67899f0274d30d7b69cf16bad9dab4c44f2992f834116d5457e58",
+      "page": 4,
+      "bbox": [
+        53.9,
+        498.9,
+        343.3,
+        571.1
+      ]
+    },
+    "a013": {
+      "path": "assets/a013.png",
+      "kind": "image",
+      "sha256": "9c1818b4ea50250ca9149b31a88b91cdf6c4302fad2033d5de4948be7ef44b8e",
+      "page": 4,
+      "bbox": [
+        346.1,
+        477.2,
+        434.4,
+        592.8
+      ]
+    },
+    "a014": {
+      "path": "assets/a014.png",
+      "kind": "image",
+      "sha256": "0a13849c89d8d9b513defa6afba7479cf7445f5fd37a077787ab7ce7c069ab9c",
+      "page": 5,
+      "bbox": [
+        340.0,
+        55.0,
+        440.0,
+        170.0
+      ]
+    },
+    "a015": {
+      "path": "assets/a015.png",
+      "kind": "image",
+      "sha256": "ecfae0b1afca2e311351c453603707d03ced78c0bc7fbf6aac5ceba42ef89261",
+      "page": 5,
+      "bbox": [
+        53.9,
+        270.0,
+        369.5,
+        375.9
+      ]
+    },
+    "a016": {
+      "path": "assets/a016.png",
+      "kind": "image",
+      "sha256": "2bf09af1512acc65f0048ec27ff6404be0bcdadde181870921d2bdc61c4654d9",
+      "page": 5,
+      "bbox": [
+        392.4,
+        429.1,
+        541.5,
+        579.7
+      ]
+    },
+    "a017": {
+      "path": "assets/a017.png",
+      "kind": "image",
+      "sha256": "1534aefd8924b2f8352a0575e3b43e5b4de656e8e661f9ebf8187e45d42e7a38",
+      "page": 6,
+      "bbox": [
+        373.4,
+        52.0,
+        545.0,
+        225.5
+      ]
+    },
+    "a018": {
+      "path": "assets/a018.png",
+      "kind": "image",
+      "sha256": "d777f8dc1f018cd4264bcfcd5541c8be3793dc2fa361162c2c1b58e910cd8fd0",
+      "page": 6,
+      "bbox": [
+        402.0,
+        354.9,
+        541.2,
+        432.3
+      ]
+    },
+    "a019": {
+      "path": "assets/a019.png",
+      "kind": "image",
+      "sha256": "d0020484f7ce0e188d7457153c456fdaca3187b3c6a88476a6d982fba215606a",
+      "page": 6,
+      "bbox": [
+        380.0,
+        500.0,
+        545.0,
+        660.0
+      ]
+    },
+    "a020": {
+      "path": "assets/a020.png",
+      "kind": "image",
+      "sha256": "56c75f7cb82af37c61f11fc7e627437c010c010ad30db5f81cf33b29710e78fc",
+      "page": 7,
+      "bbox": [
+        371.9,
+        45.4,
+        541.1,
+        175.1
+      ]
+    },
+    "a021": {
+      "path": "assets/a021.png",
+      "kind": "image",
+      "sha256": "c2cc1dae6906c00315716df0928841f9f2f18bad9217c74a2cc047e1105821f0",
+      "page": 7,
+      "bbox": [
+        53.9,
+        425.9,
+        444.9,
+        539.5
+      ]
+    },
+    "a022": {
+      "path": "assets/a022.png",
+      "kind": "image",
+      "sha256": "428270f95d0618dfc09c95dc6351820114d950600cd79dda3027b7a62c7fd681",
+      "page": 7,
+      "bbox": [
+        367.8,
+        615.9,
+        541.2,
+        759.6
+      ]
+    },
+    "a023": {
+      "path": "assets/a023.png",
+      "kind": "image",
+      "sha256": "e59e4c35d1dc5332468f577add166c5e4921e82663d671d12851eb1df209d5c5",
+      "page": 8,
+      "bbox": [
+        53.9,
+        351.7,
+        331.8,
+        562.0
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "用同一束单色光，在同一条件下先后照射锌板和银板，都能产生光电效应。在以上两次实验中，对于下列四个物理量的说法正确的是（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "光子的能量一定相同"
+        },
+        {
+          "key": "B",
+          "content": "光电子的逸出功一定相同"
+        },
+        {
+          "key": "C",
+          "content": "光电子的动能一定相同"
+        },
+        {
+          "key": "D",
+          "content": "光电子的最大动能一定相同"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": [
+        "如图1所示，一绝热容器被隔板$K$隔开成$A$、$B$两部分。已知$A$内有一定量的稀薄气体，$B$内为真空。抽开隔板$K$后，$A$内气体进入$B$，最终达到平衡状态，对于该过程，下列说法正确的是（　）",
+        {
+          "asset": "a001",
+          "caption": "图1"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "气体对外做正功，内能逐渐减少"
+        },
+        {
+          "key": "B",
+          "content": "气体体积增大，分子势能总量增加"
+        },
+        {
+          "key": "C",
+          "content": "气体自由膨胀，内能保持不变"
+        },
+        {
+          "key": "D",
+          "content": "气体分子对左侧器壁的作用力保持不变"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "我国在2024年成功发射鹊桥二号中继卫星和嫦娥六号探测器，实现月背采样返回。嫦娥六号探测器近月运行时可视为匀速圆周运动，假设其近月环绕的周期为$T$。已知引力常量为$G$，嫦娥六号的质量为$m$。根据以上信息可求出（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "月球的第一宇宙速度"
+        },
+        {
+          "key": "B",
+          "content": "月球的平均密度"
+        },
+        {
+          "key": "C",
+          "content": "嫦娥六号的平均密度"
+        },
+        {
+          "key": "D",
+          "content": "嫦娥六号绕月运行的动能"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": [
+        "简谐运动的振动图线可用下述方法画出：如图2甲所示，在弹簧振子的小球上安装一支绘图笔$P$，让一条纸带在与小球振动方向垂直的方向上做匀速运动，绘图笔在纸带上画出的就是小球的振动图像。取振子水平向右的方向为振子离开平衡位置位移的正方向，纸带运动的距离代表时间，得到的振动图线如图2乙所示。下列说法正确的是（　）",
+        {
+          "asset": "a002",
+          "caption": "图2"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "弹簧振子的周期为$2\\mathrm{s}$"
+        },
+        {
+          "key": "B",
+          "content": "弹簧振子的振幅为$20\\mathrm{cm}$"
+        },
+        {
+          "key": "C",
+          "content": "$2.8\\mathrm{s}$时小球正在向左运动"
+        },
+        {
+          "key": "D",
+          "content": "若增大弹簧振子的振幅，其振动的周期也增大"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": [
+        "在静止的小车内用细绳$a$、$b$系住一个小球，绳$a$处于斜向上的方向，拉力为$F_a$，绳$b$处于水平方向，拉力为$F_b$，如图3所示。现让小车从静止开始向右做匀加速运动，小球相对于车厢的位置仍保持不变，细绳$a$、$b$的拉力为$F_a'$和$F_b'$。下列关系正确的是（　）",
+        {
+          "asset": "a003",
+          "caption": "图3"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$F_a'>F_a$，$F_b'=F_b$"
+        },
+        {
+          "key": "B",
+          "content": "$F_a'>F_a$，$F_b'<F_b$"
+        },
+        {
+          "key": "C",
+          "content": "$F_a'>F_a$，$F_b'>F_b$"
+        },
+        {
+          "key": "D",
+          "content": "$F_a'=F_a$，$F_b'<F_b$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": [
+        "如图4所示，将理想变压器原线圈接入电压随时间变化规律为$u=220\\sqrt{2}\\sin(100\\pi t)\\,\\mathrm{V}$的交流电源上，在副线圈两端并联接入规格为“$22\\,\\mathrm{V}$，$22\\,\\mathrm{W}$”的灯泡5个，灯泡均正常发光。除灯泡外的电阻均不计，下列说法正确的是（　）",
+        {
+          "asset": "a004",
+          "caption": "图4"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "变压器原、副线圈匝数比为$10\\sqrt{2}:1$"
+        },
+        {
+          "key": "B",
+          "content": "电流表示数为$0.5\\mathrm{A}$"
+        },
+        {
+          "key": "C",
+          "content": "副线圈中电流的频率为$25\\mathrm{Hz}$"
+        },
+        {
+          "key": "D",
+          "content": "若副线圈中的灯泡减少一个，其余的灯泡都会变亮"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": [
+        "如图5所示，软铁环上绕有$M$、$N$两个线圈，线圈$M$与直流电源、电阻和开关$S_1$相连，线圈$N$与电流表和开关$S_2$相连。下列说法正确的是（　）",
+        {
+          "asset": "a005",
+          "caption": "图5"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "保持$S_1$闭合，软铁环中的磁场为逆时针方向"
+        },
+        {
+          "key": "B",
+          "content": "保持$S_1$闭合，在开关$S_2$由断开到闭合的瞬间，通过电流表的电流由$b\\to a$"
+        },
+        {
+          "key": "C",
+          "content": "保持$S_2$闭合，在开关$S_1$由断开到闭合的瞬间，通过电流表的电流由$b\\to a$"
+        },
+        {
+          "key": "D",
+          "content": "保持$S_2$闭合，在开关$S_1$由闭合到断开的瞬间，电流表所在回路不会产生电流"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": [
+        "将平行板电容器、滑动变阻器、电源按如图6所示连接。若平行板电容器内存在垂直纸面向里的匀强磁场，一电子束沿垂直于电场线与磁感线方向，从左侧入射后偏向$A$极板，为了使电子束沿入射方向做直线运动，可采取的方法是（　）",
+        {
+          "asset": "a006",
+          "caption": "图6"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "只将变阻器滑片$P$向$b$端滑动"
+        },
+        {
+          "key": "B",
+          "content": "只将电子的入射速度适当增大"
+        },
+        {
+          "key": "C",
+          "content": "只将磁场的磁感应强度适当减小"
+        },
+        {
+          "key": "D",
+          "content": "只将极板间距离适当减小"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": [
+        "如图7所示，轻质弹簧上端固定，下端系一物体。物体在$A$处时，弹簧处于原长状态。现用手托住物体使它从$A$处缓慢下降，到达$B$处时，手和物体自然分开。此过程中，手的支持力对物体所做的功的绝对值为$W$。不考虑空气阻力。关于此过程，下列说法正确的有（　）",
+        {
+          "asset": "a007",
+          "caption": "图7"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "物体重力势能减小量一定等于$W$"
+        },
+        {
+          "key": "B",
+          "content": "弹簧弹性势能增加量一定小于$W$"
+        },
+        {
+          "key": "C",
+          "content": "物体与弹簧组成的系统机械能增加量为$W$"
+        },
+        {
+          "key": "D",
+          "content": "不施加手的作用，将物体从$A$处由静止释放，则物体到达$B$处时的动能为$W$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": [
+        "如图8所示，水平传送带以$v=2\\mathrm{m/s}$的速率匀速运行，上方漏斗每秒将$40\\mathrm{kg}$的煤粉竖直放到传送带上，然后一起随传送带匀速运动，该过程传送带与传送轮之间不打滑。如果要使传送带保持原来的速率匀速运行，则电动机应增加的输出功率为（　）",
+        {
+          "asset": "a008",
+          "caption": "图8"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$80\\mathrm{W}$"
+        },
+        {
+          "key": "B",
+          "content": "$160\\mathrm{W}$"
+        },
+        {
+          "key": "C",
+          "content": "$320\\mathrm{W}$"
+        },
+        {
+          "key": "D",
+          "content": "$640\\mathrm{W}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "single_choice",
+      "stem": "以$6\\mathrm{m/s}$的速度匀速上升的气球，当升到离地面$14.5\\mathrm{m}$高时，从气球上落下一小球，小球的质量为$0.5\\mathrm{kg}$，假设小球在运动过程中所受的阻力大小总等于$1\\mathrm{N}$。重力加速度$g$取$10\\mathrm{m/s^2}$。下列说法正确的是（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "小球的重力势能最多可增加$6\\mathrm{J}$"
+        },
+        {
+          "key": "B",
+          "content": "小球从脱离气球到下落至地面时所用的时间为$1.5\\mathrm{s}$"
+        },
+        {
+          "key": "C",
+          "content": "小球从脱离气球到下落至地面时，阻力的冲量大小为$2.5\\mathrm{N\\cdot s}$"
+        },
+        {
+          "key": "D",
+          "content": "小球从脱离气球到下落至地面时，动能的增加量为$55\\mathrm{J}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "single_choice",
+      "stem": [
+        "如图9所示，实线为两个固定的等量正点电荷电场中的等势面，虚线$abc$为一带电粒子仅在静电力作用下的运动轨迹，其中$b$点是两点电荷连线的中点。下列说法正确的是（　）",
+        {
+          "asset": "a009",
+          "caption": "图9"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "由$a$点运动到$b$点，电场力对该粒子做负功"
+        },
+        {
+          "key": "B",
+          "content": "$b$点的电场强度为零，该粒子在$b$点的电势能为零"
+        },
+        {
+          "key": "C",
+          "content": "该粒子在$b$点的电势能小于在$c$点的电势能"
+        },
+        {
+          "key": "D",
+          "content": "$a$、$b$、$c$三点的电场强度大小$E_a>E_b>E_c$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "single_choice",
+      "stem": [
+        "汽车研发机构在某款微型汽车的车轮上安装了小型发电机，将减速时的部分动能转化并储存在蓄电池中，以达到节能的目的。某次测试中，微型汽车以额定功率行驶一段距离后关闭发动机，测出了微型汽车的动能$E_k$与位移$x$关系图像如图10所示，其中①是关闭储能装置时的关系图线，②是开启储能装置时的关系图线。已知微型汽车的质量为$1000\\mathrm{kg}$，为便于讨论，设其运动过程中所受阻力恒定。根据图像所给的信息可求出（　）",
+        {
+          "asset": "a010",
+          "caption": "图10"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "汽车行驶过程中所受阻力为$1000\\mathrm{N}$"
+        },
+        {
+          "key": "B",
+          "content": "汽车的额定功率为$120\\mathrm{kW}$"
+        },
+        {
+          "key": "C",
+          "content": "汽车加速运动的时间为$22.5\\mathrm{s}$"
+        },
+        {
+          "key": "D",
+          "content": "汽车开启储能装置后向蓄电池提供的电能为$5\\times10^5\\mathrm{J}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "single_choice",
+      "stem": [
+        "类比是研究问题的常用方法。与电路类比就可以得到关于“磁路”（磁感线的通路）的一些基本概念和公式。在电路中可以靠电动势来维持电流，在磁路中靠“磁动势”来维持铁芯中的磁场，如图11甲所示，磁动势$E_m=NI$，其中$N$为线圈的匝数，$I$为通过线圈中的电流。类比闭合电路的欧姆定律，磁路也存在闭合磁路的欧姆定律$E_m=\\Phi R_m$，其中$\\Phi$为磁通量，$R_m$被称为磁阻，磁阻所满足的磁阻定律与电阻定律具有相同的形式，磁阻率可类比电阻率，磁路的串、并联规律可类比电路的串、并联规律。结合以上关于磁路的信息以及你所学过的知识，下列说法不正确的是（　）",
+        {
+          "asset": "a011",
+          "caption": "图11"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "变压器铁芯的磁阻率远小于空气的磁阻率"
+        },
+        {
+          "key": "B",
+          "content": "在国际单位制中，磁阻的单位可以表示为$\\dfrac{\\mathrm{A}^2\\cdot\\mathrm{s}^2}{\\mathrm{kg}\\cdot\\mathrm{m}^2}$"
+        },
+        {
+          "key": "C",
+          "content": "不考虑漏磁，图11乙所示的串联磁路满足$E_m=\\Phi(R_{m1}+R_{m2})$"
+        },
+        {
+          "key": "D",
+          "content": "不考虑漏磁，在图11丙所示的并联磁路中，磁阻小的支路中磁感应强度一定大"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "composite",
+      "score": 6,
+      "stem": "物理实验一般涉及实验目的、实验原理、实验仪器、实验方法、实验操作和实验分析等。",
+      "parts": [
+        {
+          "id": "q015_1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": [
+            "实验原理。某同学在做杨氏双缝干涉实验时，在相同的实验条件下，分别用波长$\\lambda_1$和$\\lambda_2$的单色光进行实验，得到如图12甲和乙所示的干涉条纹，可知，$\\lambda_1$______$\\lambda_2$。（选填“大于”、“等于”或“小于”）",
+            {
+              "asset": "a012",
+              "caption": "图12"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "大于"
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q015_2",
+          "label": "（2）",
+          "type": "multiple_choice",
+          "stem": [
+            "实验操作。图13为“研究两个互成角度的力的合成规律”实验的示意图，下列实验操作中必要的是______",
+            {
+              "asset": "a013",
+              "caption": "图13"
+            }
+          ],
+          "options": [
+            {
+              "key": "A",
+              "content": "实验中应保证两弹簧测力计外壳与木板平行"
+            },
+            {
+              "key": "B",
+              "content": "实验中应保证两个分力大小都小于合力大小"
+            },
+            {
+              "key": "C",
+              "content": "两个弹簧测力计拉动圆环静止在位置$O$，标记出两细线的方向，表示分力的方向"
+            },
+            {
+              "key": "D",
+              "content": "两个弹簧测力计拉动圆环静止在位置$O$，测量出两细线的长度，表示分力的大小"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "A",
+              "C"
+            ]
+          },
+          "pages": [
+            4,
+            5
+          ]
+        },
+        {
+          "id": "q015_3",
+          "label": "（3）",
+          "type": "multiple_choice",
+          "stem": [
+            "实验分析。图14所示为“观察电容器的充、放电现象”的实验电路，其中$E$为电源，$C$为电容器，$R$为阻值较大的定值电阻，$S$为单刀双掷开关，电流表$A$的零刻线在中央。开关$S$接1时，电源给电容器充电；开关$S$接2时，电容器通过电阻$R$放电。下列说法正确的是______。",
+            {
+              "asset": "a014",
+              "caption": "图14"
+            }
+          ],
+          "options": [
+            {
+              "key": "A",
+              "content": "充电过程中，电压表示数先迅速增大，然后相对平缓增大，最后稳定在某一数值"
+            },
+            {
+              "key": "B",
+              "content": "充电过程中，电流表示数先迅速增大，然后逐渐增大并稳定在某一数值"
+            },
+            {
+              "key": "C",
+              "content": "放电过程中，电压表的示数均匀减小至零"
+            },
+            {
+              "key": "D",
+              "content": "放电过程中，电流表中的电流方向从左到右"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "A",
+              "D"
+            ]
+          },
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "score": 12,
+      "stem": [
+        "为测量某金属丝的电阻率，小明同学设计了如图15甲、乙所示的两种实验方案，已知该实验选用的电源可视为内阻不计的理想电源。",
+        {
+          "asset": "a015",
+          "caption": "图15、图16"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "（1）",
+          "type": "composite",
+          "stem": "小明先进行了如图15甲方案的测量。",
+          "parts": [
+            {
+              "id": "q016_1_1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "他首先用米尺测出接入电路中金属丝的长度$L=50.00\\mathrm{cm}$，再利用螺旋测微器测金属丝的直径，示数如图16所示，则金属丝直径的测量值$d=$______$\\mathrm{mm}$。",
+              "answer": {
+                "source": "question_document",
+                "content": "$0.360\\pm0.001$"
+              },
+              "pages": [
+                5
+              ]
+            },
+            {
+              "id": "q016_1_2",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "小明闭合开关前应将滑动变阻器的滑片置于______端。（选填“左”或“右”）",
+              "answer": {
+                "source": "question_document",
+                "content": "右"
+              },
+              "pages": [
+                5
+              ]
+            },
+            {
+              "id": "q016_1_3",
+              "label": "③",
+              "type": "fill_blank",
+              "stem": [
+                "实验过程中，小明移动滑动变阻器的滑片分别处于不同的位置，并依次记录了两电表的测量数据如下表所示，其中5组数据的对应点他已经标在如图17所示的坐标纸上，请你标出余下一组数据的对应点，并画出$U-I$图线，根据图线求得金属丝的阻值$R=$______$\\Omega$。",
+                {
+                  "table": {
+                    "caption": "实验数据",
+                    "header": [
+                      "实验次数",
+                      "1",
+                      "2",
+                      "3",
+                      "4",
+                      "5",
+                      "6"
+                    ],
+                    "rows": [
+                      [
+                        "$U/\\mathrm{V}$",
+                        "0.90",
+                        "1.20",
+                        "1.50",
+                        "1.80",
+                        "2.10",
+                        "2.40"
+                      ],
+                      [
+                        "$I/\\mathrm{A}$",
+                        "0.18",
+                        "0.24",
+                        "0.31",
+                        "0.37",
+                        "0.43",
+                        "0.49"
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "asset": "a016",
+                  "caption": "图17"
+                }
+              ],
+              "answer": {
+                "source": "question_document",
+                "rubric": [
+                  {
+                    "content": "标出余下一组数据的对应点并画出$U-I$图线，略",
+                    "score": 1
+                  },
+                  {
+                    "content": "$R=5.0\\pm0.2\\,\\Omega$",
+                    "score": 1
+                  }
+                ]
+              },
+              "pages": [
+                5
+              ]
+            },
+            {
+              "id": "q016_1_4",
+              "label": "④",
+              "type": "fill_blank",
+              "stem": "利用甲方案测得的金属丝的电阻率$\\rho=$______$\\Omega\\cdot\\mathrm{m}$。（说明：③、④计算结果保留两位有效数字）",
+              "answer": {
+                "source": "question_document",
+                "content": "$0.99\\times10^{-6}\\sim1.1\\times10^{-6}$"
+              },
+              "pages": [
+                5
+              ]
+            }
+          ],
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q016_2",
+          "label": "（2）",
+          "type": "fill_blank",
+          "stem": [
+            "小明又进行了如图15乙方案的测量，实验中闭合开关$S$后，他可以通过改变接线夹（即图15乙中滑动变阻器符号上的箭头）接触金属丝的位置以控制接入电路中金属丝的长度，并通过改变电阻箱接入电路中的阻值，保持电流表示数不变。记录电阻箱接入电路中的阻值$R$和对应接入电路中金属丝长度$L$的数据，并在$R-L$坐标系中描点连线，作出$R-L$的图线，如图18所示。请用金属丝的直径$d$、$R-L$图线斜率的绝对值$k$和必要的常数，写出该金属丝电阻率测量值的表达式$\\rho=$______。",
+            {
+              "asset": "a017",
+              "caption": "图18"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "$\\rho=\\dfrac{k\\pi d^2}{4}$"
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q016_3",
+          "label": "（3）",
+          "type": "composite",
+          "stem": "电表的内阻可能对实验产生系统误差。",
+          "parts": [
+            {
+              "id": "q016_3_1",
+              "label": "①",
+              "type": "short_answer",
+              "stem": "若采用甲方案，电阻率的测量值______真实值（选填“大于”或“等于”或“小于”），原因是：_____________________________________________________________。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "小于",
+                  "由于电压表的分流作用导致金属丝的电流测量值偏大，其电阻的测量值偏小，电阻率的测量值偏小"
+                ]
+              },
+              "pages": [
+                6
+              ]
+            },
+            {
+              "id": "q016_3_2",
+              "label": "②",
+              "type": "short_answer",
+              "stem": "若采用乙方案，电阻率的测量值______真实值（选填“大于”或“等于”或“小于”），原因是：_____________________________________________________________。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "等于",
+                  "图乙方案中$R=-\\dfrac{\\rho L}{S}-R_A+\\dfrac{E}{I}$，所以电表内阻对电阻率的测量结果没有影响。"
+                ]
+              },
+              "pages": [
+                6
+              ]
+            }
+          ],
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "pages": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "score": 9,
+      "stem": [
+        "如图19所示，半径$R=0.40\\mathrm{m}$的光滑半圆环轨道处于竖直平面内，半圆环与水平地面相切于圆环的端点$A$。一质量$m=0.5\\mathrm{kg}$可以看成质点的物体从$A$点冲上竖直半圆环，沿轨道运动恰好能通过$B$点飞出，最后落在水平地面上的$C$点（图上未画），$g$取$10\\mathrm{m/s^2}$。求：",
+        {
+          "asset": "a018",
+          "caption": "图19"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "物体通过$B$点时速度$v_B$的大小；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "物体恰好能通过$B$点，根据牛顿第二定律：$mg=m\\dfrac{v_B^2}{R}$",
+                "score": 2
+              },
+              {
+                "content": "可得$v_B=2.0\\mathrm{m/s}$",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q017_2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "$A$与$C$之间距离$x$的大小；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "物体从$B$点飞出做平抛运动，根据：$2R=\\dfrac12 gt^2$",
+                "score": 1
+              },
+              {
+                "content": "$A$与$C$之间的距离$x=v_Bt$",
+                "score": 1
+              },
+              {
+                "content": "可得$x=0.8\\mathrm{m}$",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q017_3",
+          "label": "（3）",
+          "type": "calculation",
+          "stem": "物体刚进入圆轨道$A$点时轨道对物体支持力$F$的大小。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "物体经$A$点时的受力分析；根据动能定理，物体由$A$点运动到$B$点的过程中：$-mg\\times2R=\\dfrac12 mv_B^2-\\dfrac12 mv_A^2$",
+                "score": 1
+              },
+              {
+                "content": "根据牛顿第二定律有：$F-mg=m\\dfrac{v_A^2}{R}$",
+                "score": 1
+              },
+              {
+                "content": "可得$F=30\\mathrm{N}$",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "score": 9,
+      "stem": [
+        "如图20所示，在$xOy$坐标系第一象限的矩形区域内存在垂直于纸面的匀强磁场。一带正电的粒子在$M$点以垂直于$y$轴的方向射入磁场，并从另一侧边界的$N$点射出。已知带电粒子质量为$m$，电荷量为$q$，入射速度为$v$，矩形区域的长度为$L$，$MN$沿$y$轴方向上的距离为$\\dfrac{L}{2}$。不计重力。",
+        {
+          "asset": "a019",
+          "caption": "图20"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "画出带电粒子在磁场区域内运动的轨迹，并求轨迹的半径$r$；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "画出带电粒子在磁场区域内运动的轨迹，略",
+                "score": 1
+              },
+              {
+                "content": "由几何关系可得$r^2=L^2+\\left(r-\\dfrac12L\\right)^2$",
+                "score": 1
+              },
+              {
+                "content": "解得$r=\\dfrac54L$",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q018_2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "判断磁场的方向，并求磁场的磁感应强度$B$的大小；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "根据左手定则可以判断出磁场方向为垂直于纸面向外",
+                "score": 1
+              },
+              {
+                "content": "根据牛顿第二定律$Bqv=m\\dfrac{v^2}{r}$",
+                "score": 1
+              },
+              {
+                "content": "解得$B=\\dfrac{mv}{qr}=\\dfrac{4mv}{5qL}$",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q018_3",
+          "label": "（3）",
+          "type": "calculation",
+          "stem": "将矩形区域内的磁场换为强弱合适、方向平行于$y$轴方向的匀强电场，使该粒子以相同的速度从$M$点入射后仍能从$N$点射出。请通过计算说明，该粒子由$N$点射出磁场和电场时的速度方向是否相同。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "设粒子由$N$点射出磁场和电场时速度方向与$x$轴的夹角分别为$\\theta_1$和$\\theta_2$。由几何关系可得$\\tan\\theta_1=\\dfrac{L}{r-\\dfrac12L}=\\dfrac43$",
+                "score": 1
+              },
+              {
+                "content": "粒子在电场中运动，$x$方向$L=vt$，$y$方向$\\dfrac12L=\\dfrac12v_yt$，可得$\\tan\\theta_2=\\dfrac{v_y}{v}=1$",
+                "score": 1
+              },
+              {
+                "content": "可见，粒子由$N$点射出磁场和电场时速度方向不相同",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "score": 10,
+      "stem": [
+        "2024年9月22日，中国科学院合肥物质科学研究院强磁场科学中心自主研制的水冷磁体，如图21所示，成功产生了42.02万高斯（即42.02特斯拉）的稳态强磁场，超越了2017年美国国家强磁场实验室水冷磁体保持的41.4万高斯的世界纪录，刷新了国际稳态强磁场领域的世界纪录。这种水冷磁体可以算做改良后的水冷磁体通电螺线管。",
+        {
+          "asset": "a020",
+          "caption": "图21"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": [
+            "无限长的通电直导线周围存在磁场，磁感应强度的大小为$B=k\\dfrac{I}{a}$，方向符合安培定则。其中$k$为已知常量，$I$为电流大小，$a$为空间某点到通电直导线的最短距离。若两根无限长的导线平行放置，处于边长为$l_0$的等边三角形$A$、$B$两个点上，通以反向等大的电流$I_1$，如图22所示，求：它们在$C$点产生的磁感应强度$B_C$。",
+            {
+              "asset": "a021",
+              "caption": "图22—图24"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "$A$、$B$两电流产生的磁场如图所示，且磁感应强度$B_1=k\\dfrac{I_1}{l_0}$",
+                "score": 1
+              },
+              {
+                "content": "由矢量合成可知$C$点产生的磁感应强度$B_C=2B_1\\cos60^\\circ$",
+                "score": 1
+              },
+              {
+                "content": "可得$B_C=k\\dfrac{I_1}{l_0}$",
+                "score": 1
+              },
+              {
+                "content": "且$C$点的磁场方向为竖直向上",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "q019_2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "在导线上取电流元，即$I\\Delta l$，$I$为电流大小，$\\Delta l$为一段极短的长度，该电流元产生的磁场的磁感应强度可以写作$B=k'\\dfrac{I\\Delta l}{r^2}$，其中$k'$为已知常量，$r$为某点到电流元的最短距离。若一半径为$R$的圆形单匝线圈水平放置，通以电流$I_2$，$MN$为垂直于线圈平面的直线，$MN$上$P$点与线圈上各点的连线均与水平方向夹角为$\\theta$，如图23所示。求：圆形电流在$P$处产生的磁感应强度$B$。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "对于任意一个$I\\Delta l$，总有另一个$I\\Delta l$使产生的磁场水平方向抵消，所以圆形电流在$P$处产生的磁场方向为竖直向上",
+                "score": 1
+              },
+              {
+                "content": "且每一个$I\\Delta l$产生的磁感应强度$B_i=k'\\dfrac{I_2\\Delta l}{\\left(\\dfrac{R}{\\cos\\theta}\\right)^2}$",
+                "score": 1
+              },
+              {
+                "content": "其竖直方向分量$B_y=B_i\\cos\\theta$",
+                "score": 1
+              },
+              {
+                "content": "联立可得：圆形电流在$P$处产生的磁感应强度$B=\\dfrac{2\\pi k'I_2}{R}(\\cos\\theta)^3$",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "q019_3",
+          "label": "（3）",
+          "type": "drawing",
+          "stem": "试根据（2）的结论，以线圈的圆心为坐标原点，取竖直向上为正方向，请在图24中定性画出磁感应强度$B$在$MN$上随夹角$\\theta$的分布图线。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "磁感应强度$B$在$MN$上随夹角$\\theta$的分布图线定性画出，略",
+                "score": 2
+              }
+            ]
+          },
+          "pages": [
+            7
+          ]
+        }
+      ],
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "score": 12,
+      "stem": "国家的高质量发展离不开可靠的能源保障。",
+      "parts": [
+        {
+          "id": "q020_1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": [
+            "风能将成为21世纪大规模开发的一种可再生清洁能源。风力发电机是将风能（气流的动能）转化为电能的装置，其基本外形如图25所示。风轮机叶片旋转所扫过的面积为风力发电机可接受风能的面积。已知风力发电机的输出电功率$P$与最大接收功率$P_m$成正比。2023年11月10日，全新一代总容量18兆瓦的海上直驱风电机组下线，该机组的单台风力发电机在风速$v_1=15\\mathrm{m/s}$时能够输出的电功率$P_1=2.7\\times10^4\\mathrm{kW}$。我国某海域全年平均风速不低于$v_2=10\\mathrm{m/s}$，若每年总时长按6000小时做估算。该风力发电机在该地区的年最低发电量大约是多少千瓦时？（需要的物理量可以自行设定）",
+            {
+              "asset": "a022",
+              "caption": "图25"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "当风垂直流向风轮机时，提供的风能功率最大。设风轮机叶片旋转所扫过的面积为$S$，单位时间内垂直流向叶片旋转面积的气体质量$m=\\rho\\cdot v\\cdot S$，风力发电机的最大功率$P_m=\\dfrac12mv^2$。可得$P_m=\\dfrac12\\rho Sv^3$",
+                "score": 1
+              },
+              {
+                "content": "按题意，风力发电机的输出功率为$P_2=\\left(\\dfrac{v_2}{v_1}\\right)^3\\cdot P_1=\\left(\\dfrac69\\right)^3\\times2.7\\times10^4\\mathrm{kW}=8\\times10^3\\mathrm{kW}$",
+                "score": 1
+              },
+              {
+                "content": "最低年发电量约为$W=P_2t=8\\times10^3\\times6000\\mathrm{kW}\\cdot\\mathrm{h}=4.8\\times10^7\\mathrm{kW}\\cdot\\mathrm{h}$",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "q020_2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "近年来，我国光伏产业创新发展迅速，某种新型光伏材料的光电转化效率可达32%。设想用该材料制成的太阳能面板给某型号纯电动客车供电。若该型号纯电动客车在水平路面上以$v=72\\mathrm{km/h}$的速度匀速行驶时，驱动电机的输入电流$I=80\\mathrm{A}$，输入电压$U=400\\mathrm{V}$。试求此状态下能够直接驱动该电动客车的太阳能电池板的最小面积是多大？结合计算结果，简述你对该设想的思考。（已知太阳辐射的总功率$P_0=4\\times10^{26}\\mathrm{W}$，太阳到地球的距离$r=1.5\\times10^{11}\\mathrm{m}$，太阳光传播到达地面的过程中大约有30%的能量损耗，计算结果保留三位有效数字。）",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "驱动电机的输入功率$P=UI$",
+                "score": 1
+              },
+              {
+                "content": "当阳光垂直电池板入射时，所需板面积最小，设其为$S$。距太阳中心为$r$的球面面积$S_0=4\\pi r^2$",
+                "score": 1
+              },
+              {
+                "content": "设太阳能电池板实际接收到的太阳能功率为$P_{\\text{板}}$，$\\dfrac{P_{\\text{板}}}{P_0(1-30\\%)}=\\dfrac{S}{S_0}$",
+                "score": 1
+              },
+              {
+                "content": "由于$P=0.32P_{\\text{板}}$，所以电池板的最小面积$S=\\dfrac{4\\pi r^2P}{0.32\\times0.7P_0}\\approx101\\mathrm{m^2}$",
+                "score": 1
+              },
+              {
+                "content": "我的思考：电池板的面积远远大于电动客车的车顶面积，所以用太阳能电池板直接驱动汽车是困难的。但可以利用太阳能给具备储能功能的电池充电，待容纳的电量足够时就可以驱动汽车对外做功。",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q020_3",
+          "label": "（3）",
+          "type": "calculation",
+          "stem": [
+            "利用地下密闭盐穴存储“空气能”是最为经济、最为安全的空气储存方式。如图26所示，某盐穴压缩空气储能电站在用电低谷时用电网富余的电能带动空气压缩机给地下900多米深处的巨大盐穴打气，同时利用换热系统将这些压缩空气的热量存至储热介质中；在用电高峰阶段，让高压气体喷入管道并吸收储热介质中的热量，最后设法用这些高能空气驱动外界发电机组发电，控制调整后将电能返送回电网，保证电网的稳定和安全。该“盐穴空气储能电站”完成一次压缩的时间为8小时，而发电过程可以持续5小时，发电量可达30万千瓦时。若电动机及压缩机组的机械转化效率为90%，被压缩的气体向外界传导的热量占消耗电能的80%，压缩结束时盐穴内被封闭的空气增加的内能为5万千瓦时。试求该压缩空气储能站的电能转换效率$\\eta$。",
+            {
+              "asset": "a023",
+              "caption": "图26"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "设用电低谷阶段电站消耗的总电能为$E_{\\text{总}}$。压缩机组对气体做功$W=E_{\\text{总}}\\times90\\%$",
+                "score": 1
+              },
+              {
+                "content": "气体向外界传递的热量$Q=E_{\\text{总}}\\times80\\%$",
+                "score": 1
+              },
+              {
+                "content": "由热力学第一定律：气体增加的内能$\\Delta U=W+(-Q)$",
+                "score": 1
+              },
+              {
+                "content": "可得$E_{\\text{总}}=50$万千瓦时；该电站输入、输出电能转化效率$\\eta=\\dfrac{E_{\\text{出}}}{E_{\\text{总}}}\\times100\\%=60\\%$",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            8
+          ]
+        }
+      ],
+      "pages": [
+        7,
+        8
+      ]
+    }
+  ]
+}

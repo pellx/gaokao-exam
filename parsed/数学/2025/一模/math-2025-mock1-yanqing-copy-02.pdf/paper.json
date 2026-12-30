@@ -1,0 +1,895 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2025|一模|延庆|数学|copy-02",
+    "title": "2025年北京延庆区高三一模数学试题及答案",
+    "year": 2025,
+    "kind": "一模",
+    "subject": "数学",
+    "district": "延庆",
+    "academic_year": "2024-2025"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2025/一模/math-2025-mock1-yanqing-copy-02.pdf",
+    "page_count": 13,
+    "sha256": "239af2282cc4be897f368782ad0fb6f0c739fa797466da044bc642222b3c8490"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "已核对PDF第1—4页试题页与第5—13页参考答案页；二维码、北京高考在线等水印噪声未写入正文。",
+      "第6题护栏图引用候选 a_s01_p001_f01；第16题四棱锥图引用候选 a_s01_p003_f01。第3页二维码候选未引用。",
+      "第18题统计表已按第3页页图逐格核对；空单元格以单个空格占位。",
+      "第14题第二空按页图答案录为开区间；第15题答案为①③④。",
+      "答案均来自本卷参考答案及评分标准，未另行解题或补写。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "ded1f15237801ab8553b6ef1820db95f4d4b850368bdc69d6ce8729cc98b79a2",
+      "page": 1,
+      "bbox": [
+        422.6,
+        651.7,
+        542.5,
+        732.9
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "d9d114fdf45bb6549d32cdfcef8038cb01afead8ba325f35cb0a66907dbe71b9",
+      "page": 3,
+      "bbox": [
+        347.1,
+        129.9,
+        469.8,
+        226.7
+      ]
+    }
+  },
+  "materials": {},
+  "questions": [
+    {
+      "id": "q001",
+      "label": "（1）",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知集合 $A=\\{x\\mid 0\\le x\\le 3\\}$，$B=\\{x\\mid \\log_3 x<1\\}$，则 $A\\cup B=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$[0,3]$"
+        },
+        {
+          "key": "B",
+          "content": "$[0,3)$"
+        },
+        {
+          "key": "C",
+          "content": "$(0,3)$"
+        },
+        {
+          "key": "D",
+          "content": "$(0,3]$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "（2）",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知 $a\\in\\mathbf R$，$i$ 为虚数单位，若 $\\frac{a-2i}{2+i}$ 为实数，则 $a=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-1$"
+        },
+        {
+          "key": "B",
+          "content": "$1$"
+        },
+        {
+          "key": "C",
+          "content": "$-4$"
+        },
+        {
+          "key": "D",
+          "content": "$4$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "（3）",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知向量 $\\boldsymbol a=(1,2)$，$\\boldsymbol b=(\\lambda,-1)$，$\\boldsymbol c=(\\mu,-1)$，若 $(\\boldsymbol a+\\boldsymbol b)\\parallel\\boldsymbol c$，则 $\\lambda+\\mu=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-2$"
+        },
+        {
+          "key": "B",
+          "content": "$-1$"
+        },
+        {
+          "key": "C",
+          "content": "$0$"
+        },
+        {
+          "key": "D",
+          "content": "$1$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "（4）",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "某圆锥高为 $\\sqrt3$，母线与底面所成角为 $\\frac{\\pi}{3}$，则该圆锥的表面积为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$3\\pi$"
+        },
+        {
+          "key": "B",
+          "content": "$4\\pi$"
+        },
+        {
+          "key": "C",
+          "content": "$5\\pi$"
+        },
+        {
+          "key": "D",
+          "content": "$6\\pi$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "（5）",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "设 $x,y\\in\\mathbf R$，且 $0<x<y<1$，则",
+      "options": [
+        {
+          "key": "A",
+          "content": "$x^2>y^2$"
+        },
+        {
+          "key": "B",
+          "content": "$\\sin x>\\sin y$"
+        },
+        {
+          "key": "C",
+          "content": "$4^x>2^y$"
+        },
+        {
+          "key": "D",
+          "content": "$x+\\frac{1}{x}>y(2-y)$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "（6）",
+      "type": "single_choice",
+      "score": 4,
+      "stem": [
+        "延庆妫水公园岸边设有如图所示的护栏，护栏与护栏之间用一条铁链相连. 数学中把这种两端固定的一条均匀、柔软的链条，在重力的作用下所具有的曲线形状称为悬链线. 已知函数 $f(x)=\\frac{1}{2}(e^x+e^{-x})$ 的部分图象与悬链线类似，则下列说法正确的是",
+        {
+          "asset": "a001",
+          "caption": "图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$f(x)$ 为奇函数"
+        },
+        {
+          "key": "B",
+          "content": "$f(x)$ 的最大值为 $1$"
+        },
+        {
+          "key": "C",
+          "content": "$f(x)$ 在 $(-\\infty,+\\infty)$ 上单调递增"
+        },
+        {
+          "key": "D",
+          "content": "方程 $f(x)=2$ 有 $2$ 个实数解"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "（7）",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "“$k=\\frac{1}{2}$”是“直线 $y=kx+2$ 与抛物线 $y^2=4x$ 只有一个公共点”的",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分而不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要而不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充分必要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "（8）",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知圆 $C:(x-4)^2+(y-3)^2=1$ 和两点 $A(-m,0)$，$B(m,0)(m>0)$．若圆 $C$ 上存在点 $P$，使得 $\\angle APB=90^\\circ$，则 $m$ 的最大值为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$4$"
+        },
+        {
+          "key": "B",
+          "content": "$5$"
+        },
+        {
+          "key": "C",
+          "content": "$6$"
+        },
+        {
+          "key": "D",
+          "content": "$7$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "（9）",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知等比数列 $\\{a_n\\}$ 的公比为 $q$，前 $n$ 项和为 $S_n$．若 $S_1=-1$，且 $\\forall n\\in\\mathbf N^*$，$a_{n+2}>a_n$，则下列结论错误的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$a_2<0$"
+        },
+        {
+          "key": "B",
+          "content": "$0<q<1$"
+        },
+        {
+          "key": "C",
+          "content": "$S_n<\\frac{1}{q-1}$"
+        },
+        {
+          "key": "D",
+          "content": "$a_{n+1}>a_n$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "（10）",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知正方体 $ABCD-A_1B_1C_1D_1$ 的棱长为 $1$，若在该正方体的棱上有点 $M$，满足 $|MB|+|MC_1|=\\sqrt3$，则点 $M$ 的个数为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$2$"
+        },
+        {
+          "key": "B",
+          "content": "$4$"
+        },
+        {
+          "key": "C",
+          "content": "$6$"
+        },
+        {
+          "key": "D",
+          "content": "$8$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "（11）",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "$\\left(x^2-\\frac{2}{x}\\right)^6$ 的展开式中，$x^6$ 的系数为______．",
+      "answer": {
+        "source": "question_document",
+        "content": "60"
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "（12）",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "已知双曲线 $\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$ 的一条渐近线过点 $(-2,1)$，则其离心率为______．",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\frac{\\sqrt5}{2}$"
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "（13）",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "已知 $\\alpha$ 是第四象限角且 $\\sin\\alpha=-\\frac{3}{5}$，$2\\sin\\beta-\\cos\\beta=0$，则 $\\tan(\\alpha-\\beta)$ 的值为______．",
+      "answer": {
+        "source": "question_document",
+        "content": "$-2$"
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "（14）",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "数列 $\\{a_n\\}$ 中，若存在 $a_k$，使得“$a_k\\ge a_{k-1}$ 且 $a_k\\ge a_{k+1}$”成立（$k\\ge2,k\\in\\mathbf N^*$），则称 $a_k$ 为 $\\{a_n\\}$ 的一个峰值．若 $a_n=-3n^2+11n$，则 $\\{a_n\\}$ 的峰值为______；若 $a_n=t\\ln n-n$，且 $\\{a_n\\}$ 不存在峰值，则实数 $t$ 的取值范围为______．",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "10",
+          "$(-\\infty,\\frac{1}{\\ln 2})$"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "（15）",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "已知函数 $f(x)=\\left|\\ln|x-1|\\right|-kx+2$，给出下列四个结论：\n① $\\exists k<1$，使得 $f(x)$ 关于直线 $x=1$ 对称；\n② $\\exists k>1$，使得 $f(x)$ 存在最小值；\n③ $\\forall k>1$，$f(x)$ 在 $(1,+\\infty)$ 上单调递减；\n④ $\\exists k>1$，使得 $f(x)$ 有三个零点．\n其中所有正确的结论的序号是______．",
+      "answer": {
+        "source": "question_document",
+        "content": "①③④"
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "（16）",
+      "type": "composite",
+      "score": 14,
+      "stem": [
+        "如图，在四棱锥 $P-ABCD$ 中，底面 $ABCD$ 是矩形，$PD\\perp$ 底面 $ABCD$，且 $PD=AD=2$，$E$ 是 $PC$ 的中点，平面 $ABE$ 与线段 $PD$ 交于点 $F$．",
+        {
+          "asset": "a002",
+          "caption": "图"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q016-p1",
+          "label": "（Ⅰ）",
+          "type": "proof",
+          "stem": "求证：$AB\\parallel FE$；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "在矩形 $ABCD$ 中，$AB\\parallel DC$，又 $AB\\not\\subset$ 平面 $DCP$，$DC\\subset$ 平面 $DCP$，所以 $AB\\parallel$ 平面 $DCP$．",
+                "score": 2
+              },
+              {
+                "content": "又因为 $AB\\subset$ 平面 $ABE$，且平面 $ABE\\cap$ 平面 $DCP=FE$，所以 $AB\\parallel FE$．",
+                "score": 2
+              }
+            ]
+          },
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q016-p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "若 $CF=\\sqrt5$，求直线 $BE$ 与平面 $BCF$ 所成角的正弦值．",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "由（Ⅰ）可知 $FE\\parallel DC$，又因为 $E$ 是 $PC$ 的中点，所以 $F$ 是 $PD$ 的中点．",
+                "score": 1
+              },
+              {
+                "content": "因为 $CF=\\sqrt5$，即 $\\sqrt{CD^2+DF^2}=\\sqrt5$，故 $CD=2$．",
+                "score": 1
+              },
+              {
+                "content": "因为 $PD\\perp$ 平面 $ABCD$，所以 $PD\\perp AD$，$PD\\perp DC$；又在正方形 $ABCD$ 中，$AD\\perp DC$，所以 $DA,DC,DP$ 两两垂直，建立空间直角坐标系 $D-xyz$．",
+                "score": 1
+              },
+              {
+                "content": "$B(2,2,0),C(0,2,0),P(0,0,2),E(0,1,1),F(0,0,1)$，所以 $\\overrightarrow{BE}=(-2,-1,1)$，$\\overrightarrow{BF}=(-2,-2,1)$，$\\overrightarrow{BC}=(-2,0,0)$．",
+                "score": 3
+              },
+              {
+                "content": "设平面 $BCF$ 的一个法向量为 $\\boldsymbol n=(x,y,z)$，由 $\\overrightarrow{BF}\\cdot\\boldsymbol n=0$，$\\overrightarrow{BC}\\cdot\\boldsymbol n=0$ 得 $x=0,z=2y$．令 $y=1$，得 $\\boldsymbol n=(0,1,2)$．",
+                "score": 2
+              },
+              {
+                "content": "设直线 $BE$ 与平面 $BCF$ 所成角为 $\\theta$，则 $\\sin\\theta=|\\cos\\langle\\overrightarrow{BE},\\boldsymbol n\\rangle|=\\frac{1}{\\sqrt6\\cdot\\sqrt5}=\\frac{\\sqrt{30}}{30}$．",
+                "score": 2
+              }
+            ],
+            "content": "$\\frac{\\sqrt{30}}{30}$"
+          },
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "（17）",
+      "type": "composite",
+      "score": 13,
+      "stem": "在 $\\triangle ABC$ 中，$c=6$，$2b\\cos A+2a\\cos B=3b$．",
+      "parts": [
+        {
+          "id": "q017-p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求 $b$；",
+          "answer": {
+            "source": "question_document",
+            "content": "$b=4$．"
+          },
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q017-p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "再从条件①、条件②、条件③这三个条件中选择一个作为已知，使 $\\triangle ABC$ 为锐角三角形，并求 $\\triangle ABC$ 的面积．\n条件①：$a=4$；\n条件②：$AB$ 边上中线的长为 $\\sqrt{17}$；\n条件③：$\\sin B=\\sin 2C$．\n注：如果选择多个符合要求的条件分别解答，按第一个解答计分．",
+          "answer": {
+            "source": "question_document",
+            "content": "选择条件①得 $0$ 分；选择条件②或条件③均可得到锐角三角形，且 $\\triangle ABC$ 的面积为 $8\\sqrt2$．"
+          },
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "（18）",
+      "type": "composite",
+      "score": 14,
+      "stem": [
+        "在北京延庆，源远流长的传统大集文化依旧焕发着生机．这是一种融合了传统文化与饮食娱乐的民间活动，人们在这里沉浸于这份朴素而直接的欢乐之中．2025年延庆大集的时间和地点信息汇总如下表，根据下表的统计结果，回答以下问题．",
+        {
+          "table": {
+            "caption": "2025年延庆大集的时间和地点信息汇总表",
+            "header": [
+              "地点",
+              "周一",
+              "周二",
+              "周三",
+              "周四",
+              "周五",
+              "周六",
+              "周日"
+            ],
+            "rows": [
+              [
+                "康庄镇刁千营村",
+                " ",
+                "√",
+                " ",
+                " ",
+                " ",
+                "√",
+                " "
+              ],
+              [
+                "康庄镇榆林堡村",
+                " ",
+                " ",
+                "√",
+                " ",
+                " ",
+                " ",
+                "√"
+              ],
+              [
+                "康庄镇小丰营村",
+                "√",
+                " ",
+                " ",
+                " ",
+                "√",
+                " ",
+                " "
+              ],
+              [
+                "延庆镇付余屯村",
+                "√",
+                " ",
+                " ",
+                " ",
+                "√",
+                " ",
+                " "
+              ],
+              [
+                "延庆镇东小河屯村",
+                "√",
+                "√",
+                "√",
+                "√",
+                "√",
+                "√",
+                "√"
+              ],
+              [
+                "香营乡屈家窑村",
+                " ",
+                " ",
+                " ",
+                "√",
+                " ",
+                " ",
+                " "
+              ],
+              [
+                "旧县镇米粮屯村",
+                " ",
+                " ",
+                " ",
+                "√",
+                " ",
+                "√",
+                " "
+              ],
+              [
+                "旧县镇东羊坊村",
+                " ",
+                " ",
+                " ",
+                " ",
+                "√",
+                " ",
+                " "
+              ],
+              [
+                "永宁镇古城北街",
+                "√",
+                "√",
+                "√",
+                "√",
+                "√",
+                "√",
+                "√"
+              ]
+            ]
+          }
+        }
+      ],
+      "parts": [
+        {
+          "id": "q018-p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "若从周一和周四的大集中各随机选一个大集，求恰好选的都是延庆镇大集的概率；",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{1}{8}$"
+          },
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q018-p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "若从周六和周日的大集中随机选 $3$ 个大集，记 $X$ 为选延庆镇东小河屯村大集的次数，求 $X$ 的分布列及期望 $E(X)$；",
+          "answer": {
+            "source": "question_document",
+            "content": "$P(X=0)=\\frac{2}{7}$，$P(X=1)=\\frac{4}{7}$，$P(X=2)=\\frac{1}{7}$；$E(X)=\\frac{6}{7}$．"
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q018-p3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "从周一到周四这四天的大集中任选 $2$ 个大集，设 $\\xi$ 为选永宁镇古城北街大集的个数，从周五到周日这三天的大集中任选 $2$ 个大集，设 $\\eta$ 为选永宁镇古城北街大集的个数，比较随机变量 $\\xi$ 和随机变量 $\\eta$ 的数学期望的大小．（结论不要求证明）",
+          "answer": {
+            "source": "question_document",
+            "content": "$E(\\xi)>E(\\eta)$．"
+          },
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "（19）",
+      "type": "composite",
+      "score": 14,
+      "stem": "已知椭圆 $E:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的左、右顶点分别为 $A,B$，且 $|AB|=4$，离心率为 $\\frac{\\sqrt3}{2}$．",
+      "parts": [
+        {
+          "id": "q019-p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求椭圆 $E$ 的标准方程；",
+          "answer": {
+            "source": "question_document",
+            "content": "$\\frac{x^2}{4}+y^2=1$．"
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q019-p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "设直线 $x=4$ 与 $x$ 轴交于点 $Q$，点 $P$ 是直线 $x=4$ 上不同于点 $Q$ 的一点，直线 $BP$ 与椭圆 $E$ 交于点 $M$，直线 $AM$ 与直线 $x=4$ 交于点 $N$，判断是否存在点 $P$，使得 $\\angle PAN=\\angle QMN$？若存在，求出点 $P$ 的坐标；若不存在，说明理由．",
+          "answer": {
+            "source": "question_document",
+            "content": "存在，$P(4,\\pm\\sqrt3)$．"
+          },
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "（20）",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知函数 $f(x)=-\\frac{e^{2x}}{2}+(1-a)e^x+ax$．",
+      "parts": [
+        {
+          "id": "q020-p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "若 $a=1$，求 $f(x)$ 在 $(1,f(1))$ 处的切线方程；",
+          "answer": {
+            "source": "question_document",
+            "content": "$y=(1-e^2)x+\\frac{e^2}{2}$．"
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q020-p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "若 $a<-1$，求 $f(x)$ 的单调区间；",
+          "answer": {
+            "source": "question_document",
+            "content": "单调递增区间为 $(0,\\ln(-a))$；单调递减区间为 $(-\\infty,0)$，$(\\ln(-a),+\\infty)$．"
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q020-p3",
+          "label": "（Ⅲ）",
+          "type": "proof",
+          "stem": "若 $a<-1$，且 $f'(m)=f'(n)=0(m<n)$，证明：$f(m)+f(n)>3$．",
+          "answer": {
+            "source": "question_document",
+            "content": "由 $f'(x)=(e^x+a)(1-e^x)$，且 $f'(m)=f'(n)=0$，得 $e^m,e^n$ 是方程 $x^2-(1-a)x-a=0$ 的两个根，故 $e^m+e^n=1-a$，$e^me^n=-a$，$m+n=\\ln(-a)$．于是 $f(m)+f(n)=a\\ln(-a)+\\frac{1}{2}(1-a)^2-a$．令 $g(a)=a\\ln(-a)+\\frac{1}{2}(1-a)^2-a$，则 $g'(a)=\\ln(-a)+a-1$．因 $a<-1$ 时 $h'(a)=\\frac1a+1>0$（其中 $h(a)=g'(a)$），故 $g'(a)$ 在 $(-\\infty,-1)$ 上递增，$g'(a)<g'(-1)=0$，所以 $g(a)$ 在 $(-\\infty,-1)$ 上递减，$g(a)>g(-1)=3$，即 $f(m)+f(n)>3$．"
+          },
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "（21）",
+      "type": "composite",
+      "score": 15,
+      "stem": "整数 $1,2,3,\\cdots,n(n\\ge2)$ 的任意一个排列记作 $(a_1,a_2,\\cdots,a_n)$，设 $S_n$ 为所有这样的排列构成的集合．\n集合 $A_n=\\{(a_1,a_2,\\cdots,a_n)\\in S_n\\mid$ 任意整数 $i,j,1\\le i<j\\le n$，都有 $a_i-i\\le a_j-j\\}$；\n集合 $B_n=\\{(a_1,a_2,\\cdots,a_n)\\in S_n\\mid$ 任意整数 $i,j,1\\le i<j\\le n$，都有 $a_i+i\\le a_j+j\\}$．",
+      "parts": [
+        {
+          "id": "q021-p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "用列举法表示集合 $A_3,B_3$；",
+          "answer": {
+            "source": "question_document",
+            "content": "$A_3=\\{(1,2,3)\\}$，$B_3=\\{(1,2,3),(1,3,2),(2,1,3),(3,2,1)\\}$．"
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q021-p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "求集合 $A_n\\cap B_n$ 的元素个数；",
+          "answer": {
+            "source": "question_document",
+            "content": "$1$．"
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q021-p3",
+          "label": "（Ⅲ）",
+          "type": "proof",
+          "stem": "记集合 $B_n$ 的元素个数为 $b_n$．证明：数列 $\\{b_n\\}$ 是等比数列．",
+          "answer": {
+            "source": "question_document",
+            "content": "由（Ⅱ）知 $b_n\\ne0$，且 $B_2=\\{(1,2),(2,1)\\}$，所以 $b_2=2$．当 $n\\ge3$ 时，由对 $a_k=n$ 及 $a_n=n$ 的情形分类可得 $b_n=1+1+b_2+b_3+\\cdots+b_{n-1}$；又 $b_3=1+1+b_2=4=2b_2$，且当 $n\\ge4$ 时 $b_n=(1+1+b_2+b_3+\\cdots+b_{n-2})+b_{n-1}=2b_{n-1}$．所以对任意 $n\\in\\mathbf N^*,n\\ge3$，都有 $\\frac{b_n}{b_{n-1}}=2$，故 $\\{b_n\\}$ 成等比数列．"
+          },
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    }
+  ]
+}

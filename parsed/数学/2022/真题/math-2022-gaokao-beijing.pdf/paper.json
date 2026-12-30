@@ -1,0 +1,757 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2022|真题|北京|数学|",
+    "title": "2022北京高考数学真题及答案",
+    "year": 2022,
+    "kind": "真题",
+    "subject": "数学",
+    "district": "北京",
+    "academic_year": "2021-2022"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2022/真题/math-2022-gaokao-beijing.pdf",
+    "page_count": 2,
+    "sha256": "87067dae2d627c1bb91a24b8e1be3b429d5c8def474a82ea8e95a226fbd28544",
+    "answer_files": [
+      {
+        "file": "../../../../../raw/数学/2022/真题/math-2022-gaokao-beijing-answers.pdf",
+        "sha256": "4bf7b4ed447cbb7669e45902d54189cffcb8d3e3391a4d6db18838e114337073"
+      }
+    ]
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "核对源PDF第1—2页；第1—18题位于第1页，第19—21题位于第2页。",
+      "参考答案取自独立答案PDF的答案页5—9；水印、广告、二维码及答题卡提示等均未录入。",
+      "OCR中的“己知”等误识已按页图校正；候选图 a_s01_p001_f02 按原页归属第17题。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "511b86c945050b534cb946a3d590680d8e90663aca4225be609898f7a25a2bcd",
+      "page": 1,
+      "bbox": [
+        148.8,
+        605.7,
+        324.3,
+        762.7
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "d264cbaebeb941cdaf21a86c26228f7db00482c7f4a73bd638e356befcaf98c3",
+      "page": 1,
+      "bbox": [
+        1026.7,
+        187.2,
+        1146.0,
+        303.7
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知全集 $U=\\{x\\mid -3<x<3\\}$，集合 $A=\\{x\\mid -2<x\\le 1\\}$，则 $\\complement_U A=$（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$(-2,1]$"
+        },
+        {
+          "key": "B",
+          "content": "$(-3,-2)\\cup[1,3)$"
+        },
+        {
+          "key": "C",
+          "content": "$[-2,1)$"
+        },
+        {
+          "key": "D",
+          "content": "$(-3,-2]\\cup(1,3)$"
+        }
+      ],
+      "answer": {
+        "source": "answer_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "若复数 $z$ 满足 $\\mathrm{i}\\cdot z=3-4\\mathrm{i}$，则 $|z|=$（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$1$"
+        },
+        {
+          "key": "B",
+          "content": "$5$"
+        },
+        {
+          "key": "C",
+          "content": "$7$"
+        },
+        {
+          "key": "D",
+          "content": "$25$"
+        }
+      ],
+      "answer": {
+        "source": "answer_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "若直线 $2x+y-1=0$ 是圆 $(x-a)^2+y^2=1$ 的一条对称轴，则 $a=$（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{1}{2}$"
+        },
+        {
+          "key": "B",
+          "content": "$-\\frac{1}{2}$"
+        },
+        {
+          "key": "C",
+          "content": "$1$"
+        },
+        {
+          "key": "D",
+          "content": "$-1$"
+        }
+      ],
+      "answer": {
+        "source": "answer_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知函数 $f(x)=\\frac{1}{1+2^x}$，则对任意实数 $x$，有（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$f(-x)+f(x)=0$"
+        },
+        {
+          "key": "B",
+          "content": "$f(-x)-f(x)=0$"
+        },
+        {
+          "key": "C",
+          "content": "$f(-x)+f(x)=1$"
+        },
+        {
+          "key": "D",
+          "content": "$f(-x)-f(x)=\\frac{1}{3}$"
+        }
+      ],
+      "answer": {
+        "source": "answer_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知函数 $f(x)=\\cos^2x-\\sin^2x$，则（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$f(x)$ 在 $\\left(-\\frac{\\pi}{2},-\\frac{\\pi}{6}\\right)$ 上单调递减"
+        },
+        {
+          "key": "B",
+          "content": "$f(x)$ 在 $\\left(-\\frac{\\pi}{4},\\frac{\\pi}{12}\\right)$ 上单调递增"
+        },
+        {
+          "key": "C",
+          "content": "$f(x)$ 在 $\\left(0,\\frac{\\pi}{3}\\right)$ 上单调递减"
+        },
+        {
+          "key": "D",
+          "content": "$f(x)$ 在 $\\left(\\frac{\\pi}{4},\\frac{7\\pi}{12}\\right)$ 上单调递增"
+        }
+      ],
+      "answer": {
+        "source": "answer_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "设 $\\{a_n\\}$ 是公差不为 $0$ 的无穷等差数列，则“$\\{a_n\\}$ 为递增数列”是“存在正整数 $N_0$，当 $n>N_0$ 时，$a_n>0$”的（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分而不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要而不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充分必要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "answer_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "score": 4,
+      "stem": [
+        "在北京冬奥会上，国家速滑馆“冰丝带”使用高效环保的二氧化碳跨临界直冷制冰技术，为实现绿色冬奥作出了贡献。如图描述了一定条件下二氧化碳所处的状态与 $T$ 和 $\\lg P$ 的关系，其中 $T$ 表示温度，单位是 $\\mathrm{K}$；$P$ 表示压强，单位是 $\\mathrm{bar}$。",
+        {
+          "asset": "a001",
+          "caption": "二氧化碳状态与 $T$ 和 $\\lg P$ 的关系图"
+        },
+        "下列结论中正确的是（　）"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "当 $T=220$，$P=1026$ 时，二氧化碳处于液态"
+        },
+        {
+          "key": "B",
+          "content": "当 $T=270$，$P=128$ 时，二氧化碳处于气态"
+        },
+        {
+          "key": "C",
+          "content": "当 $T=300$，$P=9987$ 时，二氧化碳处于超临界状态"
+        },
+        {
+          "key": "D",
+          "content": "当 $T=360$，$P=729$ 时，二氧化碳处于超临界状态"
+        }
+      ],
+      "answer": {
+        "source": "answer_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "若 $(2x-1)^4=a_4x^4+a_3x^3+a_2x^2+a_1x+a_0$，则 $a_0+a_2+a_4=$（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$40$"
+        },
+        {
+          "key": "B",
+          "content": "$41$"
+        },
+        {
+          "key": "C",
+          "content": "$-40$"
+        },
+        {
+          "key": "D",
+          "content": "$-41$"
+        }
+      ],
+      "answer": {
+        "source": "answer_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知正三棱锥 $P-ABC$ 的六条棱长均为 $6$，$S$ 是 $\\triangle ABC$ 及其内部的点构成的集合。设集合 $T=\\{Q\\in S\\mid PQ\\le 5\\}$，则 $T$ 表示的区域的面积为（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{3\\pi}{4}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\pi$"
+        },
+        {
+          "key": "C",
+          "content": "$2\\pi$"
+        },
+        {
+          "key": "D",
+          "content": "$3\\pi$"
+        }
+      ],
+      "answer": {
+        "source": "answer_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "在 $\\triangle ABC$ 中，$AC=3$，$BC=4$，$\\angle C=90^\\circ$。$P$ 为 $\\triangle ABC$ 所在平面内的动点，且 $PC=1$，则 $\\overrightarrow{PA}\\cdot\\overrightarrow{PB}$ 的取值范围是（　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$[-5,3]$"
+        },
+        {
+          "key": "B",
+          "content": "$[-3,5]$"
+        },
+        {
+          "key": "C",
+          "content": "$[-6,4]$"
+        },
+        {
+          "key": "D",
+          "content": "$[-4,6]$"
+        }
+      ],
+      "answer": {
+        "source": "answer_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "函数 $f(x)=\\frac{1}{x}+\\sqrt{1-x}$ 的定义域是______。",
+      "answer": {
+        "source": "answer_document",
+        "content": "$(-\\infty,0)\\cup(0,1]$"
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "已知双曲线 $y^2+\\frac{x^2}{m}=1$ 的渐近线方程为 $y=\\pm\\frac{\\sqrt{3}}{3}x$，则 $m=$______。",
+      "answer": {
+        "source": "answer_document",
+        "content": "$-3$"
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "若函数 $f(x)=A\\sin x-\\sqrt{3}\\cos x$ 的一个零点为 $\\frac{\\pi}{3}$，则 $A=$______；$f\\left(\\frac{\\pi}{12}\\right)=$______。",
+      "answer": {
+        "source": "answer_document",
+        "content": [
+          "$1$",
+          "$-\\sqrt{2}$"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "设函数 $f(x)=\\begin{cases}-ax+1,&x<a,\\\\(x-2)^2,&x\\ge a.\\end{cases}$ 若 $f(x)$ 存在最小值，则 $a$ 的一个取值为______；$a$ 的最大值为______。",
+      "answer": {
+        "source": "answer_document",
+        "content": [
+          "$0$（答案不唯一）",
+          "$1$"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "已知数列 $\\{a_n\\}$ 的各项均为正数，其前 $n$ 项和 $S_n$ 满足 $a_n\\cdot S_n=9$（$n=1,2,\\cdots$）。给出下列四个结论：① $\\{a_n\\}$ 的第 $2$ 项小于 $3$；② $\\{a_n\\}$ 为等比数列；③ $\\{a_n\\}$ 为递减数列；④ $\\{a_n\\}$ 中存在小于 $\\frac{1}{100}$ 的项。其中所有正确结论的序号是______。",
+      "answer": {
+        "source": "answer_document",
+        "content": "①③④"
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "score": 13,
+      "stem": "在 $\\triangle ABC$ 中，$\\sin 2C=\\sqrt{3}\\sin C$。",
+      "pages": [
+        1
+      ],
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "求 $\\angle C$；",
+          "answer": {
+            "source": "answer_document",
+            "content": "$\\frac{\\pi}{6}$"
+          },
+          "pages": [
+            1
+          ]
+        },
+        {
+          "id": "q016_2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "若 $b=6$，且 $\\triangle ABC$ 的面积为 $6\\sqrt{3}$，求 $\\triangle ABC$ 的周长。",
+          "answer": {
+            "source": "answer_document",
+            "content": "$6+6\\sqrt{3}$"
+          },
+          "pages": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "score": 14,
+      "stem": [
+        "如图，在三棱柱 $ABC-A_1B_1C_1$ 中，侧面 $BCC_1B_1$ 为正方形，平面 $BCC_1B_1\\perp$ 平面 $ABB_1A_1$，$AB=BC=2$，$M,N$ 分别为 $A_1B_1,AC$ 的中点。",
+        {
+          "asset": "a002",
+          "caption": "三棱柱 $ABC-A_1B_1C_1$ 示意图"
+        },
+        "注：如果选择条件①和条件②分别解答，按第一个解答计分。"
+      ],
+      "pages": [
+        1
+      ],
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "（1）",
+          "type": "proof",
+          "stem": "求证：$MN\\parallel$ 平面 $BCC_1B_1$；",
+          "answer": {
+            "source": "answer_document",
+            "content": "取 $AB$ 的中点为 $K$，连接 $MK,NK$。由三棱柱 $ABC-A_1B_1C_1$ 可得四边形 $ABB_1A_1$ 为平行四边形，而 $B_1M=MA_1$，$BK=KA$，则 $MK\\parallel BB_1$。而 $MK\\not\\subset$ 平面 $CBB_1C_1$，$BB_1\\subset$ 平面 $CBB_1C_1$，故 $MK\\parallel$ 平面 $CBB_1C_1$。而 $CN=NA$，$BK=KA$，则 $NK\\parallel BC$，同理可得 $NK\\parallel$ 平面 $CBB_1C_1$。而 $NK\\cap MK=K$，$NK,MK\\subset$ 平面 $MKN$，故平面 $MKN\\parallel$ 平面 $CBB_1C_1$。而 $MN\\subset$ 平面 $MKN$，故 $MN\\parallel$ 平面 $CBB_1C_1$。"
+          },
+          "pages": [
+            1
+          ]
+        },
+        {
+          "id": "q017_2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "再从条件①、条件②这两个条件中选择一个作为已知，求直线 $AB$ 与平面 $BMN$ 所成角的正弦值。条件①：$AB\\perp MN$；条件②：$BM=MN$。",
+          "answer": {
+            "source": "answer_document",
+            "content": "选择条件①或条件②均可，所得正弦值均为 $\\frac{2}{3}$。由所选条件均可证得 $BB_1\\perp$ 平面 $ABC$，建立空间直角坐标系，得 $B(0,0,0)$，$A(0,2,0)$，$N(1,1,0)$，$M(0,1,2)$，平面 $BMN$ 的一个法向量为 $\\vec n=(-2,2,-1)$，$\\overrightarrow{BA}=(0,2,0)$，故 $\\sin\\theta=\\left|\\cos\\left\\langle\\vec n,\\overrightarrow{BA}\\right\\rangle\\right|=\\frac{4}{2\\times3}=\\frac{2}{3}$。"
+          },
+          "pages": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "score": 13,
+      "stem": "在校运动会上，只有甲、乙、丙三名同学参加铅球比赛，比赛成绩达到 $9.50\\,\\mathrm{m}$ 以上（含 $9.50\\,\\mathrm{m}$）的同学将获得优秀奖。为预测获得优秀奖的人数及冠军得主，收集了甲、乙、丙以往的比赛成绩，并整理得到如下数据（单位：$\\mathrm{m}$）：甲：$9.80$，$9.70$，$9.55$，$9.54$，$9.48$，$9.42$，$9.40$，$9.35$，$9.30$，$9.25$；乙：$9.78$，$9.56$，$9.51$，$9.36$，$9.32$，$9.23$；丙：$9.85$，$9.65$，$9.20$，$9.16$。假设用频率估计概率，且甲、乙、丙的比赛成绩相互独立。",
+      "pages": [
+        1
+      ],
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "估计甲在校运动会铅球比赛中获得优秀奖的概率；",
+          "answer": {
+            "source": "answer_document",
+            "content": "$0.4$"
+          },
+          "pages": [
+            1
+          ]
+        },
+        {
+          "id": "q018_2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "设 $X$ 是甲、乙、丙在校运动会铅球比赛中获得优秀奖的总人数，估计 $X$ 的数学期望 $EX$；",
+          "answer": {
+            "source": "answer_document",
+            "content": "$\\frac{7}{5}$"
+          },
+          "pages": [
+            1
+          ]
+        },
+        {
+          "id": "q018_3",
+          "label": "（3）",
+          "type": "calculation",
+          "stem": "在校运动会铅球比赛中，甲、乙、丙谁获得冠军的概率估计值最大？（结论不要求证明）",
+          "answer": {
+            "source": "answer_document",
+            "content": "丙"
+          },
+          "pages": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知椭圆 $E:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$（$a>b>0$）的一个顶点为 $A(0,1)$，焦距为 $2\\sqrt{3}$。",
+      "pages": [
+        2
+      ],
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "求椭圆 $E$ 的方程；",
+          "answer": {
+            "source": "answer_document",
+            "content": "$\\frac{x^2}{4}+y^2=1$"
+          },
+          "pages": [
+            2
+          ]
+        },
+        {
+          "id": "q019_2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "过点 $P(-2,1)$ 作斜率为 $k$ 的直线与椭圆 $E$ 交于不同的两点 $B,C$，直线 $AB,AC$ 分别与 $x$ 轴交于点 $M,N$，当 $|MN|=2$ 时，求 $k$ 的值。",
+          "answer": {
+            "source": "answer_document",
+            "content": "$k=-4$"
+          },
+          "pages": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知函数 $f(x)=\\mathrm{e}^x\\ln(1+x)$。",
+      "pages": [
+        2
+      ],
+      "parts": [
+        {
+          "id": "q020_1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "求曲线 $y=f(x)$ 在点 $(0,f(0))$ 处的切线方程；",
+          "answer": {
+            "source": "answer_document",
+            "content": "$y=x$"
+          },
+          "pages": [
+            2
+          ]
+        },
+        {
+          "id": "q020_2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "设 $g(x)=f'(x)$，讨论函数 $g(x)$ 在 $[0,+\\infty)$ 上的单调性；",
+          "answer": {
+            "source": "answer_document",
+            "content": "$g(x)$ 在 $[0,+\\infty)$ 上单调递增。"
+          },
+          "pages": [
+            2
+          ]
+        },
+        {
+          "id": "q020_3",
+          "label": "（3）",
+          "type": "proof",
+          "stem": "证明：对任意的 $s,t\\in(0,+\\infty)$，有 $f(s+t)>f(s)+f(t)$。",
+          "answer": {
+            "source": "answer_document",
+            "content": "原不等式等价于 $f(s+t)-f(s)>f(t)-f(0)$。令 $m(x)=f(x+t)-f(x)$（$x,t>0$），即证 $m(x)>m(0)$。因为 $m(x)=\\mathrm{e}^{x+t}\\ln(1+x+t)-\\mathrm{e}^x\\ln(1+x)$，所以 $m'(x)=\\mathrm{e}^{x+t}\\ln(1+x+t)+\\frac{\\mathrm{e}^{x+t}}{1+x+t}-\\mathrm{e}^x\\ln(1+x)-\\frac{\\mathrm{e}^x}{1+x}=g(x+t)-g(x)$。由（2）知 $g(x)=f'(x)=\\mathrm{e}^x\\left(\\ln(1+x)+\\frac{1}{1+x}\\right)$ 在 $[0,+\\infty)$ 上单调递增，所以 $g(x+t)>g(x)$，从而 $m'(x)>0$，故 $m(x)$ 在 $(0,+\\infty)$ 上单调递增。又 $x,t>0$，所以 $m(x)>m(0)$，命题得证。"
+          },
+          "pages": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知 $Q:a_1,a_2,\\cdots,a_k$ 为有穷整数数列。给定正整数 $m$，若对任意的 $n\\in\\{1,2,\\cdots,m\\}$，在 $Q$ 中存在 $a_i,a_{i+1},a_{i+2},\\cdots,a_{i+j}$（$j\\ge0$），使得 $a_i+a_{i+1}+a_{i+2}+\\cdots+a_{i+j}=n$，则称 $Q$ 为 $m-$连续可表数列。",
+      "pages": [
+        2
+      ],
+      "parts": [
+        {
+          "id": "q021_1",
+          "label": "（1）",
+          "type": "proof",
+          "stem": "判断 $Q:2,1,4$ 是否为 $5-$连续可表数列？是否为 $6-$连续可表数列？说明理由；",
+          "answer": {
+            "source": "answer_document",
+            "content": "是 $5-$连续可表数列；不是 $6-$连续可表数列。"
+          },
+          "pages": [
+            2
+          ]
+        },
+        {
+          "id": "q021_2",
+          "label": "（2）",
+          "type": "proof",
+          "stem": "若 $Q:a_1,a_2,\\cdots,a_k$ 为 $8-$连续可表数列，求证：$k$ 的最小值为 $4$；",
+          "answer": {
+            "source": "answer_document",
+            "content": "若 $k\\le3$，设为 $Q:a,b,c$，则至多 $a+b,b+c,a+b+c,a,b,c$ 共 $6$ 个数字，没有 $8$ 个，矛盾。当 $k=4$ 时，数列 $Q:1,4,1,2$ 满足 $a_1=1$，$a_4=2$，$a_3+a_4=3$，$a_2=4$，$a_1+a_2=5$，$a_1+a_2+a_3=6$，$a_2+a_3+a_4=7$，$a_1+a_2+a_3+a_4=8$，所以 $k_{\\min}=4$。"
+          },
+          "pages": [
+            2
+          ]
+        },
+        {
+          "id": "q021_3",
+          "label": "（3）",
+          "type": "proof",
+          "stem": "若 $Q:a_1,a_2,\\cdots,a_k$ 为 $20-$连续可表数列，且 $a_1+a_2+\\cdots+a_k<20$，求证：$k\\ge7$。",
+          "answer": {
+            "source": "answer_document",
+            "content": "$Q:a_1,a_2,\\cdots,a_k$ 中，若 $i=j$ 最多有 $k$ 种，若 $i\\ne j$，最多有 $\\mathrm{C}_k^2$ 种，所以最多有 $k+\\mathrm{C}_k^2=\\frac{k(k+1)}{2}$ 种。若 $k\\le5$，则至多可表 $\\frac{5(5+1)}{2}=15$ 个数，矛盾。从而若 $k<7$，则 $k=6$，设 $a,b,c,d,e,f$，至多可表 $\\frac{6(6+1)}{2}=21$ 个数；而 $a+b+c+d+e+f<20$，所以其中有负的，从而 $a,b,c,d,e,f$ 可表 $1\\sim20$ 及那个负数（恰 $21$ 个），这表明其中仅一个负的，没有 $0$，且这个负的绝对值最小，同时其中没有两数相同。设那个负数为 $-m$（$m\\ge1$），则所有数之和 $\\ge m+1+m+2+\\cdots+m+5-m=4m+15$，故 $4m+15\\le19$，得 $m=1$。所以 $\\{a,b,c,d,e,f\\}=\\{-1,2,3,4,5,6\\}$。再考虑排序，排序中不能有和相同，否则不足 $20$ 个。因为 $1=-1+2$（仅一种方式），所以 $-1$ 与 $2$ 相邻。若 $-1$ 不在两端，则呈“$x,-1,2,\\underline{\\quad},\\underline{\\quad}$”形式；若 $x=6$，则 $5=6+(-1)$ 有两种相同结果，矛盾，故 $x\\ne6$，同理 $x\\ne5,4,3$。故 $-1$ 在一端，不妨为“$-1,2,A,B,C,D$”形式。若 $A=3$，则 $5=2+3$ 有两种相同结果，矛盾；$A=4$ 同理不行；$A=5$，则 $6=-1+2+5$ 有两种相同结果，矛盾；从而 $A=6$。由于 $7=-1+2+6$，由表法唯一知 $3,4$ 不相邻，故只能为 $-1,2,6,3,5,4$ ①或 $-1,2,6,4,5,3$ ②这两种情形。对①，$9=6+3=5+4$，矛盾；对②，$8=2+6=5+3$，也矛盾。综上 $k\\ne6$，所以 $k\\ge7$。"
+          },
+          "pages": [
+            2
+          ]
+        }
+      ]
+    }
+  ]
+}

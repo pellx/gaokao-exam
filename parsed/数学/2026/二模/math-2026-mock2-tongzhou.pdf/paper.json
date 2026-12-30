@@ -1,0 +1,639 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2026|二模|通州|数学|",
+    "title": "2026届北京市通州区高三第二次模拟考试数学试卷",
+    "year": 2026,
+    "kind": "二模",
+    "subject": "数学",
+    "district": "通州",
+    "academic_year": "2025-2026"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2026/二模/math-2026-mock2-tongzhou.pdf",
+    "page_count": 4,
+    "sha256": "e8b0467adc1356f98bb374dcf8c8cde19af4f30fe637c798ecc1c35e6a5bca85"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "已核对源PDF第1—4页页图；OCR噪声已按页图修正。",
+      "第13、14、17题图分别引用候选资产；第18题表格因stem结构校验要求，以LaTeX数组字符串形式转录，原表“智能体甲”“智能体乙”为跨两列合并表头。",
+      "本卷无答案/评分参考，故未录入答案。",
+      "第4题原卷分式间符号按页图照录为“+”，未作数学正确性修改。",
+      "第21题（Ⅰ）（ii）函数嵌套公式按页图转录。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "a1b6c1a149a395e8e4536dbca264e71b649669e1f983aea015bd1a1e2cc0070a",
+      "page": 2,
+      "bbox": [
+        446.6,
+        275.0,
+        539.8,
+        371.0
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "3c841659d60c33fd00c5aa5f3732072596114bd8b53cd51f203e3859162e1a4f",
+      "page": 2,
+      "bbox": [
+        186.1,
+        518.4,
+        269.4,
+        593.5
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "db7b852b0e8679b307b70fb422b4b6c0ece2be7da29d98afd0d1a99e60009ca6",
+      "page": 2,
+      "bbox": [
+        327.7,
+        519.1,
+        412.3,
+        593.8
+      ]
+    },
+    "a004": {
+      "path": "assets/a004.png",
+      "kind": "image",
+      "sha256": "c8334ced6b2dc25ca958968f69b7045dc50916516e42cfb1e576215b1fec315e",
+      "page": 3,
+      "bbox": [
+        430.8,
+        277.4,
+        540.2,
+        396.0
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "已知集合 $A=\\{x\\mid 0<x<3\\}$，$B=\\{x\\mid -1\\le x<2\\}$，则 $A\\cap B=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\{x\\mid -1\\le x<3\\}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\{x\\mid 0<x<2\\}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\{x\\mid 2<x<3\\}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\{x\\mid -1\\le x<0\\}$"
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "已知复数 $a+b\\mathrm{i}=\\frac{5\\mathrm{i}}{2+\\mathrm{i}}$（$a,b\\in\\mathbf{R}$），则 $a+b=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-1$"
+        },
+        {
+          "key": "B",
+          "content": "$1$"
+        },
+        {
+          "key": "C",
+          "content": "$3$"
+        },
+        {
+          "key": "D",
+          "content": "$5$"
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "在 $(2x-1)^5$ 的展开式中，$x^2$ 的系数为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-40$"
+        },
+        {
+          "key": "B",
+          "content": "$40$"
+        },
+        {
+          "key": "C",
+          "content": "$-80$"
+        },
+        {
+          "key": "D",
+          "content": "$80$"
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "双曲线 $\\frac{x^2}{m+3}+\\frac{y^2}{m+6}=1$ 的焦点坐标为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$(\\pm 3,0)$"
+        },
+        {
+          "key": "B",
+          "content": "$(\\pm\\sqrt{3},0)$"
+        },
+        {
+          "key": "C",
+          "content": "$(0,\\pm 3)$"
+        },
+        {
+          "key": "D",
+          "content": "$(0,\\pm\\sqrt{3})$"
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": "已知数列 $\\{a_n\\}$，则“$\\forall n\\in\\mathbf{N}^*$，$a_{n+2}=a_n+k$（$k$ 为常数）”是“$\\{a_n\\}$ 为等差数列”的",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": "已知直线 $y=kx$ 与圆 $x^2+y^2-2x+2y-1=0$ 交于点 $M,N$。当 $k$ 变化时，$|MN|$ 的最小值为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$1$"
+        },
+        {
+          "key": "B",
+          "content": "$2$"
+        },
+        {
+          "key": "C",
+          "content": "$2\\sqrt{2}$"
+        },
+        {
+          "key": "D",
+          "content": "$2\\sqrt{3}$"
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": "等边 $\\triangle ABC$ 的边长为 $6$，若 $\\overrightarrow{AD}=2\\overrightarrow{DC}$，$\\overrightarrow{AE}=\\overrightarrow{EB}$，则 $\\overrightarrow{DE}\\cdot\\overrightarrow{DC}=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$5$"
+        },
+        {
+          "key": "B",
+          "content": "$3$"
+        },
+        {
+          "key": "C",
+          "content": "$-3$"
+        },
+        {
+          "key": "D",
+          "content": "$-5$"
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": "在深度学习模型训练中，模型的训练损失值会随训练轮次增加而逐渐下降。当损失值低于初始损失值的 $\\frac{1}{100}$ 时就要对模型进行调整，假设某深度学习模型的训练损失值 $L(t)=L_0\\mathrm{e}^{-kt}$（$L_0$ 为初始损失值，$t$ 为训练轮次，$k$ 为衰减系数），已知训练到第 $10$ 轮时（当 $t=10$ 时），训练损失值降至初始损失值的 $\\frac{1}{\\mathrm{e}}$，则训练到第几轮就要对模型调整（参考数据 $\\ln 10\\approx 2.303$）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$24$"
+        },
+        {
+          "key": "B",
+          "content": "$35$"
+        },
+        {
+          "key": "C",
+          "content": "$47$"
+        },
+        {
+          "key": "D",
+          "content": "$100$"
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": "已知函数 $f(x)=\\sin^4\\omega x+\\sqrt{3}\\sin\\omega x\\cdot\\cos\\omega x+\\cos^4\\omega x$（$\\omega>0$），若存在 $a\\in[0,\\pi]$，使得 $f(a)=\\frac{11}{8}$，则 $\\omega$ 的最小值为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{1}{6}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{1}{3}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac{2}{3}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\frac{5}{6}$"
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": "已知数列 $\\{a_n\\}$ 满足 $a_{n+1}=\\frac{a_n^2+3}{2a_n}$（$n=1,2,3,\\cdots$），给出下面 $3$ 个结论，①若 $\\{a_n\\}$ 为常数列，则 $a_1=\\sqrt{3}$；②当 $a_1>2$ 时，总有 $\\sqrt{3}<a_n\\le a_1$；③当 $a_1=-2$ 时，$\\{a_n\\}$ 为递增数列，且存在常数 $M<0$，使得 $a_n\\le M$ 恒成立。其中正确结论的个数为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$0$"
+        },
+        {
+          "key": "B",
+          "content": "$1$"
+        },
+        {
+          "key": "C",
+          "content": "$2$"
+        },
+        {
+          "key": "D",
+          "content": "$3$"
+        }
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "stem": "函数 $f(x)=\\log_2 x+\\cos\\left(\\pi x+\\frac{\\pi}{6}\\right)$，则 $f\\left(\\frac{1}{2}\\right)=$ ______。",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "stem": "已知直线 $y=\\sqrt{3}(x-1)$ 过抛物线 $C:y^2=2px$（$p>0$）的焦点，则 $p=$ ______。",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "stem": [
+        "如图某简单组合体由上下两部分组成，下部是一个圆柱，上部是一个圆锥，圆锥的底面与圆柱的上底面重合，圆柱的底面半径为 $4$，高为 $6$，圆锥的高为 $3$，则此组合体的体积为 ______；表面积为 ______。",
+        {
+          "asset": "a001",
+          "caption": "图"
+        }
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "stem": [
+        "“垛积术”是我国古代数学的重要成就之一。南宋数学家杨辉在《详解九章算法》中记载了关于“方垛”的描述及计算方法：如图1所示“方垛”，自上而下每层每边物体数依次递增 $1$ 个，第 $1$ 层放 $1$ 个物体，第 $2$ 层放 $4$ 个物体，…，第 $n$ 层放 $n^2$ 个物体，则这 $n$ 层方垛所放的物体总数为 $\\frac{1}{3}n(n+1)\\left(n+\\frac{1}{2}\\right)$。现有某“三角垛”如图2所示，自上而下每层每边物体数依次递增 $1$ 个，第 $1$ 层放 $1$ 个物体，第 $2$ 层放 $3$ 个，第 $3$ 层放 $6$ 个，第 $4$ 层放 $10$ 个，第 $5$ 层放 $15$ 个物体，…，则第 $8$ 层放 ______ 个物体，若该三角垛共有 $n$ 层，利用“方垛”的结论，计算该“三角垛”所放物体的总数为 ______。",
+        {
+          "asset": "a002",
+          "caption": "图1"
+        },
+        {
+          "asset": "a003",
+          "caption": "图2"
+        }
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "stem": "已知函数 $f(x)$ 的定义域为 $\\mathbf{R}$，$f(2x+1)$ 是偶函数，$f(x+2)$ 是奇函数。关于 $f(x)$ 有下列四个结论：① $f(x)$ 的图象关于 $x=\\frac{1}{2}$ 对称；② $f(x)$ 是周期函数；③若 $f(1)+f(2)=2$，则 $\\sum_{n=1}^{2026}f(n)=2$（$n\\in\\mathbf{N}^*$）；④若 $x\\in[0,1]$ 时，$f(x)=2^x-1$，则函数 $g(x)=f(x)-\\lg(|x|+1)$ 的零点个数为 $10$。其中所有正确结论的序号是 ______。",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "score": 13,
+      "stem": "在 $\\triangle ABC$ 中，角 $A,B,C$ 所对的边为 $a,b,c$，$\\cos B=\\frac{4}{5}$，$(a+c)\\sin B-b\\sin A=3$。",
+      "parts": [
+        {
+          "id": "q016_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求 $c$ 的值；",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q016_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "从条件①、条件②、条件③这三个条件中选择一个作为已知，使得 $\\triangle ABC$ 为钝角三角形，求 $AC$ 边上的高。条件①：$b=5$；条件②：$\\overrightarrow{BA}\\cdot\\overrightarrow{BC}=16$；条件③：$\\triangle ABC$ 的周长为 $18$。",
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "score": 14,
+      "stem": [
+        "如图，在三棱锥 $P-ABC$ 中，$\\triangle PAC$ 为边长为 $2$ 的等边三角形，$PB=2$，$AB=BC=\\sqrt{2}$，$O$ 为棱 $AC$ 的中点。",
+        {
+          "asset": "a004",
+          "caption": "图"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q017_p1",
+          "label": "（Ⅰ）",
+          "type": "proof",
+          "stem": "求证：平面 $ABC\\perp$ 平面 $POB$；",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q017_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "棱 $BC$ 上（端点除外）是否存在一点 $M$，使得平面 $PAM$ 与平面 $PAC$ 的夹角为 $\\frac{\\pi}{6}$。若存在，求 $\\frac{BM}{BC}$ 的值；若不存在，请说明理由。",
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "score": 13,
+      "stem": [
+        "随着人工智能技术的发展，AI智能体已被广泛应用于处理各类任务。在实际应用中，AI智能体处理的任务通常会根据内容属性、处理难度、业务场景划分为不同类型。常见的任务类型主要有：基础功能类任务、逻辑推理类任务、内容生成类任务、感知识别类任务、交互协作类任务等。由于模型设计与训练方向不同，不同智能体在处理各类任务时的表现存在一定差异。某人工智能实验室为测评甲、乙两款AI智能体在逻辑推理类任务（A类任务）、交互协作类任务（B类任务）中的实际表现，对A类、B类各 $500$ 项任务开展测试，测试结果如下表：",
+        "$\\begin{array}{|c|c|c|c|c|}\\hline \\text{任务类别}&\\text{智能体甲-测试任务数量}&\\text{智能体甲-成功完成的数量}&\\text{智能体乙-测试任务数量}&\\text{智能体乙-成功完成的数量}\\\\ \\hline \\text{A类任务}&300&200&200&160\\\\ \\hline \\text{B类任务}&200&180&300&240\\\\ \\hline\\end{array}$",
+        "假设每次测试结果相互独立，用频率估计概率。"
+      ],
+      "parts": [
+        {
+          "id": "q018_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "分别估计智能体甲、智能体乙成功完成任务的概率；",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q018_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "现使用甲、乙两款智能体完成 $1$ 项A类任务和 $2$ 项B类任务，每项任务仅由其中一款智能体完成，根据两款智能体成功完成不同类型任务的概率，选择概率结果大的智能体完成其擅长的任务类型，估计这 $3$ 项任务中恰有 $2$ 项被成功完成的概率；",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q018_p3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "某企业拟从甲、乙两款智能体中选购一款并获得其使用权，假设该企业所承担的任务中，A类任务占比 $\\frac{1}{4}$，B类任务占比 $\\frac{3}{4}$，且两款智能体的购置及使用成本相同，试判断该企业应选购哪款智能体。（结论不要求证明）",
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知椭圆 $E:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$（$a>b>0$）的短轴长为 $2$，离心率为 $\\frac{\\sqrt{3}}{2}$。",
+      "parts": [
+        {
+          "id": "q019_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求椭圆 $E$ 的方程；",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q019_p2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "过点 $M(1,0)$ 的直线 $l$ 与椭圆 $E$ 分别交于 $A,B$ 两点，已知点 $C\\left(\\frac{5}{2},1\\right)$，直线 $BC$ 与直线 $x=4$ 交于点 $N$。求证：直线 $AN$ 的斜率为定值。",
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知函数 $f(x)$ 的定义域为 $\\mathbf{R}$，$f'(x)=\\frac{x}{\\mathrm{e}^x}$。",
+      "parts": [
+        {
+          "id": "q020_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求函数 $f'(x)$ 的单调区间；",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q020_p2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "判断曲线 $y=f'(x)$ 上是否存在两点 $P,Q$，使得 $P,Q$ 关于 $(1,0)$ 对称，并说明理由；",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q020_p3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "直线 $l_1$ 是曲线 $y=f(x)$ 在 $A(a,f(a))$（$a>0$）处的切线，过点 $A$ 作垂直于 $l_1$ 的直线 $l_2$，直线 $l_1,l_2$ 与 $y$ 轴交点的纵坐标分别为 $y_1,y_2$，求 $\\frac{y_1+y_2-2f(a)}{y_2-y_1}$ 的取值范围。",
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "score": 15,
+      "stem": "不超过实数 $x$ 的最大整数称为 $x$ 的整数部分，记作 $[x]$。例如，$[1.1]=1$，$[-1.1]=-2$。设函数 $f(x)=[x]$。",
+      "parts": [
+        {
+          "id": "q021_p1",
+          "label": "（Ⅰ）",
+          "type": "composite",
+          "stem": "已知函数 $g(x)=[xf(x)]$，集合 $M_n=\\{g(x)\\mid x\\in[n-1,n),n\\in\\mathbf{N}^*\\}$，设 $b_n$ 为集合 $M_n$ 中元素的个数。",
+          "parts": [
+            {
+              "id": "q021_p1a",
+              "label": "（i）",
+              "type": "calculation",
+              "stem": "写出 $b_1,b_2$ 及数列 $\\{b_n\\}$ 的通项公式；",
+              "pages": [
+                4
+              ]
+            },
+            {
+              "id": "q021_p1b",
+              "label": "（ii）",
+              "type": "calculation",
+              "stem": "对任意正整数 $n(n\\ge 2)$，等式 $f(af(a(b_n+1)))-f(a(b_n+1))=b_n$ 恒成立，求所有满足条件的正实数 $a$ 的值。",
+              "pages": [
+                4
+              ]
+            }
+          ],
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q021_p2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "求证：对给定的正整数 $n$，当 $n\\ge 2$ 时，对于任意的实数 $x_1,x_2,\\cdots,x_n\\in[0,1]$，存在 $y_1,y_2,\\cdots,y_n\\in[0,1]$，使得 $\\forall 1\\le i\\le j\\le n$（$i,j\\in\\mathbf{N}^*$），$\\left|\\sum_{k=i}^{j}(f(y_k)-x_k)\\right|\\le\\frac{n}{n+1}$ 成立。",
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    }
+  ]
+}

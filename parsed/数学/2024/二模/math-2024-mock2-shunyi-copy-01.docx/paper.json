@@ -1,0 +1,603 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2024|二模|顺义|数学|copy-01",
+    "title": "北京市顺义区2024届高三第二次质量监测数学试卷",
+    "year": 2024,
+    "kind": "二模",
+    "subject": "数学",
+    "district": "顺义",
+    "academic_year": "2023-2024"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2024/二模/math-2024-mock2-shunyi-copy-01.docx",
+    "page_count": 5,
+    "sha256": "161882a5fb3dfc1e9c05eefbe6de1c0ecaf7ed7503f951676d9fd81aaadb9065"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "已核对第1—5页页图与OCR文本，修正了公式、上下标、选项及图形题中的识别错误。",
+      "卷头考生须知称“共6页”，实际源文件共5页，内容至第21题结束。",
+      "本卷未提供答案或评分参考，所有题目均未附answer。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "90142d527b0413aceaa87cad1db57fd998776030270d2b693b0fe4be2ab3448e",
+      "page": 2,
+      "bbox": [
+        53.5,
+        339.4,
+        173.8,
+        452.8
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "c44183fde762bd4dd779da7ecbd421aa867b2a29aee480a9582786cb482e9d04",
+      "page": 4,
+      "bbox": [
+        53.1,
+        49.4,
+        164.9,
+        165.6
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "设集合 $U=\\{x\\in\\mathbf{Z}\\mid x^2\\le 4\\}$，$A=\\{1,2\\}$，则 $\\complement_U A=$（  ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$[-2,0]$"
+        },
+        {
+          "key": "B",
+          "content": "$\\{0\\}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\{-2,-1\\}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\{-2,-1,0\\}$"
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "已知复数 $z$ 的共轭复数 $\\overline{z}$ 满足 $(1+i)\\cdot\\overline{z}=2i$，则 $z\\cdot\\overline{z}=$（  ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\sqrt{2}$"
+        },
+        {
+          "key": "B",
+          "content": "$1$"
+        },
+        {
+          "key": "C",
+          "content": "$2$"
+        },
+        {
+          "key": "D",
+          "content": "$4$"
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "在 $(2x-1)^5$ 的展开式中，$x^4$ 的系数为（  ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-80$"
+        },
+        {
+          "key": "B",
+          "content": "$-40$"
+        },
+        {
+          "key": "C",
+          "content": "$40$"
+        },
+        {
+          "key": "D",
+          "content": "$80$"
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "已知 $a=\\log_4 2$，$b=\\left(\\frac{1}{2}\\right)^e$，$c=\\pi^{\\frac{1}{2}}$，则（  ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$a>b>c$"
+        },
+        {
+          "key": "B",
+          "content": "$b>a>c$"
+        },
+        {
+          "key": "C",
+          "content": "$c>b>a$"
+        },
+        {
+          "key": "D",
+          "content": "$c>a>b$"
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": "已知各项均为正数的数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，$a_1=1$，$\\lg a_n+\\lg a_{n+1}=\\lg 2^n$，$n\\in\\mathbf{N}^*$，则 $S_9=$（  ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$511$"
+        },
+        {
+          "key": "B",
+          "content": "$61$"
+        },
+        {
+          "key": "C",
+          "content": "$41$"
+        },
+        {
+          "key": "D",
+          "content": "$9$"
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": "已知抛物线 $C:y^2=4x$ 的焦点为 $F$，准线为 $l$，$P$ 为 $C$ 上一点，直线 $PF$ 与 $l$ 相交于点 $Q$，与 $y$ 轴交于点 $M$．若 $F$ 为 $PQ$ 的中点，则 $|PM|=$（  ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$4$"
+        },
+        {
+          "key": "B",
+          "content": "$6$"
+        },
+        {
+          "key": "C",
+          "content": "$4\\sqrt{3}$"
+        },
+        {
+          "key": "D",
+          "content": "$8$"
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": "若函数 $f(x)=\\begin{cases}x-1,&x<0\\\\0,&x=0\\\\x+1,&x>0\\end{cases}$，则“$x_1+x_2>0$”是“$f(x_1)+f(x_2)>0$”的（  ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": [
+        "如图，正方体 $ABCD-A_1B_1C_1D_1$ 中，$P$ 是线段 $BC_1$ 上的动点，有下列四个说法：\n①存在点 $P$，使得 $D_1P\\parallel$ 平面 $A_1DB$；\n②对于任意点 $P$，四棱锥 $P-A_1ADD_1$ 体积为定值；\n③存在点 $P$，使得 $A_1P\\perp$ 平面 $C_1DB$；\n④对于任意点 $P$，$\\triangle A_1DP$ 都是锐角三角形．\n其中，不正确的是（  ）",
+        {
+          "asset": "a001",
+          "caption": "题8图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "①"
+        },
+        {
+          "key": "B",
+          "content": "②"
+        },
+        {
+          "key": "C",
+          "content": "③"
+        },
+        {
+          "key": "D",
+          "content": "④"
+        }
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": "已知在平面内，圆 $O:x^2+y^2=1$，点 $P$ 为圆外一点，满足 $|PO|=2$，过点 $P$ 作圆 $O$ 的两条切线，切点分别为 $A,B$．若圆 $O$ 上存在异于 $A,B$ 的点 $M$，使得 $\\overrightarrow{PM}=2\\lambda\\overrightarrow{PA}+(1-\\lambda)\\overrightarrow{PB}$，则 $\\lambda$ 的值是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{2}{3}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{1}{2}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac{1}{4}$"
+        },
+        {
+          "key": "D",
+          "content": "$-\\frac{1}{2}$"
+        }
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": "设 $a_1,a_2,a_3,\\cdots,a_7$ 是 $1,2,3,\\cdots,7$ 的一个排列．且满足 $|a_1-a_2|\\ge |a_2-a_3|\\ge\\cdots\\ge |a_6-a_7|$，则 $|a_1-a_2|+|a_2-a_3|+\\cdots+|a_6-a_7|$ 的最大值是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$23$"
+        },
+        {
+          "key": "B",
+          "content": "$21$"
+        },
+        {
+          "key": "C",
+          "content": "$20$"
+        },
+        {
+          "key": "D",
+          "content": "$18$"
+        }
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "stem": "函数 $f(x)=\\sqrt{1-x}+\\frac{1}{x}$ 的定义域为______．",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "stem": "在 $\\triangle ABC$ 中，$c=3$，$a+b=7$，$\\cos C=\\frac{2}{3}$，则 $\\triangle ABC$ 的面积为______．",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "stem": "若非零向量 $\\vec{a},\\vec{b},\\vec{c}$ 满足 $|\\vec{a}|>|\\vec{b}|>|\\vec{c}|$，且 $\\vec{b}=(2,2)$，则能使得 $(\\vec{a}\\cdot\\vec{b})\\vec{c}=(\\vec{b}\\cdot\\vec{c})\\vec{a}$ 成立的一组 $\\vec{a},\\vec{c}$ 可以是 $\\vec{a}=$______，$\\vec{c}=$______．",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "stem": "已知双曲线 $E:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$ 焦距为 $2c$，若点 $P\\left(\\frac{1}{2}c,\\frac{\\sqrt{3}}{2}c\\right)$ 在双曲线 $E$ 上，则 $E$ 的离心率等于______．",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "stem": "已知函数 $f(x)=\\frac{1}{3+x^2}-(kx+b)$，给出下列四个结论：\n①当 $k=0$ 时，对任意 $b\\in\\mathbf{R}$，$f(x)$ 有1个极值点；\n②当 $k>\\frac{1}{8}$ 时，存在 $b\\in\\mathbf{R}$，使得 $f(x)$ 存在极值点；\n③当 $b=0$ 时，对任意 $k\\in\\mathbf{R}$，$f(x)$ 有一个零点；\n④当 $0<b<\\frac{1}{3}$ 时，存在 $k\\in\\mathbf{R}$，使得 $f(x)$ 有3个零点．\n其中所有正确结论的序号是______．",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "stem": "已知函数 $f(x)=\\cos^2\\left(x-\\frac{\\varphi}{2}\\right)+\\sqrt{3}\\sin\\left(x-\\frac{\\varphi}{2}\\right)\\cos\\left(x-\\frac{\\varphi}{2}\\right)$，其中 $|\\varphi|<\\frac{\\pi}{2}$．",
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "若 $f(0)=\\frac{1}{2}$，求 $\\varphi$ 的值；",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q016_2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "已知 $x\\in[0,m](m>0)$ 时，$f(x)$ 单调递增，再从条件①、条件②、条件③中选择一个作为已知，使函数 $f(x)$ 存在，求 $m$ 的最大值．\n条件①：$f\\left(-\\frac{\\pi}{12}\\right)=-1$；\n条件②：$f\\left(\\frac{\\pi}{6}\\right)=f\\left(\\frac{5\\pi}{12}\\right)$；\n条件③：$y=f(x)$ 图像与直线 $y=\\frac{1}{2}$ 的一个交点的横坐标为 $\\frac{\\pi}{24}$．\n注：如果选择多个条件分别解答，按第一个解答计分．",
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "stem": [
+        "在直三棱柱 $ABC-A_1B_1C_1$ 中，$AB=BC$，$D,E$ 分别为棱 $B_1B,AC$ 的中点．",
+        {
+          "asset": "a002",
+          "caption": "题17图"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "（1）",
+          "type": "proof",
+          "stem": "求证：$AC\\perp DE$；",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q017_2",
+          "label": "（2）",
+          "type": "composite",
+          "stem": "当 $AC=AB=AA_1=2$ 时．",
+          "parts": [
+            {
+              "id": "q017_2_1",
+              "label": "（ⅰ）",
+              "type": "calculation",
+              "stem": "求平面 $A_1DE$ 与平面 $A_1ABB_1$ 夹角的余弦值；",
+              "pages": [
+                4
+              ]
+            },
+            {
+              "id": "q017_2_2",
+              "label": "（ⅱ）",
+              "type": "calculation",
+              "stem": "若平面 $A_1DE$ 与直线 $BC$ 交于点 $F$，直接写出 $\\frac{BF}{BC}$ 的值．",
+              "pages": [
+                4
+              ]
+            }
+          ],
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "stem": "某学校工会组织趣味投篮比赛，每名选手只能从下列两种比赛方式中选择一种．\n方式一：选手投篮3次，每次投中可得1分，未投中不得分，累计得分；\n方式二：选手最多投3次．如第1次投中可进行第2次投篮，如第2次投中可进行第3次投篮．如某次未投中，则投篮中止．每投中1次可得2分，未投中不得分，累计得分；\n已知甲选择方式一参加比赛，乙选择方式二参加比赛．假设甲，乙每次投中的概率均为 $\\frac{1}{2}$，且每次投篮相互独立．",
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "求甲得分不低于2分的概率；",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q018_2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "求乙得分的分布列及期望；",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q018_3",
+          "label": "（3）",
+          "type": "calculation",
+          "stem": "甲，乙谁胜出的可能性更大？直接写出结论．",
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "stem": "已知椭圆 $E:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的右焦点为 $F(1,0)$，长轴长为 $2\\sqrt{2}$．过 $F$ 作斜率为 $k_1$ 的直线交 $E$ 于 $A,B$ 两点，过点 $F$ 作斜率为 $k_2$ 的直线交 $E$ 于 $C,D$ 两点，设 $AB,CD$ 的中点分别为 $M,N$．",
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "求椭圆 $E$ 的方程；",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q019_2",
+          "label": "（2）",
+          "type": "calculation",
+          "stem": "若 $k_1k_2=-1$，设点 $F$ 到直线 $MN$ 的距离为 $d$，求 $d$ 的取值范围．",
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "stem": "设函数 $f(x)=\\mathrm{e}^x+a\\cos x$，$a\\in\\mathbf{R}$．曲线 $y=f(x)$ 在点 $(0,f(0))$ 处的切线方程为 $y=x+2$．",
+      "parts": [
+        {
+          "id": "q020_1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "求 $a$ 的值；",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q020_2",
+          "label": "（2）",
+          "type": "proof",
+          "stem": "求证：方程 $f(x)=2$ 仅有一个实根；",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q020_3",
+          "label": "（3）",
+          "type": "calculation",
+          "stem": "对任意 $x\\in(0,+\\infty)$，有 $f(x)>k\\sin x+2$，求正数 $k$ 取值范围．",
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "stem": "已知点集 $M_n=\\{(x_1,y_1),(x_2,y_2),\\cdots,(x_n,y_n)\\}(n\\ge 3)$ 满足 $0\\le x_i,y_i,\\ x_i+y_i\\le 2(i=1,2,\\cdots,n)$．对于任意点集 $M_n$，若其非空子集 $A,B$ 满足 $A\\cap B=\\varnothing$，$A\\cup B=M_n$，则称集合对 $(A,B)$ 为 $M_n$ 的一个优划分．对任意点集 $M_n$ 及其优划分 $(A,B)$，记 $A$ 中所有点的横坐标之和为 $X(A)$，$B$ 中所有点的纵坐标之和为 $Y(B)$．",
+      "parts": [
+        {
+          "id": "q021_1",
+          "label": "（1）",
+          "type": "calculation",
+          "stem": "写出 $M_3=\\{(1,1),(2,0),(0,2)\\}$ 的一个优划分 $(A,B)$，使其满足 $X(A)+Y(B)=3$；",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q021_2",
+          "label": "（2）",
+          "type": "proof",
+          "stem": "对于任意点集 $M_3$，求证：存在 $M_3$ 的一个优划分 $(A,B)$，满足 $X(A)+Y(B)\\le 3$；",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q021_3",
+          "label": "（3）",
+          "type": "proof",
+          "stem": "对于任意点集 $M_n$，求证：存在 $M_n$ 的一个优划分 $(A,B)$，满足 $X(A)\\le\\frac{n+1}{2}$ 且 $Y(B)\\le\\frac{n+1}{2}$．",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    }
+  ]
+}

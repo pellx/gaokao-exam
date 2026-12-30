@@ -1,0 +1,822 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2025|三模|大兴一中|数学|三模",
+    "title": "2025北京大兴一中高三三模数学试题及答案",
+    "year": 2025,
+    "kind": "三模",
+    "subject": "数学",
+    "district": "大兴",
+    "school": "大兴一中",
+    "variant": "三模",
+    "academic_year": "2024-2025"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2025/三模/math-2025-mock3-daxing.pdf",
+    "page_count": 15,
+    "sha256": "19b195a663cf9025a05849233db1bf7a307524dade68540e02e8ef350bc597aa"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "原卷卷头为“2024-2025学年高考适应性测试”，未标注学科；按卷面数学内容及清单将 subject 记为数学。",
+      "第15页为北京高考在线宣传页，已整体剔除；各页水印、页眉页脚广告文字均未转录。",
+      "参考答案位于同一PDF第9—14页，answer.source 均为 question_document。",
+      "第9题、第17题按原页配图引用；第18题表格中空缺按原样用“______”占位，合并单元格将值重复填写。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "501e7d1f55327eb15142f1063db99d9884d823ab244789eb2c55ca3bac6c8740",
+      "page": 2,
+      "bbox": [
+        206.0,
+        197.1,
+        349.2,
+        260.9
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "f994a9e0016d1a327b74849001d36e5126d73d4aa0b78865670ccf0f8566d633",
+      "page": 4,
+      "bbox": [
+        321.5,
+        118.6,
+        509.6,
+        229.0
+      ]
+    }
+  },
+  "materials": {},
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知集合 $A=\\{x\\mid 1-x\\ge 0\\}$，$B=\\{-1,0,1,2,3\\}$，则 $A\\cap B=$（　　）.",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\{-1,0\\}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\{-1,0,1\\}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\{2,3\\}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\{1,2,3\\}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "下列函数中，在区间 $(0,+\\infty)$ 上单调递减的是（　　）.",
+      "options": [
+        {
+          "key": "A",
+          "content": "$y=\\log_2 x$"
+        },
+        {
+          "key": "B",
+          "content": "$y=2^{-x}$"
+        },
+        {
+          "key": "C",
+          "content": "$y=\\sqrt{x+1}$"
+        },
+        {
+          "key": "D",
+          "content": "$y=x^3$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "设 $(1+x)^n=a_0+a_1x+a_2x^2+\\cdots+a_nx^n$，若 $a_2=a_3$，则 $n=$（　　）.",
+      "options": [
+        {
+          "key": "A",
+          "content": "$5$"
+        },
+        {
+          "key": "B",
+          "content": "$6$"
+        },
+        {
+          "key": "C",
+          "content": "$7$"
+        },
+        {
+          "key": "D",
+          "content": "$8$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知 $2^a=3$，$\\log_2 5=b$，则 $2^{a-b}$ 的值为（　　）.",
+      "options": [
+        {
+          "key": "A",
+          "content": "$15$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{5}{3}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac{3}{5}$"
+        },
+        {
+          "key": "D",
+          "content": "$-2$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知点 $P(x,y)$ 是准线为 $l$ 的抛物线 $x^2=4y$ 上一动点，$PM\\perp l$ 于点 $M$，点 $Q(2\\sqrt{2},0)$，则 $|PM|+|PQ|$ 的最小值是（　　）.",
+      "options": [
+        {
+          "key": "A",
+          "content": "$1$"
+        },
+        {
+          "key": "B",
+          "content": "$2$"
+        },
+        {
+          "key": "C",
+          "content": "$3$"
+        },
+        {
+          "key": "D",
+          "content": "$4$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知函数 $f(x)=\\cos^2 x-\\sin^2 x$，则函数 $f(x)$ 的最小正周期为（　　）.",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{\\pi}{4}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{\\pi}{2}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\pi$"
+        },
+        {
+          "key": "D",
+          "content": "$2\\pi$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "随着新一代人工智能技术的快速发展和突破，以深度学习计算模式为主的 $AI$ 算力需求呈指数级增长.现有一台计算机每秒能进行 $\\frac{5}{4}\\times 10^{15}$ 次运算，用它处理一段自然语言的翻译，需要进行 $2^{128}$ 次运算，那么处理这段自然语言的翻译所需时间约为（参考数据：$\\lg 2\\approx 0.301$，$10^{0.431}\\approx 2.698$）（　　）.",
+      "options": [
+        {
+          "key": "A",
+          "content": "$2.698\\times 10^{22}$ 秒"
+        },
+        {
+          "key": "B",
+          "content": "$2.698\\times 10^{23}$ 秒"
+        },
+        {
+          "key": "C",
+          "content": "$2.698\\times 10^{24}$ 秒"
+        },
+        {
+          "key": "D",
+          "content": "$2.698\\times 10^{25}$ 秒"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知数列 $\\{a_n\\}$ 为无穷等比数列，$S_n$ 为其前 $n$ 项和，“存在 $M_1>0$，对于任意的 $n\\in\\mathbb{N}^*$，$|a_n|<M_1$”是“存在 $M_2>0$，对于任意的 $n\\in\\mathbb{N}^*$，$|S_n|<M_2$”的（　　）.",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分而不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要而不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充分必要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "score": 4,
+      "stem": [
+        "《九章算术》是我国古代的一部数学名著，书中记载了一类名为“羡除”的五面体.如图，在羡除 $ABCDEF$ 中，底面 $ABCD$ 是正方形，$EF//$平面 $ABCD$，$EF=2$，其余棱长都为 $1$，则这个几何体的体积为（　　）.",
+        {
+          "asset": "a001",
+          "caption": "图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$2\\sqrt{2}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\sqrt{2}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac{2\\sqrt{2}}{3}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\frac{\\sqrt{2}}{3}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知 $\\odot O$ 的半径为 $1$，直线 $PA$ 与 $\\odot O$ 相切于点 $A$，直线 $PB$ 与 $\\odot O$ 交于 $B,C$ 两点，$D$ 为 $BC$ 的中点，若 $|PO|=\\sqrt{2}$，则 $\\overrightarrow{PA}\\cdot\\overrightarrow{PD}$ 的最大值为（　　）.",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{1+\\sqrt{2}}{2}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{1+2\\sqrt{2}}{2}$"
+        },
+        {
+          "key": "C",
+          "content": "$1+\\sqrt{2}$"
+        },
+        {
+          "key": "D",
+          "content": "$2+\\sqrt{2}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "若复数 $\\frac{a+i}{1+i}$（$a\\in\\mathbb{R}$）是纯虚数，则 $a=$______.",
+      "answer": {
+        "source": "question_document",
+        "content": "$-1$"
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "过点 $(1,1)$ 的直线与圆 $(x-2)^2+(y-3)^2=9$ 相交于 $A,B$ 两点，则 $|AB|$ 的最小值为______.",
+      "answer": {
+        "source": "question_document",
+        "content": "$4$"
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "已知函数 $f(x)=\\cos2x$，若 $f(x+a)=-f(x)$ 对任意 $x\\in\\mathbb{R}$ 都成立，则满足条件的一个实数 $a$ 的值是______.",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\frac{\\pi}{2}$（答案不唯一）"
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "设 $F_1,F_2$ 为双曲线 $C:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$ 的左、右焦点，且直线 $y=2x$ 为双曲线 $C$ 的一条渐近线，点 $P$ 为 $C$ 上一点，如果 $|PF_1|-|PF_2|=4$，那么双曲线 $C$ 的方程为______.",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\frac{x^2}{4}-\\frac{y^2}{16}=1$"
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "已知 $\\{a_n\\}$ 是各项均为正数的无穷数列，其前 $n$ 项和为 $S_n$，且 $\\frac{1}{a_n}+\\frac{1}{S_n}=1(n\\in\\mathbb{N}^*)$.给出下列四个结论：\n① $a_2<a_1$；\n② $\\{a_n\\}$ 各项中的最大值为 $2$；\n③ $\\exists k\\in\\mathbb{N}^*$，使得 $a_k<1$；\n④ $\\forall n\\in\\mathbb{N}^*$，都有 $S_n\\ge n+1$.\n其中所有正确结论的序号是______.",
+      "answer": {
+        "source": "question_document",
+        "content": "①②④"
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "score": 13,
+      "stem": "在 $\\triangle ABC$ 中，$b\\sin2A=\\sqrt{3}a\\sin B$.",
+      "parts": [
+        {
+          "id": "q016_p1",
+          "label": "（I）",
+          "type": "calculation",
+          "stem": "求 $\\angle A$；",
+          "answer": {
+            "source": "question_document",
+            "content": "$A=\\frac{\\pi}{6}$."
+          },
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q016_p2",
+          "label": "（II）",
+          "type": "calculation",
+          "stem": "若 $\\triangle ABC$ 的面积为 $3\\sqrt{3}$，再从条件①、条件②、条件③这三个条件中选择一个作为已知，使 $\\triangle ABC$ 存在且唯一确定，求 $a$ 的值.\n条件①：$\\sin C=\\frac{2\\sqrt{7}}{7}$；条件②：$\\frac{b}{c}=\\frac{3\\sqrt{3}}{4}$；条件③：$\\cos C=\\frac{\\sqrt{21}}{7}$.\n注：如果选择的条件不符合要求，第（II）问得 $0$ 分；如果选择多个符合要求的条件分别解答，按第一个解答计分.",
+          "answer": {
+            "source": "question_document",
+            "content": "选条件①：$\\frac{c}{a}=\\frac{\\sin C}{\\sin A}=\\frac{\\frac{2\\sqrt{7}}{7}}{\\frac{1}{2}}=\\frac{4\\sqrt{7}}{7}>1$，即 $c>a$，角 $C$ 有锐角或钝角两种情况，$\\triangle ABC$ 存在但不唯一，故不选此条件.选条件②或条件③：均可求得 $bc=12\\sqrt{3}$，$c=4$，$b=3\\sqrt{3}$，由余弦定理得 $a^2=b^2+c^2-2bc\\cos A=(3\\sqrt{3})^2+4^2-2\\times3\\sqrt{3}\\times4\\times\\frac{\\sqrt{3}}{2}=7$，所以 $a=\\sqrt{7}$."
+          },
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "score": 14,
+      "stem": [
+        "如图，矩形 $ACFE$，$AE=1$，平面 $ACFE\\perp$ 平面 $ABCD$，$AB//CD$，$\\angle BAD=90^\\circ$，$AB=1$，$CD=2$，$AD=1$，平面 $ADF$ 与棱 $BE$ 交于点 $G$.",
+        {
+          "asset": "a002",
+          "caption": "图"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q017_p1",
+          "label": "（I）",
+          "type": "proof",
+          "stem": "求证：$AG//DF$；",
+          "answer": {
+            "source": "question_document",
+            "content": "因为 $CD//AB$，$CF//AE$，且 $AB\\cap AE=A$，又 $AB,AE\\subset$ 平面 $ABE$，$CD,CF\\subset$ 平面 $CDF$，所以平面 $ABE//$ 平面 $CDF$.又因为 $DF\\subset$ 平面 $CDF$，所以 $DF//$ 平面 $ABE$.因为 $DF\\subset$ 平面 $ADF$，平面 $ADF\\cap$ 平面 $ABE=AG$，所以 $DF//AG$，即 $AG//DF$."
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q017_p2",
+          "label": "（II）",
+          "type": "calculation",
+          "stem": "求直线 $CF$ 与平面 $ADF$ 夹角的正弦值.",
+          "answer": {
+            "source": "question_document",
+            "content": "以 $A$ 为原点，分别以 $AB,AD,AE$ 所在直线为 $x$ 轴、$y$ 轴、$z$ 轴建立空间直角坐标系 $A-xyz$，则 $A(0,0,0)$，$B(1,0,0)$，$C(2,1,0)$，$D(0,1,0)$，$E(0,0,1)$，$F(2,1,1)$.所以 $\\overrightarrow{CF}=(0,0,1)$，$\\overrightarrow{AD}=(0,1,0)$，$\\overrightarrow{DF}=(2,0,1)$.设平面 $ADF$ 的一个法向量为 $\\boldsymbol n=(x,y,z)$，则 $\\begin{cases}\\overrightarrow{AD}\\cdot\\boldsymbol n=0\\\\\\overrightarrow{DF}\\cdot\\boldsymbol n=0\\end{cases}$，即 $\\begin{cases}y=0\\\\2x+z=0\\end{cases}$.不妨令 $x=1$，则 $y=0$，$z=-2$，所以 $\\boldsymbol n=(1,0,-2)$. $\\cos\\langle\\overrightarrow{CF},\\boldsymbol n\\rangle=\\frac{\\overrightarrow{CF}\\cdot\\boldsymbol n}{|\\overrightarrow{CF}||\\boldsymbol n|}=\\frac{-2}{\\sqrt{5}}=-\\frac{2\\sqrt{5}}{5}$，所以直线 $CF$ 与平面 $ADF$ 夹角的正弦值为 $\\frac{2\\sqrt{5}}{5}$."
+          },
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "score": 13,
+      "stem": [
+        "某地区教育研究部门为了解当前本地区中小学教师在教育教学中运用人工智能的态度、经验、困难等情况，从该地区 $2000$ 名中小学教师中随机抽取 $100$ 名进行了访谈.在整理访谈结果的过程中，统计他们对“人工智能助力教学”作用的认识，得到的部分数据如下表所示：",
+        {
+          "table": {
+            "caption": "对“人工智能助力教学”作用认识的部分调查数据（合并单元格处按行重复填写，空缺处用“______”表示）",
+            "header": [
+              "类别",
+              "人群",
+              "没有帮助",
+              "有一些帮助",
+              "很有帮助",
+              "合计"
+            ],
+            "rows": [
+              [
+                "性别",
+                "男",
+                "2",
+                "10",
+                "______",
+                "20"
+              ],
+              [
+                "性别",
+                "女",
+                "______",
+                "35",
+                "40",
+                "80"
+              ],
+              [
+                "年龄",
+                "40岁以下（含40岁）",
+                "1",
+                "______",
+                "35",
+                "______"
+              ],
+              [
+                "年龄",
+                "40岁以上",
+                "6",
+                "26",
+                "______",
+                "45"
+              ]
+            ]
+          }
+        }
+      ],
+      "parts": [
+        {
+          "id": "q018_p1",
+          "label": "（I）",
+          "type": "calculation",
+          "stem": "假设用频率估计概率，估计该地区中小学教师中认为人工智能对于教学“没有帮助”的人数；",
+          "answer": {
+            "source": "question_document",
+            "content": "完善表格后，$100$ 名教师中认为人工智能对于教学“没有帮助”的频率为 $\\frac{7}{100}$.用频率估计概率，估计该地区中小学教师中认为人工智能对于教学“没有帮助”的人数为 $2000\\times\\frac{7}{100}=140$."
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q018_p2",
+          "label": "（II）",
+          "type": "composite",
+          "stem": "对受访教师关于“人工智能助力教学”的观点进行赋分：“没有帮助”记 $0$ 分，“有一些帮助”记 $2$ 分，“很有帮助”记 $4$ 分.",
+          "parts": [
+            {
+              "id": "q018_p2_1",
+              "label": "①",
+              "type": "calculation",
+              "stem": "从该地区男教师中抽取 $4$ 名教师，求这 $4$ 名教师得分总和为 $8$ 分的概率；",
+              "answer": {
+                "source": "question_document",
+                "content": "男教师认为“没有帮助”的概率为 $\\frac{2}{20}=\\frac{1}{10}$，记 $0$ 分；“有一些帮助”的概率为 $\\frac{10}{20}=\\frac{1}{2}$，记 $2$ 分；“很有帮助”的概率为 $\\frac{8}{20}=\\frac{2}{5}$，记 $4$ 分.因为 $8=4+4+0+0=4+2+2+0=2+2+2+2$，所以 $P=C_4^2\\left(\\frac{1}{10}\\right)^2\\left(\\frac{2}{5}\\right)^2+C_4^1\\cdot\\frac{1}{10}\\times C_3^2\\left(\\frac{1}{2}\\right)^2\\times\\frac{2}{5}+\\left(\\frac{1}{2}\\right)^4=\\frac{1921}{10000}$."
+              },
+              "pages": [
+                5
+              ]
+            },
+            {
+              "id": "q018_p2_2",
+              "label": "②",
+              "type": "calculation",
+              "stem": "统计受访教师的得分，将这 $100$ 名教师得分的平均值记为 $\\mu_0$，其中年龄在 $40$ 岁以下（含 $40$ 岁）教师得分的平均值记为 $\\mu_1$，年龄在 $40$ 岁以上教师得分的平均值记为 $\\mu_2$，请直接写出 $\\mu_0,\\mu_1,\\mu_2$ 的大小关系.（结论不要求证明）",
+              "answer": {
+                "source": "question_document",
+                "content": "$\\mu_0=\\frac{7\\times0+45\\times2+48\\times4}{100}=2.82$，$\\mu_1=\\frac{1\\times0+19\\times2+35\\times4}{55}=\\frac{178}{55}$，$\\mu_2=\\frac{6\\times0+26\\times2+13\\times4}{45}=\\frac{104}{45}$.因为 $\\frac{178}{55}>2.82>\\frac{104}{45}$，所以 $\\mu_1>\\mu_0>\\mu_2$."
+              },
+              "pages": [
+                5
+              ]
+            }
+          ],
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知椭圆 $M:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 经过点 $(1,\\frac{\\sqrt{3}}{2})$，且右顶点为 $A(2,0)$.",
+      "parts": [
+        {
+          "id": "q019_p1",
+          "label": "（I）",
+          "type": "calculation",
+          "stem": "求椭圆 $M$ 的方程及离心率；",
+          "answer": {
+            "source": "question_document",
+            "content": "由题意 $a=2$.又因为经过点 $(1,\\frac{\\sqrt{3}}{2})$，所以 $\\frac{1}{4}+\\frac{3}{4b^2}=1$，所以 $b^2=1$.所以椭圆 $M$ 的方程为 $\\frac{x^2}{4}+y^2=1$，离心率 $e=\\frac{\\sqrt{3}}{2}$."
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q019_p2",
+          "label": "（II）",
+          "type": "proof",
+          "stem": "过点 $P(-2,2)$ 的直线与椭圆 $M$ 交于不同两点 $B,C$（均不是椭圆顶点），直线 $AB,AC$ 分别与直线 $OP$ 交于点 $M,N$，求证：$|OM|=|ON|$.",
+          "answer": {
+            "source": "question_document",
+            "content": "设 $BC:y=kx+2k+2$，$B(x_1,y_1)$，$C(x_2,y_2)$.由 $\\begin{cases}y=kx+2k+2\\\\x^2+4y^2=4\\end{cases}$，消去 $y$ 可得 $(1+4k^2)x^2+16k(k+1)x+16k^2+32k+12=0$，则 $\\Delta>0\\Leftrightarrow k<-\\frac{3}{8}$，$x_1+x_2=-\\frac{16k(k+1)}{1+4k^2}$，$x_1x_2=\\frac{16k^2+32k+12}{1+4k^2}$.由 $\\begin{cases}y=\\frac{y_1}{x_1-2}(x-2)\\\\y=-x\\end{cases}$ 得 $x_M=\\frac{2y_1}{x_1+y_1-2}$；同理，$x_N=\\frac{2y_2}{x_2+y_2-2}$.则 $x_M+x_N=\\frac{2y_1}{x_1+y_1-2}+\\frac{2y_2}{x_2+y_2-2}=2\\left(\\frac{kx_1+2k+2}{x_1+kx_1+2k}+\\frac{kx_2+2k+2}{x_2+kx_2+2k}\\right)$.化简可得 $x_M+x_N=0$，故 $|OM|=|ON|$."
+          },
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知函数 $f(x)=\\frac{x+t}{e^x}(t\\in\\mathbb{R})$ 的最大值为 $\\frac{1}{e}$，设函数 $y=f(x)$ 的图象在点 $P(m,f(m))$ 处的切线为 $l$.",
+      "parts": [
+        {
+          "id": "q020_p1",
+          "label": "（I）",
+          "type": "calculation",
+          "stem": "求 $t$ 的值；",
+          "answer": {
+            "source": "question_document",
+            "content": "函数 $f(x)$ 的定义域为 $\\mathbb{R}$，求导得 $f'(x)=\\frac{-x-t+1}{e^x}$.当 $x<1-t$ 时，$f'(x)>0$；当 $x>1-t$ 时，$f'(x)<0$.函数 $f(x)$ 在 $(-\\infty,1-t)$ 上单调递增，在 $(1-t,+\\infty)$ 上单调递减.所以 $f(x)_{\\max}=f(1-t)=\\frac{1}{e^{1-t}}$.而函数 $f(x)$ 的最大值为 $\\frac{1}{e}$，则 $\\frac{1}{e^{1-t}}=\\frac{1}{e}$，解得 $t=0$.所以 $t=0$."
+          },
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "q020_p2",
+          "label": "（II）",
+          "type": "proof",
+          "stem": "证明：当 $m>2$ 时，切线 $l$ 与函数 $y=f(x)$ 的图象有另一交点 $Q(n,f(n))$，且 $n<m$.",
+          "answer": {
+            "source": "question_document",
+            "content": "由（I）知 $f(x)=\\frac{x}{e^x}$，$f'(x)=\\frac{1-x}{e^x}$，则 $f'(m)=\\frac{1-m}{e^m}$.于是切线 $l$ 的方程为 $y-\\frac{m}{e^m}=\\frac{1-m}{e^m}(x-m)$，即 $y=\\frac{1-m}{e^m}x+\\frac{m^2}{e^m}$.令 $g(x)=\\frac{x}{e^x}-\\frac{1-m}{e^m}x-\\frac{m^2}{e^m}$，$x\\in\\mathbb{R}$，求导得 $g'(x)=\\frac{1-x}{e^x}-\\frac{1-m}{e^m}$.令 $h(x)=g'(x)$，求导得 $h'(x)=\\frac{x-2}{e^x}$.当 $x<2$ 时，$h'(x)<0$；当 $x>2$ 时，$h'(x)>0$.由 $m>2$，得 $g'(2)<g'(m)=0$，而 $g'(1)=\\frac{m-1}{e^m}>0$，则存在 $x_0\\in(1,2)$，使得 $g'(x_0)=0$，且当 $x<x_0$ 或 $x>m$ 时，$g'(x)>0$，当 $x_0<x<m$ 时，$g'(x)<0$.函数 $g(x)$ 在 $(-\\infty,x_0)$ 和 $(m,+\\infty)$ 上单调递增，在 $(x_0,m)$ 上单调递减.又 $g(m)=0$，当 $x>m$ 时，$g(x)>g(m)=0$，于是函数 $g(x)$ 在 $(m,+\\infty)$ 上无零点，且 $g(x_0)>g(m)=0$，而 $g(0)=-\\frac{m^2}{e^m}<0$，函数 $g(x)$ 在 $\\mathbb{R}$ 上的图象不间断，因此存在 $n\\in(0,x_0)\\subseteq(-\\infty,m)$，使得 $g(n)=0$.所以当 $m>2$ 时，切线 $l$ 与函数 $y=f(x)$ 的图象有另一交点 $Q(n,f(n))$，且 $n<m$."
+          },
+          "pages": [
+            7
+          ]
+        }
+      ],
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "score": 15,
+      "stem": "给定正整数 $k,m$，其中 $2\\le m\\le k$.如果有限数列 $\\{a_n\\}$ 同时满足下列两个条件，则称 $\\{a_n\\}$ 为 $(k,m)$-数列.记 $(k,m)$-数列的项数的最小值为 $G(k,m)$.\n条件①：$\\{a_n\\}$ 的每一项都属于集合 $\\{1,2,\\cdots,k\\}$；\n条件②：从集合 $\\{1,2,\\cdots,k\\}$ 中任取 $m$ 个不同的数排成一列，得到的数列都是 $\\{a_n\\}$ 的子列.\n注：从 $\\{a_n\\}$ 中选取第 $i_1$ 项、第 $i_2$ 项、$\\cdots$、第 $i_s$ 项（$i_1<i_2<\\cdots<i_s$）形成的新数列 $a_{i_1},a_{i_2},\\cdots,a_{i_s}$ 称为 $\\{a_n\\}$ 的一个子列.",
+      "parts": [
+        {
+          "id": "q021_p1",
+          "label": "（I）",
+          "type": "calculation",
+          "stem": "分别判断下面两个数列，是否为 $(3,3)$-数列，并说明理由；\n数列 $A_1$：$1,2,3,1,2,3,1,2,3$；数列 $A_2$：$1,2,3,2,1,3,1$.",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "$A_1$ 是，因为 $123,132,213,231,312,321$ 都是 $A_1$ 的子列.",
+                "score": 2
+              },
+              {
+                "content": "$A_2$ 不是，因为 $312$ 不是 $A_2$ 的子列.",
+                "score": 2
+              }
+            ]
+          },
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q021_p2",
+          "label": "（II）",
+          "type": "calculation",
+          "stem": "求 $G(k,2)$ 的值；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "$G(k,2)=2k-1$，构造：$1,2,\\cdots,k-1,k,k-1,\\cdots,2,1$.",
+                "score": 2
+              },
+              {
+                "content": "证明：假设 $\\{a_n\\}$ 是 $(k,2)$-数列，但 $\\{a_n\\}$ 的项数 $\\le 2k-2$.由于 $\\{a_n\\}$ 的每一项都属于 $\\{1,2,\\cdots,k\\}$，所以 $1,2,\\cdots,k$ 中一定存在一个数在 $\\{a_n\\}$ 中至多出现 $1$ 次.根据条件②，$1,2,\\cdots,k$ 中每一个数在 $\\{a_n\\}$ 中都至少出现 $1$ 次，故不妨设 $k$ 在 $\\{a_n\\}$ 中恰好出现 $1$ 次.由于 $k$ 的左边必须有 $1,2,\\cdots,k-1$，$k$ 的右边也必须有 $1,2,\\cdots,k-1$，所以 $\\{a_n\\}$ 的项数 $\\ge 1+2(k-1)=2k-1$，矛盾.",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q021_p3",
+          "label": "（III）",
+          "type": "proof",
+          "stem": "求证：$G(k,k)\\ge\\frac{k^2+3k-4}{2}$.",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "用数学归纳法证明.容易验证 $G(2,2)=3$ 满足不等式.假设 $k=i(i\\ge2)$ 时不等式成立，即 $G(i,i)\\ge\\frac{i^2+3i-4}{2}$.下证：当 $k=i+1$ 时，$G(i+1,i+1)\\ge\\frac{(i+1)^2+3(i+1)-4}{2}=\\frac{i^2+5i}{2}$.（i）若存在某个数在数列中只出现一次，不妨设为 $1$.由于 $\\{1,2,\\cdots,i+1\\}$ 的所有末位是 $1$ 的排列，去掉 $1$ 之后，得到 $\\{2,3,\\cdots,i+1\\}$ 的所有排列，因此 $1$ 之前的项数一定不小于 $G(i,i)$；同理，$1$ 之后的项数也不小于 $G(i,i)$.故 $G(i+1,i+1)\\ge2G(i,i)+1\\ge i^2+3i-3\\ge\\frac{i^2+5i}{2}$.",
+                "score": 3
+              },
+              {
+                "content": "（ii）如果每个数都至少出现两次，考虑首次出现时对应项数不小于 $i+1$ 的数（因为总共有 $i+1$ 个数，这样的数一定存在）.不妨设为 $1$，则该项前面至少还有 $i$ 项，该项之后至少还有一项为 $1$.由于 $\\{1,2,\\cdots,i+1\\}$ 的所有首位是 $1$ 的排列，去掉 $1$ 之后，得到 $\\{2,3,\\cdots,i+1\\}$ 的所有排列，因此该项之后的项，除去等于 $1$ 的项之后，项数不小于 $G(i,i)$.所以 $G(i+1,i+1)\\ge G(i,i)+i+2=\\frac{i^2+3i-4}{2}+i+2=\\frac{i^2+5i}{2}$.综上，$k=i+1$ 时，不等式成立.从而由数学归纳法可知，原不等式成立.",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            8
+          ]
+        }
+      ],
+      "pages": [
+        8
+      ]
+    }
+  ]
+}

@@ -1,0 +1,871 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2024|一模|丰台|数学|copy-01",
+    "title": "2024北京丰台高三一模数学试题及答案",
+    "year": 2024,
+    "kind": "一模",
+    "subject": "数学",
+    "district": "丰台",
+    "academic_year": "2023-2024"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2024/一模/math-2024-mock1-fengtai-copy-01.pdf",
+    "page_count": 14,
+    "sha256": "bb4c5c137ddc8b52e623ee2a04a6fac8b4ecc2c29937513ac3232da2d78d20ab"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "原卷卷头为数学，与清单一致。",
+      "已核对第1—5页试题、第6—13页参考答案；第14页为广告页，已剔除。",
+      "扫描水印及“北京高考在线/京考一点通/微信号”等广告信息已剔除。",
+      "第6—13页为同卷答案，故答案来源标注为question_document。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "aafd0beda36f832be76548950dacdc0aacc6a266af106ea5d1c78bd6833db935",
+      "page": 1,
+      "bbox": [
+        449.7,
+        589.0,
+        539.8,
+        712.4
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "58015f3e6425957c0d5da8ea22fbe93a9b326eccedaeecbe4e1dfb33c1c03956",
+      "page": 2,
+      "bbox": [
+        318.5,
+        285.2,
+        414.5,
+        371.9
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "83e4c9f6800aa8dfcdd90a1a28e62f7f4f8fa6ed8aeaf09e864e7fd7b56b63ea",
+      "page": 2,
+      "bbox": [
+        436.1,
+        286.2,
+        536.9,
+        373.6
+      ]
+    },
+    "a004": {
+      "path": "assets/a004.png",
+      "kind": "image",
+      "sha256": "cf4fe3cabe3096e8eb396cbe0911d4af6ea7a05475e518d63f5e37a16a456189",
+      "page": 3,
+      "bbox": [
+        380.5,
+        563.0,
+        518.0,
+        694.6
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "已知集合 $A=\\{x\\mid x^2-2x\\le 0\\}$，$B=\\{x\\mid x-1>0\\}$，则 $A\\cup B=(\\quad)$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\{x\\mid x\\ge 0\\}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\{x\\mid 0\\le x<1\\}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\{x\\mid x>1\\}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\{x\\mid 1<x\\le 2\\}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "已知公差为 $d$ 的等差数列 $\\{a_n\\}$ 满足：$a_2-2a_3=1$，且 $a_2=0$，则 $d=(\\quad)$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-1$"
+        },
+        {
+          "key": "B",
+          "content": "$0$"
+        },
+        {
+          "key": "C",
+          "content": "$1$"
+        },
+        {
+          "key": "D",
+          "content": "$2$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "已知双曲线 $C:\\frac{x^2}{a^2}-y^2=1\\;(a>0)$ 的离心率为 $\\frac{\\sqrt6}{2}$，则 $a=(\\quad)$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$2$"
+        },
+        {
+          "key": "B",
+          "content": "$\\sqrt2$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac{\\sqrt2}{2}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\frac12$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "$\\left(x^2-\\frac{2}{x}\\right)^5$ 的展开式中，$x$ 的系数为 $(\\quad)$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-80$"
+        },
+        {
+          "key": "B",
+          "content": "$-40$"
+        },
+        {
+          "key": "C",
+          "content": "$40$"
+        },
+        {
+          "key": "D",
+          "content": "$80$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": "已知向量 $\\vec a,\\vec b$ 满足 $\\vec b=(\\sqrt3,1)$，$\\vec b=\\lambda\\vec a\\;(\\lambda\\in\\mathbf R)$，且 $\\vec a\\cdot\\vec b=1$，则 $\\lambda=(\\quad)$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac14$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac12$"
+        },
+        {
+          "key": "C",
+          "content": "$2$"
+        },
+        {
+          "key": "D",
+          "content": "$4$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": [
+        "按国际标准，复印纸幅面规格分为A系列和B系列，其中A系列以 $A0,A1,\\cdots$ 等来标记纸张的幅面规格，具体规格标准为：①A0规格纸张的幅宽和幅长的比例关系为 $1:\\sqrt2$；②将 $A_i\\;(i=0,1,\\cdots,9)$ 纸张平行幅宽方向裁开成两等份，便成为 $A_{i+1}$ 规格纸张（如图）。",
+        {
+          "asset": "a001",
+          "caption": "图"
+        },
+        "某班级进行社会实践活动汇报，要用A0规格纸张裁剪其他规格纸张，共需A4规格纸张40张，A2规格纸张10张，A1规格纸张5张。为满足上述要求，至少提供A0规格纸张的张数为 $(\\quad)$"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$6$"
+        },
+        {
+          "key": "B",
+          "content": "$7$"
+        },
+        {
+          "key": "C",
+          "content": "$8$"
+        },
+        {
+          "key": "D",
+          "content": "$9$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": "在平面直角坐标系 $xOy$ 中，直线 $l:ax+by=1$ 上有且仅有一点 $P$，使 $|OP|=1$，则直线 $l$ 被圆 $C:x^2+y^2=4$ 截得的弦长为 $(\\quad)$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$1$"
+        },
+        {
+          "key": "B",
+          "content": "$\\sqrt3$"
+        },
+        {
+          "key": "C",
+          "content": "$2$"
+        },
+        {
+          "key": "D",
+          "content": "$2\\sqrt3$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": "已知函数 $f(x)=\\sin\\left(2x+\\frac{\\pi}{4}\\right)$，则“$\\alpha=\\frac{\\pi}{8}+k\\pi\\;(k\\in\\mathbf Z)$”是“$f(x+\\alpha)$ 是偶函数，且 $f(x-\\alpha)$ 是奇函数”的 $(\\quad)$",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分而不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要而不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充分必要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": [
+        "正月十五元宵节，中国民间有观赏花灯的习俗。在2024年元宵节，小明制作了一个“半正多面体”形状的花灯（图1）。半正多面体是由两种或两种以上的正多边形围成的多面体，体现了数学的对称美。图2是一个棱数为24的半正多面体，它的所有顶点都在同一个正方体的表面上，且此正方体的棱长为2。关于该半正多面体的四个结论：",
+        {
+          "asset": "a002",
+          "caption": "图1"
+        },
+        {
+          "asset": "a003",
+          "caption": "图2"
+        },
+        "①棱长为 $\\sqrt2$；②两条棱所在直线异面时，这两条异面直线所成角的大小是 $60^\\circ$；③表面积为 $S=12+4\\sqrt3$；④外接球的体积为 $V=4\\sqrt3\\pi$。其中所有正确结论的序号是 $(\\quad)$"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "①②"
+        },
+        {
+          "key": "B",
+          "content": "①③"
+        },
+        {
+          "key": "C",
+          "content": "②④"
+        },
+        {
+          "key": "D",
+          "content": "③④"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": "已知数列 $\\{a_n\\}$ 满足 $a_{n+1}=\\begin{cases}\\frac{a_n}{2},&n=2k,\\ k\\in\\mathbf N^*,\\\\[2mm]\\frac{a_n+1}{2},&n=2k-1,\\ k\\in\\mathbf N^*,\\end{cases}$ 则 $(\\quad)$",
+      "options": [
+        {
+          "key": "A",
+          "content": "当 $a_1<0$ 时，$\\{a_n\\}$ 为递增数列，且存在常数 $M>0$，使得 $a_n<M$ 恒成立"
+        },
+        {
+          "key": "B",
+          "content": "当 $a_1>1$ 时，$\\{a_n\\}$ 为递减数列，且存在常数 $M>0$，使得 $a_n>M$ 恒成立"
+        },
+        {
+          "key": "C",
+          "content": "当 $0<a_1<1$ 时，存在正整数 $N_0$，当 $n>N_0$ 时，$\\left|a_n-\\frac12\\right|<\\frac1{100}$"
+        },
+        {
+          "key": "D",
+          "content": "当 $0<a_1<1$ 时，对于任意正整数 $N_0$，存在 $n>N_0$，使得 $\\left|a_n-\\frac12\\right|>\\frac1{1000}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "stem": "$\\frac{1+2i}{3-4i}=$______．",
+      "answer": {
+        "source": "question_document",
+        "content": "$-\\frac15+\\frac25i$"
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "stem": "在 $\\triangle ABC$ 中，若 $b=5$，$B=\\frac{\\pi}{4}$，$\\cos A=\\frac35$，则 $a=$______．",
+      "answer": {
+        "source": "question_document",
+        "content": "$4\\sqrt2$"
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "stem": "已知 $F$ 是抛物线 $y^2=4x$ 的焦点，$A,B$ 是该抛物线上的两点，$|AF|+|BF|=8$，则线段 $AB$ 的中点到 $y$ 轴的距离为______．",
+      "answer": {
+        "source": "question_document",
+        "content": "$3$"
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "stem": "已知函数 $f(x)$ 具有下列性质：①当 $x_1,x_2\\in[0,+\\infty)$ 时，都有 $f(x_1+x_2)=f(x_1)+f(x_2)+1$；②在区间 $(0,+\\infty)$ 上，$f(x)$ 单调递增；③$f(x)$ 是偶函数。则 $f(0)=$______；函数 $f(x)$ 可能的一个解析式为 $f(x)=$______．",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$-1$",
+          "$|x|-1$（答案不唯一）"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "stem": "目前发射人造天体，多采用多级火箭作为运载工具。其做法是在前一级火箭燃料燃烧完后，连同其壳体一起抛掉，让后一级火箭开始工作，使火箭系统加速到一定的速度时将人造天体送入预定轨道。现有材料科技条件下，对于一个 $n$ 级火箭，在第 $n$ 级火箭的燃料耗尽时，火箭的速度可以近似表示为$$v=3\\ln\\frac{10^n a_1a_2\\cdots a_n}{(9+a_1)(9+a_2)\\cdots(9+a_n)},$$其中$$a_i=\\frac{m_p+\\sum_{j=i}^{n}m_j}{m_p+\\sum_{j=1}^{n}m_j-m_i}\\quad(i=1,2,\\cdots,n).$$注：$m_p$ 表示人造天体质量，$m_j$ 表示第 $j\\;(j=1,2,\\cdots,n)$ 级火箭结构和燃料的总质量。给出下列三个结论：①$a_1a_2\\cdots a_n<1$；②当 $n=1$ 时，$v<3\\ln10$；③当 $n=2$ 时，若 $v=12\\ln2$，则 $\\sqrt{a_1a_2}\\ge6$。其中所有正确结论的序号是______．",
+      "answer": {
+        "source": "question_document",
+        "content": "②③"
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "stem": [
+        "（本小题14分）如图，在直三棱柱 $ABC-A_1B_1C_1$ 中，$CA=CB=CC_1=2$，$D$ 为 $AB$ 中点。",
+        {
+          "asset": "a004",
+          "caption": "图"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q016_p1",
+          "label": "（Ⅰ）",
+          "type": "proof",
+          "stem": "求证：$AC_1\\parallel$ 平面 $B_1CD$；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "连接 $BC_1$，设 $BC_1\\cap B_1C=E$，连接 $DE$。在三角形 $ABC_1$ 中，$D,E$ 分别为 $AB,BC_1$ 的中点，所以 $AC_1\\parallel DE$。因为 $AC_1\\not\\subset$ 平面 $B_1CD$，$DE\\subset$ 平面 $B_1CD$，所以 $AC_1\\parallel$ 平面 $B_1CD$。",
+                "score": 4
+              }
+            ]
+          },
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q016_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "再从条件①、条件②这两个条件中选择一个作为已知，求二面角 $B-B_1C-D$ 的余弦值。条件①：$BC\\perp AC_1$；条件②：$B_1D=\\sqrt6$。注：如果选择条件①和条件②分别解答，按第一个解答计分。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "选择条件①：由 $CC_1\\perp$ 底面 $ABC$，得 $CC_1\\perp CA,CC_1\\perp CB$；又 $BC\\perp AC_1$，得 $BC\\perp$ 平面 $ACC_1A_1$，所以 $BC\\perp AC$。建立空间直角坐标系 $C-xyz$，得 $C(0,0,0),A(2,0,0),B(0,2,0),B_1(0,2,2),D(1,1,0)$。平面 $BCB_1$ 的法向量 $\\boldsymbol m=(1,0,0)$；平面 $CDB_1$ 的法向量可取 $\\boldsymbol n=(1,-1,1)$。$\\cos\\langle\\boldsymbol m,\\boldsymbol n\\rangle=\\frac1{\\sqrt3}=\\frac{\\sqrt3}{3}$，二面角为锐二面角，故余弦值为 $\\frac{\\sqrt3}{3}$。选择条件②：由 $B_1D=\\sqrt6$ 得 $BD=\\sqrt2$，$AB=2\\sqrt2$，从而 $AC^2+BC^2=AB^2$，所以 $BC\\perp AC$，以下同解法1，余弦值为 $\\frac{\\sqrt3}{3}$。",
+                "score": 14
+              }
+            ]
+          },
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "stem": "（本小题14分）已知函数 $f(x)=\\sqrt3\\sin\\omega x\\cos\\omega x-\\sin^2\\omega x+\\frac12\\;(\\omega>0)$。",
+      "parts": [
+        {
+          "id": "q017_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "若 $\\omega=2$，求 $f\\left(\\frac{\\pi}{6}\\right)$ 的值；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "$\\omega=2$ 时，$f\\left(\\frac{\\pi}{6}\\right)=\\frac12$。",
+                "score": 4
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q017_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "若 $f(x)$ 在区间 $\\left[\\frac{\\pi}{6},\\frac{\\pi}{2}\\right]$ 上单调递减，$f\\left(-\\frac{\\pi}{12}\\right)=0$，求 $\\omega$ 的值。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "$f(x)=\\sin\\left(2\\omega x+\\frac{\\pi}{6}\\right)$。由单调递减得 $T=\\frac{2\\pi}{2\\omega}\\ge\\frac{2\\pi}{3}$，所以 $0<\\omega\\le3$。由 $f\\left(-\\frac{\\pi}{12}\\right)=0$，得 $\\sin\\left(-\\frac{\\omega\\pi}{6}+\\frac{\\pi}{6}\\right)=0$，即 $\\omega=1+6k\\;(k\\in\\mathbf Z)$，所以 $\\omega=1$。",
+                "score": 14
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "stem": [
+        "（本小题13分）某医学小组为了比较白鼠注射A，B两种药物后产生的皮肤疱疹的面积，选20只健康白鼠做试验。将这20只白鼠随机分成两组，每组10只，其中第1组注射药物A，第2组注射药物B。试验结果如下表所示。",
+        {
+          "table": {
+            "caption": "试验结果",
+            "header": [
+              "疱疹面积（单位：$\\mathrm{mm}^2$）",
+              "$[30,40)$",
+              "$[40,50)$",
+              "$[50,60)$",
+              "$[60,70)$",
+              "$[70,80)$"
+            ],
+            "rows": [
+              [
+                "第1组（只）",
+                "3",
+                "4",
+                "1",
+                "2",
+                "0"
+              ],
+              [
+                "第2组（只）",
+                "1",
+                "3",
+                "2",
+                "3",
+                "1"
+              ]
+            ]
+          }
+        }
+      ],
+      "parts": [
+        {
+          "id": "q018_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "现分别从第1组，第2组的白鼠中各随机选取1只，求被选出的2只白鼠皮肤疱疹面积均小于 $60\\mathrm{mm}^2$ 的概率；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "设事件 $C=$“被选出的2只白鼠皮肤疱疹面积均小于 $60\\mathrm{mm}^2$”，则 $P(C)=\\frac{8\\times6}{10\\times10}=\\frac{12}{25}$。",
+                "score": 4
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q018_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "从两组皮肤疱疹面积在 $[60,80)$ 区间内的白鼠中随机选取3只抽血化验，求第2组中被抽中白鼠只数 $X$ 的分布列和数学期望 $EX$；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "$X$ 的可能取值为 $1,2,3$。$P(X=1)=\\frac{C_2^2C_4^1}{C_6^3}=\\frac15$，$P(X=2)=\\frac{C_2^1C_4^2}{C_6^3}=\\frac35$，$P(X=3)=\\frac{C_4^3}{C_6^3}=\\frac15$。所以 $X$ 的分布列为 $P(X=1)=\\frac15,P(X=2)=\\frac35,P(X=3)=\\frac15$；$EX=1\\times\\frac15+2\\times\\frac35+3\\times\\frac15=2$。",
+                "score": 11
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q018_p3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "用“$\\xi_k=0$”表示第 $k$ 组白鼠注射药物后皮肤疱疹面积在 $[30,50)$ 区间内，“$\\xi_k=1$”表示第 $k$ 组白鼠注射药物后皮肤疱疹面积在 $[50,80)$ 区间内 $(k=1,2)$，写出方差 $D\\xi_1,D\\xi_2$ 的大小关系。（结论不要求证明）",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "$D\\xi_1<D\\xi_2$。",
+                "score": 13
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "stem": "（本小题14分）已知椭圆 $E:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1\\;(a>b>0)$ 的焦距为 $4\\sqrt2$，以椭圆 $E$ 的四个顶点为顶点的四边形的周长为16。",
+      "parts": [
+        {
+          "id": "q019_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求椭圆 $E$ 的标准方程；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "由题意得 $\\begin{cases}4\\sqrt{a^2+b^2}=16,\\\\2c=4\\sqrt2,\\\\a^2=b^2+c^2,\\end{cases}$ 解得 $\\begin{cases}a^2=12,\\\\b^2=4.\\end{cases}$ 所以椭圆 $E$ 的方程为 $\\frac{x^2}{12}+\\frac{y^2}{4}=1$。",
+                "score": 5
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q019_p2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "过点 $S(0,1)$ 的直线 $l$ 交椭圆 $E$ 于 $P,Q$ 两点，线段 $PQ$ 的中点为 $M$。是否存在定点 $D$，使得 $\\frac{|DM|}{|PQ|}=\\frac12$？若存在，求出 $D$ 的坐标；若不存在，请说明理由。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "存在定点 $D(0,-2)$。原卷解法先由斜率不存在及斜率为0的情形联立得 $D$ 的猜测坐标为 $(0,-2)$，再设直线 $y=kx+1$，与椭圆联立得 $(3k^2+1)x^2+6kx-9=0$，设 $P(x_1,y_1),Q(x_2,y_2)$，由 $x_1+x_2=-\\frac{6k}{3k^2+1},x_1x_2=-\\frac9{3k^2+1}$，计算 $\\overrightarrow{DP}\\cdot\\overrightarrow{DQ}=x_1x_2+(kx_1+3)(kx_2+3)=0$，从而以 $PQ$ 为直径的圆恒过定点 $D$，即 $\\frac{|DM|}{|PQ|}=\\frac12$。",
+                "score": 14
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "stem": "（本小题15分）已知函数 $f(x)=e^x+\\ln(x+1)-x$，曲线 $C:y=f(x)$ 在点 $(x_0,f(x_0))$ 处的切线为 $l:y=g(x)$，记 $h(x)=f(x)-g(x)$。",
+      "parts": [
+        {
+          "id": "q020_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "当 $x_0=0$ 时，求切线 $l$ 的方程；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "函数定义域为 $(-1,+\\infty)$。$f(0)=1$，$f'(x)=e^x+\\frac1{x+1}-1$，$f'(0)=1$，故切线 $l$ 的方程为 $y=x+1$。",
+                "score": 5
+              }
+            ]
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q020_p2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "在（Ⅰ）的条件下，求函数 $h(x)$ 的零点并证明 $xh(x)\\ge0$；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "$h(x)=e^x+\\ln(x+1)-2x-1$，$h'(x)=e^x+\\frac1{x+1}-2$。原卷解法证明 $h'(x)\\ge0$ 恒成立，故 $h(x)$ 在 $(-1,+\\infty)$ 上单调递增；又 $h(0)=0$，所以函数 $h(x)$ 有唯一零点 $x=0$。当 $x\\in(-1,0)$ 时 $h(x)<0$，当 $x\\in(0,+\\infty)$ 时 $h(x)>0$，因此 $xh(x)\\ge0$。",
+                "score": 13
+              }
+            ]
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q020_p3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "当 $x_0\\ne0$ 时，直接写出函数 $h(x)$ 的零点个数。（结论不要求证明）",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "$2$。",
+                "score": 15
+              }
+            ]
+          },
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "stem": "（本小题15分）已知集合 $M_n=\\{x\\in\\mathbf N^*\\mid x\\le2n\\}\\;(n\\in\\mathbf N,n\\ge4)$，若存在数阵 $T=\\begin{bmatrix}a_1&a_2&\\cdots&a_n\\\\b_1&b_2&\\cdots&b_n\\end{bmatrix}$ 满足：①$\\{a_1,a_2,\\cdots,a_n\\}\\cup\\{b_1,b_2,\\cdots,b_n\\}=M_n$；②$a_k-b_k=k\\;(k=1,2,\\cdots,n)$，则称集合 $M_n$ 为“好集合”，并称数阵 $T$ 为 $M_n$ 的一个“好数阵”。",
+      "parts": [
+        {
+          "id": "q021_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "已知数阵 $T=\\begin{bmatrix}x&y&z&6\\\\7&w&1&2\\end{bmatrix}$ 是 $M_4$ 的一个“好数阵”，试写出 $x,y,z,w$ 的值；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "$x=8,y=5,z=4,w=3$。",
+                "score": 4
+              }
+            ]
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q021_p2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "若集合 $M_n$ 为“好集合”，证明：集合 $M_n$ 的“好数阵”必有偶数个；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "设 $T=\\begin{bmatrix}a_1&a_2&\\cdots&a_n\\\\b_1&b_2&\\cdots&b_n\\end{bmatrix}$ 是 $M_n$ 的一个“好数阵”，构造 $\\overline T=\\begin{bmatrix}2n+1-b_1&2n+1-b_2&\\cdots&2n+1-b_n\\\\2n+1-a_1&2n+1-a_2&\\cdots&2n+1-a_n\\end{bmatrix}$。可证 $\\overline T$ 也是 $M_n$ 的一个“好数阵”，且 $\\overline{\\overline T}=T$。若 $\\overline T=T$，则由 $a_2-b_2=2$ 得 $2n+1-b_2=a_2=2+b_2$，从而 $b_2=\\frac{2n-1}{2}$，与 $b_2\\in M_n$ 矛盾，所以 $\\overline T\\ne T$。故“好数阵”两两配对，必有偶数个。",
+                "score": 9
+              }
+            ]
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q021_p3",
+          "label": "（Ⅲ）",
+          "type": "proof",
+          "stem": "判断 $M_n\\;(n=5,6)$ 是否为“好集合”。若是，求出满足条件 $n\\in\\{a_1,a_2,\\cdots,a_n\\}$ 的所有“好数阵”；若不是，说明理由。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "由题意得 $\\sum_{i=1}^{n}a_i+\\sum_{i=1}^{n}b_i=\\sum_{i=1}^{2n}i$，$\\sum_{i=1}^{n}a_i-\\sum_{i=1}^{n}b_i=\\sum_{i=1}^{n}i$，相加得 $\\sum_{i=1}^{n}a_i=\\frac{n(5n+3)}4$。当 $n=6$ 时，$\\sum_{i=1}^{6}a_i=\\frac{6\\times33}{4}=\\frac{99}{2}$，与 $\\sum_{i=1}^{6}a_i\\in\\mathbf N^*$ 矛盾，所以 $M_6$ 不是“好集合”。当 $n=5$ 时，$\\sum_{i=1}^{5}a_i=35$，满足条件的“好数阵”共有四个：$T_1=\\begin{bmatrix}3&8&10&5&9\\\\2&6&7&1&4\\end{bmatrix}$，$T_2=\\begin{bmatrix}8&3&5&10&9\\\\7&1&2&6&4\\end{bmatrix}$，$T_3=\\begin{bmatrix}4&10&9&5&7\\\\3&8&6&1&2\\end{bmatrix}$，$T_4=\\begin{bmatrix}9&5&4&10&7\\\\8&3&1&6&2\\end{bmatrix}$。综上，$M_6$ 不是“好集合”；$M_5$ 是“好集合”，满足 $5\\in\\{a_1,a_2,a_3,a_4,a_5\\}$ 的好数阵有上述四个。",
+                "score": 15
+              }
+            ]
+          },
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    }
+  ]
+}

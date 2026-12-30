@@ -1,0 +1,646 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2025|三模|北师大附中|数学|三模",
+    "title": "2025北京北师大附中高三三模数学试题及答案",
+    "year": 2025,
+    "kind": "三模",
+    "subject": "数学",
+    "district": "西城",
+    "school": "北师大附中",
+    "variant": "三模",
+    "academic_year": "2024-2025"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2025/三模/math-2025-mock3-xicheng-school-beishidafuzhong.pdf",
+    "page_count": 7,
+    "sha256": "d2addd4a36351906562cfc25469d483952a500d5a011156272c51011616dc67d"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "已核对PDF第1—6页正文页图；第7页为“北京高考在线”广告页，已剔除，不转录。",
+      "本卷无答案或评分参考，answer 全部省略。",
+      "第15题图在第3页，结论①—④转至第4页，题页记为[3,4]。",
+      "第18题原表头“壶1、壶2、壶3”各跨两列（投中、未投中），表中已按组合列名转写。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "56c33877cfe9bab6713bc63908147480ed92ccf5af7d264a547a66cf05024550",
+      "page": 2,
+      "bbox": [
+        368.5,
+        117.6,
+        455.2,
+        208.8
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "b34aa9f68f6d4b6f215eb094b301005332605f78cd2f273f75700884e3eedb33",
+      "page": 2,
+      "bbox": [
+        244.7,
+        355.5,
+        392.1,
+        450.5
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "5bacbf0116c17618a5df8d6e40ad016d0734c7b4f83a3ba9335b12d90a12667e",
+      "page": 3,
+      "bbox": [
+        322.2,
+        518.7,
+        440.5,
+        644.9
+      ]
+    },
+    "a004": {
+      "path": "assets/a004.png",
+      "kind": "image",
+      "sha256": "2680bf0645633d2eae3ebc0d5d265a95600498f8906446f4a8de514ea18ce2fa",
+      "page": 4,
+      "bbox": [
+        332.2,
+        292.1,
+        460.4,
+        408.0
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知集合 $A=\\{x|x^2-x>0\\}$，$B=\\{x|x+1>0\\}$，那么集合 $A\\cap B=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$(-1,+\\infty)$"
+        },
+        {
+          "key": "B",
+          "content": "$(-1,1)$"
+        },
+        {
+          "key": "C",
+          "content": "$(-1,0)\\cup(1,+\\infty)$"
+        },
+        {
+          "key": "D",
+          "content": "$(1,+\\infty)$"
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "在复平面内，复数 $z$ 对应的点的坐标是 $(-3,4)$，则 $\\dfrac{z}{i}$ 的共轭复数是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$4+3i$"
+        },
+        {
+          "key": "B",
+          "content": "$4-3i$"
+        },
+        {
+          "key": "C",
+          "content": "$-4-3i$"
+        },
+        {
+          "key": "D",
+          "content": "$-4+3i$"
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知向量 $a,b$ 满足 $a+b=(3,5)$，$a-b=(-1,1)$，则 $|a|^2-|b|^2=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$2$"
+        },
+        {
+          "key": "B",
+          "content": "$-2$"
+        },
+        {
+          "key": "C",
+          "content": "$0$"
+        },
+        {
+          "key": "D",
+          "content": "$6$"
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "下列函数中，既是奇函数，又在区间 $(0,+\\infty)$ 上单调递增的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$f(x)=-\\ln x$"
+        },
+        {
+          "key": "B",
+          "content": "$f(x)=3x-\\dfrac{3}{x}$"
+        },
+        {
+          "key": "C",
+          "content": "$f(x)=x^{\\frac{1}{3}}$"
+        },
+        {
+          "key": "D",
+          "content": "$f(x)=x^3-3x$"
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "“$k=\\dfrac{1}{2}$”是“直线 $y=k(x-4)$ 与双曲线 $\\dfrac{x^2}{4}-y^2=1$ 只有一个公共点”的",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "score": 4,
+      "stem": [
+        "某建筑物的部分建筑结构可以抽象为三棱锥 $P-ABC$，$PA=PB=PC=4\\sqrt{3}$，底面 $\\triangle ABC$ 是等腰直角三角形，且 $AB=BC$，顶点 $P$ 到底面 $\\triangle ABC$ 的距离为 $6$，则点 $B$ 到平面 $PAC$ 的距离为",
+        {
+          "asset": "a001"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$2\\sqrt{2}$"
+        },
+        {
+          "key": "B",
+          "content": "$2\\sqrt{6}$"
+        },
+        {
+          "key": "C",
+          "content": "$2\\sqrt{3}$"
+        },
+        {
+          "key": "D",
+          "content": "$4\\sqrt{3}$"
+        }
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知直线 $y=k(x-3)+1$ 与圆 $(x-1)^2+(y-2)^2=25$ 交于 $A$、$B$ 两点，则 $|AB|$ 的最小值为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$5$"
+        },
+        {
+          "key": "B",
+          "content": "$10$"
+        },
+        {
+          "key": "C",
+          "content": "$2\\sqrt{5}$"
+        },
+        {
+          "key": "D",
+          "content": "$4\\sqrt{5}$"
+        }
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "score": 4,
+      "stem": [
+        "已知函数 $f(x)=\\sin\\omega x\\cos\\varphi+\\cos\\omega x\\sin\\varphi$，其中 $\\varphi\\in(-\\pi,0)$。如图 $A,B$ 是直线 $y=\\dfrac{1}{2}$ 与曲线 $y=f(x)$ 的两个交点，若 $|AB|=\\dfrac{\\pi}{6}$，则 $f(\\pi)$ 的值为",
+        {
+          "asset": "a002"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$-\\dfrac{\\sqrt{3}}{2}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\dfrac{\\sqrt{3}}{2}$"
+        },
+        {
+          "key": "C",
+          "content": "$-\\dfrac{1}{2}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\dfrac{1}{2}$"
+        }
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "香农定理作为通信理论的基石，在现代通信中有着广泛的应用，它给出了信道容量和信噪比及信道带宽的关系，即 $C=W\\log_2\\left(1+\\dfrac{S}{N}\\right)$，其中 $C$ 是信道容量，单位 $\\mathrm{bps}$；$W$ 为信道带宽，单位 $\\mathrm{Hz}$；$\\dfrac{S}{N}$ 代表接收信号的信噪比，为无量纲单位。军事战术电台采用跳频扩频（FHSS）技术，通过每秒切换数千次频率将信道带宽由 $5\\mathrm{MHz}$ 扩展至 $100\\mathrm{MHz}$，为了将敌方干扰效率降低 $90\\%$ 以上，需将信道容量由 $17.3\\mathrm{Mbps}$ 提高至 $593\\mathrm{Mbps}$，依据香农定理，则大约需将信号的信噪比提升至原来的（　　）倍。（参考数据：$2^{3.46}\\approx 11$，$2^{5.93}\\approx 60.97$）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$5$"
+        },
+        {
+          "key": "B",
+          "content": "$6$"
+        },
+        {
+          "key": "C",
+          "content": "$7$"
+        },
+        {
+          "key": "D",
+          "content": "$8$"
+        }
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "score": 4,
+      "stem": "已知数列 $\\{a_n\\}$ 的各项均为正数，且满足 $a_{n+1}^2-a_n=\\lambda$（$\\lambda$ 是常数，$n=1,2,3,\\cdots$），则下列四个结论中正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "若 $\\lambda=0$，则数列 $\\{\\ln a_n\\}$ 是等比数列"
+        },
+        {
+          "key": "B",
+          "content": "若数列 $\\{a_n\\}$ 是常数列，则 $\\lambda\\ge -\\dfrac{1}{4}$"
+        },
+        {
+          "key": "C",
+          "content": "若 $\\lambda>0$，则数列 $\\{a_n\\}$ 是递增数列"
+        },
+        {
+          "key": "D",
+          "content": "若数列 $\\{a_n\\}$ 是周期数列，则最小正周期可能为 $2$"
+        }
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "已知 $(2x-1)^4=a_4x^4+a_3x^3+a_2x^2+a_1x+a_0$，则 $a_2=$______。",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "设抛物线 $C:x^2=my$ 的焦点为 $F(0,2)$，准线为 $l$，则抛物线 $C$ 上一点 $A(4,t)$ 到准线 $l$ 的距离为______。",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "已知等比数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，满足 $a_1=1$，$2S_n=3a_{n+1}-3$。则 $S_2$ 为______；满足 $S_n>5$ 的最小的整数 $n$ 为______。",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": "在锐角 $\\triangle ABC$ 中，$\\angle BAC=60^\\circ$，$AB=2$，$BC=\\sqrt{6}$，$\\angle BAC$ 的角平分线交 $BC$ 于 $D$，则 $\\angle ACB=$______；$AD=$______。",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "score": 5,
+      "stem": [
+        "造型可以做成美丽的丝带，将其看作图中曲线 $C$ 的一部分。已知 $C$ 过坐标原点 $O$，且 $C$ 上的点满足横坐标大于 $-2$，到点 $F(2,0)$ 的距离与到定直线 $x=a(a<0)$ 的距离之积为 $4$。有以下四个结论：",
+        {
+          "asset": "a003"
+        },
+        "① $a=-2$；② 曲线 $C$ 上存在点 $P$，满足 $|PF|=0.9$；③ 若点 $P$ 是曲线 $C$ 第一象限上的点，则 $\\triangle POF$ 的面积的最大值为 $1$；④ 当点 $(x_0,y_0)$ 在 $C$ 上时，不等式 $x_0y_0+2y_0+5>0$ 恒成立；其中，所有正确结论的序号是______。"
+      ],
+      "pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "score": 13,
+      "stem": [
+        "如图，在棱长为 $2$ 的正方体 $ABCD-A_1B_1C_1D_1$ 中，$M$、$E$ 分别是 $C_1D_1$、$A_1A$ 的中点，点 $F$ 在线段 $CM$ 上，$EF\\parallel 平面ABCD$。",
+        {
+          "asset": "a004"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "（Ⅰ）",
+          "type": "proof",
+          "stem": "证明：$F$ 是 $MC$ 的中点；",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q016_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "求直线 $EF$ 与平面 $BCM$ 所成角的正弦值。",
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "score": 14,
+      "stem": "已知函数 $f(x)=4\\cos\\omega x\\sin(\\omega x+\\varphi)-2\\sin\\varphi$（$0<\\omega<2,0<\\varphi<\\pi$）。",
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "若 $\\varphi=\\dfrac{\\pi}{2}$，求 $f\\left(\\dfrac{\\pi}{\\omega}\\right)$ 的值；",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q017_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "从条件①、条件②、条件③这三个条件中选择两个作为已知，使函数 $f(x)$ 存在，求出 $\\omega,\\varphi$ 的值，并证明：当 $x\\in\\left[-\\dfrac{\\pi}{2},0\\right]$ 时，$f(x)\\le\\sqrt{3}$。条件①：$f(0)=-\\sqrt{3}$；条件②：当 $f(x_1)f(x_2)=-4$ 时，$|x_1-x_2|$ 的最小值为 $\\dfrac{\\pi}{2}$；条件③：$f(x)$ 图象关于直线 $x=\\dfrac{\\pi}{12}$ 对称。注：如果选择的条件不符合要求，第（Ⅱ）问得 $0$ 分；如果选择多个符合要求的条件分别解答，按第一个解答计分。",
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "score": 13,
+      "stem": [
+        "投壶是中国古代传统礼仪游戏，起源于春秋战国时期，盛行于汉唐。参与者将无镞箭矢投向特定壶具，以入壶数量和姿态评判胜负，兼具竞技与礼仪功能。",
+        "为发扬传统文化，某校利用午休时间举办投壶比赛。老师预设口径不同的三个壶，学生可以根据自身情况，选择不同壶进行挑战。为方便统计，投壶时，仅统计“投中”与“未投中”两种结果。",
+        "活动中，高三年级 $500$ 名学生体验了投壶，每位学生都只选择一个壶进行挑战。现将投壶结果统计如下表。",
+        "表1 高三年级投壶结果：\n$$\\begin{array}{c|cc|cc|cc}\n & \\multicolumn{2}{c|}{壶1} & \\multicolumn{2}{c|}{壶2} & \\multicolumn{2}{c}{壶3}\\\\\n & 投中 & 未投中 & 投中 & 未投中 & 投中 & 未投中\\\\\\hline\n高三年级 & 40 & 160 & 90 & 60 & 60 & 90\n\\end{array}$$",
+        "假设用频率估计概率。"
+      ],
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "若从所有选择投壶2的学生中，随机选择一位学生，求这位学生在活动中投中壶2的概率。",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q018_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "投壶活动结束后，高三学生自发组织“过关比赛”。比赛中，学生手拿三支箭，从壶1开始，按照壶1、壶2、壶3的次序，进行投壶挑战。每次投壶时，学生投一支箭，若投中，学生按照顺序投下一个投壶；若未投中，学生需要继续投该壶，直到投中或箭矢耗尽。当学生投完三支箭，挑战结束。某位高三学生即将参赛，假设用高三年级学生投中各壶的频率估计这位学生投中各壶的概率，求这位学生在“过关比赛”中仅投中一次的概率。",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q018_3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "为锻炼投壶技巧，某高三同学投壶2，一共投 $20$ 次。假设每次投壶的结果互不影响，用高三年级学生投中壶2的频率估计这位学生投中壶2的概率，那么在投完 $20$ 次之后，这位同学投中壶2多少次的概率最大？（只需写出结论）",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知椭圆 $W:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1(a>b>0)$ 过 $A(0,-1)$，$B\\left(\\sqrt{3},\\dfrac{1}{2}\\right)$ 两点。",
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求椭圆 $W$ 的方程；",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q019_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "设 $C(0,2)$，$D(0,-4)$，过点 $C$ 的直线 $l$ 与椭圆交于 $P,Q$ 两点，连接 $QD$、$PD$ 交 $x$ 轴于 $M,N$ 两点（$M,N$ 不重合），已知 $|ON|=2|OM|$，求直线 $l$ 的方程。",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知函数 $f(x)=a\\ln x-\\dfrac{2}{x}$，$g(x)=\\dfrac{e^x-1}{x}$，$a\\in\\mathbf{R}$。",
+      "parts": [
+        {
+          "id": "q020_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "若 $f(x)$ 在点 $(1,f(1))$ 处的切线平行于直线 $l:y=x+1$，求 $a$ 的值；",
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q020_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "求 $g(x)$ 的单调区间；",
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q020_3",
+          "label": "（Ⅲ）",
+          "type": "proof",
+          "stem": "当 $a=1$ 时，求证：对任意 $x\\in(0,+\\infty)$，恒有 $g(x)>f(x)+\\dfrac{2-\\cos x}{x}$ 成立。",
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "score": 15,
+      "stem": "记集合 $S_n=\\left\\{(a,b,c)\\middle|a+b+c=n,a\\le b\\le c,a+b>c,a,b,c\\in\\mathbf{N}^{*}\\right\\}$，$\\operatorname{Card}(S_n)$ 表示集合 $S_n$ 中元素的个数。",
+      "parts": [
+        {
+          "id": "q021_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求 $\\operatorname{Card}(S_6)$ 和 $\\operatorname{Card}(S_9)$；",
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q021_2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "求证：当 $n$ 为奇数时，$\\operatorname{Card}(S_{n+3})=\\operatorname{Card}(S_n)$；",
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q021_3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "求 $\\operatorname{Card}(S_{2025})$。",
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "pages": [
+        6
+      ]
+    }
+  ]
+}

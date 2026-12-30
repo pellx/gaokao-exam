@@ -1,0 +1,743 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2024|零模|北京八中|数学|",
+    "title": "2024北京八中高三零模数学试题及答案",
+    "year": 2024,
+    "kind": "零模",
+    "subject": "数学",
+    "district": "西城",
+    "school": "北京八中",
+    "academic_year": "2023-2024"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2024/零模/math-2024-mock0-xicheng-school-beijingbazhong.pdf",
+    "page_count": 18,
+    "sha256": "c0f1ff6b64fdba3b5fd279b99d557f8456c88bb90a08af39c68a3840610442d9"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "第5–17页答案/解析内容与本卷第1–4页试题的题号、题干均不对应，故未转录任何答案或解析。",
+      "第18页为广告页，未转录。",
+      "第1–4页试题已结合页图核对；第2页OCR串行处按页图修正。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "63e7beabf773f88e8008b18f6fa3e4eeae504858fd83a6d5967e5655b2495a31",
+      "page": 1,
+      "bbox": [
+        393.6,
+        605.1,
+        496.6,
+        706.3
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "fd077435027971c58fb3ad7f2f8a235a47113ab7f0eff3cda1a6d7872d38a631",
+      "page": 4,
+      "bbox": [
+        249.5,
+        169.3,
+        343.8,
+        255.4
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "b80aedc791e5179f14ac15b5ef4f2328985c69d9ba739ec17fb4ef8c0c921c2b",
+      "page": 4,
+      "bbox": [
+        395.2,
+        161.5,
+        536.4,
+        266.0
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "已知集合 $A=\\{x\\mid -1<x<2\\}$，$B=\\{x\\mid \\ln x>0\\}$，则 $A\\cup B=$（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$(-1,1)$"
+        },
+        {
+          "key": "B",
+          "content": "$(1,2)$"
+        },
+        {
+          "key": "C",
+          "content": "$(-1,+\\infty)$"
+        },
+        {
+          "key": "D",
+          "content": "$(1,+\\infty)$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "复数 $z$ 满足 $i\\cdot z=2+i$，则复数 $z$ 的虚部为（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$1$"
+        },
+        {
+          "key": "B",
+          "content": "$z$"
+        },
+        {
+          "key": "C",
+          "content": "$-2i$"
+        },
+        {
+          "key": "D",
+          "content": "$-2$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "双曲线 $\\dfrac{y^2}{a^2}-\\dfrac{x^2}{b^2}=1\\ (a>0,b>0)$ 的离心率为 $2$，则其渐近线方程为（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$y=\\pm\\sqrt2x$"
+        },
+        {
+          "key": "B",
+          "content": "$y=\\pm\\sqrt3x$"
+        },
+        {
+          "key": "C",
+          "content": "$y=\\pm\\dfrac{\\sqrt3}{3}x$"
+        },
+        {
+          "key": "D",
+          "content": "$y=\\pm2x$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "等差数列：$a_1,a_2,\\cdots,a_9$，满足 $a_1+a_2+a_3=3$，$a_8=0.4$，则 $a_1+a_2+\\cdots+a_9=$（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$5.4$"
+        },
+        {
+          "key": "B",
+          "content": "$6.3$"
+        },
+        {
+          "key": "C",
+          "content": "$7.2$"
+        },
+        {
+          "key": "D",
+          "content": "$13.5$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": "若点 $M$ 是圆 $C:x^2+y^2-4x=0$ 上的任一点，直线 $l:x+y+2=0$ 与 $x$ 轴、$y$ 轴分别相交于 $A$、$B$ 两点，则 $\\angle MAB$ 的最小值为（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\dfrac{\\pi}{12}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\dfrac{\\pi}{4}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\dfrac{\\pi}{3}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\dfrac{\\pi}{6}$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": "在平面直角坐标系中，角 $\\alpha$ 与 $\\beta$ 的顶点在原点，始边与 $x$ 轴正半轴重合，终边构成一条直线，且 $\\sin\\alpha=\\dfrac{\\sqrt3}{3}$，则 $\\cos(\\alpha+\\beta)=$（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$1$"
+        },
+        {
+          "key": "B",
+          "content": "$\\dfrac13$"
+        },
+        {
+          "key": "C",
+          "content": "$-\\dfrac13$"
+        },
+        {
+          "key": "D",
+          "content": "$-1$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": [
+        "如图，已知正方体 $ABCD-A_1B_1C_1D_1$ 中，$F$ 为线段 $BC_1$ 的中点，$E$ 为线段 $A_1C_1$ 上的动点，则下列四个结论正确的是（　　）",
+        {
+          "asset": "a001",
+          "caption": "图"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "存在点 $E$，使 $EF\\parallel$ 平面 $ABCD$"
+        },
+        {
+          "key": "B",
+          "content": "三棱锥 $A-B_1CE$ 的体积随动点 $E$ 变化而变化"
+        },
+        {
+          "key": "C",
+          "content": "异面直线 $EF$ 与 $AD_1$ 所成的角不可能等于 $30^{\\circ}$"
+        },
+        {
+          "key": "D",
+          "content": "存在点 $E$，使 $EF\\perp$ 平面 $AB_1C_1D$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": "已知非零向量 $\\vec a,\\vec b$，则“$\\vec a$ 与 $\\vec b$ 共线”是“$|\\vec a-\\vec b|\\le ||\\vec a|-|\\vec b||$”的（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充要条件"
+        },
+        {
+          "key": "D",
+          "content": "即不充分也不必要条件"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": "近年来纯电动汽车越来越受消费者的青睐，新型动力电池迎来了蓬勃发展的风口．Peukert 于 1898 年提出蓄电池的容量 $C$（单位：$\\mathrm{Ah}$），放电时间 $t$（单位：$\\mathrm{h}$）与放电电流 $I$（单位：$\\mathrm{A}$）之间关系的经验公式：$C=I^n\\cdot t$，其中 $n$ 为 Peukert 常数．为测算某蓄电池的 Peukert 常数 $n$，在电池容量不变的条件下，当放电电流 $I=20\\mathrm{A}$ 时，放电时间 $t=20\\mathrm{h}$；当放电电流 $I=50\\mathrm{A}$ 时，放电时间 $t=5\\mathrm{h}$．若计算时取 $\\lg2\\approx0.3$，则该蓄电池的 Peukert 常数 $n$ 大约为（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$1.25$"
+        },
+        {
+          "key": "B",
+          "content": "$1.5$"
+        },
+        {
+          "key": "C",
+          "content": "$1.67$"
+        },
+        {
+          "key": "D",
+          "content": "$2$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": [
+        "某次考试的第二大题由 8 道判断题构成，要求考生用画“√”和画“×”表示对各题的正误判断，每题判断正确得 1 分，判断错误不得分．请根据如下甲，乙，丙 3 名考生的判断及得分结果，计算出考生丁的得分．丁得了______分．",
+        {
+          "table": {
+            "caption": "甲、乙、丙、丁的判断及得分表",
+            "header": [
+              " ",
+              "第1题",
+              "第2题",
+              "第3题",
+              "第4题",
+              "第5题",
+              "第6题",
+              "第7题",
+              "第8题",
+              "得分"
+            ],
+            "rows": [
+              [
+                "甲",
+                "×",
+                "×",
+                "√",
+                "×",
+                "×",
+                "√",
+                "×",
+                "√",
+                "5"
+              ],
+              [
+                "乙",
+                "×",
+                "√",
+                "×",
+                "×",
+                "√",
+                "×",
+                "√",
+                "×",
+                "5"
+              ],
+              [
+                "丙",
+                "√",
+                "×",
+                "√",
+                "√",
+                "√",
+                "×",
+                "×",
+                "×",
+                "6"
+              ],
+              [
+                "丁",
+                "√",
+                "×",
+                "×",
+                "×",
+                "√",
+                "×",
+                "×",
+                "×",
+                "?"
+              ]
+            ]
+          }
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$4$"
+        },
+        {
+          "key": "B",
+          "content": "$5$"
+        },
+        {
+          "key": "C",
+          "content": "$6$"
+        },
+        {
+          "key": "D",
+          "content": "$7$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "stem": "在 $\\left(2x-\\dfrac1x\\right)^n\\ (n\\in\\mathbf N^*,n\\ge6)$ 的展开式中无常数项，则 $n$ 的一个取值为______．",
+      "score": 5,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "stem": "已知正方形 $ABCD$ 的边长为 $2$，点 $P$ 满足 $\\overrightarrow{AP}=\\dfrac12(\\overrightarrow{AC}+\\overrightarrow{AD})$，则 $\\overrightarrow{AP}\\cdot\\overrightarrow{AC}=$______．",
+      "score": 5,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "stem": "同一种产品由甲、乙、丙三个厂商供应．由长期的经验知，三家产品的正品率分别为 $0.95$、$0.90$、$0.80$，甲、乙、丙三家产品数占比例为 $2:3:5$，将三家产品混合在一起．从中任取一件，求此产品为正品的概率______．",
+      "score": 5,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "stem": "设函数 $f(x)=\\sin\\left(\\omega x+\\dfrac{\\pi}{3}\\right)\\ (\\omega>0)$．\n①给出一个 $\\omega$ 的值，使得 $f(x)$ 向右平移 $\\dfrac{\\pi}{6}$ 后得函数 $g(x)$ 的图像关于原点对称，则 $\\omega=$______；\n②若 $f(x)$ 在区间 $(0,\\pi)$ 上有且仅有两个零点，则 $\\omega$ 的取值范围是______．\n注：第一空为 2 分，第二空为 3 分．",
+      "score": 5,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "stem": "已知数列 $\\{a_n\\}$ 满足 $a_1=1$，$a_{n+1}=a_n-\\dfrac12a_n^2$，下列判断中正确的是______．\n①数列 $\\{a_n\\}$ 每一项 $a_n$ 都满足 $0<a_n\\le1\\ (n\\in\\mathbf N^*)$\n②数列 $\\{a_n\\}$ 的前 $n$ 项和 $S_n<2$\n③数列 $\\{a_n\\}$ 每一项都满足 $a_n\\le\\dfrac{2}{n+1}$ 成立\n④数列 $\\{a_n\\}$ 每一项 $a_n$ 都满足 $a_n\\ge\\left(\\dfrac12\\right)^{n-1}\\ (n\\in\\mathbf N^*)$",
+      "score": 5,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "stem": "已知在 $\\triangle ABC$ 中，内角 $A,B,C$ 的对边分别为 $a,b,c$，且 $\\sqrt3b\\cos A-a\\sin B=0$．$D$ 是 $AB$ 的中点，$AC=2$，$CD=2\\sqrt3$．",
+      "score": 12,
+      "pages": [
+        3
+      ],
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求 $\\angle A$ 的大小；",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q016_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "求 $a$ 的值．",
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "stem": [
+        "据中国日报网报道：2017 年 11 月 13 日，TOP500 发布的最新一期全球超级计算机 500 强榜单显示，中国超算在前五名中占据两席．其中超算全球第一“神威·太湖之光”完全使用了国产处理器．为了了解国产品牌处理器打开文件的速度，某调查公司对两种国产品牌处理器进行了 12 次测试，结果如下：（数值越小，速度越快，单位是 MIPS）",
+        {
+          "table": {
+            "caption": "两种国产品牌处理器 12 次测试结果",
+            "header": [
+              " ",
+              "测试1",
+              "测试2",
+              "测试3",
+              "测试4",
+              "测试5",
+              "测试6",
+              "测试7",
+              "测试8",
+              "测试9",
+              "测试10",
+              "测试11",
+              "测试12"
+            ],
+            "rows": [
+              [
+                "品牌A",
+                "3",
+                "6",
+                "9",
+                "10",
+                "4",
+                "1",
+                "12",
+                "17",
+                "4",
+                "6",
+                "6",
+                "14"
+              ],
+              [
+                "品牌B",
+                "2",
+                "8",
+                "5",
+                "4",
+                "2",
+                "5",
+                "8",
+                "15",
+                "5",
+                "12",
+                "10",
+                "21"
+              ]
+            ]
+          }
+        }
+      ],
+      "score": 13,
+      "pages": [
+        3
+      ],
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "从品牌 $A$ 的 12 次测试结果中，随机抽取一次，求测试结果小于 7 的概率；",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q017_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "在 12 次测试中，随机抽取三次，记 $X$ 为品牌 $A$ 的测试结果大于品牌 $B$ 的测试结果的次数，求 $X$ 的分布列和数学期望 $E(X)$；",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q017_3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "经过了解，前 6 次测试是打开含有文字与表格的文件，后 6 次测试是打开含有文字与图片的文件．请你依据表中数据，运用所学的统计知识，对这两种国产品牌处理器打开文件的速度进行评价．",
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "stem": [
+        "如图所示，将边长为 $2$ 的正方形 $ABCP$ 沿对角线 $AC$ 折起，得到三棱锥 $P-ABC$，$O$ 为 $AC$ 的中点，",
+        {
+          "asset": "a002",
+          "caption": "图1"
+        },
+        {
+          "asset": "a003",
+          "caption": "图2"
+        }
+      ],
+      "score": 15,
+      "pages": [
+        4
+      ],
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "（Ⅰ）",
+          "type": "proof",
+          "stem": "证明：$PB\\perp AC$．",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q018_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "再从条件①、条件②这两个条件中选择一个作为已知，求二面角 $B-PC-A$ 的余弦值及点 $A$ 到平面 $BPC$ 的距离．\n① $PB=2$；\n② $PO\\perp BC$．",
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "stem": "已知椭圆 $C:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\ (a>b>0)$ 的离心率为 $\\dfrac12$，长轴的左端点为 $A(-2,0)$．",
+      "score": 15,
+      "pages": [
+        4
+      ],
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求 $C$ 的方程；",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q019_2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "过椭圆 $C$ 的右焦点的任一直线 $l$ 与椭圆 $C$ 分别相交于 $M,N$ 两点，且 $AM$，$AN$ 与直线 $x=4$，分别相交于 $D,E$ 两点，求证：以 $DE$ 为直径的圆恒过 $x$ 轴上定点，并求出定点．",
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "stem": "设函数 $f(x)=x+ax^2+b\\ln x$，",
+      "score": 15,
+      "pages": [
+        4
+      ],
+      "parts": [
+        {
+          "id": "q020_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "若 $f(x)$ 在 $x=1$ 处有极小值 $2$，求 $a,b$ 的值；",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q020_2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "若 $ab=-1$，且 $f(x)$ 在 $(1,+\\infty)$ 上是增函数，求实数 $a$ 的取值范围；",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q020_3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "若 $a=-1,b>1$ 时，函数 $y=f(x)$ 在 $[1,2]$ 上的最小值为 $0$，求实数 $b$ 的取值范围．",
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "stem": "无穷数列 $\\{a_n\\}$ 满足：$a_1$ 为正整数，且对任意正整数 $n$，$a_{n+1}$ 为前 $n$ 项 $a_1,a_2,\\cdots,a_n$ 中等于 $a_n$ 的项的个数．",
+      "score": 15,
+      "pages": [
+        4
+      ],
+      "parts": [
+        {
+          "id": "q021_1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "若 $a_1=2$，请写出数列 $\\{a_n\\}$ 的前 7 项；",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q021_2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "求证：对于任意正整数 $M$，必存在 $k\\in\\mathbf N^*$，使得 $a_k>M$；",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q021_3",
+          "label": "（Ⅲ）",
+          "type": "proof",
+          "stem": "求证：“$a_1=1$”是“存在 $m\\in\\mathbf N^*$，当 $n\\ge m$ 时，恒有 $a_{n+2}\\ge a_n$ 成立”的充要条件．",
+          "pages": [
+            4
+          ]
+        }
+      ]
+    }
+  ]
+}

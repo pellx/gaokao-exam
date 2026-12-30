@@ -1,0 +1,838 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2025|一模|海淀|数学|copy-02",
+    "title": "2025北京海淀高三一模数学试题及答案",
+    "year": 2025,
+    "kind": "一模",
+    "subject": "数学",
+    "district": "海淀",
+    "academic_year": "2024-2025"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2025/一模/math-2025-mock1-haidian-copy-02.pdf",
+    "page_count": 14,
+    "sha256": "d14f63e2f18adec0b47044c2b1e95d0f5158003adcce55870bbeb01dc768aa22"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "源PDF第1—5页为试题，第6—14页为同卷参考答案；答案来源使用 question_document。",
+      "原卷试题第17题标13分、第18题标14分，参考答案中分别标14分、13分；本题按原卷试题分值保留并在此说明。",
+      "OCR中的水印、页眉页脚广告已剔除；公式与题号已按页图核对，个别OCR错字已改正。",
+      "第9、15、16、18题配图分别引用候选图；第18题饼图数据为：出现发热1000条中完好300、损坏700；未出现发热1000条中完好600、损坏400。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "b9a065c80012d41a88a5e636cf3433375331f55e84d5efdb772892588644b043",
+      "page": 2,
+      "bbox": [
+        53.8,
+        131.3,
+        179.6,
+        245.8
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "55f1d1019eb95baa8f4ea6a2f65a12a404454eeb80fd137762ecdb97938dc577",
+      "page": 3,
+      "bbox": [
+        411.5,
+        45.4,
+        540.0,
+        162.0
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "05ccc526697ccb594f441ad1b8467d6ee198ec9a864093a2a61fc2ca7209cfe5",
+      "page": 3,
+      "bbox": [
+        53.9,
+        343.1,
+        138.8,
+        437.1
+      ]
+    },
+    "a004": {
+      "path": "assets/a004.png",
+      "kind": "image",
+      "sha256": "00eea6f6e5d26a81b2236a9f5e42af5f9977fd2f8494f5f6beb889b99dc48988",
+      "page": 4,
+      "bbox": [
+        133.9,
+        127.0,
+        461.4,
+        221.6
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "已知集合 $U={x||x|>1}$，$A={x|x≥2}$，则 $C_U A=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$(-∞,2)$"
+        },
+        {
+          "key": "B",
+          "content": "$(-∞,-1)∪(1,2]$"
+        },
+        {
+          "key": "C",
+          "content": "$(-∞,2]$"
+        },
+        {
+          "key": "D",
+          "content": "$(-∞,-1)∪(1,2)$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "在复平面内，复数 $z=i^2+i^3$ 对应的点的坐标为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$(1,1)$"
+        },
+        {
+          "key": "B",
+          "content": "$(1,-1)$"
+        },
+        {
+          "key": "C",
+          "content": "$(-1,1)$"
+        },
+        {
+          "key": "D",
+          "content": "$(-1,-1)$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "函数 $f(x)=a^{2x-1}+1(a>0)$ 的图象一定经过点",
+      "options": [
+        {
+          "key": "A",
+          "content": "$(1/2,2)$"
+        },
+        {
+          "key": "B",
+          "content": "$(1/2,1)$"
+        },
+        {
+          "key": "C",
+          "content": "$(0,2)$"
+        },
+        {
+          "key": "D",
+          "content": "$(0,1)$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "已知直线 $y=ax+b$ 经过圆 $x^2+y^2+2x=0$ 的圆心，则 $a^2+b$ 的最小值为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-1$"
+        },
+        {
+          "key": "B",
+          "content": "$-1/4$"
+        },
+        {
+          "key": "C",
+          "content": "$0$"
+        },
+        {
+          "key": "D",
+          "content": "$1$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": "已知四个数 $a=(lg2+lg5)/2$，$b=√(lg2·lg5)$，$c=lg2$，$d=lg5$，其中最小的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$a$"
+        },
+        {
+          "key": "B",
+          "content": "$b$"
+        },
+        {
+          "key": "C",
+          "content": "$c$"
+        },
+        {
+          "key": "D",
+          "content": "$d$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": "已知抛物线 $C:y^2=2px(p>0)$ 的焦点为 $F$，点 $M(3/2,y_0)$ 在 $C$ 上，$|MF|=2$，则 $|y_0|=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$1$"
+        },
+        {
+          "key": "B",
+          "content": "$√2$"
+        },
+        {
+          "key": "C",
+          "content": "$√3$"
+        },
+        {
+          "key": "D",
+          "content": "$2$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": "已知A4纸的长宽比约为 $√2:1$。现将一张A4纸卷成一个圆柱的侧面（无重叠部分）。当该圆柱的高等于A4纸的长时，设其体积为 $V_1$，轴截面的面积为 $S_1$；当该圆柱的高等于A4纸的宽时，设其体积为 $V_2$，轴截面的面积为 $S_2$，则",
+      "options": [
+        {
+          "key": "A",
+          "content": "$V_1=V_2，S_1=S_2$"
+        },
+        {
+          "key": "B",
+          "content": "$V_1≠V_2，S_1=S_2$"
+        },
+        {
+          "key": "C",
+          "content": "$V_1=V_2，S_1≠S_2$"
+        },
+        {
+          "key": "D",
+          "content": "$V_1≠V_2，S_1≠S_2$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": "已知 ${a_n}$ 是公差为 $d$ 的等差数列，${b_n}$ 是公比为 $q$ 的等比数列。若 $0<q<1$，则“${a_n-b_n}$ 是递增数列”是“$d≥0$”的",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分而不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要而不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充分必要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": [
+        "已知函数 $y=√3 sin(ωx+φ)(ω>0)$ 的部分图象如图所示。",
+        {
+          "asset": "a001",
+          "caption": "图"
+        },
+        "若 $A，B，C，D$ 四点在同一个圆上，则 $ω=$"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$1$"
+        },
+        {
+          "key": "B",
+          "content": "$1/2$"
+        },
+        {
+          "key": "C",
+          "content": "$π$"
+        },
+        {
+          "key": "D",
+          "content": "$π/2$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": "对于无穷数列 ${a_n}$ 和正整数 $k(k≥2)$，若存在 $n_1,n_2,...,n_k$ 满足 $n_1<n_2<...<n_k$ 且 $a_{n_1}/n_1=a_{n_2}/n_2=...=a_{n_k}/n_k$，则称数列 ${a_n}$ 具有性质 $P_k$。下列选项中错误的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "若 $a_n=n^2$，则数列 ${a_n}$ 不具有性质 $P_2$"
+        },
+        {
+          "key": "B",
+          "content": "若 $a_n=n-1+cos(nπ)$，则数列 ${a_n}$ 具有性质 $P_{2025}$"
+        },
+        {
+          "key": "C",
+          "content": "存在数列 ${a_n}$ 和 ${b_n}$，使得 ${a_n}$ 和 ${b_n}$ 均不具有性质 $P_2$，且 ${a_n+b_n}$ 具有性质 $P_{2025}$"
+        },
+        {
+          "key": "D",
+          "content": "若数列 ${a_n}$ 和 ${b_n}$ 均具有性质 $P_{2025}$，则 ${a_n+b_n}$ 具有性质 $P_{2025}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "stem": "已知 $(x-2)^4=a_4x^4+a_3x^3+a_2x^2+a_1x+a_0$，则 $a_4+a_3=$______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "-7"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "stem": "已知双曲线 $y^2/a^2-x^2/b^2=1$ 的一条渐近线的方程为 $y=2x$，则该双曲线的离心率为______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "√5/2"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "stem": "已知向量 $a=(2,0)$，$|b|=1$，则 $|a+b|$ 的最大值为______；$a+b$ 与 $a$ 的夹角的取值范围是______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "3",
+          "[0,π/6]"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "stem": "已知函数 $f(x)=\\begin{cases}2-x^2,x≤1,\\\\log_a(ax+3),x>1\\end{cases}(a>0且a≠1)$。若 $f(x)$ 的值域为 $(-∞,2]$，则 $a$ 的一个取值为______；若 $f(x)$ 的值域为 $R$，则 $a$ 的取值范围是______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "1/2（答案不唯一，只需满足0<a<1）",
+          "[2,+∞)"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "stem": [
+        "如图所示，某游乐场有一款游乐设施，该设施由转轮A和转轮B组成，B的圆心固定在转轮A上的点Q处，某个座椅固定在转轮B上的点M处。A的半径为10米，B的半径为5米，A的圆心P距离地面竖直高度为20米。游乐设施运行过程中，A与B分别绕各自的圆心逆时针方向匀速旋转，A旋转一周用时π分钟，B旋转一周用时π/2分钟。当Q在P正下方且M在Q正下方时，开始计时，设在第t分钟M距离地面的竖直高度为h(t)米。",
+        {
+          "asset": "a002",
+          "caption": "图"
+        },
+        "给出下列四个结论：① $h(π/4)=25$；② $h(t)$ 最大值是35；③ M在竖直方向上的速度大小低于40米/分钟；④ 存在 $t_0∈(0,π)$ 使得 $t=t_0$ 时M到P的距离等于15米。其中所有正确结论的序号为______。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "①③"
+        ]
+      },
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "score": 13,
+      "stem": [
+        "如图，五面体ABCDEF中，四边形ABCD是正方形。",
+        {
+          "asset": "a003",
+          "caption": "图"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "(I)",
+          "type": "proof",
+          "stem": "求证：$EF∥CB$；",
+          "answer": {
+            "source": "question_document",
+            "content": "由四边形ABCD是正方形，可得 $BC∥AD$。又 $BC∉平面ADEF$，$AD⊂平面ADEF$，所以 $BC∥平面ADEF$。又 $BC⊂平面BCEF$，平面 $BCEF∩平面ADEF=EF$，所以 $BC∥EF$。"
+          },
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q016_2",
+          "label": "(II)",
+          "type": "calculation",
+          "stem": "若平面 $ABCD⊥平面ABF$，$AB=AF=1/2 EF=1$，$BF=√2$，求直线 $DE$ 与平面 $BCEF$ 所成角的大小。",
+          "answer": {
+            "source": "question_document",
+            "content": "建立空间直角坐标系 $A-xyz$，可得 $A(0,0,0)$，$D(1,0,0)$，$F(0,1,0)$，$E(2,1,0)$，$B(0,0,1)$，$C(1,0,1)$。$BC=(1,0,0)$，$BF=(0,1,-1)$，平面 $BCEF$ 的一个法向量为 $n=(0,1,1)$。$DE=(1,1,0)$，设直线 $DE$ 与平面 $BCEF$ 所成角为 $θ$，则 $sinθ=|DE·n|/(|DE||n|)=1/2$，所以 $θ=π/6$。"
+          },
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "score": 13,
+      "stem": "在 $△ABC$ 中，已知 $2a sinA=3√3(1-cos2A)$，$b=2√6$。",
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "(I)",
+          "type": "calculation",
+          "stem": "求 $sinB$ 的值；",
+          "answer": {
+            "source": "question_document",
+            "content": "由 $cos2A=1-2sin^2A$，得 $2a sinA=6√3 sin^2A$。因为 $A∈(0,π)$，$sinA>0$，所以 $a/sinA=3√3$。由正弦定理 $a/sinA=b/sinB$，得 $b/sinB=3√3$，又 $b=2√6$，所以 $sinB=2√2/3$。"
+          },
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q017_2",
+          "label": "(II)",
+          "type": "calculation",
+          "stem": "若 $∠B$ 为锐角，再从条件①、条件②和条件③这三个条件中选择一个作为已知，使 $△ABC$ 存在且唯一，求 $△ABC$ 的面积。条件①：$c=5$；条件②：$cosA=√6/3$；条件③：$a sinA=√3$。注：如果选择的条件不符合要求，第(II)问得0分；如果选择多个符合要求的条件分别解答，按第一个解答计分。",
+          "answer": {
+            "source": "question_document",
+            "content": "选条件②：由 $cosA=√6/3$ 得 $sinA=√3/3$；由 $sinB=2√2/3$ 且 $∠B$ 为锐角得 $cosB=1/3$；$sinC=5√3/9$；$c=5$；$△ABC$ 的面积 $S=5√2$。选条件③：解得 $a=3$，$sinA=√3/3$；$cosA=√6/3$，$cosB=1/3$，$sinC=5√3/9$；面积 $S=5√2$。条件①不符合要求。"
+          },
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "score": 14,
+      "stem": [
+        "某工厂有一组型号相同的设备，在日常维护中发现部分设备有发热的情况，经过查阅历史数据，发现设备是否发热与设备状态（完好或损坏）有较强的相关性，从发热和未发热情况的数据中各自随机抽取1000条数据，整理如下图所示：",
+        {
+          "asset": "a004",
+          "caption": "图"
+        },
+        "日常维护时，对单台设备有三种可能的操作：保留观察、停机更换或检查维修，对单台设备的不同状态，这三种操作给工厂带来的经济损失如下（单位：千元）：",
+        {
+          "table": {
+            "caption": "设备状态与经济损失",
+            "header": [
+              "设备状态",
+              "保留观察",
+              "停机更换",
+              "检查维修"
+            ],
+            "rows": [
+              [
+                "完好",
+                "0",
+                "10",
+                "5"
+              ],
+              [
+                "损坏",
+                "12",
+                "5",
+                "7"
+              ]
+            ]
+          }
+        },
+        "假设用频率估计概率，且各设备之间的状态相互独立。"
+      ],
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "(I)",
+          "type": "calculation",
+          "stem": "已知某设备未出现发热情况，试估计该设备损坏的概率；",
+          "answer": {
+            "source": "question_document",
+            "content": "设“一台设备未出现发热情况时该设备损坏”为事件 $A$，由图可得 $P(A)=400/(400+600)=2/5$。"
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q018_2",
+          "label": "(II)",
+          "type": "calculation",
+          "stem": "该工厂现有2台设备出现发热情况，准备对这2台设备都进行检查维修。记检查维修这2台设备给工厂带来的总经济损失为 $X$ 千元，求 $X$ 的分布列和数学期望 $EX$；",
+          "answer": {
+            "source": "question_document",
+            "content": "$X$ 的取值范围为 ${10,12,14}$。$P(X=10)=9/100$，$P(X=12)=21/50$，$P(X=14)=49/100$。$EX=10×9/100+12×21/50+14×49/100=64/5$。"
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q018_3",
+          "label": "(III)",
+          "type": "short_answer",
+          "stem": [
+            "该工厂的某车间现有2台设备，维护时发现其中一台出现发热情况，另一台未出现发热情况。下面有三种维护这2台设备的操作方案：",
+            {
+              "table": {
+                "caption": "维护方案",
+                "header": [
+                  "编号",
+                  "发热",
+                  "未发热"
+                ],
+                "rows": [
+                  [
+                    "①",
+                    "检查维修",
+                    "保留观察"
+                  ],
+                  [
+                    "②",
+                    "停机更换",
+                    "检查维修"
+                  ],
+                  [
+                    "③",
+                    "停机更换",
+                    "保留观察"
+                  ]
+                ]
+              }
+            },
+            "直接写出使得工厂总经济损失的期望最小的方案的编号。"
+          ],
+          "answer": {
+            "source": "question_document",
+            "content": "①"
+          },
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知椭圆 $W:x^2/a^2+y^2/b^2=1(a>b>0)$，$A，B$ 分别是 $W$ 的左、右顶点，$C$ 是 $W$ 的上顶点。$△ABC$ 的面积为2，且 $|AC|=√5$。",
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "(I)",
+          "type": "calculation",
+          "stem": "求椭圆 $W$ 的方程及长轴长；",
+          "answer": {
+            "source": "question_document",
+            "content": "由题意 $a^2+b^2=5$，$1/2·2a·b=2$，解得 $a=2$，$b=1$。所以椭圆 $W$ 的方程为 $x^2/4+y^2=1$，长轴长为 $2a=4$。"
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q019_2",
+          "label": "(II)",
+          "type": "proof",
+          "stem": "已知点 $M(2,1)$，点 $P$ 在直线 $AC$ 上，设直线 $PM$ 与 $x$ 轴交于点 $E$，直线 $BP$ 与直线 $EC$ 交于点 $Q$，判断点 $Q$ 是否在椭圆 $W$ 上，并说明理由。",
+          "answer": {
+            "source": "question_document",
+            "content": "$Q$ 在椭圆 $W$ 上。由(I)得 $A(-2,0)$，$B(2,0)$，$C(0,1)$，直线 $AC$ 的方程为 $y=x/2+1$。设 $P(x_0,x_0/2+1)$，其中 $x_0≠0$。当 $x_0=2$ 时，$Q$ 即 $B$，在椭圆上；当 $x_0≠2$ 时，联立可得 $Q(8x_0/(x_0^2+4),(x_0^2-4)/(x_0^2+4))$，代入 $x^2/4+y^2=1$ 成立。综上，$Q$ 在椭圆 $W$ 上。"
+          },
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知函数 $f(x)=-sinx+kx$。",
+      "parts": [
+        {
+          "id": "q020_1",
+          "label": "(I)",
+          "type": "calculation",
+          "stem": "若曲线 $y=f(x)$ 在点 $(0,f(0))$ 处的切线为 $y=-3/2 x$，求 $k$ 的值；",
+          "answer": {
+            "source": "question_document",
+            "content": "$f'(x)=-cosx+k$。由 $f'(0)=-1+k=-3/2$，得 $k=-1/2$。检验 $f(0)=0$，满足切线方程。"
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q020_2",
+          "label": "(II)",
+          "type": "calculation",
+          "stem": "若 $f(x)$ 为 $R$ 上的单调函数，求 $k$ 的取值范围；",
+          "answer": {
+            "source": "question_document",
+            "content": "对任意 $x$，有 $f'(x)≤0$ 或 $f'(x)≥0$，即 $k≤cosx$ 恒成立或 $k≥cosx$ 恒成立，所以 $k$ 的取值范围是 $(-∞,-1]∪[1,+∞)$。"
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q020_3",
+          "label": "(III)",
+          "type": "proof",
+          "stem": "若函数 $g(x)=k/6 x^3+x+sinx$，求证：$k$ 可以取无数个值，使得每一个 $k$ 的取值 $g(x)$ 都恰有三个不同的零点。",
+          "answer": {
+            "source": "question_document",
+            "content": "$g(x)$ 是奇函数，只需证明存在无数个 $k$ 使 $g(x)$ 在 $(0,+∞)$ 上恰有一个零点。取 $k≤-1$，$g'(x)=k/2 x^2+1+cosx$。令 $h(x)=k/2 x^2+1+cosx$，则 $h'(x)=kx-sinx=f(x)$。由(II)知 $h'(x)$ 在 $(0,+∞)$ 上是减函数，故 $h(x)$ 在 $(0,+∞)$ 上是减函数；$h(0)=2$，$h(π)=kπ^2/2<0$，故存在唯一 $x_0∈(0,π)$，$h(x_0)=0$。于是 $g'(x)$ 在 $(0,x_0)$ 为正，在 $(x_0,+∞)$ 为负，$g(x)$ 在 $(0,x_0)$ 递增，在 $(x_0,+∞)$ 递减；$g(0)=0$，$g(π)=kπ^3/6+π≤-π^3/6+π<0$，故 $g(x)$ 在 $(0,+∞)$ 恰有一个零点。结合奇函数可知 $g(x)$ 恰有三个不同零点。$k≤-1$ 有无穷多个取值，故结论成立。"
+          },
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "score": 15,
+      "stem": "设正整数 $n≥2$，对于数列 $A:a_1,a_2,...,a_n$，定义变换 $T$，$T$ 将数列 $A$ 变换成数列 $T(A):a_1a_2,a_2a_3,...,a_{n-1}a_n,a_n a_1$。已知数列 $A_0:a_1,a_2,...,a_n$ 满足 $a_i∈{-1,1}(i=1,2,...,n)$。记 $A_{k+1}=T(A_k)(k=0,1,2,...)$。",
+      "parts": [
+        {
+          "id": "q021_1",
+          "label": "(I)",
+          "type": "short_answer",
+          "stem": "若 $A_0:-1,1,1$，写出数列 $A_1,A_2$；",
+          "answer": {
+            "source": "question_document",
+            "content": "$A_1:-1,1,-1$，$A_2:-1,-1,1$。"
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q021_2",
+          "label": "(II)",
+          "type": "proof",
+          "stem": "若 $n$ 为奇数且 $A_0$ 不是常数列，求证：对任意正整数 $k$，$A_k$ 都不是常数列；",
+          "answer": {
+            "source": "question_document",
+            "content": "证明要点：设 $n=2t-1$。假设存在正整数 $k$，使得 $A_k$ 是常数列；由 $A_0$ 不是常数列，不妨设 $A_0,...,A_{k-1}$ 不为常数列且 $A_k$ 为常数列。记 $A_{k-1}:b_1,b_2,...,b_{2t-1}$，则 $A_k:b_1b_2,b_2b_3,...,b_{2t-2}b_{2t-1},b_{2t-1}b_1$ 为常数列。令 $b_{2t}=b_1$，$b_{2t+1}=b_2$，由相邻乘积相等且 $b_{i+1}∈{-1,1}$，得 $b_i=b_{i+2}$。故奇数项全相等、偶数项全相等，进一步推出 $b_1=b_2=...=b_{2t-1}$，即 $A_{k-1}$ 为常数列，矛盾。综上，对任意正整数 $k$，$A_k$ 都不是常数列。"
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q021_3",
+          "label": "(III)",
+          "type": "proof",
+          "stem": "求证：当且仅当 $n=2^m(m∈N^*)$ 时，对任意 $A_0$，都存在正整数 $k$，使得 $A_k$ 为常数列。",
+          "answer": {
+            "source": "question_document",
+            "content": "证明要点：先证若 $n=2^m(2s-1)$（$m∈N^*$，$s≥2$），可构造 $2s-1$ 项数列 $C_0:1,1,...,1,-1$ 并重复 $2^m$ 组得到 $A_0$，使任意 $k$ 的 $A_k$ 都不是常数列。再证若 $n=2^m$，对任意 $A_0$ 都存在正整数 $k$ 使 $A_k$ 为常数列。用反证法，取最小 $m_0$：$m_0=1$ 时 $n=2$，$A_1$ 即为常数列；$m_0≥2$ 时，将 $A_0$ 的奇数位、偶数位分别组成数列 $E_0,F_0$，长度均为 $n/2=2^{m_0-1}$。由归纳假设存在 $k_1,k_2$ 使 $E_{k_1},F_{k_2}$ 为常数列，取 $k_0=max{k_1,k_2}$，则 $A_{2k_0}$ 为 $α,β$ 交替，$A_{2k_0+1}$ 各项均为 $αβ$，为常数列，矛盾。故当且仅当 $n=2^m(m∈N^*)$ 时满足题意。"
+          },
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    }
+  ]
+}

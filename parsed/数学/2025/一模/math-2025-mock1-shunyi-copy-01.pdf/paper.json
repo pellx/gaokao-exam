@@ -1,0 +1,904 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2025|一模|顺义|数学|copy-01",
+    "title": "2025北京顺义区高三一模数学试题及答案",
+    "year": 2025,
+    "kind": "一模",
+    "subject": "数学",
+    "district": "顺义",
+    "academic_year": "2024-2025"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2025/一模/math-2025-mock1-shunyi-copy-01.pdf",
+    "page_count": 15,
+    "sha256": "5e0e9f63e3a954b0dc825dab91c66615f2886bdb0e7c09e6ad9c918aa53be8b3"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "实际核对页：第1—14页为题面与参考答案，第15页为机构宣传页并已剔除。",
+      "第1—6页为试题，第7—14页为参考答案与评分参考；题面共6页。",
+      "第7题右侧正八面体图、左侧分子结构图及第16题四棱锥图已按原页引用；参考答案中的坐标示意图未单独登记。",
+      "第17题参考答案列出选择条件①②、①③两种符合要求的解答。",
+      "OCR中的上下标、负号、根号及个别表格数字已按页图核对修正。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "1571f403ce8a38992440dd386485fc5ccb17502314d0c04ba1154552efb3009c",
+      "page": 2,
+      "bbox": [
+        277.0,
+        522.8,
+        397.4,
+        663.0
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "63f7c493f0c2be6510685bc2ce0204fc6d4d52d15db3b5a885e3544ea54b384f",
+      "page": 2,
+      "bbox": [
+        566.1,
+        501.6,
+        724.5,
+        664.1
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "b30bd2e296fa7517748cda8d921d2ce3468910e7df52729d060835695d080079",
+      "page": 4,
+      "bbox": [
+        706.3,
+        401.8,
+        894.9,
+        584.2
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "(1)",
+      "type": "single_choice",
+      "stem": "已知集合 $U=\\{x\\mid x+3\\ge0\\}$，集合 $A=\\{x\\mid -2<x<2\\}$，则 $\\complement_U A=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$[-3,-2)\\cup(2,+\\infty)$"
+        },
+        {
+          "key": "B",
+          "content": "$[-3,2)$"
+        },
+        {
+          "key": "C",
+          "content": "$[-3,-2]\\cup[2,+\\infty)$"
+        },
+        {
+          "key": "D",
+          "content": "$[-2,3)$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "(2)",
+      "type": "single_choice",
+      "stem": "已知平面向量 $\\boldsymbol a,\\boldsymbol b$ 满足 $|\\boldsymbol a|=2$，$\\boldsymbol b=(1,0)$，$|2\\boldsymbol a-\\boldsymbol b|=5$，则 $\\boldsymbol a\\cdot\\boldsymbol b=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$6$"
+        },
+        {
+          "key": "B",
+          "content": "$3$"
+        },
+        {
+          "key": "C",
+          "content": "$-4$"
+        },
+        {
+          "key": "D",
+          "content": "$-2$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "(3)",
+      "type": "single_choice",
+      "stem": "下列函数中，单调递增且值域为 $[0,+\\infty)$ 的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$y=x^2$"
+        },
+        {
+          "key": "B",
+          "content": "$y=\\sqrt{x+1}$"
+        },
+        {
+          "key": "C",
+          "content": "$y=3^{x-1}$"
+        },
+        {
+          "key": "D",
+          "content": "$y=\\log_2x$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "(4)",
+      "type": "single_choice",
+      "stem": "复数 $z$ 的共轭复数为 $\\bar z$，且满足 $2z+\\bar z=3+i$，则 $z\\cdot\\bar z=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$2$"
+        },
+        {
+          "key": "B",
+          "content": "$\\sqrt2$"
+        },
+        {
+          "key": "C",
+          "content": "$1$"
+        },
+        {
+          "key": "D",
+          "content": "$\\frac{\\sqrt2}{2}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "(5)",
+      "type": "single_choice",
+      "stem": "在天文学中，天体的明暗程度可以用视星等和绝对星等来描述。视星等 $m$ 是在地球上看到的星体亮度等级，视星等受恒星距离影响。绝对星等 $M$ 是假设把恒星放在距离地球10秒差距（10秒差距$\\approx32.6$光年）时的视星等，这样能比较不同恒星本身的亮度。视星等 $m$ 和绝对星等 $M$ 满足 $m-M=5\\lg\\left(\\frac d{10}\\right)$，其中 $d$ 是与地球的距离，单位为秒差距。若恒星A距离地球约32.6光年，恒星B距离地球约326光年，恒星A，B的视星等满足 $m_B-m_A=4$，则",
+      "options": [
+        {
+          "key": "A",
+          "content": "$M_B=M_A+4$"
+        },
+        {
+          "key": "B",
+          "content": "$M_B=M_A+6$"
+        },
+        {
+          "key": "C",
+          "content": "$M_A=M_B+1$"
+        },
+        {
+          "key": "D",
+          "content": "$M_A=M_B+6$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "(6)",
+      "type": "single_choice",
+      "stem": "已知 $A(1,0)$，$B(0,1)$，$C(0,3)$，点 $M$ 满足 $\\overrightarrow{MB}\\cdot\\overrightarrow{MC}=0$，则 $|AM|$ 的可能取值是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$4$"
+        },
+        {
+          "key": "B",
+          "content": "$\\sqrt2$"
+        },
+        {
+          "key": "C",
+          "content": "$1$"
+        },
+        {
+          "key": "D",
+          "content": "$\\frac12$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "(7)",
+      "type": "single_choice",
+      "stem": [
+        "六氟化硫是一种无机化合物，常温常压下为无色无味无毒不燃的稳定气体。化学式为 $SF_6$，在其分子结构中，硫原子位于中心，六个氟原子均匀分布在其周围，形成一个八面体的结构。如图所示，该分子结构可看作正八面体，记为 $P-ABCD-Q$，各棱长均相等，则平面 $PAB$ 与平面 $QAB$ 夹角的余弦值是",
+        {
+          "asset": "a001",
+          "caption": "图1"
+        },
+        {
+          "asset": "a002",
+          "caption": "图2"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{\\sqrt2}{2}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{\\sqrt2}{3}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac12$"
+        },
+        {
+          "key": "D",
+          "content": "$\\frac13$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "(8)",
+      "type": "single_choice",
+      "stem": "设 $\\{a_n\\}$ 为等比数列，则“存在 $i>j>k$，使得 $a_i<a_j<a_k$”是“$\\{a_n\\}$ 为递减数列”的",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分而不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要而不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充分必要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "(9)",
+      "type": "single_choice",
+      "stem": "已知抛物线 $C:y^2=4x$ 的焦点为 $F$，准线为 $l$，过点 $F$ 的直线与 $C$ 交于不同的两点 $A,B$，$O$ 为坐标原点，直线 $BO$ 与 $l$ 交于点 $M$。若 $|AF|=2|FB|$，则 $\\triangle ABM$ 的面积等于",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{9\\sqrt2}{2}$"
+        },
+        {
+          "key": "B",
+          "content": "$3\\sqrt2$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac{3\\sqrt2}{2}$"
+        },
+        {
+          "key": "D",
+          "content": "$2$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "(10)",
+      "type": "single_choice",
+      "stem": "已知直线 $y=-x+4$ 分别与函数 $y=2^x$ 和 $y=\\log_2x$ 的图象交于 $A(x_1,y_1),B(x_2,y_2)$，给出下列三个结论：① $2^{x_1}>x_2$；② $2^{x_1}+2^{x_2}>8$；③ $x_1\\log_2x_2-x_2\\log_2x_1>0$。其中正确结论的个数是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$0$"
+        },
+        {
+          "key": "B",
+          "content": "$1$"
+        },
+        {
+          "key": "C",
+          "content": "$2$"
+        },
+        {
+          "key": "D",
+          "content": "$3$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "(11)",
+      "type": "fill_blank",
+      "stem": "已知双曲线 $C:\\frac{x^2}{a^2}-y^2=1$ 的左、右焦点分别为 $F_1,F_2$，且过点 $M(2,\\sqrt3)$，则双曲线 $C$ 的渐近线方程为______。",
+      "answer": {
+        "source": "question_document",
+        "content": "$y=\\pm x$"
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "(12)",
+      "type": "fill_blank",
+      "stem": "若 $(1-2x)^5=a_0+a_1x+a_2x^2+a_3x^3+a_4x^4+a_5x^5$，则 $a_0=$______；$a_1+a_3+a_5=$______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$1$",
+          "$-122$"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "(13)",
+      "type": "fill_blank",
+      "stem": "已知直线 $l:y=kx-1$ 与圆 $O:(x-1)^2+(y-1)^2=1$ 有两个交点，则 $k$ 可以是______。（写出满足条件的一个值即可）",
+      "answer": {
+        "source": "question_document",
+        "content": "$k>\\frac34$（答案不唯一）"
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "(14)",
+      "type": "fill_blank",
+      "stem": "在 $\\triangle ABC$ 中，$2b=3c$，$\\angle A=2\\angle C$，则 $\\cos C=$______。",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\frac{\\sqrt{10}}{4}$"
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "(15)",
+      "type": "fill_blank",
+      "stem": "已知函数 $f(x)=\\begin{cases}\\frac1x,&0<x\\le1,\\\\x-1,&x>1,\\end{cases}$ 数列 $\\{a_n\\}$ 满足 $a_1=m(m>0)$，$a_{n+1}=f(a_n)$。给出下列四个结论：①若 $a_3=3$，则 $m$ 有3个不同的可能取值；②若 $m=\\sqrt2-1$，则 $a_{n+3}=a_n(n\\in\\mathbf N^*)$；③对于任意 $m>2$，存在正整数 $T$，使得 $a_{n+T}=a_n(n\\in\\mathbf N^*)$；④对于任意大于2的正整数 $T$，存在 $m>1$，使得 $a_{n+T}=a_n(n\\in\\mathbf N^*)$。其中所有正确结论的序号是______。",
+      "answer": {
+        "source": "question_document",
+        "content": "①②④"
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "(16)",
+      "type": "composite",
+      "score": 13,
+      "stem": [
+        "如图，在四棱锥 $P-ABCD$ 中，底面 $ABCD$ 是菱形，$\\angle BAD=120^\\circ$，$PA=AB=2$，$PB=2\\sqrt2$。",
+        {
+          "asset": "a003",
+          "caption": "图1"
+        }
+      ],
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "（I）",
+          "type": "proof",
+          "stem": "若平面 $ACE$ 与棱 $PD$ 交于点 $E$，且 $PB\\parallel$ 平面 $ACE$，求证：$E$ 是 $PD$ 中点。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "设 $AC$ 与 $BD$ 交点为 $O$，连结 $OE$。因为 $PB\\parallel$ 平面 $ACE$，平面 $PBD\\cap$ 平面 $ACE=OE$，$PB\\subset$ 平面 $PBD$，所以 $PB\\parallel OE$。又因为 $O$ 为 $AC$ 中点，所以 $E$ 是 $PD$ 中点。",
+                "score": 5
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q016_2",
+          "label": "（II）",
+          "type": "calculation",
+          "stem": "若 $F$ 是棱 $PD$ 上一点，且满足 $\\frac{PF}{PD}=\\frac23$，当 $BD\\perp PC$ 时，求 $PC$ 与平面 $ACF$ 所成角的正弦值。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "方法一：因为 $BD\\perp PC$，$BD\\perp AC$，$AC\\cap PC=C$，所以 $BD\\perp$ 平面 $PAC$，$PA\\subset$ 平面 $PAC$，所以 $BD\\perp PA$。因为 $PB=2\\sqrt2$，$AB=PA=2$，所以 $PB^2=AB^2+PA^2$，即可知 $PA\\perp AB$，又 $BD\\cap AB=B$，所以 $PA\\perp$ 平面 $ABCD$。以 $O$ 为坐标原点，$OB$ 所在直线为 $x$ 轴，$OC$ 所在直线为 $y$ 轴，经过点 $O$ 且平行于 $PA$ 的直线为 $z$ 轴，建立空间直角坐标系 $O-xyz$。则 $O(0,0,0)$，$A(0,-1,0)$，$C(0,1,0)$，$P(0,-1,2)$，$D(-\\sqrt3,0,0)$。因此 $\\overrightarrow{PC}=(0,2,-2)$，$\\overrightarrow{AC}=(0,2,0)$，$\\overrightarrow{PD}=(-\\sqrt3,1,-2)$。因为 $\\frac{PF}{PD}=\\frac23$，所以 $\\overrightarrow{PF}=\\frac23\\overrightarrow{PD}=\\left(-\\frac{2\\sqrt3}{3},\\frac23,-\\frac43\\right)$。所以 $F\\left(-\\frac{2\\sqrt3}{3},-\\frac13,\\frac23\\right)$，因此 $\\overrightarrow{AF}=\\left(-\\frac{2\\sqrt3}{3},\\frac23,\\frac23\\right)$。设平面 $ACF$ 的法向量为 $\\boldsymbol n=(x,y,z)$，则 $\\boldsymbol n\\cdot\\overrightarrow{AF}=0$，$\\boldsymbol n\\cdot\\overrightarrow{AC}=0$，即 $-\\frac{2\\sqrt3}{3}x+\\frac23y+\\frac23z=0$，$2y=0$。令 $x=1$，则 $z=\\sqrt3$，于是 $\\boldsymbol n=(1,0,\\sqrt3)$。所以 $\\cos\\langle\\boldsymbol n,\\overrightarrow{PC}\\rangle=\\frac{-2\\sqrt3}{2\\times2\\sqrt2}=-\\frac{\\sqrt6}{4}$。设 $PC$ 与平面 $ACF$ 所成角为 $\\theta$，则 $\\sin\\theta=|\\cos\\langle\\boldsymbol n,\\overrightarrow{PC}\\rangle|=\\frac{\\sqrt6}{4}$。方法二：取 $BC$ 中点 $Q$，连结 $AQ$。因为四边形 $ABCD$ 为菱形，$\\angle BAD=120^\\circ$，所以 $\\triangle ABC$ 为等边三角形，所以 $AQ\\perp BC$。又因为 $AD\\parallel BC$，所以 $AQ\\perp AD$。同理可得 $PA\\perp$ 平面 $ABCD$。以 $A$ 为坐标原点，$AQ$ 所在直线为 $x$ 轴，$AD$ 所在直线为 $y$ 轴，$AP$ 所在直线为 $z$ 轴，建立空间直角坐标系 $O-xyz$。则 $A(0,0,0)$，$C(\\sqrt3,1,0)$，$P(0,0,2)$，$D(0,2,0)$。因此 $\\overrightarrow{PC}=(\\sqrt3,1,-2)$，$\\overrightarrow{AC}=(\\sqrt3,1,0)$，$\\overrightarrow{PD}=(0,2,-2)$。$\\overrightarrow{PF}=\\frac23\\overrightarrow{PD}=\\left(0,\\frac43,-\\frac43\\right)$，所以 $F\\left(0,\\frac43,\\frac23\\right)$，$\\overrightarrow{AF}=\\left(0,\\frac43,\\frac23\\right)$。设平面 $ACF$ 的法向量为 $\\boldsymbol n=(x,y,z)$，则 $\\boldsymbol n\\cdot\\overrightarrow{AF}=0$，$\\boldsymbol n\\cdot\\overrightarrow{AC}=0$，即 $\\sqrt3x+y=0$，$\\frac43y+\\frac23z=0$。令 $x=1$，则 $y=-\\sqrt3$，$z=2\\sqrt3$，于是 $\\boldsymbol n=(1,-\\sqrt3,2\\sqrt3)$。所以 $\\cos\\langle\\boldsymbol n,\\overrightarrow{PC}\\rangle=-\\frac{\\sqrt6}{4}$，故 $\\sin\\theta=\\frac{\\sqrt6}{4}$。所以 $PC$ 与平面 $ACF$ 所成角的正弦值为 $\\frac{\\sqrt6}{4}$。",
+                "score": 13
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "(17)",
+      "type": "composite",
+      "score": 13,
+      "stem": "已知函数 $f(x)=\\sin\\left(\\omega x-\\frac{\\pi}{3}\\right)+\\sqrt3\\cos\\omega x(\\omega>0)$。",
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "（I）",
+          "type": "calculation",
+          "stem": "求 $f(0)$ 的值。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "因为 $f(x)=\\sin\\left(\\omega x-\\frac{\\pi}{3}\\right)+\\sqrt3\\cos\\omega x(\\omega>0)$，所以 $f(0)=\\sin\\left(-\\frac{\\pi}{3}\\right)+\\sqrt3\\cos0=-\\sin\\frac{\\pi}{3}+\\sqrt3=\\frac{\\sqrt3}{2}$。",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q017_2",
+          "label": "（II）",
+          "type": "calculation",
+          "stem": "再从条件①、条件②、条件③中选择两个作为已知条件，使函数 $f(x)$ 存在且唯一确定。当 $f(x)$ 在区间 $(0,a)(a>0)$ 上仅有一个零点时，求 $a$ 的取值范围。\n条件①：$f(x)$ 在 $\\left[\\frac{\\pi}{12},\\frac{7\\pi}{12}\\right]$ 上是单调函数；\n条件②：$y=f(x)$ 图象的一个对称中心为 $\\left(\\frac{\\pi}{3},0\\right)$；\n条件③：对任意的 $x\\in\\mathbf R$，都有 $f(x)\\le f\\left(\\frac{\\pi}{12}\\right)$ 成立。\n注：如果选择的条件不符合要求，得0分；如果选择多个符合要求的条件分别解答，按第一个解答计分。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "$f(x)=\\sin\\left(\\omega x-\\frac{\\pi}{3}\\right)+\\sqrt3\\cos\\omega x=\\sin\\left(\\omega x+\\frac{\\pi}{3}\\right)$。选择条件①②：因为 $f(x)$ 在 $\\left[\\frac{\\pi}{12},\\frac{7\\pi}{12}\\right]$ 上是单调函数，所以最小正周期 $T$ 满足 $\\frac12T\\ge\\frac{7\\pi}{12}-\\frac{\\pi}{12}$，即 $T\\ge\\pi$，所以 $\\frac{2\\pi}{\\omega}\\ge\\pi$，又 $\\omega>0$，所以 $0<\\omega\\le2$。又因为 $y=f(x)$ 图象的一个对称中心为 $\\left(\\frac{\\pi}{3},0\\right)$，所以 $\\omega\\frac{\\pi}{3}+\\frac{\\pi}{3}=k\\pi,k\\in\\mathbf Z$，即 $\\omega=3k-1,k\\in\\mathbf Z$，所以 $\\omega=2$，$f(x)=\\sin\\left(2x+\\frac{\\pi}{3}\\right)$。因为 $x\\in(0,a)$，所以 $2x+\\frac{\\pi}{3}\\in\\left(\\frac{\\pi}{3},2a+\\frac{\\pi}{3}\\right)$。又因为 $f(x)$ 在区间 $(0,a)$ 上仅有一个零点，所以 $\\pi<2a+\\frac{\\pi}{3}\\le2\\pi$，即 $\\frac{\\pi}{3}<a\\le\\frac{5\\pi}{6}$，所以 $a$ 的取值范围是 $\\left(\\frac{\\pi}{3},\\frac{5\\pi}{6}\\right]$。选择条件①③：同理由条件①得 $0<\\omega\\le2$。又对任意的 $x\\in\\mathbf R$，都有 $f(x)\\le f\\left(\\frac{\\pi}{12}\\right)$ 成立，所以 $x=\\frac{\\pi}{12}$ 为 $y=f(x)$ 的最大值，即 $f\\left(\\frac{\\pi}{12}\\right)=1$，所以 $\\omega\\frac{\\pi}{12}+\\frac{\\pi}{3}=\\frac{\\pi}{2}+2k\\pi,k\\in\\mathbf Z$，即 $\\omega=24k+2,k\\in\\mathbf Z$，所以 $\\omega=2$，$f(x)=\\sin\\left(2x+\\frac{\\pi}{3}\\right)$。后续零点条件同前，得 $\\frac{\\pi}{3}<a\\le\\frac{5\\pi}{6}$，所以 $a$ 的取值范围是 $\\left(\\frac{\\pi}{3},\\frac{5\\pi}{6}\\right]$。",
+                "score": 13
+              }
+            ]
+          },
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "(18)",
+      "type": "composite",
+      "score": 14,
+      "stem": [
+        "AI智能阅卷是一种利用人工智能技术对试卷进行批改和评估的技术，它可以帮助教师提高阅卷效率，并为学生提供更快速更有针对性的反馈。某教师尝试使用AI系统进行阅卷，由甲、乙两种系统进行独立阅卷评分。如果两个系统评分相差2分及以下，则以两种系统评分的平均分作为最后得分；如果两个系统评分相差3分及以上，则人工进行复核阅卷并给出最后得分。从两种系统进行阅卷的试卷中随机抽取12份试卷作为样本，其评分情况如下表所示：",
+        {
+          "table": {
+            "caption": "评分情况表",
+            "header": [
+              "试卷序号",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12"
+            ],
+            "rows": [
+              [
+                "系统甲评分",
+                "82",
+                "88",
+                "76",
+                "92",
+                "87",
+                "66",
+                "75",
+                "69",
+                "90",
+                "58",
+                "86",
+                "84"
+              ],
+              [
+                "系统乙评分",
+                "80",
+                "82",
+                "76",
+                "90",
+                "80",
+                "61",
+                "71",
+                "65",
+                "88",
+                "54",
+                "82",
+                "80"
+              ],
+              [
+                "最后得分",
+                "81",
+                "85",
+                "76",
+                "91",
+                "85",
+                "64",
+                "74",
+                "67",
+                "89",
+                "56",
+                "84",
+                "83"
+              ]
+            ]
+          }
+        }
+      ],
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "（I）",
+          "type": "calculation",
+          "stem": "从这12份试卷中随机选取1份，求甲、乙两种系统评分之差的绝对值不超过2分的概率；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "从这12份试卷中随机选取1份，甲、乙两种系统评分之差的绝对值不超过2分为事件 $A$，则 $A$ 中包含的基本事件有4个，所以 $P(A)=\\frac4{12}=\\frac13$。",
+                "score": 4
+              }
+            ]
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q018_2",
+          "label": "（II）",
+          "type": "calculation",
+          "stem": "从这12份试卷中随机选取3份，甲、乙两种系统评分之差的绝对值不超过2分的份数记为 $X$，求 $X$ 的分布列和数学期望；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "从这12份试卷中随机选取3份，甲、乙两种系统评分之差的绝对值不超过2分的份数记为 $X$，则 $X$ 的可能取值为 $0,1,2,3$。又 $P(X=0)=\\frac{C_8^3}{C_{12}^3}=\\frac{14}{55}$，$P(X=1)=\\frac{C_4^1C_8^2}{C_{12}^3}=\\frac{28}{55}$，$P(X=2)=\\frac{C_4^2C_8^1}{C_{12}^3}=\\frac{12}{55}$，$P(X=3)=\\frac{C_4^3}{C_{12}^3}=\\frac1{55}$。所以 $X$ 的分布列为 $P(X=0)=\\frac{14}{55},P(X=1)=\\frac{28}{55},P(X=2)=\\frac{12}{55},P(X=3)=\\frac1{55}$。数学期望 $EX=0\\times\\frac{14}{55}+1\\times\\frac{28}{55}+2\\times\\frac{12}{55}+3\\times\\frac1{55}=1$。",
+                "score": 11
+              }
+            ]
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q018_3",
+          "label": "（III）",
+          "type": "short_answer",
+          "stem": "从上述的12份试卷中随机抽取1份，设甲系统对其评分为 $Y_1$，乙系统对其评分为 $Y_2$，最后得分为 $Z$。令 $\\xi=|Y_1-Z|$，$\\eta=|Y_2-Z|$，试比较方差 $D\\xi$ 和 $D\\eta$ 的大小。（结论不要求证明）",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "$D\\xi<D\\eta$。",
+                "score": 14
+              }
+            ]
+          },
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "(19)",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知椭圆 $E:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的一个顶点为 $A(-2,0)$，离心率为 $\\frac{\\sqrt2}{2}$。",
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "（I）",
+          "type": "calculation",
+          "stem": "求 $E$ 的方程和短轴长。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "由题设，$a=2$，$\\frac ca=\\frac{\\sqrt2}{2}$，$a^2=b^2+c^2$。解得 $a=2,b=\\sqrt2$。所以 $E$ 的方程为 $\\frac{x^2}{4}+\\frac{y^2}{2}=1$，短轴长为 $2b=2\\sqrt2$。",
+                "score": 5
+              }
+            ]
+          },
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q019_2",
+          "label": "（II）",
+          "type": "calculation",
+          "stem": "直线 $l:y=kx+1$ 与 $E$ 相交于不同的两点 $B,C$，直线 $AB,AC$ 分别与直线 $x=4$ 交于点 $M,N$。当 $|MN|=6$ 时，求 $k$ 的值。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "设 $B(x_1,y_1)$，$C(x_2,y_2)$，其中 $x_1,x_2\\ne\\pm2$。由 $\\frac{x^2}{4}+\\frac{y^2}{2}=1$ 与 $y=kx+1$ 消去 $y$ 得 $(1+2k^2)x^2+4kx-2=0$，所以 $x_1+x_2=\\frac{-4k}{1+2k^2}$，$x_1x_2=\\frac{-2}{1+2k^2}$。又直线 $AB$ 的斜率 $k_1=\\frac{y_B-y_A}{x_B-x_A}=\\frac{y_1}{x_1+2}$，直线 $AB$ 的方程为 $y=\\frac{y_1}{x_1+2}(x+2)$，令 $x=4$ 可得 $y_M=\\frac{6y_1}{x_1+2}$。同理可得 $y_N=\\frac{6y_2}{x_2+2}$。又 $|MN|=6$，所以 $|y_M-y_N|=6$，即 $\\left|\\frac{6y_1}{x_1+2}-\\frac{6y_2}{x_2+2}\\right|=6$……①。又 $y_1=kx_1+1$，$y_2=kx_2+1$，由题意可知 $k\\ne\\frac12$，所以①式可得 $\\left|\\frac{(2k-1)(x_1-x_2)}{x_1x_2+2(x_1+x_2)+4}\\right|=1$……②。因为 $|x_1-x_2|=\\sqrt{(x_1+x_2)^2-4x_1x_2}=\\frac{2\\sqrt{8k^2+2}}{1+2k^2}$，所以②式可得 $\\sqrt{8k^2+2}=|2k-1|$，解得 $k=-\\frac12$。所以 $k$ 的值为 $-\\frac12$。",
+                "score": 15
+              }
+            ]
+          },
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "(20)",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知函数 $f(x)=3\\sin x-x\\cos x$。",
+      "parts": [
+        {
+          "id": "q020_1",
+          "label": "（I）",
+          "type": "calculation",
+          "stem": "求曲线 $y=f(x)$ 在点 $(0,f(0))$ 处的切线方程；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "依题意，$f(0)=0$。又 $f'(x)=3\\cos x-(\\cos x-x\\sin x)=2\\cos x+x\\sin x$，所以 $f'(0)=2$。所以曲线 $y=f(x)$ 在点 $(0,f(0))$ 处的切线方程为 $y-0=2(x-0)$，即 $2x-y=0$。",
+                "score": 4
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q020_2",
+          "label": "（II）",
+          "type": "proof",
+          "stem": "设 $g(x)=f'(x)$，求证：$g(x)$ 是 $(0,\\pi)$ 上的单调递减函数；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "由（I）知，$g(x)=f'(x)=2\\cos x+x\\sin x$，$x\\in(0,\\pi)$，所以 $g'(x)=-\\sin x+x\\cos x$。令 $h(x)=g'(x)=-\\sin x+x\\cos x$，则 $h'(x)=-x\\sin x$。因为 $x\\in(0,\\pi)$，所以 $-x\\sin x<0$，即 $h'(x)=-x\\sin x<0$，所以 $h(x)$ 在 $(0,\\pi)$ 上单调递减，所以 $h(x)<h(0)=0$，即 $g'(x)<0$，所以 $g(x)$ 是 $(0,\\pi)$ 上的单调递减函数。",
+                "score": 9
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q020_3",
+          "label": "（III）",
+          "type": "proof",
+          "stem": "求证：当 $x>0$ 时，$f(x)<2x$。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "令 $F(x)=f(x)-2x=3\\sin x-x\\cos x-2x$，则 $F'(x)=2\\cos x+x\\sin x-2=f'(x)-2$。由（II）知，$f'(x)$ 在 $(0,\\pi)$ 上单调递减，所以当 $x\\in(0,\\pi)$ 时，$f'(x)<f'(0)=2$，此时 $F'(x)<0$，即 $F(x)$ 在 $(0,\\pi)$ 上单调递减，所以 $F(x)<F(0)=0$，即 $f(x)<2x$。当 $x\\in[\\pi,+\\infty)$ 时，$\\sin x\\le1$，$\\cos x\\ge-1$，$x>0$，所以 $x\\cos x\\ge-x$，即 $-x\\cos x\\le x$，所以 $3\\sin x-x\\cos x-2x\\le3+x-2x=3-x<0$，即 $f(x)<2x$。综上可得：当 $x>0$ 时，$f(x)<2x$。",
+                "score": 15
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "(21)",
+      "type": "composite",
+      "score": 15,
+      "stem": "已知数列 $P:a_1,a_2,\\cdots,a_{n_0}(n_0\\ge3)$ 各项为正整数。对任意正整数 $k$，定义：$S_k(P)=\\operatorname{card}\\{n\\mid a_n\\le k\\}$，$T_k(P)=\\operatorname{card}\\{n\\mid a_n\\ge k\\}$，其中 $\\operatorname{card}A$ 表示有限集 $A$ 中的元素个数，规定 $\\operatorname{card}\\varnothing=0$。",
+      "parts": [
+        {
+          "id": "q021_1",
+          "label": "（I）",
+          "type": "calculation",
+          "stem": "对于数列 $P:1,3,2,2$，写出 $S_1(P),S_2(P),T_3(P),T_4(P)$ 的值；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "$S_1(P)=1$，$S_2(P)=3$，$T_3(P)=1$，$T_4(P)=0$。",
+                "score": 4
+              }
+            ]
+          },
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q021_2",
+          "label": "（II）",
+          "type": "composite",
+          "stem": "若数列 $P:a_1,a_2,\\cdots,a_{n_0}$ 满足 $a_i\\le a_{i+1}\\le a_{n_0}=m(1\\le i\\le n_0-1)$。",
+          "parts": [
+            {
+              "id": "q021_2_1",
+              "label": "（i）",
+              "type": "calculation",
+              "stem": "若 $S_k(P)=2k(1\\le k\\le m)$，令 $P_n=a_1+a_2+\\cdots+a_n$，当 $1\\le n\\le2m$ 时，求 $P_n$；",
+              "answer": {
+                "source": "question_document",
+                "rubric": [
+                  {
+                    "content": "令 $k=1$，则 $S_1(P)=2$，根据 $S_k(P)$ 的定义，可知数列 $P$ 中有两项等于1，根据数列 $P$ 的增减性质，可得 $1=a_1=a_2<a_3$；令 $k=2$，则 $S_2(P)=4$，可知数列 $P$ 中有四项小于等于2，可得 $1=a_1=a_2<2=a_3=a_4<a_5$，以此类推可得 $P$ 的前 $2m$ 项为 $1,1,2,2,\\cdots,m,m$。$P_n=a_1+a_2+\\cdots+a_n=\\begin{cases}k(k+1),&n=2k,\\\\k^2,&n=2k-1,\\end{cases}$其中 $1\\le k\\le m$。",
+                    "score": 9
+                  }
+                ]
+              },
+              "pages": [
+                6
+              ]
+            },
+            {
+              "id": "q021_2_2",
+              "label": "（ii）",
+              "type": "proof",
+              "stem": "求证：$a_1^2+a_2^2+\\cdots+a_{n_0}^2=T_1(P)+3T_2(P)+\\cdots+(2m-1)T_m(P)$。",
+              "answer": {
+                "source": "question_document",
+                "rubric": [
+                  {
+                    "content": "法一：用数学归纳法证明 $a_1^2+a_2^2+\\cdots+a_{n_0}^2=T_1(P)+3T_2(P)+\\cdots+(2m-1)T_m(P)$ 对 $n_0\\ge1$ 成立。1°当 $n_0=1$ 时，令 $a_1=k$，$T_1(P)=T_2(P)=\\cdots=T_k(P)=1$，$T_{k+i}(P)=0(i\\ge1)$，左边 $=a_1^2=k^2$，右边 $=1+3+5+\\cdots+(2k-1)=k^2$，所以对 $n_0=1$ 成立。2°假设 $n_0=k$ 时成立，即 $a_1^2+a_2^2+\\cdots+a_k^2=T_1(P)+3T_2(P)+\\cdots+(2m-1)T_m(P)$……①。当 $n_0=k+1$ 时，设 $a_{k+1}=t$，令 $\\widetilde P:a_1,a_2,\\cdots,a_k,a_{k+1}$，则 $T_1(\\widetilde P)=T_1(P)+1$，$T_2(\\widetilde P)=T_2(P)+1,\\cdots,T_t(\\widetilde P)=T_t(P)+1$，$T_{t+i}(\\widetilde P)=T_{t+i}(P)(i\\ge1)$。左边 $=a_1^2+a_2^2+\\cdots+a_k^2+t^2$，右边 $=T_1(\\widetilde P)+3T_2(\\widetilde P)+\\cdots+(2m-1)T_m(\\widetilde P)=T_1(P)+3T_2(P)+\\cdots+(2m-1)T_m(P)+1+3+\\cdots+(2t-1)=T_1(P)+3T_2(P)+\\cdots+(2m-1)T_m(P)+t^2$。根据①可知对 $n_0=k+1$ 成立，由数学归纳法原理可知结论成立。法二：设数列 $P$ 中等于 $1,2,\\cdots,m$ 的项分别有 $n_1,n_2,\\cdots,n_m$ 个，则 $T_1(P)=n_1+n_2+\\cdots+n_m$，$T_2(P)=n_2+n_3+\\cdots+n_m,\\cdots,T_{m-1}(P)=n_{m-1}+n_m$，$T_m(P)=n_m$。从而 $n_1=T_1(P)-T_2(P)$，$n_2=T_2(P)-T_3(P),\\cdots,n_m=T_m(P)$。注意到 $a_1^2+a_2^2+\\cdots+a_{n_0}^2=n_1\\cdot1^2+n_2\\cdot2^2+\\cdots+n_m\\cdot m^2=[T_1(P)-T_2(P)]\\cdot1^2+[T_2(P)-T_3(P)]\\cdot2^2+\\cdots+[T_{m-1}(P)-T_m(P)]\\cdot(m-1)^2+T_m\\cdot m^2=T_1\\cdot1^2+T_2\\cdot(2^2-1^2)+\\cdots+T_m\\cdot[m^2-(m-1)^2]=T_1+3T_2+\\cdots+(2m-1)T_m$。等式成立。",
+                    "score": 15
+                  }
+                ]
+              },
+              "pages": [
+                6
+              ]
+            }
+          ],
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "pages": [
+        6
+      ]
+    }
+  ]
+}

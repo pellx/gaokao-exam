@@ -1,0 +1,614 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2025|三模|海淀进修实验学校|数学|三模",
+    "title": "2025年北京海淀进修实验学校高三三模数学试题及答案",
+    "year": 2025,
+    "kind": "三模",
+    "subject": "数学",
+    "district": "海淀",
+    "school": "海淀进修实验学校",
+    "variant": "三模",
+    "academic_year": "2024-2025"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2025/三模/math-2025-mock3-haidian-school-haidianjinxiushiyanxuexiao.pdf",
+    "page_count": 6,
+    "sha256": "2f1d1f5a12a7979bca6683d351e59c14f53d2f8c7e40a68604b6e07c15ed8f2b"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "实际核对第1—5页试题；第6页为北京高考在线广告页，未转录。",
+      "第1—5页水印、页脚广告已剔除。",
+      "第17题两幅图分别引用配图候选 a_s01_p003_f02、a_s01_p003_f01。",
+      "本PDF未包含答案、评分参考或解析，故各题均未填写 answer。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "0cfbfab53f1be4a4f237faecf107010371188e207a9e322ed0f6a6606bd0e9f6",
+      "page": 3,
+      "bbox": [
+        151.8,
+        566.6,
+        280.7,
+        639.7
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "d63d9978be489151f6e63c8ea08674986d376f104d34959b654c4750126a86a3",
+      "page": 3,
+      "bbox": [
+        317.7,
+        568.0,
+        447.6,
+        643.1
+      ]
+    }
+  },
+  "materials": {},
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "已知集合 $P=\\{x|x^2\\le 1\\}$，$M=\\{a\\}$，若 $P\\cap M=M$，则实数 $a$ 的取值范围是（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$(-\\infty,-1]$"
+        },
+        {
+          "key": "B",
+          "content": "$[-1,1]$"
+        },
+        {
+          "key": "C",
+          "content": "$[1,+\\infty)$"
+        },
+        {
+          "key": "D",
+          "content": "$(-\\infty,-1]\\cup[1,+\\infty)$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "已知 $a\\in\\mathbf{R}$，$(1+ai)i=3+i$，$i$ 为虚数单位，则 $a=$（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-1$"
+        },
+        {
+          "key": "B",
+          "content": "$1$"
+        },
+        {
+          "key": "C",
+          "content": "$-3$"
+        },
+        {
+          "key": "D",
+          "content": "$3$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "已知 $x>y>z$，$x+y+z=0$，则下列不等式中成立的是（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$xy>yz$"
+        },
+        {
+          "key": "B",
+          "content": "$xz>yz$"
+        },
+        {
+          "key": "C",
+          "content": "$x|y|>|y|z$"
+        },
+        {
+          "key": "D",
+          "content": "$xy>xz$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "下列函数中，在 $(-\\infty,0)$ 上为单调递增函数的是（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$f(x)=\\frac{1}{|x|}$"
+        },
+        {
+          "key": "B",
+          "content": "$f(x)=e^x+e^{-x}$"
+        },
+        {
+          "key": "C",
+          "content": "$f(x)=x^{\\frac{2}{3}}$"
+        },
+        {
+          "key": "D",
+          "content": "$f(x)=\\sin|x|$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": "已知直线 $y=kx-2$ 与圆 $C:(x-1)^2+(y-1)^2=1$ 有公共点，则 $k$ 的最小值是（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{2}{3}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{3}{4}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac{4}{3}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\frac{3}{2}$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": "已知数列 $\\{a_n\\}$ 是等比数列，则“$a_2<a_4$”是“$\\{a_n\\}$ 为递增数列”的（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": "已知圆锥 $PO$ 的底面半径为 $\\sqrt{3}$，$O$ 为底面圆心，$PA$、$PB$ 为圆锥的母线，$\\angle AOB=120^{\\circ}$，若 $\\triangle PAB$ 的面积等于 $\\frac{9\\sqrt{3}}{4}$，则该圆锥的体积为（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\pi$"
+        },
+        {
+          "key": "B",
+          "content": "$\\sqrt{6}\\pi$"
+        },
+        {
+          "key": "C",
+          "content": "$3\\pi$"
+        },
+        {
+          "key": "D",
+          "content": "$3\\sqrt{6}\\pi$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": "点 $M(5,3)$ 到抛物线 $y=ax^2$ 的准线的距离为 $6$，那么该抛物线的标准方程是（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$x^2=12y$"
+        },
+        {
+          "key": "B",
+          "content": "$x^2=\\frac{1}{12}y$ 或 $x^2=-\\frac{1}{36}y$"
+        },
+        {
+          "key": "C",
+          "content": "$x^2=-\\frac{1}{36}y$"
+        },
+        {
+          "key": "D",
+          "content": "$x^2=12y$ 或 $x^2=-36y$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": "已知 $\\triangle ABC$ 中，$AB=4$，$\\sin C=\\frac{2}{3}$，则 $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}$ 的取值范围是（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$[-20,4]$"
+        },
+        {
+          "key": "B",
+          "content": "$[-10,2]$"
+        },
+        {
+          "key": "C",
+          "content": "$[-2,10]$"
+        },
+        {
+          "key": "D",
+          "content": "$[-4,20]$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": "中国古代近似计算方法源远流长，早在八世纪，我国著名数学家、天文学家张隧（法号：一行）为编制《大衍历》发明了一种近似计算的方法——二次插值算法（又称一行算法，牛顿也创造了此算法，但是比我国张隧晚了上千年）：函数 $y=f(x)$ 在 $x=x_1$，$x=x_2$，$x=x_3$（$x_1<x_2<x_3$）处的函数值分别为 $y_1=f(x_1)$，$y_2=f(x_2)$，$y_3=f(x_3)$，则在区间 $[x_1,x_3]$ 上 $f(x)$ 可以用二次函数来近似代替：$f(x)=y_1+k_1(x-x_1)+k_2(x-x_1)(x-x_2)$，其中 $k_1=\\frac{y_2-y_1}{x_2-x_1}$，$k=\\frac{y_3-y_2}{x_3-x_2}$，$k_2=\\frac{k-k_1}{x_3-x_1}$．若令 $x_1=0$，$x_2=\\frac{\\pi}{2}$，$x_3=\\pi$，请依据上述算法，估算 $\\sin\\frac{\\pi}{5}$ 是（　　）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{2}{5}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{3}{5}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac{16}{25}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\frac{24}{25}$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "stem": "$(\\sqrt[3]{x}-\\frac{1}{x})^8$ 的展开式中各项系数的和为______．",
+      "score": 5,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "stem": "若双曲线 $C_1:\\frac{x^2}{4}-\\frac{y^2}{2}=1$ 与 $C_2:\\frac{y^2}{a^2}-\\frac{x^2}{b^2}=1$ 具有相同的渐近线，则 $C_2$ 的离心率为______．",
+      "score": 5,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "stem": "在 $\\triangle ABC$ 中，$a=2\\sqrt{3}$，$b=2\\sqrt{2}$，$B=45^{\\circ}$，则角 $A$ 的大小为______．",
+      "score": 5,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "stem": "已知函数 $f(x)$ 满足 $f(x+2)=f(x-2)$，且 $f(x)=\\begin{cases}2\\cos\\frac{\\pi x}{2}, & -1<x\\le 1,\\\\ 1-|x-2|, & 1<x\\le 3\\end{cases}$，则函数 $f(x)$ 的最大值为______；方程 $2f(x)=x$ 的实数解的个数为______．",
+      "score": 5,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "stem": "已知 $\\{a_n\\}$ 是各项均为正数的无穷数列，其前 $n$ 项和为 $S_n$，且 $\\frac{1}{a_n}+\\frac{1}{S_n}=1(n\\in N^*)$．给出下列四个结论：\n① $a_1+a_3>2a_2$；\n② $\\exists n_0\\in N^*$，使得 $a_{n_0}<\\frac{2025}{2024}$；\n③ 存在一个正数 $m_0$，使得对任意的 $n\\in N^*$，都有 $S_n<m_0$；\n④ 对任意的 $n\\in N^*$，都有 $S_{n-1}+S_{n+1}<2S_n$．\n其中所有正确结论的序号是______．",
+      "score": 5,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "stem": "已知函数 $f(x)=\\sin 2\\omega x\\cos\\varphi+2\\cos^2\\omega x\\sin\\varphi-\\sin\\varphi$（$\\omega>0$，$|\\varphi|<\\frac{\\pi}{2}$）．在区间 $[-\\frac{\\pi}{6},\\frac{\\pi}{3}]$ 上单调递增，且 $x=\\frac{\\pi}{3}$ 是图象的对称轴，再从下面给出的条件①、条件②、条件③这三个条件中选择一个作为已知，使函数 $f(x)$ 存在，并求解下列问题．\n条件①：$f(\\frac{\\pi}{3})=\\frac{3}{2}$；\n条件②：当 $x=-\\frac{\\pi}{6}$ 时，$f(x)$ 取到最小值；\n条件③：$f(\\frac{\\pi}{12})=0$．\n注：如果选择多个符合要求的条件分别解答，按第一个解答给分．",
+      "score": 13,
+      "pages": [
+        3
+      ],
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "(I)",
+          "type": "calculation",
+          "stem": "求 $\\omega$、$\\varphi$ 的值；",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q016_2",
+          "label": "(II)",
+          "type": "calculation",
+          "stem": "若函数 $f(x)$ 在区间 $[-\\frac{\\pi}{2},m]$ 上单调递减，求实数 $m$ 的最大值．",
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "stem": [
+        "如图(1)，等腰直角三角形 $ABC$ 的底边 $AB=4$，点 $D$ 在线段 $AC$ 上，$DE\\perp AB$ 于 $E$，现将 $\\triangle ADE$ 沿 $DE$ 折起到 $\\triangle PDE$ 的位置（如图(2)）．",
+        {
+          "asset": "a001",
+          "caption": "图(1)"
+        },
+        {
+          "asset": "a002",
+          "caption": "图(2)"
+        }
+      ],
+      "score": 14,
+      "pages": [
+        3
+      ],
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "(I)",
+          "type": "proof",
+          "stem": "求证：$DE\\perp PB$；",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q017_2",
+          "label": "(II)",
+          "type": "calculation",
+          "stem": "若 $PE\\perp BE$，$AE=1$，求直线 $PD$ 与平面 $PBC$ 所成的角的正弦值；",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q017_3",
+          "label": "(III)",
+          "type": "proof",
+          "stem": "设平面 $PDE\\cap$ 平面 $PBC=l$，试判断 $l$ 与平面 $DEBC$ 的位置关系，并说明理由．",
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "stem": "2025年冰雪节来临之际，搭建冰雕主题乐园需要大量的冰块，$A$，$B$，$C$ 三个工程队负责从冰冻的江中采出尺寸相同的冰块．在雕刻的过程中，有时会导致冰块碎裂，且一旦有裂痕冰块就不能使用了．$A$，$B$，$C$ 三个工程队所采冰块总数之比为 $6:7:5$，冰块利用率即所使用冰块数占所采冰块总数的比例分别为 $0.8$，$0.6$，$0.6$．在计算以上数值的过程中忽略了少量冰块对计算结果的影响，这种思路可用于整个问题求解的过程中．现在从三个工程队采出的所有冰块中随机抽取冰块，用频率估计概率．",
+      "score": 13,
+      "pages": [
+        4
+      ],
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "(I)",
+          "type": "calculation",
+          "stem": "若只取 $1$ 块，求它是由 $B$ 队所采的概率；",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q018_2",
+          "label": "(II)",
+          "type": "calculation",
+          "stem": "若抽取 $2$ 块，其中由 $A$ 队采出的冰块数记为 $\\xi$，求 $\\xi$ 的分布列和数学期望；",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q018_3",
+          "label": "(III)",
+          "type": "short_answer",
+          "stem": "假设每年使用的冰块数一样多，已知往年任意一块冰被利用的概率为 $0.65$，那么能否判断今年冰块的利用率有显著提升？你有什么好的建议？",
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "stem": "已知点 $P(\\sqrt{2},1)$ 和椭圆 $C:\\frac{x^2}{4}+\\frac{y^2}{2}=1$．",
+      "score": 15,
+      "pages": [
+        4
+      ],
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "(I)",
+          "type": "calculation",
+          "stem": "设椭圆的两个焦点分别为 $F_1$，$F_2$，试求 $\\triangle PF_1F_2$ 的周长及椭圆的离心率；",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q019_2",
+          "label": "(II)",
+          "type": "proof",
+          "stem": "若直线 $l:\\sqrt{2}x-2y+m=0(m\\ne 0)$ 与椭圆 $C$ 交于两个不同的点 $A$，$B$，直线 $PA$，$PB$ 与 $x$ 轴分别交于 $M$，$N$ 两点，求证：$|PM|=|PN|$．",
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "stem": "已知函数 $f(x)=2e^x+a\\ln(x+1)-2$．",
+      "score": 15,
+      "pages": [
+        5
+      ],
+      "parts": [
+        {
+          "id": "q020_1",
+          "label": "(I)",
+          "type": "calculation",
+          "stem": "求曲线 $y=f(x)$ 在点 $(0,f(0))$ 处的切线；",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q020_2",
+          "label": "(II)",
+          "type": "calculation",
+          "stem": "当 $a=-2$ 时，讨论函数 $f(x)$ 的单调性；",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q020_3",
+          "label": "(III)",
+          "type": "calculation",
+          "stem": "当 $a<0$ 时，若对任意的 $x\\in[0,\\pi]$，$f(x)\\ge\\sin x$ 恒成立，求 $a$ 的取值范围．",
+          "pages": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "stem": "已知递增整数数列 $A:a_1,a_2,\\cdots,a_n(n\\ge 4)$．若数列 $B:b_1,b_2,\\cdots,b_n$ 满足 $b_1=a_1$，$b_n=a_n$，当 $i=2,3,\\cdots,n-1$ 时，$b_i=a_{i-1}+1$ 或 $b_i=a_{i+1}-1$，则称数列 $B:b_1,b_2,\\cdots,b_n$ 为数列 $A$ 的“调节数列”．例如，数列 $A:1,3,5,7$ 的所有“调节数列”为 $1,2,4,7$ 或者 $1,2,6,7$ 或者 $1,4,4,7$ 或者 $1,4,6,7$．",
+      "score": 15,
+      "pages": [
+        5
+      ],
+      "parts": [
+        {
+          "id": "q021_1",
+          "label": "(I)",
+          "type": "short_answer",
+          "stem": "直接写出数列 $A:1,3,6,7,8$ 的所有“调节数列”$B$；",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q021_2",
+          "label": "(II)",
+          "type": "calculation",
+          "stem": "若数列 $A$ 满足通项 $a_n=2n(n\\in N^*)$，将数列 $A$ 的“调节数列”中的递增数列记为 $B_k$，数列 $B_k$ 中的各项和为 $S_k$，求所有 $S_k$ 的和；",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q021_3",
+          "label": "(III)",
+          "type": "calculation",
+          "stem": "已知数列 $A$ 满足：$a_1=1$，$a_n=2025$，若数列 $A$ 的所有“调节数列”$B$ 均为递增数列，求所有符合条件的数列 $A$ 的个数．",
+          "pages": [
+            5
+          ]
+        }
+      ]
+    }
+  ]
+}

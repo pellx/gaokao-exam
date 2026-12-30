@@ -1,0 +1,921 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2025|一模|平谷|数学|copy-01",
+    "title": "2025年北京平谷区高三一模数学试题及答案",
+    "year": 2025,
+    "kind": "一模",
+    "subject": "数学",
+    "district": "平谷",
+    "academic_year": "2024-2025"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2025/一模/math-2025-mock1-pinggu-copy-01.pdf",
+    "page_count": 12,
+    "sha256": "70d7b6a18c0a687f1cb0dc8f8f10e1d780c114042f6ee9ec2c82a60f5d32e668"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "实际核对PDF第1—11页；第12页为广告页，未转录。",
+      "第19题答案原卷写作“椭圆G”，按原卷保留。",
+      "第21题（Ⅱ）答案首句原卷为“至少有19对”，与设问及后文“至多有19对”表述不一致，按原卷保留。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "d4737acc252f33b1b88722b1f9d01e301542dbfea87fd748f9cfa601a8d31498",
+      "page": 3,
+      "bbox": [
+        344.8,
+        550.6,
+        527.1,
+        677.4
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "已知集合 $A=\\{x\\mid -1<x<1\\}$，$B=\\{x\\mid 0\\le x\\le 2\\}$，则 $A\\cup B=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\{x\\mid -1<x<2\\}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\{x\\mid 0\\le x\\le 2\\}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\{x\\mid 0\\le x<1\\}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\{x\\mid -1<x\\le 2\\}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "在复平面内，复数 $z$ 满足 $z\\cdot(1-\\mathrm{i})=2\\mathrm{i}$，则复数 $z$ 对应的点位于",
+      "options": [
+        {
+          "key": "A",
+          "content": "第一象限"
+        },
+        {
+          "key": "B",
+          "content": "第二象限"
+        },
+        {
+          "key": "C",
+          "content": "第三象限"
+        },
+        {
+          "key": "D",
+          "content": "第四象限"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "下列函数中，在区间 $(1,+\\infty)$ 上单调递增的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$y=|x-2|$"
+        },
+        {
+          "key": "B",
+          "content": "$y=2^{-x}$"
+        },
+        {
+          "key": "C",
+          "content": "$y=\\frac{1}{1-x}$"
+        },
+        {
+          "key": "D",
+          "content": "$y=-\\ln x$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "在 $(\\sqrt{x}-2)^5$ 的展开式中，$x^2$ 的系数为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-5$"
+        },
+        {
+          "key": "B",
+          "content": "$5$"
+        },
+        {
+          "key": "C",
+          "content": "$10$"
+        },
+        {
+          "key": "D",
+          "content": "$-10$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": "已知 $\\boldsymbol{a},\\boldsymbol{b}$ 是平面内两个非零向量，$\\lambda\\ne0$，那么“$\\boldsymbol{a}=\\lambda\\boldsymbol{b}$”是“$|\\boldsymbol{a}+\\lambda\\boldsymbol{b}|=|\\boldsymbol{a}|+\\lambda|\\boldsymbol{b}|$”的",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分而不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要而不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充分必要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": "在等比数列 $\\{a_n\\}$ 中，$a_1+a_2=-16$，$a_2+a_3=\\frac{16}{3}$，记 $T_n=a_1a_2\\cdots a_n(n=1,2,\\cdots)$，则数列 $\\{T_n\\}$",
+      "options": [
+        {
+          "key": "A",
+          "content": "无最大项，有最小项"
+        },
+        {
+          "key": "B",
+          "content": "有最大项，无最小项"
+        },
+        {
+          "key": "C",
+          "content": "有最大项，有最小项"
+        },
+        {
+          "key": "D",
+          "content": "无最大项，无最小项"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": "已知函数 $f(x)=2\\sin\\left(\\omega x-\\frac{\\pi}{3}\\right)(\\omega>0)$，若 $f(x)$ 在区间 $\\left(-\\frac{\\pi}{4},\\frac{\\pi}{2}\\right)$ 上没有最值，则 $\\omega$ 的最大值为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{2}{3}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{4}{3}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac{5}{3}$"
+        },
+        {
+          "key": "D",
+          "content": "$2$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": "冰淇淋蛋筒是大家常见的一种食物，有种冰淇淋蛋筒可以看作是由半径为 $10\\mathrm{cm}$，圆心角为 $\\frac{2\\pi}{3}$ 的扇形蛋卷坯卷成的圆锥，假设高出蛋筒部分的奶油和包裹在蛋筒内部的奶油体积相等，则该种冰淇淋中奶油的总体积约为（忽略蛋筒厚度）",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\frac{2000\\sqrt2}{81}\\pi\\mathrm{cm}^3$"
+        },
+        {
+          "key": "B",
+          "content": "$\\frac{4000\\sqrt3}{27}\\pi\\mathrm{cm}^3$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac{2000\\sqrt3}{27}\\pi\\mathrm{cm}^3$"
+        },
+        {
+          "key": "D",
+          "content": "$\\frac{4000\\sqrt2}{81}\\pi\\mathrm{cm}^3$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": "某工厂产生的废气经过滤后排放，过滤过程中废气的污染物含量 $P$（单位：$\\mathrm{mg/L}$）与时间 $t$（单位：$\\mathrm{h}$）间的关系为 $P=P_0e^{-kt}$，其中 $P_0,k$ 是正的常数，如果前 $10\\mathrm{h}$ 消除了 $50\\%$ 的污染物，那么从消除 $60\\%$ 的污染物到消除 $80\\%$ 的污染物大约需要经历",
+      "options": [
+        {
+          "key": "A",
+          "content": "$10\\mathrm{h}$"
+        },
+        {
+          "key": "B",
+          "content": "$4\\mathrm{h}$"
+        },
+        {
+          "key": "C",
+          "content": "$40\\mathrm{h}$"
+        },
+        {
+          "key": "D",
+          "content": "$8\\mathrm{h}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": "已知函数 $f(x)=\\sin\\frac{\\pi}{2}x$，任取 $t\\in\\mathbf{R}$，定义集合：$A_t=\\{y\\mid y=f(x)$，点 $P(t,f(t))$，$Q(x,f(x))$ 满足 $|PQ|\\le\\sqrt2\\}$。设 $M_t,m_t$ 分别表示集合 $A_t$ 中元素的最大值和最小值，记 $h(t)=M_t-m_t$。则函数 $h(t)$ 的最小值是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$2\\sqrt2$"
+        },
+        {
+          "key": "B",
+          "content": "$1$"
+        },
+        {
+          "key": "C",
+          "content": "$\\sqrt2$"
+        },
+        {
+          "key": "D",
+          "content": "$2$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "stem": "抛物线 $y^2=2x$ 上一点 $P(x_0,y_0)$ 到准线的距离与到对称轴的距离相等，则 $x_0=$______。",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\frac12$"
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "stem": "《张邱健算经》是公元5世纪中国古代内容丰富的数学著作，书中记载着这样一个问题：“有个女子善织布，每天比前一天多织相同的布，第一天织5尺，一个月（按30天计）共织了440尺，推算第10天该女子织了______尺布。”",
+      "answer": {
+        "source": "question_document",
+        "content": "11"
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "stem": "记双曲线 $C:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$ 的离心率为 $e$，写出满足条件“直线 $y=\\sqrt3x$ 与 $C$ 无公共点”的 $e$ 的一个值______。",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\frac32$（答案不唯一）"
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "stem": "已知函数 $f(x)=\\begin{cases}-x^2+ax,&x\\le1,\\\\ ax-1,&x>1,\\end{cases}$ 当 $a=-1$ 时，$f(x)$ 的值域是______，若 $f(x)$ 有两个极值点，则 $a$ 的取值范围是______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$(-\\infty,\\frac14]$",
+          "$0<a<2$"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "stem": "已知各项均不为零的数列 $\\{a_n\\}$，其前 $n$ 项和是 $S_n$，$a_1=a$，且 $S_n=a_na_{n+1}(n=1,2,\\cdots)$。\n给出如下结论：\n① $a_2=1$；\n② 若 $\\{a_n\\}$ 为递增数列，则 $a$ 的取值范围是 $(0,1)$；\n③ 存在实数 $a$，使得 $\\{a_n\\}$ 为等比数列；\n④ $\\exists m\\in\\mathbf{N}^*$，使得当 $k>m$ 时，总有 $\\frac{a_{2k}}{a_{2k-1}}<2^{0.01}$。\n其中所有正确结论的序号是______。",
+      "answer": {
+        "source": "question_document",
+        "content": "①②④"
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "stem": "在 $\\triangle ABC$ 中，$2c\\cos B=2a-b$，$c=\\sqrt3$。",
+      "score": 13,
+      "parts": [
+        {
+          "id": "q016_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求 $\\angle C$ 的大小。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "方法一：由正弦定理 $\\frac{a}{\\sin A}=\\frac{b}{\\sin B}=\\frac{c}{\\sin C}$ 及 $2c\\cos B=2a-b$，得 $2\\sin C\\cos B=2\\sin A-\\sin B$。①",
+                "score": 1
+              },
+              {
+                "content": "因为 $A+B+C=\\pi$，所以 $\\sin A=\\sin(B+C)=\\sin B\\cos C+\\cos B\\sin C$。②",
+                "score": 2
+              },
+              {
+                "content": "由①②得 $2\\sin B\\cos C-\\sin B=0$。",
+                "score": 3
+              },
+              {
+                "content": "因为 $B\\in(0,\\pi)$，所以 $\\sin B\\ne0$。所以 $\\cos C=\\frac12$。因为 $C\\in(0,\\pi)$，所以 $C=\\frac{\\pi}{3}$。",
+                "score": 6
+              },
+              {
+                "content": "方法二：在 $\\triangle ABC$ 中，因为 $2c\\cos B=2a-b$，由余弦定理 $\\cos B=\\frac{a^2+c^2-b^2}{2ac}$。",
+                "score": 1
+              },
+              {
+                "content": "得 $2c\\cdot\\frac{a^2+c^2-b^2}{2ac}=2a-b$。",
+                "score": 2
+              },
+              {
+                "content": "整理得 $a^2+b^2-c^2=ab$。",
+                "score": 3
+              },
+              {
+                "content": "所以 $\\cos C=\\frac{a^2+b^2-c^2}{2ab}=\\frac12$，所以 $C=\\frac{\\pi}{3}$。",
+                "score": 6
+              }
+            ]
+          }
+        },
+        {
+          "id": "q016_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "再从下列三个条件中，选择一个作为已知，使得 $\\triangle ABC$ 存在且唯一，求 $\\triangle ABC$ 的面积。\n条件①：$\\cos A=-\\frac12$；\n条件②：$b=\\sqrt2$；\n条件③：$BC$ 边上的高为 $h=\\frac{\\sqrt6}{2}$。\n注：如果选择的条件不符合要求，第（Ⅱ）问得0分；如果选择多个符合要求的条件分别解答，按第一个解答计分。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "选条件②：方法一：由余弦定理 $c^2=a^2+b^2-2ab\\cos C$，得 $3=a^2+2-2\\sqrt2a\\cdot\\frac12$，即 $a^2-\\sqrt2a-1=0$，解得 $a=\\frac{\\sqrt6+\\sqrt2}{2}$。",
+                "score": 10
+              },
+              {
+                "content": "所以 $S_{\\triangle ABC}=\\frac12ab\\sin C=\\frac12\\times\\sqrt2\\times\\left(\\frac{\\sqrt6+\\sqrt2}{2}\\right)\\times\\frac{\\sqrt3}{2}=\\frac{3+\\sqrt3}{4}$。",
+                "score": 13
+              },
+              {
+                "content": "方法二：由正弦定理 $\\frac{b}{\\sin B}=\\frac{c}{\\sin C}$，$\\frac{\\sqrt2}{\\sin B}=\\frac{\\sqrt3}{\\sin\\frac{\\pi}{3}}$，所以 $\\sin B=\\frac{\\sqrt2}{2}$，因为 $C=\\frac{\\pi}{3}$，$0<B<\\frac{2\\pi}{3}$，所以 $B=\\frac{\\pi}{4}$。",
+                "score": 8
+              },
+              {
+                "content": "$\\sin A=\\sin(B+C)=\\sin\\left(\\frac{\\pi}{4}+\\frac{\\pi}{3}\\right)=\\sin\\frac{\\pi}{4}\\cos\\frac{\\pi}{3}+\\cos\\frac{\\pi}{4}\\sin\\frac{\\pi}{3}=\\frac{\\sqrt2}{2}\\times\\frac{\\sqrt3}{2}+\\frac{\\sqrt2}{2}\\times\\frac12=\\frac{\\sqrt6+\\sqrt2}{4}$。",
+                "score": 10
+              },
+              {
+                "content": "所以 $S_{\\triangle ABC}=\\frac12bc\\sin A=\\frac12\\times\\sqrt2\\times\\sqrt3\\times\\left(\\frac{\\sqrt6+\\sqrt2}{4}\\right)=\\frac{3+\\sqrt3}{4}$。",
+                "score": 13
+              },
+              {
+                "content": "选条件③：$BC$ 边上的高 $h=\\frac{\\sqrt6}{2}$，$C=\\frac{\\pi}{3}$，所以 $b=\\frac{h}{\\sin C}=\\frac{\\frac{\\sqrt6}{2}}{\\frac{\\sqrt3}{2}}=\\sqrt2$，以下与选择条件②相同。"
+              }
+            ]
+          }
+        }
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "stem": [
+        "如图，在四棱锥 $P-ABCD$ 中，平面 $PAB\\perp$ 平面 $PAD$，$\\triangle ADP$ 等腰直角三角形，$\\angle APD=90^\\circ$，$AD\\parallel BC$，$AB\\perp AD$，$AD=2$，$AB=BC=1$。",
+        {
+          "asset": "a001",
+          "caption": "题图"
+        }
+      ],
+      "score": 14,
+      "parts": [
+        {
+          "id": "q017_p1",
+          "label": "（Ⅰ）",
+          "type": "proof",
+          "stem": "点 $E$ 在棱 $PD$ 上，若 $CE\\parallel$ 平面 $PAB$，求证：$E$ 为 $PD$ 的中点。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "在 $\\triangle PAD$ 中，过点 $E$ 作 $EF\\parallel AD$ 交 $PA$ 于点 $F$，连接 $BF$。因为 $AD\\parallel BC$，所以 $EF\\parallel BC$，所以 $B,C,E,F$ 四点共面。",
+                "score": 2
+              },
+              {
+                "content": "因为 $CE\\parallel$ 平面 $PAB$，$CE\\subset$ 平面 $BCEF$，平面 $BCEF\\cap$ 平面 $PAB=BF$，所以 $CE\\parallel BF$。所以四边形 $BCEF$ 是平行四边形。",
+                "score": 4
+              },
+              {
+                "content": "所以 $BC=EF=\\frac12AD$，所以 $E$ 为 $PD$ 的中点。",
+                "score": 6
+              }
+            ]
+          }
+        },
+        {
+          "id": "q017_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "求 $DC$ 与平面 $PAB$ 所成的角。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "过 $P$ 作 $PO\\perp AD$ 于 $O$，连接 $OC$。因为 $PA=PD$，所以 $O$ 为 $AD$ 中点，$AD=2$，$AO=BC=1$，$AD\\parallel BC$，所以四边形 $ABCO$ 为平行四边形，又 $AB\\perp AD$，所以 $CO\\perp AD$，又因为平面 $PAB\\perp$ 平面 $PAD$，$AB\\perp AD$，平面 $PAD\\cap$ 平面 $PAB=PA$，$AB\\subset$ 平面 $PAB$，所以 $AB\\perp$ 平面 $PAD$。所以 $AB\\perp PO$，所以 $CO\\perp PO$。",
+                "score": 8
+              },
+              {
+                "content": "如图建立空间直角坐标系 $O-xyz$。因为 $AD=2$，$AB=BC=1$，由题意得，$A(0,1,0)$，$B(1,1,0)$，$C(1,0,0)$，$D(0,-1,0)$，$P(0,0,1)$。",
+                "score": 9
+              },
+              {
+                "content": "所以 $\\overrightarrow{AB}=(1,0,0)$，$\\overrightarrow{PA}=(0,1,-1)$，$\\overrightarrow{DC}=(1,1,0)$。设平面 $PAB$ 的法向量为 $\\boldsymbol{n}=(x,y,z)$，则 $\\begin{cases}\\boldsymbol{n}\\cdot\\overrightarrow{AB}=0,\\\\ \\boldsymbol{n}\\cdot\\overrightarrow{PA}=0,\\end{cases}$ 即 $\\begin{cases}x=0,\\\\ y-z=0.\\end{cases}$",
+                "score": 11
+              },
+              {
+                "content": "令 $z=1$，则 $y=1$。所以 $\\boldsymbol{n}=(0,1,1)$。设 $DC$ 与平面 $PAB$ 所成角为 $\\theta$，则 $\\sin\\theta=\\frac{|\\boldsymbol{n}\\cdot\\overrightarrow{DC}|}{|\\boldsymbol{n}||\\overrightarrow{DC}|}=\\frac{1}{\\sqrt{1+1}\\cdot\\sqrt2}=\\frac12$。",
+                "score": 13
+              },
+              {
+                "content": "解得 $\\theta=\\frac{\\pi}{6}$。所以 $DC$ 与平面 $PAB$ 所成的角为 $\\frac{\\pi}{6}$。",
+                "score": 14
+              }
+            ]
+          }
+        }
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "stem": [
+        "某科研团队研发了一款快速检测某种疾病的试剂盒。为了解该试剂盒检测的准确性，科研团队从某地区（人数众多）随机选取了40位患者和60位非患者，用该试剂盒分别对他们进行了一次检测，结果如下：",
+        {
+          "table": {
+            "caption": "抽样人群检测结果",
+            "header": [
+              "抽样人群",
+              "阳性人数",
+              "阴性人数"
+            ],
+            "rows": [
+              [
+                "患者",
+                "36",
+                "4"
+              ],
+              [
+                "非患者",
+                "2",
+                "58"
+              ]
+            ]
+          }
+        }
+      ],
+      "score": 13,
+      "parts": [
+        {
+          "id": "q018_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "试估计使用该试剂盒进行一次检测结果正确的概率。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "由题意知，使用该试剂盒进行一次检测共有100人，其中检测结果正确的共有94人，所以使用该试剂盒进行一次检测结果正确的概率估计为 $\\frac{94}{100}=0.94$。",
+                "score": 3
+              }
+            ]
+          }
+        },
+        {
+          "id": "q018_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "若从该地区的患者和非患者中分别抽取2人进行一次检测，求恰有一人检测结果错误的概率。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "设事件 $A$：患者检测结果正确，事件 $B$：非患者检测结果正确”，事件 $C$：该地区的患者和非患者中分别抽取2人进行一次检测，恰有一人检测结果错误。",
+                "score": 4
+              },
+              {
+                "content": "根据题中数据，$P(A)$ 可估计为 $\\frac{36}{40}=\\frac9{10}$，$P(B)$ 可估计为 $\\frac{58}{60}=\\frac{29}{30}$。",
+                "score": 6
+              },
+              {
+                "content": "该地区的患者中抽取2人进行一次检测，恰有一人检测结果错误的概率为 $C_2^1P(A)\\cdot P(\\overline A)=2\\times\\frac9{10}\\times\\frac1{10}=\\frac{18}{100}$。",
+                "score": 7
+              },
+              {
+                "content": "该地区的非患者中抽取2人进行一次检测，恰有一人检测结果错误的概率为 $C_2^1P(B)\\cdot P(\\overline B)=2\\times\\frac{29}{30}\\times\\frac1{30}=\\frac{58}{900}$。",
+                "score": 8
+              },
+              {
+                "content": "所以 $P(C)=C_2^1P(A)\\cdot P(\\overline A)\\cdot(P(B))^2+C_2^1P(B)\\cdot P(\\overline B)\\cdot(P(A))^2$，所以 $P(C)=\\frac{18}{100}\\times\\left(\\frac{29}{30}\\right)^2+\\frac{58}{900}\\times\\left(\\frac9{10}\\right)^2=\\frac{551}{2500}=0.2204$。因此恰有一人检测结果错误的概率为 $\\frac{551}{2500}$。",
+                "score": 10
+              }
+            ]
+          }
+        },
+        {
+          "id": "q018_p3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "假设该地区有10万人，患病率为0.01。从该地区随机选取一人，用该试剂盒对其检测一次。若检测结果为阳性，能否判断此人患该疾病的概率超过0.2？并说明理由。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "此人患该疾病的概率超过0.2。理由如下：由题意得，如果该地区所有人用该试剂盒检测一次，那么结果为阳性的人数为 $99000\\times\\frac{2}{60}+1000\\times\\frac{36}{40}=3300+900=4200$，其中患者人数为900。若某人检测结果为阳性，那么他患该疾病的概率为 $\\frac{900}{4200}>0.2$。",
+                "score": 13
+              }
+            ]
+          }
+        }
+      ],
+      "pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "stem": "已知椭圆 $C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的离心率为 $\\frac{\\sqrt3}{2}$，短轴长为2，斜率为 $k$ 的直线 $l$ 与椭圆 $C$ 交于 $A,B$ 两点，与 $y$ 轴交于点 $E$，点 $A$ 关于 $y$ 轴的对称点为点 $D$，直线 $BD$ 与 $y$ 轴交于点 $G$，$O$ 为坐标原点。",
+      "score": 15,
+      "parts": [
+        {
+          "id": "q019_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求椭圆 $C$ 的方程。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "由题意可知：$\\begin{cases}b=1,\\\\ \\frac ca=\\frac{\\sqrt3}{2},\\\\ a^2=b^2+c^2\\end{cases}$，解得 $\\begin{cases}a=2,\\\\ b=1,\\\\ c=\\sqrt3\\end{cases}$，所以椭圆 $G$ 的标准方程为 $\\frac{x^2}{4}+y^2=1$。",
+                "score": 5
+              }
+            ]
+          }
+        },
+        {
+          "id": "q019_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "求 $|OE|\\cdot|OG|$ 的值。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "设直线 $l$ 的方程为 $y=kx+m(m\\ne0)$，点 $A(x_1,y_1),B(x_2,y_2)$。由 $\\begin{cases}\\frac{x^2}{4}+y^2=1,\\\\ y=kx+m\\end{cases}$ 得 $(1+4k^2)x^2+8kmx+4m^2-4=0$。",
+                "score": 6
+              },
+              {
+                "content": "所以题意 $\\Delta=(8km)^2-4(1+4k^2)(4m^2-4)>0$，即 $4k^2-m^2+1>0$。"
+              },
+              {
+                "content": "$x_1+x_2=-\\frac{8km}{1+4k^2}$，$x_1x_2=\\frac{4m^2-4}{1+4k^2}$。",
+                "score": 8
+              },
+              {
+                "content": "直线 $l$ 与 $y$ 轴交于点 $E$，所以 $E(0,m)$。点 $D(-x_1,y_1)$。",
+                "score": 9
+              },
+              {
+                "content": "直线 $BD$ 的方程为 $y-y_2=\\frac{y_2-y_1}{x_1+x_2}(x-x_2)$。",
+                "score": 10
+              },
+              {
+                "content": "令 $x=0$，得 $y_G=-\\frac{x_2(y_2-y_1)}{x_1+x_2}+y_2=\\frac{x_2y_1+x_1y_2}{x_1+x_2}$，①",
+                "score": 11
+              },
+              {
+                "content": "又因为 $y_1=kx_1+m$，$y_2=kx_2+m$，带入①式 $y_G=\\frac{2kx_1x_2+m(x_1+x_2)}{x_1+x_2}=\\frac{2k(4m^2-4)-8km^2}{-8km}=\\frac1m$。",
+                "score": 14
+              },
+              {
+                "content": "所以 $|OE|\\cdot|OG|=|y_E|\\cdot|y_G|=|m|\\cdot\\left|\\frac1m\\right|=1$。",
+                "score": 15
+              }
+            ]
+          }
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "stem": "已知函数 $f(x)=\\frac{\\ln(x-a)}{x}$。",
+      "score": 15,
+      "parts": [
+        {
+          "id": "q020_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "若 $a=1$，求曲线 $y=f(x)$ 在点 $(2,f(2))$ 处的切线方程。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "当 $a=1$ 时，则 $f(x)=\\frac{\\ln(x-1)}{x}$，$f'(x)=\\frac{\\frac{x}{x-1}-\\ln(x-1)}{x^2}$。",
+                "score": 2
+              },
+              {
+                "content": "$f'(2)=\\frac12$，$f(2)=0$。",
+                "score": 3
+              },
+              {
+                "content": "所以在点 $(2,f(2))$ 处的切线方程为 $y=\\frac12x-1$。",
+                "score": 4
+              }
+            ]
+          }
+        },
+        {
+          "id": "q020_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "若 $a=-1$，求 $f(x)$ 的单调区间。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "当 $a=-1$ 时，函数 $f(x)$ 的定义域是 $(-1,0)\\cup(0,+\\infty)$。",
+                "score": 5
+              },
+              {
+                "content": "所以 $f'(x)=\\frac{\\frac{x}{x+1}-\\ln(x+1)}{x^2}$。",
+                "score": 6
+              },
+              {
+                "content": "令 $g(x)=\\frac{x}{x+1}-\\ln(x+1)$。",
+                "score": 7
+              },
+              {
+                "content": "所以 $g'(x)=\\frac1{(x+1)^2}-\\frac1{x+1}=-\\frac{x}{(x+1)^2}$。",
+                "score": 8
+              },
+              {
+                "content": "当 $x>0$ 时，$g'(x)<0$；当 $-1<x<0$ 时，$g'(x)>0$，所以 $g(x)$ 在 $(-1,0)$ 时为增函数，在 $(0,+\\infty)$ 上为减函数，$g(x)$ 在 $x=0$ 处取得最大值，又 $g(0)=-\\ln1=0$，故 $f'(x)<0$ 恒成立，所以 $f(x)$ 在 $(-1,0),(0,+\\infty)$ 为减函数。",
+                "score": 9
+              }
+            ]
+          }
+        },
+        {
+          "id": "q020_p3",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "当 $a$ 变化时，曲线 $y=f(x)$ 在点 $(1,f(1))$ 处的切线斜率能否为1？若能，求 $a$ 的值，若不能，说明理由。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "由题意知，因为 $f'(x)=\\frac{\\frac{x}{x-a}-\\ln(x-a)}{x^2}$。",
+                "score": 10
+              },
+              {
+                "content": "所以 $f'(1)=\\frac1{1-a}-\\ln(1-a)=1$，即有 $\\frac a{1-a}-\\ln(1-a)=0$。",
+                "score": 11
+              },
+              {
+                "content": "令 $t(a)=\\frac a{1-a}-\\ln(1-a)$，$a<1$。",
+                "score": 12
+              },
+              {
+                "content": "则 $t'(a)=\\frac1{(1-a)^2}+\\frac1{1-a}>0$。",
+                "score": 13
+              },
+              {
+                "content": "故 $t(a)$ 是 $(-\\infty,1)$ 上的增函数，又 $t(0)=0$，因此 $0$ 是 $t(a)$ 的唯一零点，即方程 $\\frac a{1-a}-\\ln(1-a)=0$ 有唯一实根 $0$，所以 $a=0$。所以曲线 $y=f(x)$ 在点 $(1,f(1))$ 处的切线斜率能为1，此时 $a=0$。",
+                "score": 15
+              }
+            ]
+          }
+        }
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "stem": "对于数列 $A:a_1,a_2,\\cdots,a_n$，若满足 $a_i\\in\\{0,1\\}(i=1,2,3,\\cdots,n)$，则称数列 $A$ 为“0-1数列”。定义变换 $T$，若 $a_i=1$，将 $a_i$ 变成 $0,1$，若 $a_i=0$，将 $a_i$ 变成 $1,0$，得到新的“0-1数列”。设 $A_0$ 是“0-1数列”，令 $A_k=T(A_{k-1}),k=1,2,3,\\cdots$。",
+      "score": 15,
+      "parts": [
+        {
+          "id": "q021_p1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "若数列 $A_3:0,1,1,0,1,0,0,1,0,1,1,0$。求数列 $A_2,A_1$。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "由变换 $T$ 的定义可得 $A_2:1,0,0,1,1,0$，$A_1:0,1,0$。",
+                "score": 4
+              }
+            ]
+          }
+        },
+        {
+          "id": "q021_p2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "若数列 $A_0$ 共有10项，则数列 $A_2$ 中连续两项相等的数对至多有多少对？请说明理由。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "数列 $A_0$ 中连续两项相等的数对至少有19对。证明：对于任意一个“0-1数列” $A_0$，$A_0$ 中每一个1在 $A_2$ 中对应连续四项 $1,0,0,1$，在 $A_0$ 中每一个0在 $A_2$ 中对应的连续四项为 $0,1,1,0$。",
+                "score": 6
+              },
+              {
+                "content": "因此，共有10项的“0-1数列” $A_0$ 中的每一个项在 $A_2$ 中都会对应一个连续相等的数对，在 $A_2$ 中若出现连续两项的数对最多，对于 $i=1,2,3\\cdots9$，$A_0$ 中的每一个第 $a_i$ 项和第 $a_{i+1}$ 项之间产生一个连续相等的数对，所以 $A_2$ 中至多有19对连续相等的数对。",
+                "score": 9
+              }
+            ]
+          }
+        },
+        {
+          "id": "q021_p3",
+          "label": "（Ⅲ）",
+          "type": "proof",
+          "stem": "若 $A_0$ 为 $0,1$，记数列 $A_k$ 中连续两项都是0的数对个数为 $l_k,k=1,2,3,\\cdots$。求 $l_k$ 关于 $k$ 的表达式。",
+          "answer": {
+            "source": "question_document",
+            "content": "设 $A_k$ 中有 $b_k$ 个 $01$ 数对，$A_{k+1}$ 中的 $00$ 数对只能由 $A_k$ 中的 $01$ 数对得到，所以 $l_{k+1}=b_k$，$A_{k+1}$ 中的 $01$ 数对有两个产生途径：①由 $A_k$ 中的1得到；②由 $A_k$ 中 $00$ 得到，由变换 $T$ 的定义及 $A_0:0,1$ 可得 $A_k$ 中0和1的个数总相等，且共有 $2^{k+1}$ 个，所以 $b_{k+1}=l_k+2^k$，所以 $l_{k+2}=l_k+2^k$，由 $A_0:0,1$ 可得 $A_1:1,0,0,1$，$A_2:0,1,1,0,1,0,0,1$，所以 $l_1=1,l_2=1$，当 $k\\ge3$ 时，若 $k$ 为偶数，$l_k=l_{k-2}+2^{k-2}$，$l_{k-2}=l_{k-4}+2^{k-4}$，$\\cdots$，$l_4=l_2+2^2$。上述各式相加可得 $l_k=1+2^2+2^4+\\cdots+2^{k-2}=\\frac{1-4^{\\frac{k}{2}}}{1-4}=\\frac13(2^k-1)$，经检验，$k=2$ 时，也满足 $l_k=\\frac13(2^k-1)$。若 $k$ 为奇数，$l_k=l_{k-2}+2^{k-2}$，$l_{k-2}=l_{k-4}+2^{k-4}$，$\\cdots$，$l_3=l_1+2$。上述各式相加可得 $l_k=1+2+2^3+\\cdots+2^{k-2}=1+\\frac{2(1-4^{\\frac{k-1}{2}})}{1-4}=\\frac13(2^k+1)$，经检验，$k=1$ 时，也满足 $l_k=\\frac13(2^k+1)$。所以 $l_k=\\begin{cases}\\frac13(2^k+1),&k\\text{为奇数}\\\\ \\frac13(2^k-1),&k\\text{为偶数}\\end{cases}$。……15分"
+          }
+        }
+      ],
+      "pages": [
+        4
+      ]
+    }
+  ]
+}

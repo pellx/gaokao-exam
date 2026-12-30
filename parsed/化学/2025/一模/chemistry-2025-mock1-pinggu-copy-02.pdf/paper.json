@@ -1,0 +1,1409 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2025|一模|平谷|化学|copy-02",
+    "title": "2025北京平谷区高三一模化学试题及答案",
+    "year": 2025,
+    "kind": "一模",
+    "subject": "化学",
+    "district": "平谷",
+    "academic_year": "2024-2025",
+    "exam_date": "2025-03"
+  },
+  "source": {
+    "file": "../../../../../raw/化学/2025/一模/chemistry-2025-mock1-pinggu-copy-02.pdf",
+    "sha256": "54be017c973c733b8f162ddaf0ae6152582d72b5a494a531907355e4da740355",
+    "page_count": 10
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "paddle_ocr 文本 + 210 dpi 页面渲染逐页看图人工核对（agent 转录）；少量配图用 crop.py 裁切",
+    "created_at": "2026-12-27T02:13:17",
+    "notes": [
+      "清单登记为化学/2025/一模/平谷，与原卷卷头“平谷区 2024—2025 学年度第二学期高三年级质量监控 化学试卷 2025.3”一致。",
+      "清单标题为“2025北京平谷区高三一模化学试题及答案”，但本 PDF 共 10 页全部为试题（第 1—14 题选择题在第 1—5 页，第 15—19 题非选择题在第 6—10 页），无答案/评分参考/解析页，answer_sources 为空，故各题均不填 answer。",
+      "本卷无可靠文本层（OCR 路线 paddle_ocr），第 1—10 页页面图全部逐页查看核对，所引用的候选配图与裁切图亦逐张查看。",
+      "版面有“北京高考在线 www.gaokzx.com”“京考一点通”等斜向水印及右上角二维码，均未转录；第 1 页第 1 题图、第 5 页第 14 题表、第 6 页晶胞图、第 8 页合成路线图等被水印叠加，图内标注仍可辨认。",
+      "第 1 题选项为图片表格（A—D 四列，含文物图及名称），原卷无覆盖该表的配图候选，用 crop.py 裁切整表（a_s01_p001_q1b）；选项文字按表中名称转录。",
+      "第 2 题选项 A—D 含 VSEPR 模型、电子式等图示，候选 a_s01_p001_f01 完整覆盖该选项块，作为配图挂在题干；选项文字据此转录。",
+      "第 8 题、第 11 题原卷以表格呈现 A—D 选项，已按行转为四个选项（“实例：…；解释：…”“实验操作：…；实验现象：…；结论：…”），表格逐格按页图核对。",
+      "第 12 题 B 选项中的结构图（Fe 标注 +2 价、周围 5 个 O）原卷为行内小图，用 crop.py 裁切为 a_s01_p004_q12bopt3 挂在选项 B 内容中。",
+      "第 13 题 A 选项原卷印作“a→b 过程有没白色沉淀生成”（疑为“有白色沉淀生成”或“没有白色沉淀生成”之误），照录未改。",
+      "第 14 题表格“装置”列（试管示意图，标注“蓝色溶液”）与“现象”列“溶液均呈粉红色”为纵向合并单元格，已重复填入三行；“装置”图以文字“（装置图：试管中盛蓝色溶液）”转录。",
+      "第 17 题合成路线为整幅大图（候选 a_s01_p008_f05），第（5）问调整后的路线用候选 a_s01_p008_f02；路线中的结构简式以原图呈现，未转写为文字。第 17（3）a 经放大核对为“A 可形成分子内氢键”。",
+      "第 19 题“将所得 NaHSO3 溶液稀释到 1 mol/L 后，进行实验 a 和 b”及实验 a、b 的表格位于（2）与（3）之间、为（3）—（5）共用，已放入（3）的题干；“I. 制备 NaHSO3”作为带标签“I”的复合节点。（4）假设 2 原卷“生成 CuCl 白色沉淀 溶液中 c(H+)增大”之间为空格，转录为逗号。",
+      "第 5 题原卷印作“部分加持装置已省略”（“加持”疑为“夹持”），照录；第 18 题锰酸锂原卷印作 Li2MnO4，照录。",
+      "分值只录原卷印出者：第一部分每题 3 分；15 题 9 分，16 题 10 分，17—19 题各 13 分；各小问原卷未标分值，未填 score。",
+      "第 1 页卷头注意事项、相对原子质量与第一/第二部分说明分别存入 materials m001—m003，各题按所属部分引用。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "8f6d3af7599724dd8c56af9dd50a674c7909dad99affac3773172258117351bf",
+      "page": 1,
+      "bbox": [
+        131.0,
+        416.5,
+        552.0,
+        581.0
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "4ff21815ca30e84454f74d36cc3d264658495a55e1a5710a8f41a744e8e456a8",
+      "page": 1,
+      "bbox": [
+        129.214,
+        607.159,
+        395.867,
+        720.637
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "00b9a556532baab125f635dcac0e37b8091ae8a5b7de7b02367ab76e22d4067e",
+      "page": 2,
+      "bbox": [
+        60.665,
+        314.036,
+        440.081,
+        475.511
+      ]
+    },
+    "a004": {
+      "path": "assets/a004.png",
+      "kind": "image",
+      "sha256": "212421dfeb21728f88abc253bce8eb6006a4871bb23dbe1875d5b7c29dfbba48",
+      "page": 2,
+      "bbox": [
+        359.879,
+        572.19,
+        486.694,
+        674.354
+      ]
+    },
+    "a005": {
+      "path": "assets/a005.png",
+      "kind": "image",
+      "sha256": "38465c8e6ae687365cce4019e6c7b8f7a489f74558dd559bd4fbfbe5c13d0e1c",
+      "page": 3,
+      "bbox": [
+        168.286,
+        99.422,
+        471.956,
+        187.187
+      ]
+    },
+    "a006": {
+      "path": "assets/a006.png",
+      "kind": "image",
+      "sha256": "d5906afd394c7cf80664b65fd523c93898fa07ee4b5346e35568dadaa4bf5d7d",
+      "page": 4,
+      "bbox": [
+        73.347,
+        99.765,
+        477.097,
+        227.985
+      ]
+    },
+    "a007": {
+      "path": "assets/a007.png",
+      "kind": "image",
+      "sha256": "c995cf3318670b34b1a248b9bf324e91c7a42f9002a15ec6c91d956cbc07ef84",
+      "page": 4,
+      "bbox": [
+        320.806,
+        553.334,
+        498.69,
+        749.778
+      ]
+    },
+    "a008": {
+      "path": "assets/a008.png",
+      "kind": "image",
+      "sha256": "082b29653b0d612ec092cc1d0a6607ceac247822ff015ee10e2d154eb9e3c6d6",
+      "page": 4,
+      "bbox": [
+        70.0,
+        638.0,
+        118.0,
+        686.0
+      ]
+    },
+    "a009": {
+      "path": "assets/a009.png",
+      "kind": "image",
+      "sha256": "e58fbec7314fb7bb231a53f621af7d99de89682f34466ce67305b0ec0aae92fe",
+      "page": 5,
+      "bbox": [
+        204.617,
+        139.191,
+        432.198,
+        268.782
+      ]
+    },
+    "a010": {
+      "path": "assets/a010.png",
+      "kind": "image",
+      "sha256": "b204259560a4de607ad283b420e1ebfae08991a7832d1f67f1b04cf1a0f361b2",
+      "page": 6,
+      "bbox": [
+        204.96,
+        489.567,
+        384.899,
+        611.273
+      ]
+    },
+    "a011": {
+      "path": "assets/a011.png",
+      "kind": "image",
+      "sha256": "07fb6152ca6eedbc737d588959570554cb570733086c1c8e1f0a37ef583cd59d",
+      "page": 7,
+      "bbox": [
+        258.085,
+        174.845,
+        407.863,
+        290.037
+      ]
+    },
+    "a012": {
+      "path": "assets/a012.png",
+      "kind": "image",
+      "sha256": "f5ac52bab0e635e2be39c3f629c04b53bdd4b060ee03ace781aa5b9da8918807",
+      "page": 7,
+      "bbox": [
+        208.73,
+        541.678,
+        456.875,
+        711.38
+      ]
+    },
+    "a013": {
+      "path": "assets/a013.png",
+      "kind": "image",
+      "sha256": "c7fcd912e9ec6e29b51530254d9b91b13c26c30ea149d6b7de208fbc534bb038",
+      "page": 8,
+      "bbox": [
+        49.355,
+        139.876,
+        478.125,
+        306.151
+      ]
+    },
+    "a014": {
+      "path": "assets/a014.png",
+      "kind": "image",
+      "sha256": "f5466aa9da07560056b45f0a0fac514ed503811cd402b05f61e777f8ee5fb820",
+      "page": 8,
+      "bbox": [
+        54.153,
+        550.591,
+        493.891,
+        612.301
+      ]
+    },
+    "a015": {
+      "path": "assets/a015.png",
+      "kind": "image",
+      "sha256": "972c3238062c65d323bce29721db2f5b81cdecf3150b3c0d8c77a710c60d1ec3",
+      "page": 9,
+      "bbox": [
+        66.492,
+        94.622,
+        580.262,
+        186.502
+      ]
+    },
+    "a016": {
+      "path": "assets/a016.png",
+      "kind": "image",
+      "sha256": "d3fd4bc0c86536d48bec28136766a01cb9e4ddd0e525594532567678615f342d",
+      "page": 9,
+      "bbox": [
+        253.629,
+        208.786,
+        387.984,
+        270.839
+      ]
+    },
+    "a017": {
+      "path": "assets/a017.png",
+      "kind": "image",
+      "sha256": "3ce4ffedd734c49a3cc6d09a7e0ae7473f0ba15ef88864e667f35ae76d09542f",
+      "page": 9,
+      "bbox": [
+        177.198,
+        599.274,
+        458.246,
+        745.664
+      ]
+    },
+    "a018": {
+      "path": "assets/a018.png",
+      "kind": "image",
+      "sha256": "66672d6a076ab126c2d1725c1b7085775a6311ac5d4bb2de56c0490fd90a0970",
+      "page": 10,
+      "bbox": [
+        136.411,
+        493.681,
+        413.69,
+        598.245
+      ]
+    }
+  },
+  "materials": {
+    "m001": {
+      "kind": "instructions",
+      "content": [
+        "平谷区 2024—2025 学年度第二学期高三年级质量监控　化学试卷　2025.3",
+        "注意事项：1. 本试卷共 10 页，包括两部分，19 道小题。满分 100 分。考试时间 90 分钟。2. 在答题卡上准确填写学校名称、班级和姓名。3. 试题答案一律填涂或书写在答题卡上，在试卷上作答无效。4. 在答题卡上，选择题用 2B 铅笔作答，其他试题用黑色字迹签字笔作答。5. 考试结束，请将答题卡交回。",
+        "可能用到的相对原子质量：H 1　C 12　O 16　Na 23　Cl 35.5　Ca 40　Ti 48"
+      ],
+      "pages": [
+        1
+      ]
+    },
+    "m002": {
+      "kind": "instructions",
+      "content": [
+        "第一部分　选择题（共 42 分）",
+        "本部分共 14 小题，每小题 3 分，共 42 分。在每小题列出的四个选项中，只有一项是最符合题目要求的，请将正确选项填涂在答题卡上。"
+      ],
+      "pages": [
+        1
+      ]
+    },
+    "m003": {
+      "kind": "instructions",
+      "content": [
+        "第二部分　非选择题（共 58 分）",
+        "本部分共 5 大题，共 58 分。请用黑色字迹签字笔在答题卡上各题的答题区域内作答，在试卷上作答无效。"
+      ],
+      "pages": [
+        6
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "materials": [
+        "m001",
+        "m002"
+      ],
+      "stem": [
+        "龙是中华民族重要的精神象征和文化符号。下列与龙有关的历史文物中，主要材质中含有合金材料的是",
+        {
+          "asset": "a001"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "红山玉龙（约 5000 年前）"
+        },
+        {
+          "key": "B",
+          "content": "鎏金铁芯铜龙（唐）"
+        },
+        {
+          "key": "C",
+          "content": "云龙纹青花瓷罐（元）"
+        },
+        {
+          "key": "D",
+          "content": "云龙纹丝绸（清）"
+        }
+      ],
+      "score": 3,
+      "pages": [
+        1
+      ],
+      "notes": [
+        "原卷选项为图片表格（每列上方为文物图片、下方为名称），已裁切整表为配图；选项文字按表中名称转录。"
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "materials": [
+        "m001",
+        "m002"
+      ],
+      "stem": [
+        "下列表示不正确的是",
+        {
+          "asset": "a002"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "中子数为 10 的氧原子：${}^{18}_{8}\\mathrm{O}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\mathrm{SO_2}$ 的 VSEPR 模型：（见选项图示）"
+        },
+        {
+          "key": "C",
+          "content": "用电子式表示 $\\mathrm{KCl}$ 的形成过程：$\\mathrm{K\\cdot+\\cdot\\ddot{Cl}:\\longrightarrow K^{+}[:\\ddot{Cl}:]^{-}}$"
+        },
+        {
+          "key": "D",
+          "content": "乙烯的结构简式：$\\mathrm{CH_2CH_2}$"
+        }
+      ],
+      "score": 3,
+      "pages": [
+        1
+      ],
+      "notes": [
+        "选项 A—D 原卷含 VSEPR 模型、电子式等图示，配图 a_s01_p001_f01 为原卷 A—D 选项块（含选项文字）；选项文字据此转录，B、C 项图示以文字/LaTeX 说明。"
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "materials": [
+        "m001",
+        "m002"
+      ],
+      "stem": "有机物与生活密切相关。下列有关说法正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "淀粉、纤维素和蔗糖水解的最终产物完全相同"
+        },
+        {
+          "key": "B",
+          "content": "油脂、蛋白质和聚乙烯都是高分子化合物"
+        },
+        {
+          "key": "C",
+          "content": "苯乙烯和乙醇都能使酸性高锰酸钾溶液褪色"
+        },
+        {
+          "key": "D",
+          "content": "石油的分馏、裂化、裂解发生变化的本质相同"
+        }
+      ],
+      "score": 3,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "materials": [
+        "m001",
+        "m002"
+      ],
+      "stem": "下列方程式与所给事实不相符的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "稀硝酸除去试管上的银镜：$\\mathrm{Ag+2H^{+}+NO_3^{-}=Ag^{+}+NO_2\\uparrow+H_2O}$"
+        },
+        {
+          "key": "B",
+          "content": "饱和 $\\mathrm{Na_2CO_3}$ 溶液浸泡锅炉水垢：$\\mathrm{CaSO_4(s)+CO_3^{2-}(aq)\\rightleftharpoons CaCO_3(s)+SO_4^{2-}(aq)}$"
+        },
+        {
+          "key": "C",
+          "content": "泡沫灭火器的灭火原理：$\\mathrm{Al^{3+}+3HCO_3^{-}=Al(OH)_3\\downarrow+3CO_2\\uparrow}$"
+        },
+        {
+          "key": "D",
+          "content": "用 $\\mathrm{FeCl_3}$ 溶液刻蚀覆铜板制作印刷电路板：$\\mathrm{2Fe^{3+}+Cu=2Fe^{2+}+Cu^{2+}}$"
+        }
+      ],
+      "score": 3,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "materials": [
+        "m001",
+        "m002"
+      ],
+      "stem": [
+        "下列实验装置（部分加持装置已省略）使用不正确的是",
+        {
+          "asset": "a003"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "图①装置用于二氧化锰和浓盐酸反应制氯气"
+        },
+        {
+          "key": "B",
+          "content": "图②装置用于萃取碘水中的碘"
+        },
+        {
+          "key": "C",
+          "content": "图③装置用于已知浓度强碱滴定酸溶液"
+        },
+        {
+          "key": "D",
+          "content": "图④装置用于制备乙酸乙酯"
+        }
+      ],
+      "score": 3,
+      "pages": [
+        2
+      ],
+      "notes": [
+        "原卷印作“部分加持装置已省略”（“加持”疑为“夹持”），照录。"
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "materials": [
+        "m001",
+        "m002"
+      ],
+      "stem": [
+        "碱性锌锰电池的总反应为 $\\mathrm{Zn+2MnO_2+2H_2O=2MnO(OH)+Zn(OH)_2}$，构造示意图如图所示。下列有关说法正确的是",
+        {
+          "asset": "a004"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "电池工作时，正极发生反应为 $\\mathrm{Zn-2e^{-}=Zn^{2+}}$"
+        },
+        {
+          "key": "B",
+          "content": "电池工作时，$\\mathrm{OH^{-}}$ 向正极移动"
+        },
+        {
+          "key": "C",
+          "content": "隔膜可以防止电池短路"
+        },
+        {
+          "key": "D",
+          "content": "反应中每生成 $1\\ \\mathrm{mol}\\ \\mathrm{MnO(OH)}$，转移电子数为 $2\\times6.02\\times10^{23}$"
+        }
+      ],
+      "score": 3,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "materials": [
+        "m001",
+        "m002"
+      ],
+      "stem": [
+        "氨既是一种重要的化工产品，又是一种重要的化工原料。下图为合成氨以及氨催化制硝酸的流程示意图。下列说法不正确的是",
+        {
+          "asset": "a005"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "合成塔中采用高温、高压、催化剂等条件均可加快反应速率"
+        },
+        {
+          "key": "B",
+          "content": "吸收塔中通入 A 是为了提高原料的利用率"
+        },
+        {
+          "key": "C",
+          "content": "合成氨以及氨催化制硝酸的流程中氮元素均被氧化"
+        },
+        {
+          "key": "D",
+          "content": "尾气中含有能形成酸雨的成分"
+        }
+      ],
+      "score": 3,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "materials": [
+        "m001",
+        "m002"
+      ],
+      "stem": "从微观视角探析物质结构及性质是学习化学的有效方法。下列实例与解释不符的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "实例：原子光谱是不连续的线状谱线；解释：原子的能级是量子化的"
+        },
+        {
+          "key": "B",
+          "content": "实例：$\\mathrm{CO_2}$、$\\mathrm{SO_3}$、$\\mathrm{CCl_4}$ 键角依次减小；解释：孤电子对与成键电子对之间的斥力大于成键电子对之间的斥力"
+        },
+        {
+          "key": "C",
+          "content": "实例：$\\mathrm{CsCl}$ 晶体中 $\\mathrm{Cs^{+}}$ 与 8 个 $\\mathrm{Cl^{-}}$ 配位，而 $\\mathrm{NaCl}$ 晶体中 $\\mathrm{Na^{+}}$ 与 6 个 $\\mathrm{Cl^{-}}$ 配位；解释：$\\mathrm{Cs^{+}}$ 比 $\\mathrm{Na^{+}}$ 的半径大"
+        },
+        {
+          "key": "D",
+          "content": "实例：$\\mathrm{HCl}$、$\\mathrm{HBr}$、$\\mathrm{HI}$ 热稳定性逐渐减弱；解释：$\\mathrm{H—Cl}$、$\\mathrm{H—Br}$、$\\mathrm{H—I}$ 键能依次减小"
+        }
+      ],
+      "score": 3,
+      "pages": [
+        3
+      ],
+      "notes": [
+        "原卷以表格（列：选项、实例、解释）呈现 A—D 选项，已按行转为四个选项（“实例：…；解释：…”）。"
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "materials": [
+        "m001",
+        "m002"
+      ],
+      "stem": "汽车尾气的排放会对环境造成污染，利用催化剂处理汽车尾气中的 $\\mathrm{NO}$ 与 $\\mathrm{CO}$，反应为 $\\mathrm{2NO(g)+2CO(g)\\rightleftharpoons N_2(g)+2CO_2(g)}\\ \\ \\Delta H<0$。一定温度下，在 $1\\ \\mathrm{L}$ 恒容密闭容器中加入 $1\\ \\mathrm{mol}\\ \\mathrm{CO}$ 和 $1\\ \\mathrm{mol}\\ \\mathrm{NO}$ 发生上述反应，达到平衡时，测得 $c(\\mathrm{N_2})=0.2\\ \\mathrm{mol/L}$，下列说法正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "汽车尾气中的 $\\mathrm{CO}$、$\\mathrm{NO}$ 是因汽油不充分燃烧产生的"
+        },
+        {
+          "key": "B",
+          "content": "催化剂降低了反应的活化能，反应的 $\\Delta H$ 数值减小"
+        },
+        {
+          "key": "C",
+          "content": "反应达到平衡时，$\\mathrm{NO}$ 的平衡转化率为 40%"
+        },
+        {
+          "key": "D",
+          "content": "向平衡混合气中再通入 $1\\ \\mathrm{mol}\\ \\mathrm{NO}$ 和 $1\\ \\mathrm{mol}\\ \\mathrm{CO_2}$，平衡会向正反应方向移动"
+        }
+      ],
+      "score": 3,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "materials": [
+        "m001",
+        "m002"
+      ],
+      "stem": [
+        "以丙烯腈为原料合成高分子树脂 X 的合成路线如图所示。",
+        {
+          "asset": "a006"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "丙烯腈分子存在顺反异构"
+        },
+        {
+          "key": "B",
+          "content": "甲分子中的碳原子均为 $\\mathrm{sp^2}$ 杂化"
+        },
+        {
+          "key": "C",
+          "content": "反应①属于加成反应"
+        },
+        {
+          "key": "D",
+          "content": "高分子 X 水解可得到乙"
+        }
+      ],
+      "score": 3,
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "single_choice",
+      "materials": [
+        "m001",
+        "m002"
+      ],
+      "stem": "下列实验操作、现象和结论都正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "实验操作：向 $2\\ \\mathrm{mL}$ $0.1\\ \\mathrm{mol\\cdot L^{-1}}$ $\\mathrm{Na_2S}$ 溶液中滴加几滴溴水并振荡；实验现象：产生淡黄色沉淀；结论：氧化性：$\\mathrm{Br_2>S}$"
+        },
+        {
+          "key": "B",
+          "content": "实验操作：测量 $\\mathrm{Na_2CO_3}$ 和 $\\mathrm{NaHCO_3}$ 两种饱和溶液的 pH；实验现象：前者 $\\mathrm{pH}=12$，后者 $\\mathrm{pH}=8$；结论：溶解度：$\\mathrm{Na_2CO_3>NaHCO_3}$"
+        },
+        {
+          "key": "C",
+          "content": "实验操作：向 $\\mathrm{MgCl_2}$、$\\mathrm{FeCl_3}$ 混合溶液中滴加 $\\mathrm{NaOH}$ 溶液；实验现象：出现红褐色沉淀；结论：$K_{\\mathrm{sp}}[\\mathrm{Mg(OH)_2}]>K_{\\mathrm{sp}}[\\mathrm{Fe(OH)_3}]$"
+        },
+        {
+          "key": "D",
+          "content": "实验操作：压缩注射器中的 $\\mathrm{NO_2}$ 和 $\\mathrm{N_2O_4}$ 混合气体；实验现象：红棕色逐渐变浅；结论：$2\\mathrm{NO_2\\rightleftharpoons N_2O_4}$ 平衡向正反应方向移动"
+        }
+      ],
+      "score": 3,
+      "pages": [
+        4
+      ],
+      "notes": [
+        "原卷以表格（列：选项、实验操作、实验现象、结论）呈现 A—D 选项，已按行转为四个选项。"
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "single_choice",
+      "materials": [
+        "m001",
+        "m002"
+      ],
+      "stem": [
+        "近期中国科学家在低温 $\\mathrm{CH_4}$ 转化研究方面取得新进展，利用 Fe 氧簇 MOF 低温催化甲烷反应的机理如图所示，下列说法错误的是",
+        {
+          "asset": "a007"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "该反应有利于减少温室气体排放"
+        },
+        {
+          "key": "B",
+          "content": [
+            {
+              "asset": "a008",
+              "inline": true
+            },
+            "为该反应的催化剂"
+          ]
+        },
+        {
+          "key": "C",
+          "content": "该反应氧化剂与还原剂的物质的量之比为 $2:1$"
+        },
+        {
+          "key": "D",
+          "content": "该反应中存在极性键的断裂和非极性键的形成"
+        }
+      ],
+      "score": 3,
+      "pages": [
+        4
+      ],
+      "notes": [
+        "B 选项中的结构式为行内小图（Fe 标注 +2 价，周围连有 5 个 O），用 crop.py 裁切为 a_s01_p004_q12bopt3。"
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "single_choice",
+      "materials": [
+        "m001",
+        "m002"
+      ],
+      "stem": [
+        "常温下，用 $0.5\\ \\mathrm{mol\\cdot L^{-1}}$ $\\mathrm{NaHCO_3}$ 溶液滴定 $25.00\\ \\mathrm{mL}$ $0.25\\ \\mathrm{mol\\cdot L^{-1}}$ $\\mathrm{CaCl_2}$ 溶液，消耗 $\\mathrm{NaHCO_3}$ 溶液的体积与混合液 pH 关系如图所示。滴定过程中有白色沉淀生成，但整个过程未见气泡产生。下列说法错误的是",
+        {
+          "asset": "a009"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "a→b 过程有没白色沉淀生成"
+        },
+        {
+          "key": "B",
+          "content": "b→d 过程中水的电离程度逐渐减小"
+        },
+        {
+          "key": "C",
+          "content": "b 点混合溶液中 $c(\\mathrm{H_2CO_3})<c(\\mathrm{CO_3^{2-}})$"
+        },
+        {
+          "key": "D",
+          "content": "d 点混合溶液中 $2c(\\mathrm{Ca^{2+}})>c(\\mathrm{HCO_3^{-}})+2c(\\mathrm{CO_3^{2-}})$"
+        }
+      ],
+      "score": 3,
+      "pages": [
+        5
+      ],
+      "notes": [
+        "A 选项原卷印作“a→b 过程有没白色沉淀生成”（疑为“有白色沉淀生成”或“没有白色沉淀生成”之误），照录未改。"
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "single_choice",
+      "materials": [
+        "m001",
+        "m002"
+      ],
+      "stem": [
+        "已知 $[\\mathrm{Co(H_2O)_6}]^{2+}$ 呈粉红色，$[\\mathrm{CoCl_4}]^{2-}$ 呈蓝色，$[\\mathrm{ZnCl_4}]^{2-}$ 为无色。现将 $\\mathrm{CoCl_2}$ 溶于水，加入浓盐酸后，溶液由粉红色变为蓝色，存在以下平衡：",
+        "$[\\mathrm{Co(H_2O)_6}]^{2+}+4\\mathrm{Cl^-}\\rightleftharpoons[\\mathrm{CoCl_4}]^{2-}+6\\mathrm{H_2O}\\ \\ \\Delta H$，将该溶液分为三份做实验，溶液的颜色变化如下：",
+        {
+          "table": {
+            "header": [
+              "装置",
+              "序号",
+              "操作",
+              "现象"
+            ],
+            "rows": [
+              [
+                "（装置图：试管中盛蓝色溶液）",
+                "①",
+                "将试管置于冰水浴中",
+                "溶液均呈粉红色"
+              ],
+              [
+                "（装置图：试管中盛蓝色溶液）",
+                "②",
+                "加水稀释",
+                "溶液均呈粉红色"
+              ],
+              [
+                "（装置图：试管中盛蓝色溶液）",
+                "③",
+                "加少量 $\\mathrm{ZnCl_2}$ 固体",
+                "溶液均呈粉红色"
+              ]
+            ]
+          }
+        },
+        "以下结论和解释正确的是"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "等物质的量的 $[\\mathrm{Co(H_2O)_6}]^{2+}$ 和 $[\\mathrm{CoCl_4}]^{2-}$ 中 $\\sigma$ 键数之比为 $3:2$"
+        },
+        {
+          "key": "B",
+          "content": "实验①可知：$\\Delta H<0$"
+        },
+        {
+          "key": "C",
+          "content": "实验②加水稀释后，$c\\{[\\mathrm{Co(H_2O)_6}]^{2+}\\}$ 降低导致平衡逆向移动"
+        },
+        {
+          "key": "D",
+          "content": "由实验③可知：$\\mathrm{Zn^{2+}}$ 络合 $\\mathrm{Cl^-}$ 能力比 $\\mathrm{Co^{2+}}$ 络合 $\\mathrm{Cl^-}$ 能力强"
+        }
+      ],
+      "score": 3,
+      "pages": [
+        5
+      ],
+      "notes": [
+        "原卷表格中“装置”列（试管示意图，标注“蓝色溶液”）与“现象”列“溶液均呈粉红色”为纵向合并单元格，已重复填入三行；装置图以文字说明转录。"
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "composite",
+      "materials": [
+        "m001",
+        "m003"
+      ],
+      "stem": "工业上利用钛与铁可以制造多种新型合金材料，广泛用于航空、船舶、医疗、储能等领域。",
+      "score": 9,
+      "pages": [
+        6
+      ],
+      "parts": [
+        {
+          "id": "p1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": "$\\mathrm{Fe^{2+}}$ 基态核外电子排布式为______。",
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "p2",
+          "label": "（2）",
+          "type": "fill_blank",
+          "stem": "尿素与氯化铁形成 $\\{\\mathrm{Fe[CO(NH_2)_2]_6}\\}\\mathrm{Cl_3}$ 配合物是一种高效有机催化剂。尿素与铁离子形成配位键时，最容易提供孤电子对的是______元素，原因是______。",
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "p3",
+          "label": "（3）",
+          "type": "fill_blank",
+          "stem": [
+            "研究表明用 $\\mathrm{TiO_2}$ 作光催化剂可将 $\\mathrm{HCN}$、$\\mathrm{CO}$、$\\mathrm{C_2H_4}$ 等氧化为 $\\mathrm{N_2}$、$\\mathrm{CO_2}$。下列说法正确的是______（选填序号）。",
+            "a. $\\mathrm{HCN}$、$\\mathrm{CO_2}$ 均为直线型分子，但分子极性不同",
+            "b. $\\mathrm{C}$、$\\mathrm{N}$、$\\mathrm{O}$ 的第一电离能依次增大",
+            "c. $\\mathrm{C_2H_4}$ 沸点比 $\\mathrm{N_2H_4}$ 低得多，主要是因为 $\\mathrm{C_2H_4}$ 分子间作用力较小"
+          ],
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "p4",
+          "label": "（4）",
+          "type": "fill_blank",
+          "stem": [
+            "$\\mathrm{Ti}$ 的某氧化物和 $\\mathrm{CaO}$ 相互作用能形成钛酸盐的晶胞结构如图所示（$\\mathrm{Ti^{4+}}$ 位于立方体的顶点，$\\mathrm{Ca^{2+}}$ 处于立方体的中心）。该晶体中，$\\mathrm{Ti^{4+}}$ 和周围______个 $\\mathrm{O^{2-}}$ 相紧邻；若该晶胞的边长为 $a\\ \\mathrm{cm}$，则晶胞的密度为______$\\mathrm{g/cm^3}$（设 $N_{\\mathrm{A}}$ 为阿佛加德罗常数）。",
+            {
+              "asset": "a010"
+            }
+          ],
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "p5",
+          "label": "（5）",
+          "type": "fill_blank",
+          "stem": "纳米晶体 $\\mathrm{Mg_2FeH_6}$ 是一种贮氢容量大、价格低廉的储氢材料。$\\mathrm{Mg_2FeH_6}$ 可由 $\\mathrm{Mg}$ 和 $\\mathrm{Fe}$ 的粉末在 $\\mathrm{H_2}$ 气氛中反应加热球磨制得，该反应分两步进行。第一步反应为 $\\mathrm{Mg+H_2=MgH_2}$，第二步反应的化学方程式为______。",
+          "pages": [
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "materials": [
+        "m001",
+        "m003"
+      ],
+      "stem": "硫化氢广泛存在于燃气及工业废气中，脱硫技术的应用既可减少空气污染又可回收硫。",
+      "score": 10,
+      "pages": [
+        7
+      ],
+      "parts": [
+        {
+          "id": "p1",
+          "label": "（1）",
+          "type": "composite",
+          "stem": [
+            "热分解法脱硫",
+            "在密闭容器中发生反应 $\\mathrm{2H_2S(g)\\rightleftharpoons S_2(g)+2H_2(g)}$，其他条件不变时，$\\mathrm{H_2S}$ 的平衡转化率随温度和压强变化如下图。",
+            {
+              "asset": "a011"
+            }
+          ],
+          "pages": [
+            7
+          ],
+          "parts": [
+            {
+              "id": "r1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "该反应平衡常数的大小 $k(T_1)$______$k(T_2)$（填“>”“<”或“=”）。",
+              "pages": [
+                7
+              ]
+            },
+            {
+              "id": "r2",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "平衡处于 M 点时，将温度降至 $T_1$，若保持 $\\mathrm{H_2S}$ 转化率不变，需______（填“增大”或“减小”）压强。",
+              "pages": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "label": "（2）",
+          "type": "composite",
+          "stem": [
+            "碱法脱硫：用 $\\mathrm{K_2CO_3}$ 溶液吸收 $\\mathrm{H_2S}$",
+            "已知氢硫酸与碳酸的电离常数如下表。",
+            {
+              "table": {
+                "header": [
+                  " ",
+                  "$K_{\\mathrm{a1}}$",
+                  "$K_{\\mathrm{a2}}$"
+                ],
+                "rows": [
+                  [
+                    "$\\mathrm{H_2S}$",
+                    "$5.7\\times10^{-8}$",
+                    "$1.2\\times10^{-15}$"
+                  ],
+                  [
+                    "$\\mathrm{H_2CO_3}$",
+                    "$4.5\\times10^{-7}$",
+                    "$4.7\\times10^{-11}$"
+                  ]
+                ]
+              }
+            }
+          ],
+          "pages": [
+            7
+          ],
+          "parts": [
+            {
+              "id": "r1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "用化学用语表示 $\\mathrm{K_2CO_3}$ 溶液显碱性的原因______。",
+              "pages": [
+                7
+              ]
+            },
+            {
+              "id": "r2",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "用过量 $\\mathrm{K_2CO_3}$ 溶液吸收 $\\mathrm{H_2S}$ 的化学方程式为______。",
+              "pages": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "label": "（3）",
+          "type": "composite",
+          "stem": [
+            "间接电解法脱硫",
+            "间接电解法脱硫示意图如下：",
+            {
+              "asset": "a012"
+            }
+          ],
+          "pages": [
+            7
+          ],
+          "parts": [
+            {
+              "id": "r1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "写出吸收反应器中发生反应的离子方程式______。",
+              "pages": [
+                7
+              ]
+            },
+            {
+              "id": "r2",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "在电解反应器中 $\\mathrm{FeCl_3}$ 再生时产率与理论值相差较大，可能的原因是______。",
+              "pages": [
+                7
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "materials": [
+        "m001",
+        "m003"
+      ],
+      "stem": [
+        "氘代药物是近年来医药领域的研究热点，它是指将药物分子上特定位点进行氘原子（D）与普通氢原子（H）替换所获得的药物。一种治疗迟发性运动障碍的氘代药物 Q 的合成路线如下所示（部分试剂及反应条件略）。",
+        {
+          "asset": "a013"
+        },
+        "资料：同位素会影响键能，一般同位素的质量数越大键能也会越大。"
+      ],
+      "score": 13,
+      "pages": [
+        8
+      ],
+      "parts": [
+        {
+          "id": "p1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": "E 中所含官能团的名称为______。",
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "p2",
+          "label": "（2）",
+          "type": "fill_blank",
+          "stem": "A→B 的反应方程式为______。",
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "p3",
+          "label": "（3）",
+          "type": "fill_blank",
+          "stem": [
+            "下列说法不正确的是______。",
+            "a. A 可形成分子内氢键",
+            "b. J 与 $\\mathrm{CH_3OH}$ 互为同系物",
+            "c. M 中存在手性碳原子",
+            "d. 氘代药物的特点之一是分子稳定性增强"
+          ],
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "p4",
+          "label": "（4）",
+          "type": "composite",
+          "stem": "已知：K→L 过程中脱去一个水分子，且形成一个含氮的六元环",
+          "pages": [
+            8
+          ],
+          "parts": [
+            {
+              "id": "r1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "L 的结构简式为______。",
+              "pages": [
+                8
+              ]
+            },
+            {
+              "id": "r2",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "上述反应中 N—H 键易断裂的原因是______。",
+              "pages": [
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "label": "（5）",
+          "type": "fill_blank",
+          "stem": [
+            "为了提高 J 的利用率，以 G 为原料，调整 Q 的合成路线如下。",
+            {
+              "asset": "a014"
+            },
+            "写出两种中间产物的结构简式，中间产物 1______；中间产物 2______。",
+            "假设每步反应的原料利用率均为 $a$，若生产相同量的 Q，调整后 J 的利用率是以前的______倍（用含 $a$ 的代数式表示）。"
+          ],
+          "pages": [
+            8
+          ],
+          "notes": [
+            "本小问原卷未给各空编号，按原排版以内容数组依序承载两处设问。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "materials": [
+        "m001",
+        "m003"
+      ],
+      "stem": [
+        "废旧锂离子电池的正极材料含钴酸锂（$\\mathrm{LiCoO_2}$）、锰酸锂（$\\mathrm{Li_2MnO_4}$）、镍酸锂（$\\mathrm{LiNiO_2}$）以及铝片、石墨粉等，某小组设计方案回收金属元素，流程如下：",
+        {
+          "asset": "a015"
+        },
+        "已知：过硫酸根离子的结构为：",
+        {
+          "asset": "a016"
+        },
+        "不同温度下碳酸锂的溶解度如下表：",
+        {
+          "table": {
+            "header": [
+              "温度（℃）",
+              "20",
+              "40",
+              "60",
+              "80",
+              "100"
+            ],
+            "rows": [
+              [
+                "溶解度（g）",
+                "1.33",
+                "1.17",
+                "1.08",
+                "0.85",
+                "0.72"
+              ]
+            ]
+          }
+        }
+      ],
+      "score": 13,
+      "pages": [
+        9
+      ],
+      "parts": [
+        {
+          "id": "p1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": "锂离子电池工作时，能量的主要转化方式为______。",
+          "pages": [
+            9
+          ]
+        },
+        {
+          "id": "p2",
+          "label": "（2）",
+          "type": "fill_blank",
+          "stem": "在废旧电池的初步处理及碱浸环节，为加快速率，除了对原料粉碎处理，还可以采用的措施有______（写出其中一种即可），步骤①发生反应的离子方程式为______。",
+          "pages": [
+            9
+          ]
+        },
+        {
+          "id": "p3",
+          "label": "（3）",
+          "type": "fill_blank",
+          "stem": "滤液 A 中的 Co、Ni、Mn 均为 +2 价，则 $\\mathrm{H_2O_2}$ 的主要作用是______。",
+          "pages": [
+            9
+          ]
+        },
+        {
+          "id": "p4",
+          "label": "（4）",
+          "type": "fill_blank",
+          "stem": "写出过程③中 $\\mathrm{Mn^{2+}}$ 发生反应的离子方程式______；步骤②中不能用盐酸酸化溶液的原因是______。",
+          "pages": [
+            9
+          ]
+        },
+        {
+          "id": "p5",
+          "label": "（5）",
+          "type": "fill_blank",
+          "stem": "滤液 C 中 $c(\\mathrm{Co^{2+}})=$______$\\mathrm{mol/L}$。（$K_{\\mathrm{sp}}[\\mathrm{Co(OH)_2}]=1.09\\times10^{-15}$）",
+          "pages": [
+            9
+          ]
+        },
+        {
+          "id": "p6",
+          "label": "（6）",
+          "type": "fill_blank",
+          "stem": "滤液 C 反应后获得碳酸锂固体的步骤主要有：______、______、洗涤、干燥。剩余液体中含有的阴离子主要有______（写离子符号）。",
+          "pages": [
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "materials": [
+        "m001",
+        "m003"
+      ],
+      "stem": "某实验小组制取少量 $\\mathrm{NaHSO_3}$ 溶液并探究其性质。",
+      "score": 13,
+      "pages": [
+        9,
+        10
+      ],
+      "parts": [
+        {
+          "id": "p1",
+          "label": "I",
+          "type": "composite",
+          "stem": [
+            "制备 $\\mathrm{NaHSO_3}$（装置如图所示）。",
+            {
+              "asset": "a017"
+            }
+          ],
+          "pages": [
+            9
+          ],
+          "parts": [
+            {
+              "id": "r1",
+              "label": "（1）",
+              "type": "fill_blank",
+              "stem": "甲中发生反应的方程式是______。",
+              "pages": [
+                10
+              ]
+            },
+            {
+              "id": "r2",
+              "label": "（2）",
+              "type": "fill_blank",
+              "stem": "证明丙中 $\\mathrm{NaOH}$ 已完全转化为 $\\mathrm{NaHSO_3}$ 的操作和现象是______。",
+              "pages": [
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "label": "（3）",
+          "type": "fill_blank",
+          "stem": [
+            "将所得 $\\mathrm{NaHSO_3}$ 溶液稀释到 $1\\ \\mathrm{mol/L}$ 后，进行实验 a 和 b。",
+            {
+              "table": {
+                "header": [
+                  "编号",
+                  "操作",
+                  "现象"
+                ],
+                "rows": [
+                  [
+                    "a",
+                    "向 $2\\ \\mathrm{mL}$ $1\\ \\mathrm{mol/L}$ $\\mathrm{NaHSO_3}$ 溶液中加入 $2\\ \\mathrm{mL}$ $1\\ \\mathrm{mol/L}$ $\\mathrm{CuSO_4}$ 溶液",
+                    "溶液变为蓝绿色，且 $3\\ \\mathrm{min}$ 内无明显变化"
+                  ],
+                  [
+                    "b",
+                    "向 $2\\ \\mathrm{mL}$ $1\\ \\mathrm{mol/L}$ $\\mathrm{NaHSO_3}$ 溶液中加入 $2\\ \\mathrm{mL}$ $1\\ \\mathrm{mol/L}$ $\\mathrm{CuCl_2}$ 溶液",
+                    "溶液变为蓝绿色，$30\\ \\mathrm{s}$ 时有无色有刺激性气味气体和白色沉淀，上层溶液变浅"
+                  ]
+                ]
+              }
+            },
+            "用蘸有碘水的淀粉试纸接近反应 b 的试管口，观察到______，证实有 $\\mathrm{SO_2}$ 生成，反应的离子方程式为______。"
+          ],
+          "pages": [
+            10
+          ],
+          "notes": [
+            "“将所得 NaHSO3 溶液稀释到 1 mol/L 后，进行实验 a 和 b”及实验 a、b 表格位于原卷（2）与（3）之间，为（3）—（5）共用，转录于（3）题干。"
+          ]
+        },
+        {
+          "id": "p3",
+          "label": "（4）",
+          "type": "composite",
+          "stem": [
+            "对实验 b 产生气体的原因进行分析，提出两种假设：",
+            "假设 1：$\\mathrm{Cu^{2+}}$ 水解使溶液中 $c(\\mathrm{H^+})$ 增大。",
+            "假设 2：$\\mathrm{Cl^-}$ 存在时，$\\mathrm{Cu^{2+}}$ 与 $\\mathrm{HSO_3^-}$ 反应生成 $\\mathrm{CuCl}$ 白色沉淀，溶液中 $c(\\mathrm{H^+})$ 增大。"
+          ],
+          "pages": [
+            10
+          ],
+          "notes": [
+            "假设 2 原卷“生成 CuCl 白色沉淀 溶液中 c(H+)增大”之间为空格，转录时补为逗号。"
+          ],
+          "parts": [
+            {
+              "id": "r1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "假设 1 不合理，实验证据是______。",
+              "pages": [
+                10
+              ]
+            },
+            {
+              "id": "r2",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "实验证实假设 2 合理，实验 b 中发生反应的离子方程式有______，$\\mathrm{H^++HSO_3^-=SO_2\\uparrow+H_2O}$。",
+              "pages": [
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "label": "（5）",
+          "type": "fill_blank",
+          "stem": [
+            "小组同学继续提出假设 3：$\\mathrm{Cl^-}$ 增强了 $\\mathrm{Cu^{2+}}$ 的氧化性，并设计原电池实验（如图所示）证明该假设。未加入 $\\mathrm{NaCl}$ 固体时，溶液无明显变化，请补全加入 $\\mathrm{NaCl}$ 固体后的实验现象______。",
+            {
+              "asset": "a018"
+            }
+          ],
+          "pages": [
+            10
+          ]
+        },
+        {
+          "id": "p5",
+          "label": "（6）",
+          "type": "fill_blank",
+          "stem": [
+            "实验室中经常用 $\\mathrm{KSCN}$ 溶液检验含 $\\mathrm{Fe^{2+}}$ 的溶液是否因氧化而变质，但是如果溶液中存在少量 $\\mathrm{Cu^{2+}}$ 时，会干扰检验结果，试分析其中的原因______。",
+            "（资料：$\\mathrm{SCN^-}$ 是一种拟卤离子，其性质与卤离子相似。）"
+          ],
+          "pages": [
+            10
+          ]
+        }
+      ]
+    }
+  ]
+}

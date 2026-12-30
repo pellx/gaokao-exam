@@ -1,0 +1,1231 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2024|一模|东城|地理|copy-01",
+    "title": "2024北京东城高三一模地理试题及答案",
+    "year": 2024,
+    "kind": "一模",
+    "subject": "地理",
+    "district": "东城",
+    "academic_year": "2023-2024"
+  },
+  "source": {
+    "file": "../../../../../raw/地理/2024/一模/geography-2024-mock1-dongcheng-copy-01.pdf",
+    "page_count": 12,
+    "sha256": "49df649c2d61b6739d238f8d970530726ff9cab53fba26be9e14681452267a36"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "已核对第1—11页文本层与页图；第12页为广告页，未转录。",
+      "选择题答案按第10页答案表拆分到各题；第16—19题答案及第20题评分标准来自第10—11页参考答案。",
+      "图1与图2、图8与图9、图14与图15为合并配图，按合并资产引用；第1页f02按页图判断为图3（候选q_hint=2不采用）。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "75474361c1789eeb60a6595a1909186b56735ad9d3b61cd81b8e2bd72c106b33",
+      "page": 1,
+      "bbox": [
+        99.7,
+        276.5,
+        495.1,
+        447.3
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "946b4900ceb1deac5f26109d98780c0a3e64b1ca57151c07d4edb1c9e67daa47",
+      "page": 1,
+      "bbox": [
+        169.4,
+        596.5,
+        425.8,
+        731.9
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "c4e4ed8ef658e3a7384b436781d32b2815b240abb27aa64ccc1c47aec7c40cfa",
+      "page": 2,
+      "bbox": [
+        53.9,
+        167.9,
+        513.2,
+        346.5
+      ]
+    },
+    "a004": {
+      "path": "assets/a004.png",
+      "kind": "image",
+      "sha256": "09e83b927c64f6fe4536bad0cc0a11a4185006e03c0cb427fe707fa61de26538",
+      "page": 2,
+      "bbox": [
+        112.4,
+        495.5,
+        482.4,
+        656.0
+      ]
+    },
+    "a005": {
+      "path": "assets/a005.png",
+      "kind": "image",
+      "sha256": "3d1aff4606cc8c0b15451c53a28e7d765e8ca98b2122a08bd43c793e7cd912f2",
+      "page": 3,
+      "bbox": [
+        140.7,
+        45.4,
+        454.6,
+        247.4
+      ]
+    },
+    "a006": {
+      "path": "assets/a006.png",
+      "kind": "image",
+      "sha256": "57556861a0b97c3561fc57f5a8b8fb12b099da630ad9c2ed55f1d229f6fa849f",
+      "page": 3,
+      "bbox": [
+        53.9,
+        396.9,
+        447.8,
+        548.5
+      ]
+    },
+    "a007": {
+      "path": "assets/a007.png",
+      "kind": "image",
+      "sha256": "fa96481274070346437d65e9ba1eec2a09018ea198ad7bfa9e9c23235e9aa774",
+      "page": 4,
+      "bbox": [
+        53.9,
+        45.4,
+        482.2,
+        245.1
+      ]
+    },
+    "a008": {
+      "path": "assets/a008.png",
+      "kind": "image",
+      "sha256": "c267b0f0850e1b9c6f56b0bed947a79697407f17fdb896e070cd74a80a0b6751",
+      "page": 4,
+      "bbox": [
+        133.2,
+        578.7,
+        462.1,
+        744.5
+      ]
+    },
+    "a009": {
+      "path": "assets/a009.png",
+      "kind": "image",
+      "sha256": "2c1ae6a915335396c5f6725b6726b63119e7405c8f54a8e2acd0cc9d59d1a114",
+      "page": 5,
+      "bbox": [
+        147.7,
+        229.2,
+        447.1,
+        403.6
+      ]
+    },
+    "a010": {
+      "path": "assets/a010.png",
+      "kind": "image",
+      "sha256": "de560b2ac3838bef5bac25426b192b123d7f96156871b995163fc76ca3b6c3ad",
+      "page": 6,
+      "bbox": [
+        62.6,
+        86.2,
+        532.6,
+        454.4
+      ]
+    },
+    "a011": {
+      "path": "assets/a011.png",
+      "kind": "image",
+      "sha256": "ed7787542933dcf1ab16621866464ec64f33f8a582417354a1e2073125e86fd5",
+      "page": 6,
+      "bbox": [
+        63.5,
+        608.9,
+        164.5,
+        669.9
+      ]
+    },
+    "a012": {
+      "path": "assets/a012.png",
+      "kind": "image",
+      "sha256": "bd58a155fdc2c4618e4b6b514e26080e496c6834e935cd62e5723be0971301f2",
+      "page": 7,
+      "bbox": [
+        225.7,
+        147.5,
+        369.0,
+        421.9
+      ]
+    },
+    "a013": {
+      "path": "assets/a013.png",
+      "kind": "image",
+      "sha256": "2be15d7d546357a82f18adab74a094bce9cce874e09d3d04be1b1c7b05858ac8",
+      "page": 8,
+      "bbox": [
+        114.7,
+        108.2,
+        480.6,
+        334.9
+      ]
+    },
+    "a014": {
+      "path": "assets/a014.png",
+      "kind": "image",
+      "sha256": "3369cb37252414d1786233f9b90b16ee7ae6ce1b163e11f5be10ad381f5c9ea0",
+      "page": 9,
+      "bbox": [
+        139.5,
+        45.2,
+        457.5,
+        221.1
+      ]
+    }
+  },
+  "materials": {
+    "m01": {
+      "kind": "data",
+      "content": [
+        "位于广东省汕头市的南澳岛海岸多为岩石陡岸，岛上的“自然之门”是我国北回归线标志塔之一。图1为南澳岛示意图，图2为“自然之门”景观图。读图，回答第1、2题。",
+        {
+          "asset": "a001",
+          "caption": "图1、图2"
+        }
+      ]
+    },
+    "m02": {
+      "kind": "data",
+      "content": [
+        "“透风”是明清宫廷建筑中常见的建筑设置，图3为故宫博物院大殿墙体“透风”设置示意图。读图，回答第3题。",
+        {
+          "asset": "a002",
+          "caption": "图3"
+        }
+      ]
+    },
+    "m03": {
+      "kind": "data",
+      "content": [
+        "热带气旋“弗雷迪”入选2023年国外十大天气气候事件。图4为“弗雷迪”移动路径示意图。读图，回答第4、5题。",
+        {
+          "asset": "a003",
+          "caption": "图4"
+        }
+      ]
+    },
+    "m04": {
+      "kind": "data",
+      "content": [
+        "图5为我国某地地质剖面示意图。读图，回答第6题。",
+        {
+          "asset": "a004",
+          "caption": "图5"
+        }
+      ]
+    },
+    "m05": {
+      "kind": "data",
+      "content": [
+        "图6示意我国某山地植被随海拔的分布格局。读图，回答第7、8题。",
+        {
+          "asset": "a005",
+          "caption": "图6"
+        }
+      ]
+    },
+    "m06": {
+      "kind": "data",
+      "content": [
+        "出租车需求与人类活动有着密切的关系。图7为我国某市不同区域出租车信息统计图。读图，回答第9、10题。",
+        {
+          "asset": "a006",
+          "caption": "图7"
+        }
+      ]
+    },
+    "m07": {
+      "kind": "data",
+      "content": [
+        "玻利维亚拉巴斯市的中心地区地势平坦，主要为办公区和商业区，四周山坡为居住区，当地居民使用缆车通勤。图8为玻利维亚地图，图9为拉巴斯市缆车景观图。读图，回答第11~13题。",
+        {
+          "asset": "a007",
+          "caption": "图8、图9"
+        }
+      ]
+    },
+    "m08": {
+      "kind": "data",
+      "content": [
+        "“小巨人”企业是在各自产品领域逐渐形成优势和规模的企业，能够为大企业、大项目提供关键零部件、元器件和配套产品。表1为我国“小巨人”企业数量前十省区数据统计表(2023年)，图10为我国“小巨人”企业行业统计图。读图，回答第14、15题。",
+        {
+          "table": {
+            "caption": "表1",
+            "header": [
+              "省级行政区",
+              "粤",
+              "苏",
+              "浙",
+              "鲁",
+              "京",
+              "沪",
+              "鄂",
+              "皖",
+              "湘",
+              "川"
+            ],
+            "rows": [
+              [
+                "“小巨人”企业数量(家)",
+                "1539",
+                "1509",
+                "1460",
+                "1068",
+                "840",
+                "713",
+                "701",
+                "617",
+                "522",
+                "454"
+              ]
+            ]
+          }
+        },
+        {
+          "asset": "a008",
+          "caption": "图10"
+        }
+      ]
+    },
+    "m09": {
+      "kind": "data",
+      "content": [
+        "妫水河流域位于北京市延庆区，是北京市重要水源涵养区和生态屏障地。图11为妫水河流域示意图。",
+        {
+          "asset": "a009",
+          "caption": "图11"
+        },
+        "土地资源调查对区域发展有重要意义。表2为妫水河流域1995、2018年部分土地利用类型面积统计数据。",
+        {
+          "table": {
+            "caption": "表2",
+            "header": [
+              "年份",
+              "耕地",
+              "林地",
+              "草地",
+              "水域",
+              "建设用地"
+            ],
+            "rows": [
+              [
+                "1995",
+                "353",
+                "510",
+                "94.2",
+                "58.9",
+                "44.2"
+              ],
+              [
+                "2018",
+                "407",
+                "441",
+                "84.2",
+                "19",
+                "99.8"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    "m10": {
+      "kind": "data",
+      "content": [
+        "活动一 分析案例，认识不同区域土壤肥力差异",
+        "同学们查找了黑龙江省望奎县和云南省昆明市东川区土壤的相关资料，发现望奎县土壤肥力高于东川区。图12为某同学制作的相关资料卡片。",
+        {
+          "asset": "a010",
+          "caption": "图12"
+        },
+        "活动二 模拟实验，探究土壤的形成因素",
+        "同学们进行了土壤模拟实验，表3为土壤模拟实验报告(部分)。",
+        {
+          "asset": "a011",
+          "caption": "表3实验照片"
+        },
+        {
+          "table": {
+            "caption": "表3",
+            "header": [
+              "实验照片",
+              "实验过程",
+              "实验目的",
+              "预期结果分析"
+            ],
+            "rows": [
+              [
+                "实验照片（见上）",
+                "1.取两份相同的土壤样本(180克)，其中一份放入30克剪碎的枯枝落叶；2.两份土壤样本各浇入100毫升水，表层搅拌均匀，盖上保鲜膜；3.将两份土壤样本同时放入38 ℃恒温箱，连续观察记录20天的变化。",
+                "______",
+                "______"
+              ]
+            ]
+          }
+        },
+        "活动三 依据土壤形成因素，解密土壤养护技术",
+        "同学们了解到，秸秆覆盖还田和免耕播种技术是指秋天收获后，将秸秆均匀覆盖在农田上，春播时不用翻耕，播种机直接在农田上播种的农业耕作技术。"
+      ]
+    },
+    "m11": {
+      "kind": "data",
+      "content": [
+        {
+          "asset": "a012",
+          "caption": "图13"
+        }
+      ]
+    },
+    "m12": {
+      "kind": "data",
+      "content": [
+        {
+          "asset": "a013",
+          "caption": "图14、图15"
+        }
+      ]
+    },
+    "m13": {
+      "kind": "data",
+      "content": [
+        {
+          "asset": "a014",
+          "caption": "图16"
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "南澳岛",
+      "options": [
+        {
+          "key": "A",
+          "content": "纬度低，正午太阳位于正南方"
+        },
+        {
+          "key": "B",
+          "content": "年降水总量大，季节分配均匀"
+        },
+        {
+          "key": "C",
+          "content": "河流众多，内河航运比较发达"
+        },
+        {
+          "key": "D",
+          "content": "低山丘陵为主，海岸地貌发育"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 3,
+      "materials": [
+        "m01"
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "图2所示时刻大约为",
+      "options": [
+        {
+          "key": "A",
+          "content": "4时"
+        },
+        {
+          "key": "B",
+          "content": "10时"
+        },
+        {
+          "key": "C",
+          "content": "14时"
+        },
+        {
+          "key": "D",
+          "content": "16时"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 3,
+      "materials": [
+        "m01"
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "“透风”设置主要利用的原理及作用分别是",
+      "options": [
+        {
+          "key": "A",
+          "content": "大气热量平衡 提高大殿内冬季温度"
+        },
+        {
+          "key": "B",
+          "content": "大气保温作用 增加大殿内光照面积"
+        },
+        {
+          "key": "C",
+          "content": "大气热力环流 减少墙体内木柱糟损"
+        },
+        {
+          "key": "D",
+          "content": "大气削弱作用 降低墙体内空气密度"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 3,
+      "materials": [
+        "m02"
+      ],
+      "pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "热带气旋“弗雷迪”",
+      "options": [
+        {
+          "key": "A",
+          "content": "生成于南印度洋东部的热带洋面"
+        },
+        {
+          "key": "B",
+          "content": "逆时针旋转，中心气流辐合上升"
+        },
+        {
+          "key": "C",
+          "content": "受南赤道暖流推动不断向西运动"
+        },
+        {
+          "key": "D",
+          "content": "2月19日势力最强，之后逐渐减弱"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 3,
+      "materials": [
+        "m03"
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": "图示天气系统",
+      "options": [
+        {
+          "key": "A",
+          "content": "标志着澳大利亚进入水循环活跃季节"
+        },
+        {
+          "key": "B",
+          "content": "引发马达加斯加滑坡、泥石流灾害"
+        },
+        {
+          "key": "C",
+          "content": "加快了大洋洲到非洲船只航行速度"
+        },
+        {
+          "key": "D",
+          "content": "导致马拉维遭受了风暴潮灾害袭击"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 3,
+      "materials": [
+        "m03"
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": "图中",
+      "options": [
+        {
+          "key": "A",
+          "content": "甲处地表喀斯特地貌广泛发育"
+        },
+        {
+          "key": "B",
+          "content": "乙处山峰因火山喷发形成"
+        },
+        {
+          "key": "C",
+          "content": "丙处断层发生在砂岩形成之后"
+        },
+        {
+          "key": "D",
+          "content": "丁处物质直接来源于地幔"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 3,
+      "materials": [
+        "m04"
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": "图中山地",
+      "options": [
+        {
+          "key": "A",
+          "content": "森林上界大致位于2800米处"
+        },
+        {
+          "key": "B",
+          "content": "高山草甸占比高、面积广"
+        },
+        {
+          "key": "C",
+          "content": "随海拔升高阔叶林比重降低"
+        },
+        {
+          "key": "D",
+          "content": "形成“一山有四季”景观"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 3,
+      "materials": [
+        "m05"
+      ],
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": "该山地最可能为",
+      "options": [
+        {
+          "key": "A",
+          "content": "天山"
+        },
+        {
+          "key": "B",
+          "content": "太行山"
+        },
+        {
+          "key": "C",
+          "content": "武夷山"
+        },
+        {
+          "key": "D",
+          "content": "横断山"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 3,
+      "materials": [
+        "m05"
+      ],
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": "该市各区域出租车",
+      "options": [
+        {
+          "key": "A",
+          "content": "出行总量大致相当"
+        },
+        {
+          "key": "B",
+          "content": "出发的时间集中在上午"
+        },
+        {
+          "key": "C",
+          "content": "2-4时出发和到达量较少"
+        },
+        {
+          "key": "D",
+          "content": "出发量和到达量有一致性"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 3,
+      "materials": [
+        "m06"
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": "①②③所属功能区分别是",
+      "options": [
+        {
+          "key": "A",
+          "content": "居住区 工业区 商业区"
+        },
+        {
+          "key": "B",
+          "content": "工业区 商业区 居住区"
+        },
+        {
+          "key": "C",
+          "content": "商业区 居住区 工业区"
+        },
+        {
+          "key": "D",
+          "content": "工业区 居住区 商业区"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 3,
+      "materials": [
+        "m06"
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "single_choice",
+      "stem": "玻利维亚",
+      "options": [
+        {
+          "key": "A",
+          "content": "地处信风带，降水西多东少"
+        },
+        {
+          "key": "B",
+          "content": "位于板块张裂区，地壳运动活跃"
+        },
+        {
+          "key": "C",
+          "content": "东高西低，河流自东向西流"
+        },
+        {
+          "key": "D",
+          "content": "东北部地区气温高，有森林分布"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 3,
+      "materials": [
+        "m07"
+      ],
+      "pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "single_choice",
+      "stem": "玻利维亚的城市",
+      "options": [
+        {
+          "key": "A",
+          "content": "数量较多，分布均匀"
+        },
+        {
+          "key": "B",
+          "content": "高纬度多，低纬度少"
+        },
+        {
+          "key": "C",
+          "content": "沿海较多，内陆较少"
+        },
+        {
+          "key": "D",
+          "content": "山区较多，平原较少"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 3,
+      "materials": [
+        "m07"
+      ],
+      "pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "single_choice",
+      "stem": "拉巴斯市居民使用缆车通勤的主要原因有\n①地势起伏较大，地面交通不便 ②缆车运行速度快，灵活性强\n③减少机动车通行，缓解热岛效应 ④直达市中心，缩短通勤时间",
+      "options": [
+        {
+          "key": "A",
+          "content": "①②"
+        },
+        {
+          "key": "B",
+          "content": "①④"
+        },
+        {
+          "key": "C",
+          "content": "②③"
+        },
+        {
+          "key": "D",
+          "content": "②④"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 3,
+      "materials": [
+        "m07"
+      ],
+      "pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "single_choice",
+      "stem": "我国“小巨人”企业",
+      "options": [
+        {
+          "key": "A",
+          "content": "大多分布在内陆地区"
+        },
+        {
+          "key": "B",
+          "content": "高新技术服务业占比最高"
+        },
+        {
+          "key": "C",
+          "content": "生产规模大，研发费用高"
+        },
+        {
+          "key": "D",
+          "content": "专业化程度高，创新能力较强"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 3,
+      "materials": [
+        "m08"
+      ],
+      "pages": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "single_choice",
+      "stem": "江苏省“小巨人”企业制造业占比高、发展快的主要优势条件是",
+      "options": [
+        {
+          "key": "A",
+          "content": "产业基础好"
+        },
+        {
+          "key": "B",
+          "content": "后备土地多"
+        },
+        {
+          "key": "C",
+          "content": "劳动力丰富"
+        },
+        {
+          "key": "D",
+          "content": "能源丰富"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 3,
+      "materials": [
+        "m08"
+      ],
+      "pages": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "stem": "阅读图文资料，回答下列问题。",
+      "score": 13,
+      "materials": [
+        "m09"
+      ],
+      "pages": [
+        5
+      ],
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "(1)",
+          "type": "short_answer",
+          "stem": "绘制1995、2018年妫水河流域不同土地利用类型面积统计图，说出其土地利用变化特点。",
+          "answer": {
+            "source": "question_document",
+            "content": "绘图略。1995-2018年，妫水河流域各类土地面积均有变化，耕地、建设用地面积增加，林地、草地、水域面积减少，水域、建设用地面积变化幅度大。"
+          },
+          "score": 6,
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q016_2",
+          "label": "(2)",
+          "type": "short_answer",
+          "stem": "为了践行“山水林田湖草沙生命共同体”的理念，当地政府进行了生态环境修复。结合不同土地利用面积变化特点，列举妫水河流域生态环境修复的具体措施。",
+          "answer": {
+            "source": "question_document",
+            "content": "退耕还林还草；增加水域面积；控制建设用地规模等。"
+          },
+          "score": 3,
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "q016_3",
+          "label": "(3)",
+          "type": "short_answer",
+          "stem": "近年来，妫水河流域建立了“妫水农耕”优质农产品联盟，聚焦有机蔬菜、鲜食玉米、葡萄和苹果等特色产业，形成了品牌效应。阐述妫水河流域农产品种类多、品质好的自然条件。",
+          "answer": {
+            "source": "question_document",
+            "content": "种类多的条件：地形类型多样，土地利用类型多样，农业类型多样。品质好的条件：总体海拔较高，气温较低，病虫害少；河谷地区，土壤肥沃；植被覆盖率高，环境质量好等。"
+          },
+          "score": 4,
+          "pages": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "stem": "某中学地理兴趣小组的同学开展了土壤主题学习探究活动。阅读图文资料，回答下列问题。",
+      "score": 12,
+      "materials": [
+        "m10"
+      ],
+      "pages": [
+        5,
+        6,
+        7
+      ],
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "(1)",
+          "type": "short_answer",
+          "stem": "从气候、地形角度分析望奎县土壤肥力高于东川区的原因。",
+          "answer": {
+            "source": "question_document",
+            "content": "望奎县比东川区年均温低，分解作用缓慢，有利于有机质积累；望奎县比东川区降水量小，淋溶作用弱，土壤养分流失少；望奎县比东川区地势平坦，水土流失较少等。"
+          },
+          "score": 6,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q017_2",
+          "label": "(2)",
+          "type": "short_answer",
+          "stem": "填写实验目的和预期结果分析，完善实验报告。",
+          "answer": {
+            "source": "question_document",
+            "content": "实验目的：主要探究生物对土壤形成的影响。预期结果分析：在其他因素相同情况下，枯枝落叶多，土壤的有机质来源丰富，影响土壤有机质含量。"
+          },
+          "score": 3,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "q017_3",
+          "label": "(3)",
+          "type": "short_answer",
+          "stem": "说明秸秆覆盖还田和免耕播种技术对养护土壤的作用。",
+          "answer": {
+            "source": "question_document",
+            "content": "秸秆还田，使土壤有机质含量增加；减少蒸发，增加土壤水分；保护土壤免受风蚀和水蚀，减少养分流失等。"
+          },
+          "score": 3,
+          "pages": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "stem": "越南是东南亚重要国家。读图13，回答下列问题。",
+      "score": 10,
+      "materials": [
+        "m11"
+      ],
+      "pages": [
+        7
+      ],
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "(1)",
+          "type": "short_answer",
+          "stem": "评价地理位置对越南经济发展的影响。",
+          "answer": {
+            "source": "question_document",
+            "content": "优越性：低纬度，热量丰富，利于发展农业；邻国多，便于发展国际贸易；东部临海，海岸线长，海洋资源丰富，利于发展海洋渔业、旅游业、海洋运输业等。局限性：南北纬度跨度大，不利于南北方的联系；低纬度太平洋沿岸，台风等自然灾害多发，经济损失大等。"
+          },
+          "score": 6,
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "q018_2",
+          "label": "(2)",
+          "type": "short_answer",
+          "stem": "胡志明市人口近千万，是越南第一大城市、南方重要交通枢纽，拥有最大的内河港口和国际航空港。目前，该市已成为全国领先的经济、文化、教育中心，并逐步发展成为东南亚地区现代化的城市。随着当地工业园区从传统模式转为生态和高技术模式，一些劳动密集型及容易造成环境污染的企业正逐渐转移出胡志明市。从空间组织的视角，说明胡志明市的城市辐射功能。",
+          "answer": {
+            "source": "question_document",
+            "content": "区域内核心城市，辐射带动能力强；交通通达度较高，通过人流、物流、信息流联系国内其他区域，带动全国经济、文化发展；通过劳动密集型产业转移，带动周边城市发展等。"
+          },
+          "score": 4,
+          "pages": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "stem": "M地被称为北半球陆地上的“极寒之地”，最低气温甚至能达到−71℃。房屋建筑为木质结构，底部有木桩支撑(图14)。图15为M地位置示意图。阅读图文资料，回答下列问题。",
+      "score": 13,
+      "materials": [
+        "m12"
+      ],
+      "pages": [
+        8
+      ],
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "(1)",
+          "type": "short_answer",
+          "stem": "说明M地成为北半球陆地上“极寒之地”的原因。",
+          "answer": {
+            "source": "question_document",
+            "content": "位于北纬60度以北，纬度高，太阳辐射弱，获得热量少；北低南高，北方来的冷空气易聚集等。"
+          },
+          "score": 4,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q019_2",
+          "label": "(2)",
+          "type": "short_answer",
+          "stem": "分析M地房屋建筑与地理环境的适应性。",
+          "answer": {
+            "source": "question_document",
+            "content": "亚寒带森林资源丰富，就地取材；建在木桩上，防止屋内热气融化冻土地基，造成房屋倒塌；屋顶倾角较大，便于积雪滑落；窗户较小，减少冷空气进入等。"
+          },
+          "score": 4,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q019_3",
+          "label": "(3)",
+          "type": "short_answer",
+          "stem": "驯鹿冬季不能长期食用干草，需要摄入新鲜苔藓维持营养。M地职业驯鹿人养殖的驯鹿通常在千头以上，由于冬季附近无法满足驯鹿大量苔藓需求，他们入冬远离村子放牧，开春融雪时返回。概述M地职业驯鹿人放牧的特点。",
+          "answer": {
+            "source": "question_document",
+            "content": "春夏季近，入冬后远，有明显的季节性空间移动等。"
+          },
+          "score": 2,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": "q019_4",
+          "label": "(4)",
+          "type": "short_answer",
+          "stem": "据报道，2023年7月3日是地球上有记录以来最热的一天，M地当天也创下了史上最高温纪录，达到32℃，超过了1949年所记录的30.5℃。专家称，气候变化会给该地造成极大的影响。简述气候变化可能给M地带来的影响。",
+          "answer": {
+            "source": "question_document",
+            "content": "气温升高，冻土融化，建筑、交通等基础设施损坏；食物来源与农业生产等受影响；极端天气增多引发自然灾害等。"
+          },
+          "score": 3,
+          "pages": [
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "short_answer",
+      "stem": "强烈地震发生时地下水丰富的地区可能会出现“砂涌”，给人类带来灾难。图16为“砂涌”构造模式及形成过程示意图。阅读图文材料，回答下列问题。\n结合图文资料写一段科普宣传材料，用于提高公众对地震“砂涌”的认识。（提示：从形成过程、危害、应对措施等角度展开说明）",
+      "answer": {
+        "source": "question_document",
+        "content": "评分标准：\n水平4（6～7分）：有总观点，论证角度多样。表达逻辑严谨，条理清晰，地理术语准确。\n水平3（4～5分）：论证角度较为多样。表达逻辑较清晰，地理术语较为准确。\n水平2（2～3分）：无观点或观点错误，论证角度较为单一。表达有一定逻辑，能适当引用地理术语。\n水平1（0～1分）：无观点或观点错误，基本没有论证过程。地理术语有错误，表达逻辑较为混乱。"
+      },
+      "score": 7,
+      "materials": [
+        "m13"
+      ],
+      "pages": [
+        8,
+        9
+      ]
+    }
+  ]
+}

@@ -1,0 +1,683 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2025|一模|通州|数学|",
+    "title": "2025北京通州区高三一模数学试题及答案",
+    "year": 2025,
+    "kind": "一模",
+    "subject": "数学",
+    "district": "通州",
+    "academic_year": "2024-2025"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2025/一模/math-2025-mock1-tongzhou.pdf",
+    "page_count": 5,
+    "sha256": "56f9235d3ea6eb00b3f90040411e3a0f62f8edf1cf4b9bd79cb1ba18012ef99d"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "实际核对第1—4页试题与页图；原卷标明共4页，PDF第5页为机构介绍及二维码广告页，未转录。",
+      "本卷清单未提供答案来源，原卷第1—4页亦未见集中答案或解析，故未写入答案字段。",
+      "第18题评分表按第3页页图逐格核对；第9、17题配图分别按第2、3页页图引用候选图块。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "d616b2af82ac8cb9089117db387ecd5ca251f16dec5ada1135c864dcb8bcaebb",
+      "page": 2,
+      "bbox": [
+        178.2,
+        150.5,
+        244.7,
+        224.9
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "dceeff62356c24f471912ba6ebe792964cc9162eea57447b30f6721151fd1866",
+      "page": 2,
+      "bbox": [
+        312.9,
+        113.1,
+        427.1,
+        225.2
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "c0caf44856f0992174601bbc30e05e34432d59ad8df50943e77e6fdde4c637f5",
+      "page": 3,
+      "bbox": [
+        267.7,
+        382.9,
+        381.8,
+        488.5
+      ]
+    },
+    "a004": {
+      "path": "assets/a004.png",
+      "kind": "image",
+      "sha256": "e58f251b61b4e6ea1d771053a0f7c29ae40dc7ba629d2862b6fbe0c878f0f0ab",
+      "page": 3,
+      "bbox": [
+        409.2,
+        389.1,
+        544.6,
+        485.8
+      ]
+    }
+  },
+  "materials": {},
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "已知全集为 $\\mathbf{R}$，集合 $A=\\{x\\mid -1\\le x\\le 2\\}$，$B=\\{x\\mid x>0\\}$，则 $(\\complement_{\\mathbf{R}}A)\\cap B=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\{x\\mid x<-1\\}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\{x\\mid x>2\\}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\{x\\mid -1\\le x\\le 0\\}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\{x\\mid 0<x\\le 2\\}$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": "已知复数 $z=\\frac{2i}{1+i}$，则 $z$ 的共轭复数 $\\overline{z}=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-1-i$"
+        },
+        {
+          "key": "B",
+          "content": "$-1+i$"
+        },
+        {
+          "key": "C",
+          "content": "$1-i$"
+        },
+        {
+          "key": "D",
+          "content": "$1+i$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "在 $(2x^2-\\frac{1}{x})^5$ 的展开式中，$x$ 的系数为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-40$"
+        },
+        {
+          "key": "B",
+          "content": "$-32$"
+        },
+        {
+          "key": "C",
+          "content": "$32$"
+        },
+        {
+          "key": "D",
+          "content": "$40$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "已知等差数列 $\\{a_n\\}$ 满足：$a_5-2a_3=1$，且 $a_2=0$，则 $a_{2025}=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$2026$"
+        },
+        {
+          "key": "B",
+          "content": "$2025$"
+        },
+        {
+          "key": "C",
+          "content": "$2024$"
+        },
+        {
+          "key": "D",
+          "content": "$2023$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": "已知点 $F$ 为抛物线 $y^2=4x$ 的焦点，过点 $F$ 且倾斜角为 $\\frac{\\pi}{3}$ 的直线与抛物线交于 $A,B$ 两点，则 $|AB|$ 等于",
+      "options": [
+        {
+          "key": "A",
+          "content": "$16$"
+        },
+        {
+          "key": "B",
+          "content": "$6$"
+        },
+        {
+          "key": "C",
+          "content": "$\\frac{16}{3}$"
+        },
+        {
+          "key": "D",
+          "content": "$4$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": "若点 $A(1,0)$ 关于直线 $y=kx+b$ 的对称点在圆 $(x-2)^2+y^2=1$ 上，则 $k,b$ 的一组取值为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$k=2,b=-2$"
+        },
+        {
+          "key": "B",
+          "content": "$k=\\frac{1}{3},b=-1$"
+        },
+        {
+          "key": "C",
+          "content": "$k=1,b=2$"
+        },
+        {
+          "key": "D",
+          "content": "$k=1,b=-2$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": "“$x>2$”是“$\\log_2(x+1)>2-x$”的",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": "已知函数 $f(x)=\\frac{1}{2}x^2+\\cos x$，则 $f(-2),f(3),f(\\pi)$ 的大小关系是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$f(-2)<f(3)<f(\\pi)$"
+        },
+        {
+          "key": "B",
+          "content": "$f(\\pi)<f(3)<f(-2)$"
+        },
+        {
+          "key": "C",
+          "content": "$f(3)<f(-2)<f(\\pi)$"
+        },
+        {
+          "key": "D",
+          "content": "$f(-2)<f(\\pi)<f(3)$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": [
+        "经过科学实验证明，甲烷分子的结构是正四面体结构（图1），碳原子位于正四面体的中心（到四个顶点距离相等），四个氢原子分别位于正四面体的四个顶点上，抽象成数学模型为正四面体 $ABCD$，$O$ 为正四面体的中心，如图2所示，则角 $AOB$ 的余弦值为",
+        {
+          "asset": "a001",
+          "caption": "图1"
+        },
+        {
+          "asset": "a002",
+          "caption": "图2"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "$-\\frac{1}{2}$"
+        },
+        {
+          "key": "B",
+          "content": "$-\\frac{1}{3}$"
+        },
+        {
+          "key": "C",
+          "content": "$-\\frac{11}{32}$"
+        },
+        {
+          "key": "D",
+          "content": "$-\\frac{\\sqrt{6}}{6}$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": "已知平面向量 $\\boldsymbol{a}=(1,0)$，$\\boldsymbol{b}=(0,1)$，若 $\\boldsymbol{c}$ 满足 $\\boldsymbol{b}\\cdot(\\boldsymbol{c}-\\boldsymbol{b})=0$，设 $\\boldsymbol{c}$ 与 $\\boldsymbol{c}-\\boldsymbol{a}$ 夹角为 $\\theta$，则 $\\cos\\theta$",
+      "options": [
+        {
+          "key": "A",
+          "content": "有最大值为 $\\frac{3}{5}$"
+        },
+        {
+          "key": "B",
+          "content": "有最大值为 $\\frac{\\sqrt{2}}{2}$"
+        },
+        {
+          "key": "C",
+          "content": "有最小值为 $\\frac{3}{5}$"
+        },
+        {
+          "key": "D",
+          "content": "有最小值为 $\\frac{\\sqrt{2}}{2}$"
+        }
+      ],
+      "score": 4,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "fill_blank",
+      "stem": "双曲线 $\\frac{x^2}{3}-y^2=1$ 的渐近线方程为 ______．",
+      "score": 5,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "fill_blank",
+      "stem": "在 $\\triangle ABC$ 中，已知 $a=7,c=5,C=\\frac{\\pi}{4}$，则 $\\cos 2A=$ ______．",
+      "score": 5,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "fill_blank",
+      "stem": "设某死亡生物经过 $t$ 年后，其机体内碳14所剩的质量 $C(t)=C_0\\left(\\frac{1}{2}\\right)^{\\frac{t}{5730}}$（$C_0$ 为碳14的初始质量）．当该死亡生物经过 $11460$ 年，其机体内碳14所剩质量与原有质量的比值为 ______；当其机体内碳14所剩质量与原有质量的比值为 $\\frac{\\sqrt{2}}{4}$，则 $t=$ ______．",
+      "score": 5,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "fill_blank",
+      "stem": "设 $a>0$，函数 $f(x)=\\begin{cases}x^2-a,&0\\le x<a,\\\\ \\sqrt{x^2-a^2},&x\\ge a,\\end{cases}$ 若 $y=f(x)$ 为单调函数，则 $a$ 的一个取值为 ______；若 $g(x)=f(x)-x+a$ 有三个零点，则实数 $a$ 的取值范围是 ______．",
+      "score": 5,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "fill_blank",
+      "stem": "已知点 $P(x,y)$ 是曲线 $C:x^2+y^2=1+|xy|$ 上任意一点，有以下四个结论：①曲线 $C$ 既是中心对称图形又是轴对称图形；②$-1\\le x\\le 1$，$-1\\le y\\le 1$；③点 $P$ 到坐标原点距离的最大值为 $\\sqrt{2}$；④曲线 $C$ 所围成封闭区域的面积大于 $4$．其中正确结论的序号是 ______．",
+      "score": 5,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "stem": "设函数 $f(x)=2\\sin(\\omega x+\\varphi)$（$\\omega>0$，$|\\varphi|<\\frac{\\pi}{2}$）．",
+      "score": 13,
+      "pages": [
+        3
+      ],
+      "parts": [
+        {
+          "id": "q016-1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "若 $f(0)=-1$，求 $\\varphi$ 的值．",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q016-2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "已知 $f(x)$ 在区间 $[-\\frac{\\pi}{6},\\frac{5\\pi}{6}]$ 上单调递增，$f(\\frac{5\\pi}{6})=2$，再从条件①、条件②、条件③这三个条件中选择一个作为已知，使函数 $f(x)$ 存在，求 $\\omega,\\varphi$ 的值．条件①：$f(x)$ 在区间 $[-\\frac{2\\pi}{3},-\\frac{\\pi}{6}]$ 上单调递减；条件②：$f(\\frac{\\pi}{6})=2\\sqrt{2}$；条件③：$x=-\\frac{\\pi}{6}$ 为函数 $f(x)$ 图象的一条对称轴．注：如果选择的条件不符合要求，第（2）问得0分；如果选择多个符合要求的条件分别解答，按第一个解答计分．",
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "stem": [
+        "如图1，将边长为2的正六边形 $ABCDEF$ 沿 $AD$ 翻折，使平面 $ADE_1F_1$ 与平面 $ABCD$ 垂直，如图2．点 $M$ 在线段 $AD$ 上，$CD\\parallel$ 平面 $BMF_1$．",
+        {
+          "asset": "a003",
+          "caption": "图1"
+        },
+        {
+          "asset": "a004",
+          "caption": "图2"
+        }
+      ],
+      "score": 14,
+      "pages": [
+        3
+      ],
+      "parts": [
+        {
+          "id": "q017-1",
+          "label": "（Ⅰ）",
+          "type": "proof",
+          "stem": "证明：$M$ 为线段 $AD$ 中点；",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q017-2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "求二面角 $F_1-BM-D$ 的余弦值．",
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "stem": [
+        "某艺术研究中心对春节档6部影片观众满意度进行调查，评分如下：",
+        {
+          "table": {
+            "caption": "春节档6部影片观众满意度评分",
+            "header": [
+              "______",
+              "第一部",
+              "第二部",
+              "第三部",
+              "第四部",
+              "第五部",
+              "第六部"
+            ],
+            "rows": [
+              [
+                "普通观众评分",
+                "87.2",
+                "85.4",
+                "84.9",
+                "84.9",
+                "84.7",
+                "83.6"
+              ],
+              [
+                "专业观众评分",
+                "88.7",
+                "80.0",
+                "81.6",
+                "77.4",
+                "76.1",
+                "72.2"
+              ]
+            ]
+          }
+        }
+      ],
+      "score": 13,
+      "pages": [
+        3
+      ],
+      "parts": [
+        {
+          "id": "q018-1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "从这6部影片中随机选取1部，恰好选到普通观众评分与专业观众评分都低于85分的影片的概率；",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "q018-2",
+          "label": "（Ⅱ）",
+          "type": "composite",
+          "stem": "现有4名观众，每位观众从这6部影片中各随机选取1部观看．",
+          "pages": [
+            3
+          ],
+          "parts": [
+            {
+              "id": "q018-2-1",
+              "label": "（ⅰ）",
+              "type": "calculation",
+              "stem": "若不同观众可选相同影片（假设每位观众的选择相互独立），记 $X$ 为选到普通观众评分与专业观众评分都低于85分的影片的人数，求 $X$ 的分布列及数学期望 $E(X)$．",
+              "pages": [
+                3
+              ]
+            },
+            {
+              "id": "q018-2-2",
+              "label": "（ⅱ）",
+              "type": "calculation",
+              "stem": "若任意2名观众不能选看相同影片，记 $Y$ 为选到普通观众评分与专业观众评分都低于85分的影片的人数，试比较这种情况下数学期望 $E(Y)$ 与（ⅰ）中 $E(X)$ 的大小关系．（结论不要求证明）",
+              "pages": [
+                3
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "stem": "已知椭圆 $E:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的离心率为 $\\frac{\\sqrt{3}}{2}$，点 $A(-2,0)$ 在椭圆 $E$ 上．",
+      "score": 15,
+      "pages": [
+        4
+      ],
+      "parts": [
+        {
+          "id": "q019-1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求椭圆 $E$ 的方程；",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q019-2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "若过 $A$ 的直线 $l$（斜率不为0）与椭圆 $E$ 的另一个交点为 $B$，线段 $AB$ 中点为 $M$，射线 $OM$ 交椭圆 $E$ 于点 $N$，交直线 $x=-2$ 于点 $Q$．求证：$|ON|^2=|OM||OQ|$．",
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "20",
+      "type": "composite",
+      "stem": "已知函数 $f(x)=\\frac{x}{e^x}$．",
+      "score": 15,
+      "pages": [
+        4
+      ],
+      "parts": [
+        {
+          "id": "q020-1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求函数 $f(x)$ 的单调区间；",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q020-2",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "曲线 $y=f(x)$ 在点 $(t,f(t))(t>0)$ 处的切线为 $l$，记 $l$ 与 $y$ 轴交点的纵坐标为 $g(t)$，求 $g(t)$ 的最大值；",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q020-3",
+          "label": "（Ⅲ）",
+          "type": "proof",
+          "stem": "若 $f(x)=a$ 有两个根，写出 $a$ 的范围并证明．",
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "21",
+      "type": "composite",
+      "stem": "已知数列 $A:a_1,a_2,\\cdots,a_N$（$N$ 是大于3的整数）为有穷数列，定义 $w=(x,y,z)$ 为“卷积核”．数列 $B:b_1,b_2,\\cdots,b_N$ 满足：$b_k=\\begin{cases}x\\cdot a_k+y\\cdot a_{k+1}+z\\cdot a_{k+2},&k=1,2,3,\\cdots,N-2,\\\\ x\\cdot a_k+y\\cdot a_{k+1}+z\\cdot a_1,&k=N-1,\\\\ x\\cdot a_k+y\\cdot a_1+z\\cdot a_2,&k=N.\\end{cases}$",
+      "score": 15,
+      "pages": [
+        4
+      ],
+      "parts": [
+        {
+          "id": "q021-1",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "若数列 $A:1,4,6,3,2$，卷积核 $w=(3,2,1)$，求数列 $B$．",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q021-2",
+          "label": "（Ⅱ）",
+          "type": "proof",
+          "stem": "设 $N=2m-1(m>3)$，已知 $a_k=a_{2m-k}\\ge0$ 且 $a_1<a_2<\\cdots<a_m$，$k=1,2,\\cdots,2m-1$，若 $x>y>z>0$．求证：数列 $B$ 中最大的项为 $\\max\\{b_m,b_{m-1}\\}$．（$\\max\\{a,b\\}$ 表示 $a,b$ 中的最大值）",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "id": "q021-3",
+          "label": "（Ⅲ）",
+          "type": "proof",
+          "stem": "已知 $a_1+a_2+a_3+\\cdots+a_N=0$ 且 $a_1,a_2,\\cdots,a_N$ 不全为0，卷积核 $w=(1,2,1)$，是否存在数列 $A$，使得数列 $B$ 的任意一项均为0？若存在，请写出一个满足条件的数列 $A$；若不存在，请说明理由．",
+          "pages": [
+            4
+          ]
+        }
+      ]
+    }
+  ]
+}

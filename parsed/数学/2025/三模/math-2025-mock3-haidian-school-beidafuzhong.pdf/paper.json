@@ -1,0 +1,1058 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2025|三模|北大附中|数学|三模",
+    "title": "2025年北京北大附中高三三模数学试题及答案",
+    "year": 2025,
+    "kind": "三模",
+    "subject": "数学",
+    "district": "海淀",
+    "school": "北大附中",
+    "variant": "三模",
+    "academic_year": "2024-2025"
+  },
+  "source": {
+    "file": "../../../../../raw/数学/2025/三模/math-2025-mock3-haidian-school-beidafuzhong.pdf",
+    "page_count": 30,
+    "sha256": "f3844b5196a19e8122a8d1a046190041fccea1b45d7efa335db2606993eb50ac"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "清单学科与卷头一致（数学）。",
+      "已核对源1第1—6页试卷与第7—29页解析；第30页为广告页，未转录。",
+      "已剔除页眉页脚、北京高考在线、京考一点通、微信号、二维码等扫描水印与广告噪声。",
+      "第15题、17题题干图引用候选裁图；第18题成绩表按页图逐格核对。",
+      "本卷答案与解析均位于同一PDF第7—29页，answer.source均记为question_document。",
+      "第9题选项A、B按页图转录为分式形式 $(y_1-y_2)/2$ 与 $x_1-x_2$ 的比较；OCR文本存在串行，已以页图为准。"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "345ff56851205083fd7229ea4903000eae2fba8322f60261e63bb2dd390e654e",
+      "page": 3,
+      "bbox": [
+        358.5,
+        444.3,
+        482.2,
+        569.4
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "fc22610b40d2c797fc467efda8d3275207162b091cc38b50a8eb2b4c341fb192",
+      "page": 4,
+      "bbox": [
+        329.4,
+        481.0,
+        507.3,
+        588.6
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "(1)",
+      "type": "single_choice",
+      "stem": "已知集合 $M=\\{x\\mid -3<x<1\\}$，$N=\\{x\\mid -1\\leqslant x<4\\}$，则 $M\\cap N=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\{x\\mid -1\\leqslant x<1\\}$"
+        },
+        {
+          "key": "B",
+          "content": "$\\{x\\mid x>-3\\}$"
+        },
+        {
+          "key": "C",
+          "content": "$\\{x\\mid -3<x<4\\}$"
+        },
+        {
+          "key": "D",
+          "content": "$\\{x\\mid x<4\\}$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        1,
+        7
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "(2)",
+      "type": "single_choice",
+      "stem": "若复数 $z$ 满足 $\\dfrac{z}{-1-i}=i$，则复数 $z$ 的共轭复数 $\\overline z=$",
+      "options": [
+        {
+          "key": "A",
+          "content": "$-1-i$"
+        },
+        {
+          "key": "B",
+          "content": "$-1+i$"
+        },
+        {
+          "key": "C",
+          "content": "$1-i$"
+        },
+        {
+          "key": "D",
+          "content": "$1+i$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        1,
+        7
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "(3)",
+      "type": "single_choice",
+      "stem": "在 $(\\sqrt{x}-2)^5$ 的展开式中，$x^2$ 的系数为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$5$"
+        },
+        {
+          "key": "B",
+          "content": "$-5$"
+        },
+        {
+          "key": "C",
+          "content": "$10$"
+        },
+        {
+          "key": "D",
+          "content": "$-10$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        1,
+        7
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "(4)",
+      "type": "single_choice",
+      "stem": "已知 $a=\\log_2 1.5$，$b=\\dfrac12$，$c=\\left(\\dfrac12\\right)^{1.5}$，则下面结论正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$b<c<a$"
+        },
+        {
+          "key": "B",
+          "content": "$b<a<c$"
+        },
+        {
+          "key": "C",
+          "content": "$c<b<a$"
+        },
+        {
+          "key": "D",
+          "content": "$c<a<b$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        1,
+        8
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "(5)",
+      "type": "single_choice",
+      "stem": "设 $a,b,c$ 是非零平面向量，则“$(a\\cdot b)c=(b\\cdot c)a$”是“$a=b=c$”的",
+      "options": [
+        {
+          "key": "A",
+          "content": "充分不必要条件"
+        },
+        {
+          "key": "B",
+          "content": "必要不充分条件"
+        },
+        {
+          "key": "C",
+          "content": "充要条件"
+        },
+        {
+          "key": "D",
+          "content": "既不充分也不必要条件"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        1,
+        8
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "(6)",
+      "type": "single_choice",
+      "stem": "经过点 $(0,0)$，半径为 $2$ 的圆的圆心为 $A$，则点 $A$ 到直线 $x-y+2=0$ 的距离最大值为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\sqrt2$"
+        },
+        {
+          "key": "B",
+          "content": "$2+\\sqrt2$"
+        },
+        {
+          "key": "C",
+          "content": "$2-\\sqrt2$"
+        },
+        {
+          "key": "D",
+          "content": "$3\\sqrt2$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        2,
+        8
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "(7)",
+      "type": "single_choice",
+      "stem": "已知平面 $\\alpha,\\beta$，直线 $l,m$，则下面结论正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "若 $\\alpha\\cap\\beta=l$，$m\\parallel\\alpha$，$m\\parallel\\beta$，则 $m\\parallel l$"
+        },
+        {
+          "key": "B",
+          "content": "若 $\\alpha\\cap\\beta=l$，$m\\parallel l$，$m\\parallel\\beta$，则 $m\\parallel\\alpha$"
+        },
+        {
+          "key": "C",
+          "content": "若 $\\alpha\\perp\\beta$，$\\alpha\\cap\\beta=l$，$m\\perp\\beta$，则 $m\\parallel\\alpha$"
+        },
+        {
+          "key": "D",
+          "content": "若 $\\alpha\\perp\\beta$，$\\alpha\\cap\\beta=l$，$m\\perp l$，则 $m\\perp\\alpha$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        2,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "(8)",
+      "type": "single_choice",
+      "stem": "已知集合 $M=\\left\\{\\sin\\dfrac{\\alpha}{2}\\mid \\sin\\alpha=\\dfrac{\\sqrt3}{2},\\alpha\\in R\\right\\}$，则集合 $M$ 的元素个数为",
+      "options": [
+        {
+          "key": "A",
+          "content": "$2$"
+        },
+        {
+          "key": "B",
+          "content": "$4$"
+        },
+        {
+          "key": "C",
+          "content": "$6$"
+        },
+        {
+          "key": "D",
+          "content": "$8$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        2,
+        9
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "(9)",
+      "type": "single_choice",
+      "stem": "已知 $(x_1,y_1),(x_2,y_2)$ 是函数 $y=\\log_2x$ 的图象上两个不同的点，则下面结论正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "$\\dfrac{y_1-y_2}{2}<x_1-x_2$"
+        },
+        {
+          "key": "B",
+          "content": "$\\dfrac{y_1-y_2}{2}>x_1-x_2$"
+        },
+        {
+          "key": "C",
+          "content": "$y_1+y_2<x_1+x_2$"
+        },
+        {
+          "key": "D",
+          "content": "$y_1+y_2>x_1+x_2$"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        2,
+        9,
+        10
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "(10)",
+      "type": "single_choice",
+      "stem": "已知 $T=\\{(x,y)\\mid y^2=x^2-2tx+1,-1\\leqslant x\\leqslant1,0\\leqslant t\\leqslant1\\}$，图形 $T$ 的面积为 $S$，给出下列四个结论：① $T$ 是中心对称图形；② $T$ 是轴对称图形；③ $S=1$；④ $S=2$。其中所有正确的结论是",
+      "options": [
+        {
+          "key": "A",
+          "content": "①③"
+        },
+        {
+          "key": "B",
+          "content": "①④"
+        },
+        {
+          "key": "C",
+          "content": "②③"
+        },
+        {
+          "key": "D",
+          "content": "②④"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "score": 4,
+      "pages": [
+        2,
+        10
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "(11)",
+      "type": "fill_blank",
+      "stem": "抛物线 $x^2=-2y$ 的准线方程为______。",
+      "answer": {
+        "source": "question_document",
+        "content": "$y=\\dfrac12$"
+      },
+      "score": 5,
+      "pages": [
+        3,
+        10
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "(12)",
+      "type": "fill_blank",
+      "stem": "若双曲线 $y^2+\\dfrac{x^2}{m}=1$ 的离心率小于 $3$，则 $m$ 的一个取值为______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$-1$（答案不唯一）"
+        ]
+      },
+      "score": 5,
+      "pages": [
+        3,
+        10
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "(13)",
+      "type": "fill_blank",
+      "stem": "已知单位向量 $a,b$ 满足 $|a-b|=1$，则 $a-2b$ 的模为______。",
+      "answer": {
+        "source": "question_document",
+        "content": "$\\sqrt3$"
+      },
+      "score": 5,
+      "pages": [
+        3,
+        11
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "(14)",
+      "type": "fill_blank",
+      "stem": "为保证某水域内鱼类资源的可持续发展，需根据其自身再生能力等因素制定合理的捕捞方案。记 $a_n(n\\in N_+)$ 为第 $n$ 年初时该水域内的鱼类总量，根据研究，第 $n$ 年鱼类的自然繁殖量与 $\\lg a_n$ 成正比，自然死亡量与 $a_n^2$ 成正比，捕捞量与 $a_n$ 成正比，比例系数分别为 $a,b,c$（$a,b,c>0$）。则 $a_{n+1}$ 和 $a_n$ 的关系式为______；若 $b=1$，$a_1=10$，要保持每年年初时鱼类总量始终不变，则一组符合条件的 $(a,c)$ 为______。",
+      "answer": {
+        "source": "question_document",
+        "content": [
+          "$a_{n+1}=a\\cdot\\lg a_n-b\\cdot a_n^2+(1-c)a_n$",
+          "$(110,1)$（答案不唯一）"
+        ]
+      },
+      "score": 5,
+      "pages": [
+        3,
+        11
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "(15)",
+      "type": "fill_blank",
+      "stem": [
+        "如图，已知棱长为 $2$ 的正方体 $ABCD-A_1B_1C_1D_1$ 中，动点 $M,N,P,Q$ 分别在棱 $A_1B_1,C_1D_1,AD,BC$ 上，且满足 $MN\\perp A_1B_1$，$PQ\\perp AD$，设 $A_1M=m$，$AP=n$，给出下列四个结论：",
+        {
+          "asset": "a001",
+          "caption": "图1"
+        },
+        "①当 $m=n=1$ 时，则四面体 $M-NPQ$ 的表面积为 $8$；②存在 $m,n$，使得四面体 $M-NPQ$ 的表面积为 $9$；③当 $m=n=\\dfrac{\\sqrt5}{2}$ 时，四面体 $M-NPQ$ 的体积为 $\\dfrac{\\sqrt{15}}{3}$；④四面体 $M-NPQ$ 的体积与 $m,n$ 无关。其中所有正确结论的序号为______。"
+      ],
+      "answer": {
+        "source": "question_document",
+        "content": "②④"
+      },
+      "score": 5,
+      "pages": [
+        3,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "(16)",
+      "type": "composite",
+      "stem": "在 $\\triangle ABC$ 中，$a^2+b^2+ab=c^2$，$\\sin C=\\sqrt3\\sin B$。",
+      "score": 13,
+      "pages": [
+        4,
+        13,
+        14
+      ],
+      "parts": [
+        {
+          "id": "q016_01",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求 $\\angle B$；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "由余弦定理得 $\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}=-\\dfrac12$；$C\\in(0,\\pi)$，所以 $C=\\dfrac{2\\pi}{3}$。",
+                "score": 3
+              },
+              {
+                "content": "$\\sin B=\\dfrac{\\sin C}{\\sqrt3}=\\dfrac12$，又 $B$ 为锐角，所以 $B=\\dfrac{\\pi}{6}$。",
+                "score": 2
+              }
+            ]
+          },
+          "pages": [
+            4,
+            14
+          ]
+        },
+        {
+          "id": "q016_02",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "从条件①、条件②、条件③这三个条件中选择一个作为已知，使得 $\\triangle ABC$ 存在且唯一，求 $\\triangle ABC$ 的周长。条件①：$a=b$；条件②：$\\triangle ABC$ 的面积为 $\\dfrac{3\\sqrt3}{4}$；条件③：$AC$ 边上的高等于 $\\dfrac32$。注：如果选择的条件不符合要求，第（Ⅱ）问得 $0$ 分；如果选择多个符合要求的条件分别解答，按第一个解答计分。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "条件①：确定一个三角形必须有边才可以，$a=b$ 相当于 $A=B$，无法确定三角形，不符合要求。",
+                "score": 0
+              },
+              {
+                "content": "选条件②：$A=\\pi-B-C=\\dfrac{\\pi}{6}$，由正弦定理得 $a:b:c=1:1:\\sqrt3$；由 $S=\\dfrac12ab\\sin C=\\dfrac{\\sqrt3}{4}a^2=\\dfrac{3\\sqrt3}{4}$，解得 $a=\\sqrt3$，$b=\\sqrt3$，$c=3$，所以周长为 $a+b+c=3+2\\sqrt3$。",
+                "score": 8
+              },
+              {
+                "content": "选条件③：$A=\\dfrac{\\pi}{6}$，由正弦定理得 $a:b:c=1:1:\\sqrt3$；$AC$ 边上的高等于 $c\\sin A=\\dfrac12c=\\dfrac32$，解得 $c=3$，所以 $a=b=\\sqrt3$，周长为 $a+b+c=3+2\\sqrt3$。",
+                "score": 8
+              }
+            ]
+          },
+          "pages": [
+            4,
+            13,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "(17)",
+      "type": "composite",
+      "stem": [
+        "如图，在四棱柱 $ABCD-A_1B_1C_1D_1$ 中，侧面 $ADD_1A_1$ 和底面 $ABCD$ 均为菱形，且 $AD=2$，$\\angle A_1AD=\\angle DAB=\\dfrac{\\pi}{3}$，$E$ 为 $A_1D_1$ 的中点，$B_1C_1$ 与平面 $CDE$ 交于点 $F$。",
+        {
+          "asset": "a002",
+          "caption": "图1"
+        }
+      ],
+      "score": 14,
+      "pages": [
+        4,
+        15,
+        16,
+        17
+      ],
+      "parts": [
+        {
+          "id": "q017_01",
+          "label": "（Ⅰ）",
+          "type": "proof",
+          "stem": "求证：$F$ 为 $B_1C_1$ 的中点；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "在四棱柱中，平面 $ABCD\\parallel$ 平面 $A_1B_1C_1D_1$。",
+                "score": 1
+              },
+              {
+                "content": "平面 $CDE\\cap$ 平面 $ABCD=CD$，平面 $CDE\\cap$ 平面 $A_1B_1C_1D_1=EF$。",
+                "score": 1
+              },
+              {
+                "content": "所以 $CD\\parallel EF$。",
+                "score": 1
+              },
+              {
+                "content": "又因为 $CD\\parallel C_1D_1$，所以 $C_1D_1\\parallel EF$。",
+                "score": 1
+              },
+              {
+                "content": "又因为 $E$ 为 $A_1D_1$ 的中点，所以 $F$ 为 $B_1C_1$ 的中点。",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            4,
+            15
+          ]
+        },
+        {
+          "id": "q017_02",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "若平面 $ADD_1A_1\\perp$ 平面 $ABCD$，求二面角 $B-AA_1-D$ 的余弦值。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "可取 $AD$ 中点 $O$，证明 $A_1O\\perp$ 平面 $ABCD$，建立空间直角坐标系；或取 $AB$ 中点 $G$ 后建立相应坐标系，得到相关点坐标及所需平面法向量。",
+                "score": 3
+              },
+              {
+                "content": "求得平面 $ADA_1$ 的一个法向量，并求得平面 $BAA_1$ 的一个法向量。",
+                "score": 3
+              },
+              {
+                "content": "计算得 $\\cos\\langle n,\\overrightarrow{OB}\\rangle=\\dfrac{\\sqrt5}{5}$；因为二面角 $B-AA_1-D$ 为锐角，所以其余弦值为 $\\dfrac{\\sqrt5}{5}$。",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            4,
+            16,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "(18)",
+      "type": "composite",
+      "stem": [
+        "某老师为了解班里甲、乙两位同学的数学学习情况，从他们的数学小练习成绩中各随机抽取 $10$ 份，获得数据如下表：",
+        {
+          "table": {
+            "caption": "数学小练习成绩",
+            "header": [
+              "同学",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ],
+            "rows": [
+              [
+                "甲同学",
+                "8",
+                "6.5",
+                "6",
+                "6",
+                "7.5",
+                "8",
+                "8",
+                "5.5",
+                "9",
+                "7.5"
+              ],
+              [
+                "乙同学",
+                "6",
+                "7",
+                "7",
+                "7.5",
+                "7.5",
+                "8.5",
+                "9",
+                "7",
+                "9.5",
+                "9"
+              ]
+            ]
+          }
+        },
+        "已知数学小练习满分为 $10$ 分，最低分为 $0$ 分。若小练习得分不低于 $7.5$ 分视为“得分达到良好”，若小练习得分不低于 $8.5$ 分视为“得分达到优秀”。假设用频率估计概率，且甲和乙小练习成绩相互独立。"
+      ],
+      "score": 13,
+      "pages": [
+        5,
+        18,
+        19
+      ],
+      "parts": [
+        {
+          "id": "q018_01",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "从甲同学的样本中随机抽取 $1$ 个，求“得分达到良好”的概率；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "甲同学 $10$ 次成绩中有 $6$ 次达到良好，所以 $P(A)=\\dfrac{6}{10}=\\dfrac35$。",
+                "score": 2
+              }
+            ]
+          },
+          "pages": [
+            5,
+            18
+          ]
+        },
+        {
+          "id": "q018_02",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "从乙同学的所有数学小练习成绩中随机抽取 $3$ 份，记随机变量 $X$ 为“得分达到优秀”的次数。估计 $X$ 的分布列和期望；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "乙同学得分达到优秀的概率为 $\\dfrac4{10}=\\dfrac25$，$X$ 的所有可能取值为 $0,1,2,3$。",
+                "score": 1
+              },
+              {
+                "content": "$P(X=0)=C_3^0\\left(\\dfrac35\\right)^3=\\dfrac{27}{125}$，$P(X=1)=C_3^1\\left(\\dfrac25\\right)\\left(\\dfrac35\\right)^2=\\dfrac{54}{125}$，$P(X=2)=C_3^2\\left(\\dfrac25\\right)^2\\left(\\dfrac35\\right)=\\dfrac{36}{125}$，$P(X=3)=C_3^3\\left(\\dfrac25\\right)^3=\\dfrac{8}{125}$。",
+                "score": 4
+              },
+              {
+                "content": "$X$ 的分布列为：$P(X=0)=\\dfrac{27}{125}$，$P(X=1)=\\dfrac{54}{125}$，$P(X=2)=\\dfrac{36}{125}$，$P(X=3)=\\dfrac{8}{125}$；所以 $E(X)=0\\times\\dfrac{27}{125}+1\\times\\dfrac{54}{125}+2\\times\\dfrac{36}{125}+3\\times\\dfrac{8}{125}=\\dfrac65$。",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            5,
+            18,
+            19
+          ]
+        },
+        {
+          "id": "q018_03",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "样本中，甲、乙两位同学小练习成绩的方差分别记为 $s_1^2$ 和 $s_2^2$，试比较 $s_1^2$ 和 $s_2^2$ 的大小（结论不要求证明）。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "$s_1^2=s_2^2$。",
+                "score": 3
+              }
+            ]
+          },
+          "pages": [
+            5,
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "(19)",
+      "type": "composite",
+      "stem": "已知椭圆 $E:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1(a>b>0)$ 过点 $(0,1)$，焦距为 $2\\sqrt2$。过点 $D(1,0)$ 的直线 $l$ 与椭圆 $E$ 交于两个不同的点 $A,B$，已知点 $T(3,0)$，$M$ 为直线 $AT$ 上一点，且直线 $DM\\parallel BT$。",
+      "score": 15,
+      "pages": [
+        5,
+        20,
+        21,
+        22
+      ],
+      "parts": [
+        {
+          "id": "q019_01",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求椭圆 $E$ 的方程及离心率；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "因为 $2c=2\\sqrt2$，所以 $c=\\sqrt2$；又 $b=1$，且 $a^2=b^2+c^2$，所以 $a^2=3,a=\\sqrt3$。",
+                "score": 3
+              },
+              {
+                "content": "椭圆 $E$ 的方程为 $\\dfrac{x^2}{3}+y^2=1$，离心率 $e=\\dfrac ca=\\dfrac{\\sqrt6}{3}$。",
+                "score": 2
+              }
+            ]
+          },
+          "pages": [
+            5,
+            20
+          ]
+        },
+        {
+          "id": "q019_02",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "求 $M$ 的横坐标。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "分直线 $l$ 斜率不存在与存在两类讨论；斜率不存在时可得 $M$ 的横坐标为 $2$，斜率存在时设直线并与椭圆联立，利用根与系数关系求交点关系。",
+                "score": 7
+              },
+              {
+                "content": "联立直线 $DM$ 与直线 $AT$，或利用 $DM\\parallel BT$ 的几何关系进行转化，化简得到 $x_M=2$。",
+                "score": 2
+              },
+              {
+                "content": "结论：$M$ 的横坐标为 $2$。",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            5,
+            20,
+            21,
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q020",
+      "label": "(20)",
+      "type": "composite",
+      "stem": "设函数 $f(x)=x^2-kx+\\ln 2x$，且在 $(1,f(1))$ 处的切线方程为 $y=-2+\\ln2$。",
+      "score": 15,
+      "pages": [
+        6,
+        23,
+        24,
+        25
+      ],
+      "parts": [
+        {
+          "id": "q020_01",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "求 $k$ 的值；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "$f'(x)=2x-k+\\dfrac1x$，定义域为 $(0,+\\infty)$。",
+                "score": 2
+              },
+              {
+                "content": "由 $\\begin{cases}f'(1)=3-k=0\\\\ f(1)=1-k+\\ln2=-2+\\ln2\\end{cases}$，解得 $k=3$。",
+                "score": 2
+              }
+            ]
+          },
+          "pages": [
+            6,
+            23
+          ]
+        },
+        {
+          "id": "q020_02",
+          "label": "（Ⅱ）",
+          "type": "calculation",
+          "stem": "求 $f(x)$ 的单调区间；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "$f'(x)=2x-3+\\dfrac1x=\\dfrac{(2x-1)(x-1)}{x}$，$x\\in(0,+\\infty)$；令 $f'(x)=0$，得 $x_1=\\dfrac12,x_2=1$。",
+                "score": 2
+              },
+              {
+                "content": "列表判断符号，$f(x)$ 的单调递增区间为 $\\left(0,\\dfrac12\\right)$，$(1,+\\infty)$；单调递减区间为 $\\left(\\dfrac12,1\\right)$。",
+                "score": 4
+              }
+            ]
+          },
+          "pages": [
+            6,
+            23,
+            24
+          ]
+        },
+        {
+          "id": "q020_03",
+          "label": "（Ⅲ）",
+          "type": "calculation",
+          "stem": "设 $y=g(x)$ 为 $f(x)$ 在点 $(t,f(t))$ 的切线方程，是否存在 $t$ 使得函数 $h(x)=f(x)-g(x)$ 单调？若存在，求出所有 $t$ 的值；如不存在，说明理由。",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "过 $(t,f(t))$ 的切线方程为 $y-f(t)=f'(t)(x-t)$，即 $g(x)=f'(t)(x-t)+f(t)$。",
+                "score": 1
+              },
+              {
+                "content": "令 $h(x)=f(x)-g(x)$，由 $x\\to+\\infty$ 时 $h(x)\\to+\\infty$，可知 $h(x)$ 只能单调递增，等价于 $h'(x)=f'(x)-f'(t)\\geqslant0$ 恒成立。",
+                "score": 1
+              },
+              {
+                "content": "由 $h'(t)=0$，$x=t$ 为 $h'(x)$ 的最小值，从而需考察 $h''(x)=f''(x)$。",
+                "score": 1
+              },
+              {
+                "content": "$f''(x)=2-\\dfrac1{x^2}=0$，解得 $t=\\dfrac{\\sqrt2}{2}$（$t=-\\dfrac{\\sqrt2}{2}$ 舍）。",
+                "score": 1
+              },
+              {
+                "content": "经验证，$t=\\dfrac{\\sqrt2}{2}$ 是 $h'(x)$ 的变号零点，且先负后正，满足条件；所以存在 $t$，且 $t=\\dfrac{\\sqrt2}{2}$。",
+                "score": 1
+              }
+            ]
+          },
+          "pages": [
+            6,
+            24,
+            25
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q021",
+      "label": "(21)",
+      "type": "composite",
+      "stem": "已知整数数列 $\\{a_n\\},\\{b_n\\}$ 的项数均为 $m(m>2)$，且同时满足以下两个性质：① $0<a_1<a_2<\\cdots<a_m\\leqslant Q$，$0<b_1<b_2<\\cdots<b_m\\leqslant Q$；② $a_1+a_2+\\cdots+a_m=b_1+b_2+\\cdots+b_m$。记 $S=|a_1-b_1|+|a_2-b_2|+\\cdots+|a_m-b_m|$。",
+      "score": 15,
+      "pages": [
+        6,
+        26,
+        27,
+        28,
+        29
+      ],
+      "parts": [
+        {
+          "id": "q021_01",
+          "label": "（Ⅰ）",
+          "type": "calculation",
+          "stem": "若 $m=3$，且 $a_1=1,a_3=7$，$b_1=3,b_2=4,b_3=6$，写出 $a_2,S$ 的值；",
+          "answer": {
+            "source": "question_document",
+            "rubric": [
+              {
+                "content": "由 $1+a_2+7=3+4+6$，得 $a_2=5$；所以 $S=|1-3|+|5-4|+|7-6|=4$。",
+                "score": 4
+              }
+            ]
+          },
+          "pages": [
+            6,
+            26
+          ]
+        },
+        {
+          "id": "q021_02",
+          "label": "（Ⅱ）",
+          "type": "composite",
+          "stem": "记 $u=\\max\\{a_k-b_k\\mid 1\\leqslant k\\leqslant m,k\\in Z\\}$，$v=\\max\\{b_k-a_k\\mid 1\\leqslant k\\leqslant m,k\\in Z\\}$，其中 $\\max A$ 表示集合 $A$ 中元素的最大值。",
+          "pages": [
+            6,
+            26,
+            27,
+            28,
+            29
+          ],
+          "parts": [
+            {
+              "id": "q021_02_01",
+              "label": "（i）",
+              "type": "calculation",
+              "stem": "若 $m=3,Q=5$，求 $u+v$ 的最大值；",
+              "answer": {
+                "source": "question_document",
+                "rubric": [
+                  {
+                    "content": "取数列 $\\{a_n\\}$ 为 $1,3,5$，数列 $\\{b_n\\}$ 为 $2,3,4$，则 $u=2-1=1$，$v=5-4=1$，$u+v=2$。",
+                    "score": 2
+                  },
+                  {
+                    "content": "证明 $u+v\\leqslant2$：若 $u+v\\geqslant3$，则 $\\max\\{u,v\\}\\geqslant2$，不妨设 $u\\geqslant2$，分类讨论 $u=a_1-b_1$、$u=a_2-b_2$、$u=a_3-b_3$，均由性质①②推出矛盾；所以 $u\\leqslant1$，同理 $v\\leqslant1$，故 $u+v\\leqslant2$。",
+                    "score": 2
+                  },
+                  {
+                    "content": "结合构造可得 $u+v$ 的最大值为 $2$。",
+                    "score": 1
+                  }
+                ]
+              },
+              "pages": [
+                6,
+                26,
+                27,
+                28
+              ]
+            },
+            {
+              "id": "q021_02_02",
+              "label": "（ii）",
+              "type": "calculation",
+              "stem": "当 $m=10$ 时，若 $S=100$，求 $Q$ 的最小值。",
+              "answer": {
+                "source": "question_document",
+                "rubric": [
+                  {
+                    "content": "先猜后证，考虑极端情形；若 $Q$ 为偶数或奇数分别构造数列，可得 $Q=30$ 时可行，且奇数情形与 $Q=30$ 矛盾。",
+                    "score": 2
+                  },
+                  {
+                    "content": "记 $A=\\{k\\mid a_k\\geqslant b_k,1\\leqslant k\\leqslant m,k\\in Z\\}$，$B=\\{k\\mid b_k>a_k,1\\leqslant k\\leqslant m,k\\in Z\\}$，则 $|A|+|B|=m$。设相应两部分和为 $S_1,S_2$，有 $S_1\\leqslant|A|u$，$S_2\\leqslant|B|v$。",
+                    "score": 1
+                  },
+                  {
+                    "content": "由（i）可得 $u+v\\leqslant Q-m$，从而 $\\dfrac{S_1}{|A|}+\\dfrac{S_2}{|B|}\\leqslant u+v\\leqslant Q-m$。",
+                    "score": 1
+                  },
+                  {
+                    "content": "又 $S_1=S_2$，$S=2S_1=2S_2$，代入并利用不等式可得 $\\dfrac{2S}{m}\\leqslant Q-m$，故 $Q\\geqslant\\dfrac{2S}{m}+m=\\dfrac{200}{10}+10=30$。",
+                    "score": 1
+                  },
+                  {
+                    "content": "构造 $\\{a_n\\}$ 为 $1,2,3,4,5,26,27,28,29,30$，$\\{b_n\\}$ 为 $11,12,13,14,15,16,17,18,19,20$，可知 $Q=30$ 可取到，所以 $Q$ 的最小值为 $30$。",
+                    "score": 1
+                  }
+                ]
+              },
+              "pages": [
+                6,
+                28,
+                29
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

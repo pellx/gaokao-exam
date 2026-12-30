@@ -1,0 +1,1421 @@
+{
+  "format": "exam-questions/v1",
+  "paper": {
+    "id": "2026|一模|顺义|化学|",
+    "title": "2026北京顺义高三一模化学试题及答案",
+    "year": 2026,
+    "kind": "一模",
+    "subject": "化学",
+    "district": "顺义",
+    "academic_year": "2025-2026"
+  },
+  "source": {
+    "file": "../../../../../raw/化学/2026/一模/chemistry-2026-mock1-shunyi.pdf",
+    "page_count": 14,
+    "sha256": "542811ec0c498dab8c55a66042ca42d1b20e588172a1c70c9fdf321ea6f7bf4d"
+  },
+  "extraction": {
+    "status": "draft",
+    "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
+    "notes": [
+      "实际核对源PDF第1—13页；第14页为平台广告页，未转录。",
+      "已剔除北京高考在线、微信号、bjgkzx、gaokzx等水印噪声。",
+      "第9、13、15、16、17、18题的结构式、流程图、装置图按页图引用候选图；第7题实验操作图以文字转录。",
+      "答案页第12—13页已按本卷参考答案转录。",
+      "第17（6）①答案结构简式引用答案页图；第19（6）电极反应按答案页原样转录。",
+      "已按独立复核意见对照原页返修：source.sha256 metadata"
+    ]
+  },
+  "assets": {
+    "a001": {
+      "path": "assets/a001.png",
+      "kind": "image",
+      "sha256": "0de72fc231e16c55948568cc5e2f839011fedb2a46b8f532b40545d0c3cc9a21",
+      "page": 1,
+      "bbox": [
+        56.6,
+        657.8,
+        578.9,
+        920.4
+      ]
+    },
+    "a002": {
+      "path": "assets/a002.png",
+      "kind": "image",
+      "sha256": "99b7ecf9f2a94bbb8f1f5987094af8ff2a104955a54fd70457d243eb9072d601",
+      "page": 2,
+      "bbox": [
+        246.1,
+        452.8,
+        675.2,
+        596.5
+      ]
+    },
+    "a003": {
+      "path": "assets/a003.png",
+      "kind": "image",
+      "sha256": "98741c6407e832163ec3c560844307f29d24271344671c3bb58dfe26191416df",
+      "page": 3,
+      "bbox": [
+        141.9,
+        759.6,
+        580.9,
+        899.5
+      ]
+    },
+    "a004": {
+      "path": "assets/a004.png",
+      "kind": "image",
+      "sha256": "451eec5fecc2d54fc0a1e02cd8e670654bfecb3b965f46a31b8d18aa887b6ec6",
+      "page": 3,
+      "bbox": [
+        584.4,
+        755.2,
+        780.1,
+        901.2
+      ]
+    },
+    "a005": {
+      "path": "assets/a005.png",
+      "kind": "image",
+      "sha256": "436c46149370edbd53dd2eedfe2018cbd57b9f6e03ed4bf03705df1e4f872128",
+      "page": 4,
+      "bbox": [
+        367.1,
+        190.6,
+        559.4,
+        290.0
+      ]
+    },
+    "a006": {
+      "path": "assets/a006.png",
+      "kind": "image",
+      "sha256": "0b3c8e388e291a515b1b309aad11a19d6b8493340794cd65cfcbb837ece2fb2e",
+      "page": 4,
+      "bbox": [
+        155.6,
+        618.8,
+        770.1,
+        892.3
+      ]
+    },
+    "a007": {
+      "path": "assets/a007.png",
+      "kind": "image",
+      "sha256": "a938bde3d87bd4b1ca2fa1f761e5f15d419e61965b8f7b0941b902f93c066140",
+      "page": 5,
+      "bbox": [
+        300.9,
+        264.0,
+        591.6,
+        495.3
+      ]
+    },
+    "a008": {
+      "path": "assets/a008.png",
+      "kind": "image",
+      "sha256": "11f07ee8b46b6c722b42ec922e3043f4cc97f5c2083deb816392ab3554c3acdb",
+      "page": 5,
+      "bbox": [
+        206.0,
+        749.4,
+        719.8,
+        959.8
+      ]
+    },
+    "a009": {
+      "path": "assets/a009.png",
+      "kind": "image",
+      "sha256": "3676f1e227af0ab0a5015b12994085cf83fa91d58ffe8744b0f98dcdc024e653",
+      "page": 5,
+      "bbox": [
+        120.3,
+        1081.9,
+        700.6,
+        1181.6
+      ]
+    },
+    "a010": {
+      "path": "assets/a010.png",
+      "kind": "image",
+      "sha256": "91737714e5990e2528e29673332e46e2066aee4d85d8bb9bc253f7ab7f2bfa2a",
+      "page": 7,
+      "bbox": [
+        196.7,
+        287.3,
+        746.8,
+        449.1
+      ]
+    },
+    "a011": {
+      "path": "assets/a011.png",
+      "kind": "image",
+      "sha256": "bf5caa7a24b37bff2909ff22380c9fd21646cd28d73f88dec2e4c78314385b34",
+      "page": 7,
+      "bbox": [
+        126.1,
+        601.6,
+        815.4,
+        797.4
+      ]
+    },
+    "a012": {
+      "path": "assets/a012.png",
+      "kind": "image",
+      "sha256": "ea487ed4b16fd47802f98f9024c1f9ca02676c5f77aede9be0af5bef2072c9d4",
+      "page": 8,
+      "bbox": [
+        503.8,
+        147.4,
+        780.4,
+        315.7
+      ]
+    },
+    "a013": {
+      "path": "assets/a013.png",
+      "kind": "image",
+      "sha256": "e90581a81681cd38c4e9eb5d7e6bed1979a9f50880d3c963ae4cb8073e64b39d",
+      "page": 8,
+      "bbox": [
+        465.8,
+        363.0,
+        813.0,
+        530.0
+      ]
+    },
+    "a014": {
+      "path": "assets/a014.png",
+      "kind": "image",
+      "sha256": "b298d717d9077cb50e36fbd04d86fa08e501984c2e98b94d4d1c1111338dbb6f",
+      "page": 8,
+      "bbox": [
+        314.3,
+        949.9,
+        645.4,
+        1116.8
+      ]
+    },
+    "a015": {
+      "path": "assets/a015.png",
+      "kind": "image",
+      "sha256": "39f09147bd0449614f1eb0eb3dadbf1c32c7c19ed38af7b768f63f4ff8cb9353",
+      "page": 9,
+      "bbox": [
+        70.9,
+        122.7,
+        842.5,
+        511.8
+      ]
+    },
+    "a016": {
+      "path": "assets/a016.png",
+      "kind": "image",
+      "sha256": "74c5c87f6629b9ed553008aad9e5a6b773686b6dad9b374caec1c9ce54d69044",
+      "page": 9,
+      "bbox": [
+        137.1,
+        870.0,
+        802.7,
+        1017.8
+      ]
+    },
+    "a017": {
+      "path": "assets/a017.png",
+      "kind": "image",
+      "sha256": "619b2f8868923b451a5c489a053b995ac79fce549c40d328ac0f090eedf1c0f4",
+      "page": 13,
+      "bbox": [
+        105.9,
+        351.4,
+        420.9,
+        492.3
+      ]
+    },
+    "a018": {
+      "path": "assets/a018.png",
+      "kind": "image",
+      "sha256": "5ba672fb7e5332bfed4154f039a464a36ab3a737718b5c7dd4b912f83e2cbaed",
+      "page": 10,
+      "bbox": [
+        109.0,
+        178.3,
+        804.4,
+        343.5
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "label": "1",
+      "type": "single_choice",
+      "stem": "我国科研人员研发“原子抽提”技术，通过在铜铂合金中引入 Sn 原子，利用 Sn 的原子半径大于 Cu 及 Sn 与 Pt 的强作用力，将嵌入铜铂合金内的 Pt 原子“抽提”至表面。该技术可降低丙烷脱氢制丙烯时催化剂铜铂合金的用量。下列说法不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "基态 Sn 原子的价层电子排布式为 5s²5p²"
+        },
+        {
+          "key": "B",
+          "content": "Cu 元素位于元素周期表的 ds 区"
+        },
+        {
+          "key": "C",
+          "content": "电子层数是影响原子半径 Sn > Cu 的主要因素"
+        },
+        {
+          "key": "D",
+          "content": "该技术可降低丙烷脱氢制丙烯反应的焓变"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q002",
+      "label": "2",
+      "type": "single_choice",
+      "stem": [
+        "下列化学用语或图示表达不正确的是",
+        {
+          "asset": "a001",
+          "caption": "第2题B、C、D图示"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "HCN 的电子式　H∶C⋮N"
+        },
+        {
+          "key": "B",
+          "content": "SO₃ 的 VSEPR 模型（见图）"
+        },
+        {
+          "key": "C",
+          "content": "顺-2-丁烯的结构简式（见图）"
+        },
+        {
+          "key": "D",
+          "content": "水分子的电离过程（见图）"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q003",
+      "label": "3",
+      "type": "single_choice",
+      "stem": "下列说法正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "油脂都不能使溴水褪色"
+        },
+        {
+          "key": "B",
+          "content": "利用 X 射线衍射可测定蛋白质的晶体结构"
+        },
+        {
+          "key": "C",
+          "content": "核酸分子中碱基通过共价键结合成碱基对"
+        },
+        {
+          "key": "D",
+          "content": "蔗糖、麦芽糖互为同分异构体，水解产物相同"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "q004",
+      "label": "4",
+      "type": "single_choice",
+      "stem": "下列方程式与所给事实不相符的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "洗涤硫酸钡时，用稀硫酸比用等体积蒸馏水损失少：BaSO₄(s) ⇌ Ba²⁺(aq) + SO₄²⁻(aq)"
+        },
+        {
+          "key": "B",
+          "content": "用稀硝酸洗去试管壁上的银：Ag + 2H⁺ + NO₃⁻ = Ag⁺ + NO₂↑ + H₂O"
+        },
+        {
+          "key": "C",
+          "content": "用足量 NaOH 溶液吸收 SO₂ 尾气：SO₂ + 2OH⁻ = SO₃²⁻ + H₂O"
+        },
+        {
+          "key": "D",
+          "content": "钠可用作强除水剂：2Na + 2H₂O = 2Na⁺ + 2OH⁻ + H₂↑"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q005",
+      "label": "5",
+      "type": "single_choice",
+      "stem": [
+        "在钢铁部件表面进行发蓝处理，形成一层致密 Fe₃O₄ 薄膜，可减少钢铁的腐蚀。某种发蓝处理过程中铁的转化如下，过程中同时产生使湿润红色石蕊试纸变蓝的气体。",
+        {
+          "asset": "a002",
+          "caption": "第5题发蓝处理过程中铁的转化"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "钢铁腐蚀过程中，负极的电极反应式为 Fe − 2e⁻ = Fe²⁺"
+        },
+        {
+          "key": "B",
+          "content": "Ⅰ中反应的离子方程式为 3Fe + NO₂⁻ + 5OH⁻ = 3FeO₂²⁻ + NH₃↑ + H₂O"
+        },
+        {
+          "key": "C",
+          "content": "温度升高为 500℃、增大 NaNO₂ 溶液浓度，更有利于发蓝处理"
+        },
+        {
+          "key": "D",
+          "content": "发蓝处理可减少钢铁腐蚀的主要原因是隔绝空气与钢铁接触，减小反应速率"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q006",
+      "label": "6",
+      "type": "single_choice",
+      "stem": "下列依据相关数据作出的推断中，不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "依据元素的电负性，可推断化合物中元素化合价的正负"
+        },
+        {
+          "key": "B",
+          "content": "依据相对分子质量，可推断 C₂H₅OH 与 C₃H₈ 的沸点高低"
+        },
+        {
+          "key": "C",
+          "content": "依据弱酸的电离常数，可推断同温度同浓度时，NaF 与 CH₃COONa 溶液的 pH 大小"
+        },
+        {
+          "key": "D",
+          "content": "依据某温度下 Q 与 Ksp 的相对大小，可推断该温度下难溶电解质的沉淀或溶解情况"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "B"
+        ]
+      },
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "q007",
+      "label": "7",
+      "type": "single_choice",
+      "stem": "下列实验的相应操作中，不正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "借助秒表，测定稀硫酸与锌的反应速率"
+        },
+        {
+          "key": "B",
+          "content": "用干燥、洁净的玻璃棒蘸取待测液点到 pH 试纸上，把试纸显示的颜色与标准比色卡比较，读出 pH"
+        },
+        {
+          "key": "C",
+          "content": "Fe 与水蒸气反应结束后，先移出导管，再熄灭酒精灯"
+        },
+        {
+          "key": "D",
+          "content": "使用碱式滴定管时轻轻挤压碱式滴定管的玻璃球，排除气泡"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q008",
+      "label": "8",
+      "type": "single_choice",
+      "stem": "CuCl₂ 溶液中存在如下平衡：[Cu(H₂O)₄]²⁺ + 4Cl⁻ ⇌ [CuCl₄]²⁻ + 4H₂O　ΔH > 0（蓝色）　（黄色）。下列说法正确的是",
+      "options": [
+        {
+          "key": "A",
+          "content": "向 CuCl₂ 溶液中通入 HCl 气体，溶液由蓝色变为黄绿色"
+        },
+        {
+          "key": "B",
+          "content": "向 CuCl₂ 溶液中滴加 AgNO₃ 溶液，促进平衡正向移动"
+        },
+        {
+          "key": "C",
+          "content": "将 CuCl₂ 溶液置于冷水中，溶液由蓝色变为黄绿色"
+        },
+        {
+          "key": "D",
+          "content": "向 CuCl₂ 溶液中加入 NaCl 固体，溶液 pH 不变"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "A"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q009",
+      "label": "9",
+      "type": "single_choice",
+      "stem": [
+        "二氢嘧啶酮类化合物具有抗肿瘤、抗病毒、抗菌等药理作用。一种二氢嘧啶酮类化合物（L）的合成方法如下。",
+        {
+          "asset": "a003",
+          "caption": "第9题反应物及条件"
+        },
+        {
+          "asset": "a004",
+          "caption": "第9题产物L结构"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "苯甲醛的核磁共振氢谱有四组峰"
+        },
+        {
+          "key": "B",
+          "content": "反应物 K 的结构简式是 H₂N—C(=S)—NH₂"
+        },
+        {
+          "key": "C",
+          "content": "生成物 L 分子中存在 2 个手性碳原子"
+        },
+        {
+          "key": "D",
+          "content": "乙酰乙酸乙酯中 α 碳上的 C—H 键极性强，易断裂"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "q010",
+      "label": "10",
+      "type": "single_choice",
+      "stem": [
+        "我国科学家研发出一种电驱动化学链合成氨新技术，包括电驱动 Li₂NH 加氢过程和电驱动 LiH 固氮过程，原理示意图如图。其中 a、b 代表 LiH 或 Li₂NH 中的一种。",
+        {
+          "asset": "a005",
+          "caption": "第10题原理示意图"
+        },
+        "已知：过程Ⅰ中 H₂ 为两电极反应物；电解质为熔融氯化锂；NH₃ 和 H₂ 均在阳极上析出。下列说法不正确的是"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "a 为 LiH"
+        },
+        {
+          "key": "B",
+          "content": "过程Ⅰ中生成 NH₃ 的电极反应式为 H₂ − 2e⁻ + NH²⁻ = NH₃"
+        },
+        {
+          "key": "C",
+          "content": "过程Ⅱ中 N₂ 在阴极得到电子"
+        },
+        {
+          "key": "D",
+          "content": "过程Ⅰ转移 2 mol e⁻ 时生成的 a 在过程Ⅱ中完全反应，生成 1 mol H₂"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q011",
+      "label": "11",
+      "type": "single_choice",
+      "stem": [
+        "我国科学家制备出一种铜基催化剂用于催化甲醇水蒸气重整制氢，主要反应过程如下（H₂O 和 H₂ 未画出）。",
+        {
+          "asset": "a006",
+          "caption": "第11题反应过程能量图"
+        },
+        "已知：Cu 基催化剂中的 Cu⁰ 和 Cu⁺ 为催化活性位点；H₂O 只参与 Cu⁺ 上的反应。下列说法不正确的是"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "过程Ⅱ→Ⅲ是催化甲醇水蒸气重整制氢的决速步"
+        },
+        {
+          "key": "B",
+          "content": "在 Cu⁰ 位点发生的总反应为 CH₃OH —Cu⁰→ CH₂O + H₂"
+        },
+        {
+          "key": "C",
+          "content": "Cu⁺ 位点上的反应中，参与反应的 CH₂O 与最终生成的 H₂ 的物质的量之比为 1∶2"
+        },
+        {
+          "key": "D",
+          "content": "Ⅰ→Ⅶ反应过程中，有四个过程均存在 σ 键的断裂与 π 键的形成"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "q012",
+      "label": "12",
+      "type": "single_choice",
+      "stem": [
+        "CO 催化还原 NO 生成 N₂ 和 CO₂ 可以同时实现两种有害气体的有效脱除，因而成为治理烟气的最理想方案之一。将组成一定的 CO 与 NO 混合气体通入恒容密闭容器中，主要反应过程为：",
+        "ⅰ. 2NO(g) + CO(g) ⇌ N₂O(g) + CO₂(g)　ΔH₁ = −381.45 kJ·mol⁻¹",
+        "ⅱ. N₂O(g) + CO(g) ⇌ N₂(g) + CO₂(g)　ΔH₂ = −365.05 kJ·mol⁻¹",
+        "不同温度下，反应相同时间，反应体系中各气体的物质的量浓度随温度的变化如图。",
+        {
+          "asset": "a007",
+          "caption": "第12题各气体浓度随温度变化图"
+        },
+        "已知：NO 的脱除率 = n(转化为N₂的NO)/n(初始的NO) × 100%。下列说法不正确的是"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "CO 与 NO 反应生成 N₂ 与 CO₂ 的热化学方程式为：2NO(g) + 2CO(g) ⇌ N₂(g) + 2CO₂(g)　ΔH = −746.5 kJ·mol⁻¹"
+        },
+        {
+          "key": "B",
+          "content": "y 曲线代表的物质是 N₂"
+        },
+        {
+          "key": "C",
+          "content": "450℃时，NO 的脱除率约为 60%"
+        },
+        {
+          "key": "D",
+          "content": "450℃比 350℃更有利于 CO、NO 的有效脱除"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q013",
+      "label": "13",
+      "type": "single_choice",
+      "stem": [
+        "一种高强度、耐低温压缩的聚氨酯 W 的合成路线如下。",
+        {
+          "asset": "a008",
+          "caption": "第13题聚氨酯W合成路线"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "反应物 P 分子中碳原子的杂化类型为 sp² 及 sp"
+        },
+        {
+          "key": "B",
+          "content": "高分子 W 具有高强度可能与链之间能形成氢键有关"
+        },
+        {
+          "key": "C",
+          "content": "反应物 M 与 P 生成 W 的反应类型为缩聚反应"
+        },
+        {
+          "key": "D",
+          "content": [
+            "依据上述反应原理，高分子 W 可以和",
+            {
+              "asset": "a009",
+              "caption": "选项D中的多元醇结构"
+            },
+            "反应，生成体型聚合物"
+          ]
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "C"
+        ]
+      },
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "q014",
+      "label": "14",
+      "type": "single_choice",
+      "stem": [
+        "某小组探究利用 CaCl₂ 溶液鉴别 Na₂CO₃ 和 NaHCO₃，实验如下。",
+        {
+          "table": {
+            "caption": "第14题实验",
+            "header": [
+              "实验序号",
+              "实验操作",
+              "实验现象"
+            ],
+            "rows": [
+              [
+                "Ⅰ",
+                "试管a：4 mL 0.05 mol·L⁻¹ CaCl₂溶液，滴加3滴0.1 mol·L⁻¹ Na₂CO₃溶液；试管b：4 mL 0.05 mol·L⁻¹ CaCl₂溶液，滴加3滴0.1 mol·L⁻¹ NaHCO₃溶液",
+                "试管a：立即出现白色沉淀；试管b：无明显现象"
+              ],
+              [
+                "Ⅱ",
+                "试管a：4 mL饱和Na₂CO₃溶液，滴加3滴0.5 mol·L⁻¹ CaCl₂溶液；试管b：4 mL饱和NaHCO₃溶液，滴加3滴0.5 mol·L⁻¹ CaCl₂溶液",
+                "试管a：立即出现白色沉淀；试管b：立即出现白色沉淀"
+              ],
+              [
+                "Ⅲ",
+                "试管a：4 mL饱和CaCl₂溶液，滴加3滴0.5 mol·L⁻¹ Na₂CO₃溶液；试管b：4 mL饱和CaCl₂溶液，滴加3滴0.5 mol·L⁻¹ NaHCO₃溶液",
+                "试管a：立即出现白色沉淀；试管b：立即出现白色沉淀，有无色气泡产生"
+              ]
+            ]
+          }
+        },
+        "已知：ⅰ. 白色沉淀为 CaCO₃，Ksp(CaCO₃) = 3.4×10⁻⁹；ⅱ. 25℃时，H₂CO₃ 的 Kₐ₁ = 4.5×10⁻⁷，Kₐ₂ = 4.7×10⁻¹¹；ⅲ. 实验中，3滴溶液的体积约为0.15 mL。下列说法不正确的是"
+      ],
+      "options": [
+        {
+          "key": "A",
+          "content": "常温下，0.5 mol·L⁻¹ 溶液的 pH：Na₂CO₃ > NaHCO₃ > CaCl₂"
+        },
+        {
+          "key": "B",
+          "content": "Ⅲ中，试管b中发生反应的离子方程式为 2HCO₃⁻ + Ca²⁺ = CaCO₃↓ + H₂O + CO₂↑"
+        },
+        {
+          "key": "C",
+          "content": "常温下，利用氯化钙溶液鉴别 Na₂CO₃ 和 NaHCO₃ 时需控制溶液浓度在一定范围"
+        },
+        {
+          "key": "D",
+          "content": "将10 mL 0.005 mol·L⁻¹ CaCl₂溶液与10 mL 0.002 mol·L⁻¹ NaHCO₃溶液混合，溶液出现白色沉淀"
+        }
+      ],
+      "answer": {
+        "source": "question_document",
+        "choices": [
+          "D"
+        ]
+      },
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "q015",
+      "label": "15",
+      "type": "composite",
+      "stem": "金属-有机框架材料（MOFs）是由含金属的节点与有机连接体构筑形成的一种材料，具有空间立体网状结构，在气体存储、分离领域具有潜在应用价值。MOF-5 是一种典型的金属有机框架材料。",
+      "parts": [
+        {
+          "id": "q015_1",
+          "label": "（1）",
+          "type": "composite",
+          "stem": [
+            "MOF-5 的一种制备方法如下。",
+            {
+              "asset": "a010",
+              "caption": "第15（1）题MOF-5制备方法"
+            }
+          ],
+          "parts": [
+            {
+              "id": "q015_1_1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "Zn 的基态原子价层电子轨道表示式是______。",
+              "answer": {
+                "source": "question_document",
+                "content": "3d 轨道五格均为 ↑↓，4s 轨道为 ↑↓"
+              }
+            },
+            {
+              "id": "q015_1_2",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "DMF 的分子式是______。",
+              "answer": {
+                "source": "question_document",
+                "content": "C₃H₇NO"
+              }
+            },
+            {
+              "id": "q015_1_3",
+              "label": "③",
+              "type": "fill_blank",
+              "stem": "组成 DMF 的第二周期元素中，元素的第一电离能最大的是______。",
+              "answer": {
+                "source": "question_document",
+                "content": "N"
+              }
+            }
+          ]
+        },
+        {
+          "id": "q015_2",
+          "label": "（2）",
+          "type": "composite",
+          "stem": [
+            "MOF-5 晶体的晶胞是立方体结构，结构示意图如下。",
+            {
+              "asset": "a011",
+              "caption": "第15（2）题MOF-5晶胞及成键示意图"
+            }
+          ],
+          "parts": [
+            {
+              "id": "q015_2_1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "MOF-5 中每个 [Zn₄O]⁶⁺ 周围与它最近且距离相等的 BDC²⁻ 有______个。",
+              "answer": {
+                "source": "question_document",
+                "content": "6"
+              }
+            },
+            {
+              "id": "q015_2_2",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "MOF-5 晶体的密度为 ρ g·cm⁻³，[Zn₄O]⁶⁺ 和 BDC²⁻ 的摩尔质量分别为 M g·mol⁻¹ 和 N g·mol⁻¹，阿伏伽德罗常数为 N_A，该晶胞的棱长为______nm。（1 nm = 10⁻⁷ cm）",
+              "answer": {
+                "source": "question_document",
+                "content": "$\\sqrt[3]{\\frac{8M+24N}{N_A\\rho}}\\times 10^7$"
+              }
+            }
+          ]
+        },
+        {
+          "id": "q015_3",
+          "label": "（3）",
+          "type": "short_answer",
+          "stem": "研究发现 MOFs 材料的热稳定性与金属阳离子所带电荷及其尺寸有关。将 MOF-5 中的 Zn²⁺ 替换为 Al³⁺，材料的热稳定性显著提升。从微粒间作用的角度解释原因______。",
+          "answer": {
+            "source": "question_document",
+            "content": "与 Zn²⁺ 相比，Al³⁺ 所带电荷更多且有更小的半径，与 BDC²⁻ 作用强度：Al³⁺ > Zn²⁺，热稳定性显著提升。"
+          }
+        }
+      ],
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "q016",
+      "label": "16",
+      "type": "composite",
+      "stem": "NaClO 是 84 消毒液的有效成分，是一种应用广泛的含氯消毒剂。",
+      "parts": [
+        {
+          "id": "q016_1",
+          "label": "（1）",
+          "type": "composite",
+          "stem": [
+            "实验室制备 NaClO。通常将洁净的氯气通入冷的氢氧化钠溶液中进行制备，实验如右图。",
+            {
+              "asset": "a012",
+              "caption": "第16（1）题实验室制备NaClO装置"
+            }
+          ],
+          "parts": [
+            {
+              "id": "q016_1_1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "A 为氯气发生装置。A 中反应的化学方程式是______。",
+              "answer": {
+                "source": "question_document",
+                "content": "MnO₂ + 4HCl —△→ MnCl₂ + Cl₂↑ + 2H₂O"
+              }
+            },
+            {
+              "id": "q016_1_2",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "将除杂装置 B 补充完整并标明所用试剂。",
+              "answer": {
+                "source": "question_document",
+                "content": "装置B为盛有饱和食盐水的洗气瓶（长导管进气、短导管出气）"
+              }
+            }
+          ]
+        },
+        {
+          "id": "q016_2",
+          "label": "（2）",
+          "type": "composite",
+          "stem": [
+            "电解法制备 NaClO 的原理示意图如图。阳极材料以钛作基体，RuO₂-TiO₂ 为催化剂涂层。",
+            {
+              "asset": "a013",
+              "caption": "第16（2）题电解法制备NaClO示意图"
+            },
+            "已知：受电极材料影响，Cl⁻ 浓度较大时，可优先被氧化。"
+          ],
+          "parts": [
+            {
+              "id": "q016_2_1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "a 极为______。",
+              "answer": {
+                "source": "question_document",
+                "content": "阴极"
+              }
+            },
+            {
+              "id": "q016_2_2",
+              "label": "②",
+              "type": "short_answer",
+              "stem": "结合电极反应式解释 ClO⁻ 的产生原理______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "阴极：2H₂O + 2e⁻ = H₂↑ + 2OH⁻",
+                  "阳极：2Cl⁻ − 2e⁻ = Cl₂↑",
+                  "Cl₂ + 2OH⁻ = ClO⁻ + Cl⁻ + H₂O"
+                ]
+              }
+            },
+            {
+              "id": "q016_2_3",
+              "label": "③",
+              "type": "short_answer",
+              "stem": "电解时实际生成的 ClO⁻ 的总量小于理论计算所得 NaClO 的量，可能原因是______。",
+              "answer": {
+                "source": "question_document",
+                "content": "Cl⁻浓度减少，OH⁻放电，有O₂生成；Cl₂ + 2OH⁻ 不完全；Cl₂挥发、副反应（合理给分）。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "q016_3",
+          "label": "（3）",
+          "type": "composite",
+          "stem": "NaClO 用于消毒的主要原因是：产生 HClO 分子会很快吸附细菌，通过氧化反应消毒。已知：ⅰ. HClO 浓度越大，氧化还原电势越高，氧化性越强，消毒效果越好；ⅱ. 25℃时，HClO 的 K_a = 4.0×10⁻⁸。",
+          "parts": [
+            {
+              "id": "q016_3_1",
+              "label": "①",
+              "type": "short_answer",
+              "stem": [
+                "当 84 消毒液与水以不同体积比混合时，氧化还原电势的变化如下。",
+                {
+                  "table": {
+                    "caption": "84消毒液与水不同体积比时的氧化还原电势",
+                    "header": [
+                      "84消毒液与水的体积比",
+                      "1∶10",
+                      "1∶10²",
+                      "1∶10³",
+                      "1∶10⁴"
+                    ],
+                    "rows": [
+                      [
+                        "氧化还原电势(mV)",
+                        "约570",
+                        "约620",
+                        "约690",
+                        "约560"
+                      ]
+                    ]
+                  }
+                },
+                "结合平衡移动原理解释 84 消毒液与水以不同体积比混合时，氧化还原电势变化的原因______。"
+              ],
+              "answer": {
+                "source": "question_document",
+                "content": "84消毒液中存在：ClO⁻ + H₂O ⇌ HClO + OH⁻。稀释过程中，平衡右移，在1∶10—1∶10³时，HClO物质的量增加程度大于体积增加的程度，HClO浓度增大，氧化性增强；在1∶10⁴时，随着稀释体积增大，HClO物质的量增加程度小于体积增加的程度，HClO浓度减小，氧化性减弱。"
+              }
+            },
+            {
+              "id": "q016_3_2",
+              "label": "②",
+              "type": "short_answer",
+              "stem": [
+                "84 稀释液静置于空气中时，氧化还原电势的变化如图。结合离子方程式解释原因______。",
+                {
+                  "asset": "a014",
+                  "caption": "84稀释液静置于空气中的氧化还原电势变化图"
+                }
+              ],
+              "answer": {
+                "source": "question_document",
+                "content": "ClO⁻ + H₂O + CO₂ = HCO₃⁻ + HClO"
+              }
+            }
+          ]
+        }
+      ],
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "q017",
+      "label": "17",
+      "type": "composite",
+      "stem": [
+        "一种重要医药中间体 T 的合成路线如下：",
+        {
+          "asset": "a015",
+          "caption": "第17题合成路线"
+        },
+        "已知：R₁NH₂ + R₂—C(=O)—OR₃ → R₁—NH—C(=O)—R₂ + R₃OH"
+      ],
+      "parts": [
+        {
+          "id": "q017_1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": "A 可与小苏打反应，B 的分子式是 C₂H₆O。A→D 的化学反应方程式是______。",
+          "answer": {
+            "source": "question_document",
+            "content": "CH₃COOH + C₂H₅OH —浓硫酸、△→ CH₃COOCH₂CH₃ + H₂O"
+          }
+        },
+        {
+          "id": "q017_2",
+          "label": "（2）",
+          "type": "fill_blank",
+          "stem": "D→E 的反应类型是______。",
+          "answer": {
+            "source": "question_document",
+            "content": "取代反应"
+          }
+        },
+        {
+          "id": "q017_3",
+          "label": "（3）",
+          "type": "fill_blank",
+          "stem": "已知：J 与 FeCl₃ 溶液作用显紫色。K→L 的反应试剂和条件为______。",
+          "answer": {
+            "source": "question_document",
+            "content": "浓硫酸，浓硝酸，加热"
+          }
+        },
+        {
+          "id": "q017_4",
+          "label": "（4）",
+          "type": "fill_blank",
+          "stem": "Q 分子中含有的官能团名称是氯原子、______。",
+          "answer": {
+            "source": "question_document",
+            "content": "羟基、氨基"
+          }
+        },
+        {
+          "id": "q017_5",
+          "label": "（5）",
+          "type": "multiple_choice",
+          "stem": "下列说法正确的是______（填序号）。",
+          "options": [
+            {
+              "key": "a",
+              "content": "H→K 引入保护基，P→Q 脱除保护基"
+            },
+            {
+              "key": "b",
+              "content": "L 的一种同分异构体同时含有苯环和碳碳三键，既有酸性又有碱性"
+            },
+            {
+              "key": "c",
+              "content": "M→P 的反应类型是还原反应"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "a",
+              "b",
+              "c"
+            ]
+          }
+        },
+        {
+          "id": "q017_6",
+          "label": "（6）",
+          "type": "composite",
+          "stem": [
+            "以 G 和 R 为原料合成 T 分为三步反应：",
+            {
+              "asset": "a016",
+              "caption": "第17（6）题由G和R合成T路线"
+            }
+          ],
+          "parts": [
+            {
+              "id": "q017_6_1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "X 的结构简式为______。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  {
+                    "asset": "a017",
+                    "caption": "第17（6）①答案结构简式"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "q017_6_2",
+              "label": "②",
+              "type": "fill_blank",
+              "stem": "Y 中仅有一个六元环，X→Y 的反应类型是______。",
+              "answer": {
+                "source": "question_document",
+                "content": "消去反应"
+              }
+            }
+          ]
+        }
+      ],
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "q018",
+      "label": "18",
+      "type": "composite",
+      "stem": [
+        "以 NiMo/Al₂O₃ 型废催化剂为原料，实现 Al、Ni、Mo（钼）元素高效分离回收的某种工业流程如下。",
+        {
+          "asset": "a018",
+          "caption": "第18题工业流程图"
+        },
+        "已知：ⅰ. R₃N（R=C₈H₁₇～C₁₀H₂₁）是一种长链有机萃取剂，呈弱碱性，几乎不溶于水。萃取时，需将 R₃N 先酸化为（R₃NH）⁺；ⅱ. NiO 不溶于强碱，易溶于氨水；MoO₃ 易升华，易溶于碱。"
+      ],
+      "parts": [
+        {
+          "id": "q018_1",
+          "label": "（1）",
+          "type": "short_answer",
+          "stem": "高温焙烧可将镍元素、钼元素转化为 NiO 和 MoO₃。但焙烧温度过高，钼元素的浸出效果反而下降，可能原因是______。",
+          "answer": {
+            "source": "question_document",
+            "content": "MoO₃易升华，温度过高，MoO₃流失，影响后续溶浸。"
+          }
+        },
+        {
+          "id": "q018_2",
+          "label": "（2）",
+          "type": "composite",
+          "stem": "浸出过程中，MoO₃ 转化为 MoO₄²⁻、NiO 转化为 [Ni(NH₃)₆]²⁺ 进入溶液。",
+          "parts": [
+            {
+              "id": "q018_2_1",
+              "label": "①",
+              "type": "fill_blank",
+              "stem": "NiO 转化为 [Ni(NH₃)₆]²⁺ 的离子方程式为______。",
+              "answer": {
+                "source": "question_document",
+                "content": "NiO + 4NH₃·H₂O + 2NH₄⁺ = Ni(NH₃)₆²⁺ + 5H₂O"
+              }
+            },
+            {
+              "id": "q018_2_2",
+              "label": "②",
+              "type": "short_answer",
+              "stem": "不能用 NaOH 溶液替代氨水，说明理由______（写出2条）。",
+              "answer": {
+                "source": "question_document",
+                "content": [
+                  "氨水提供铵根离子参与反应，氢氧化钠会增加氯化铵用量",
+                  "NaOH溶液可与氧化铝反应，后续不易分离（合理给分）"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "q018_3",
+          "label": "（3）",
+          "type": "short_answer",
+          "stem": "萃取时，滤液中加入酸化的 R₃N 会选择性萃取 MoO₄²⁻ 而不萃取 [Ni(NH₃)₆]²⁺。原因是______。",
+          "answer": {
+            "source": "question_document",
+            "content": "由于静电引力作用，萃取有效成分（R₃NH）⁺吸引 MoO₄²⁻，而 Ni(NH₃)₆²⁺会静电排斥。"
+          }
+        },
+        {
+          "id": "q018_4",
+          "label": "（4）",
+          "type": "single_choice",
+          "stem": "反萃取过程中反萃取剂可选用______（填序号）。",
+          "options": [
+            {
+              "key": "a",
+              "content": "氨水"
+            },
+            {
+              "key": "b",
+              "content": "硫酸溶液"
+            },
+            {
+              "key": "c",
+              "content": "氯化铵溶液"
+            }
+          ],
+          "answer": {
+            "source": "question_document",
+            "choices": [
+              "a"
+            ]
+          }
+        },
+        {
+          "id": "q018_5",
+          "label": "（5）",
+          "type": "fill_blank",
+          "stem": "该流程中可循环利用的物质有______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "氨水",
+              "R₃N"
+            ]
+          }
+        },
+        {
+          "id": "q018_6",
+          "label": "（6）",
+          "type": "fill_blank",
+          "stem": "测定反萃取液中钼元素的物质的量浓度。取 100 mL 反萃取液转移至 250 mL 容量瓶，用蒸馏水定容至刻度，摇匀得待测液；移取 25.00 mL 待测液于锥形瓶中，加入 H₂SO₄ 酸化后滴加指示剂，用 0.1000 mol·L⁻¹ FeSO₄ 标准液滴定，至滴定终点时消耗 FeSO₄ 溶液的体积为 12.00 mL。已知：MoO₄²⁻ + 3Fe²⁺ + 8H⁺ = Mo³⁺ + 3Fe³⁺ + 4H₂O。反萃取液中钼元素的物质的量浓度为______。",
+          "answer": {
+            "source": "question_document",
+            "content": "0.04 mol·L⁻¹"
+          }
+        }
+      ],
+      "pages": [
+        10
+      ]
+    },
+    {
+      "id": "q019",
+      "label": "19",
+      "type": "composite",
+      "stem": [
+        "小组同学探究 pH 对 MnO₂ 催化 H₂O₂ 分解反应的影响。实验如下。",
+        {
+          "table": {
+            "caption": "第19题实验Ⅰ、Ⅱ",
+            "header": [
+              "实验",
+              "操作及现象"
+            ],
+            "rows": [
+              [
+                "Ⅰ",
+                "在烧杯中加入一定量 7.7% H₂O₂ 溶液（pH 约为 3.5），将少量 MnO₂ 固体迅速加入烧杯中，立即产生大量气体，溶液 pH 迅速上升，最终稳定在 7 左右。"
+              ],
+              [
+                "Ⅱ",
+                "在试管中加入 2 mL 7.7% H₂O₂ 溶液，再加入少量 MnO₂ 固体，立即产生大量气体，加入 1 mL 6 mol·L⁻¹ H₂SO₄ 溶液，固体消失，同时产生气体的速率迅速减慢，最后几乎停止。最终溶液呈浅粉色。"
+              ]
+            ]
+          }
+        },
+        "已知：ⅰ. H₂O₂ 碱性条件下会发生分解。为易于保存，常在过氧化氢溶液中添加适量磷酸；ⅱ. MnO₂ 为棕黑色固体，Mn²⁺ 通常显浅粉色，Mn(OH)₂ 为白色沉淀。",
+        "小组同学针对实验Ⅱ中“固体消失”这一现象继续展开探究。将实验Ⅱ试管中反应后的溶液平均分装在 2 个试管中，分别标号 1 和 2。进行实验Ⅲ。",
+        {
+          "table": {
+            "caption": "第19题实验Ⅲ",
+            "header": [
+              "实验",
+              "操作及现象"
+            ],
+            "rows": [
+              [
+                "Ⅲ-1",
+                "向 1 号试管中加入少量 MnO₂ 固体，产生大量气体，几秒后黑色固体减少至消失，气体产生速率再次变慢。重复以上操作 2 次，现象相同。"
+              ],
+              [
+                "Ⅲ-2",
+                "向 2 号试管中逐滴滴加 NaOH 溶液，重复出现“有棕黑色固体生成，同时产生气体的速率明显加快，振荡后，棕黑色固体消失，气体产生速率减慢”的现象，直至体系显碱性时，棕黑色固体不再消失。之后，再加入 7.7% H₂O₂ 溶液，产生大量气体。"
+              ]
+            ]
+          }
+        }
+      ],
+      "parts": [
+        {
+          "id": "q019_1",
+          "label": "（1）",
+          "type": "fill_blank",
+          "stem": "MnO₂ 催化 H₂O₂ 分解反应的化学方程式是______。",
+          "answer": {
+            "source": "question_document",
+            "content": "2H₂O₂ —MnO₂→ 2H₂O + O₂↑"
+          }
+        },
+        {
+          "id": "q019_2",
+          "label": "（2）",
+          "type": "short_answer",
+          "stem": "结合实验Ⅱ，解释实验Ⅰ中加入 MnO₂ 固体后溶液 pH 迅速上升的原因______。",
+          "answer": {
+            "source": "question_document",
+            "content": "Ⅰ中还发生：MnO₂ + H₂O₂ + 2H⁺ = Mn²⁺ + O₂↑ + 2H₂O，MnO₂ + H₂O₂发生氧化还原反应，消耗H⁺，溶液pH迅速上升。"
+          }
+        },
+        {
+          "id": "q019_3",
+          "label": "（3）",
+          "type": "short_answer",
+          "stem": "实验Ⅲ-1 的目的是______。",
+          "answer": {
+            "source": "question_document",
+            "content": "证明实验Ⅱ中 H₂O₂ 仍有剩余，无催化剂时 H₂O₂ 分解速率较小。"
+          }
+        },
+        {
+          "id": "q019_4",
+          "label": "（4）",
+          "type": "fill_blank",
+          "stem": "用离子方程式解释实验Ⅲ-2中棕黑色固体生成的原因______。",
+          "answer": {
+            "source": "question_document",
+            "content": "Mn²⁺ + 2OH⁻ + H₂O₂ = MnO₂ + 2H₂O"
+          }
+        },
+        {
+          "id": "q019_5",
+          "label": "（5）",
+          "type": "short_answer",
+          "stem": "有同学提出，实验Ⅲ-2中滴加 NaOH 溶液，碱性增强，H₂O₂ 分解速率加快。补充实验，证明 H₂O₂ 在碱性条件下分解不是Ⅲ-2中速率加快的主要原因。实验操作及现象是______。",
+          "answer": {
+            "source": "question_document",
+            "content": "取1.5 mL 7.7%的H₂O₂溶液，逐滴滴加与Ⅲ-2浓度相同的NaOH溶液，至溶液显碱性，气体产生速率远远小于实验Ⅲ-2中气体产生速率。"
+          }
+        },
+        {
+          "id": "q019_6",
+          "label": "（6）",
+          "type": "short_answer",
+          "stem": "结合实验Ⅲ，从电极反应角度分析Ⅱ中无法再生成 MnO₂ 的可能原因______。",
+          "answer": {
+            "source": "question_document",
+            "content": [
+              "Mn²⁺ − 2e⁻ + 2H₂O = MnO₂ + H⁺",
+              "H₂O₂ + 2e⁻ + 2H⁺ = 2H₂O",
+              "酸性增强，Mn²⁺还原性减弱，H₂O₂氧化性增强，Mn²⁺还原性减弱的程度大于H₂O₂氧化性增强的程度，因此H₂O₂无法将Mn²⁺氧化为MnO₂。"
+            ]
+          }
+        },
+        {
+          "id": "q019_7",
+          "label": "（7）",
+          "type": "short_answer",
+          "stem": "依据上述实验，pH 对 MnO₂ 催化 H₂O₂ 分解反应的影响是______。",
+          "answer": {
+            "source": "question_document",
+            "content": "酸性条件下，MnO₂氧化性增强，与H₂O₂反应时表现氧化性；碱性条件下，MnO₂氧化性减弱，与H₂O₂反应时作为催化剂。物质的性质受到条件影响。"
+          }
+        }
+      ],
+      "pages": [
+        11
+      ]
+    }
+  ]
+}
