@@ -17,14 +17,15 @@
     "sha256": "ce47aebf2d32496b60e9afaf2a033064f26dd3bdf655f2f93e57c96b6bcccd89"
   },
   "extraction": {
-    "status": "draft",
+    "status": "needs_review",
     "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
     "notes": [
       "核对第1-10页试题、第13-14页答案；第11-12页答题纸、第15页广告页未转录。",
       "第1题答案按原卷题干修正为B；第1题熔点表邻二甲苯、间二甲苯数值补负号。",
       "第13页答案区题号“17”疑为第15题答案排版，已按内容归入第15题。",
       "部分结构式、装置图、流程图以 assets 引用；扫描水印及广告未转录。",
-      "已按独立复核意见对照原页返修：q001 answer_error; q001 table_error"
+      "已按独立复核意见对照原页返修：q001 answer_error; q001 table_error",
+      "有额外候选裁图未被登记，复核时对照原卷确认配图完整性。原始路径见 metadata/import-review.json。"
     ]
   },
   "assets": {

@@ -15,14 +15,15 @@
     "page_count": 11
   },
   "extraction": {
-    "status": "draft",
+    "status": "needs_review",
     "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
     "notes": [
       "卷头科目为“化学”，与清单一致；试卷正文为PDF第1—9页，第10页为参考答案，第11页广告未转录。",
       "参考答案仅列出选择题1—9答案，10—14题无答案；非选择题答案页将第18题误标为17、第19题误标为18，且未见第17题答案。已按内容归入对应题目，缺答案处省略answer。",
       "复核意见所涉题目与卷末参考答案不一致处，按卷末参考答案照录，未自行解题改写。",
       "已按页图核对装置图、流程图、反应机理图、数据表、晶体结构图及合成路线；保留原题号与小问编号，未补写缺失答案。",
-      "已按独立复核意见对照原页返修：q007 answer_error; q018_4 answer_error; q019_3_2 answer_error; q019_3_3 answer_error; q018_6_1 answer_error; q018_6_2 answer_error"
+      "已按独立复核意见对照原页返修：q007 answer_error; q018_4 answer_error; q019_3_2 answer_error; q019_3_3 answer_error; q018_6_1 answer_error; q018_6_2 answer_error",
+      "有额外候选裁图未被登记，复核时对照原卷确认配图完整性。原始路径见 metadata/import-review.json。"
     ]
   },
   "assets": {

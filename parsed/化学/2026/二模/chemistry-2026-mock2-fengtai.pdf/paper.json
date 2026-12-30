@@ -15,7 +15,7 @@
     "page_count": 13
   },
   "extraction": {
-    "status": "draft",
+    "status": "needs_review",
     "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
     "notes": [
       "核对第1—12页；第13页为平台简介广告，未转录。",
@@ -23,7 +23,8 @@
       "第7题装置图、第17题(3)(7)答案结构式以新增裁剪图引用。",
       "第12题表格D行结论栏原卷为空，按单个空格占位。",
       "第1页卷头为北京市丰台区2025～2026学年度第二学期综合练习（二）高三化学。",
-      "已按独立复核意见对照原页返修：source.sha256 metadata"
+      "已按独立复核意见对照原页返修：source.sha256 metadata",
+      "有额外候选裁图未被登记，复核时对照原卷确认配图完整性。原始路径见 metadata/import-review.json。"
     ]
   },
   "assets": {

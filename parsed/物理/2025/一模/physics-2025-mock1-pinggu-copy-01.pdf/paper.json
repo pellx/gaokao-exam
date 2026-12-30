@@ -15,12 +15,13 @@
     "sha256": "33b320891b8e94bf02edff567e0530a27d59918c6c3b827b9dffa5f451e7a17a"
   },
   "extraction": {
-    "status": "draft",
+    "status": "needs_review",
     "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
     "notes": [
       "实际核对PDF第1-12页题目与答案；第13页为广告页未转录。",
       "第12页仅有答案末尾公式，其余为水印空白。",
-      "source的sha256未在清单中提供，故未填写。"
+      "source的sha256未在清单中提供，故未填写。",
+      "有额外候选裁图未被登记，复核时对照原卷确认配图完整性。原始路径见 metadata/import-review.json。"
     ]
   },
   "assets": {

@@ -15,14 +15,15 @@
     "sha256": "7b1b38f785060c08420e1a06ee2541cd0f6e6aca7fa9071604b9c4f7e48f673b"
   },
   "extraction": {
-    "status": "draft",
+    "status": "needs_review",
     "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
     "notes": [
       "核对源PDF第1—12页；第13页为公众号宣传页，未转录。",
       "第11页集中答案表已拆分到各选择题；第11—12页答案及评分参考中的结构式图以图片保留。",
       "化学式、方程式、反应条件及流程图按页图核对；页眉页脚和微信公众号等水印噪声均已剔除。",
       "source.sha256 已按复核提供的哈希前缀 380c03ee 修正。",
-      "已按独立复核意见对照原页返修：metadata metadata"
+      "已按独立复核意见对照原页返修：metadata metadata",
+      "有额外候选裁图未被登记，复核时对照原卷确认配图完整性。原始路径见 metadata/import-review.json。"
     ]
   },
   "assets": {

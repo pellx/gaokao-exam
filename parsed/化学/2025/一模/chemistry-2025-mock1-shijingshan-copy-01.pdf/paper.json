@@ -15,12 +15,13 @@
     "sha256": "356a3ad3cb3de8ff8e7b0ae6a77f97aeba6f70598415d6e73086cfd9cea9487a"
   },
   "extraction": {
-    "status": "draft",
+    "status": "needs_review",
     "tool": "DeepSeek API 直接提取（文本层/PP-OCRv5 文本 + 页图视觉核对）",
     "notes": [
       "卷头科目为化学，与清单一致。",
       "实际核对第1—12页页图；第13页为广告页，未转录。",
-      "页眉、页脚、水印及推广信息均已剔除；第11—12页答案及评分参考已拆分到对应题目。"
+      "页眉、页脚、水印及推广信息均已剔除；第11—12页答案及评分参考已拆分到对应题目。",
+      "有额外候选裁图未被登记，复核时对照原卷确认配图完整性。原始路径见 metadata/import-review.json。"
     ]
   },
   "assets": {

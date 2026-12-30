@@ -3,6 +3,7 @@
 import argparse
 import hashlib
 import json
+import re
 from pathlib import Path, PurePosixPath
 
 from jsonschema import Draft202012Validator
@@ -34,7 +35,20 @@ def content_assets(value):
     return found
 
 
-def validate_paper(paper, schema, validator=None):
+def unresolved_images(value):
+    """Find image tokens accidentally serialized as plain question text."""
+    if isinstance(value, str):
+        yield from re.findall(r'(?:a|c)_(?:s[0-9]+|crop)_p[0-9]+[A-Za-z0-9_-]*', value)
+    elif isinstance(value, list):
+        for item in value:
+            yield from unresolved_images(item)
+    elif isinstance(value, dict):
+        for key, item in value.items():
+            if key not in ('notes', 'asset'):
+                yield from unresolved_images(item)
+
+
+def validate_paper(paper, schema, validator=None, *, source_inventory=None):
     """Return a report; allow batch callers to reuse a compiled schema validator."""
     paper_path = Path(paper).resolve()
     schema_path = Path(schema).resolve()
@@ -58,6 +72,11 @@ def validate_paper(paper, schema, validator=None):
             errors.append(f"{label}: path is not a POSIX relative path: {relative}")
             return
         resolved = (base / relative).resolve()
+        if source_inventory is not None and not label.startswith('asset '):
+            recorded = source_inventory.get(resolved)
+            if not recorded or recorded != expected_hash:
+                errors.append(f'{label}: missing or inconsistent recorded SHA-256: {relative}')
+            return
         if not resolved.is_file() or resolved.stat().st_size == 0:
             errors.append(f"{label}: missing or empty file: {relative}")
             return
@@ -76,6 +95,10 @@ def validate_paper(paper, schema, validator=None):
     defined_materials = set(data.get("materials", {}))
     defined_options = set(data.get("option_sets", {}))
     used_assets = set(content_assets(data.get("materials", {})))
+    for field in ('questions', 'materials', 'option_sets'):
+        used_assets.update(content_assets(data.get(field)))
+        for token in sorted(set(unresolved_images(data.get(field)))):
+            errors.append(f'{field}: unresolved image token in text: {token}')
     leaf_count = 0
 
     def visit(nodes, siblings_label):

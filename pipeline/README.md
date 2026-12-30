@@ -1,6 +1,6 @@
 # 北京高考试卷库
 
-根目录只保留 `raw/`（原始附件）、`parsed/`（处理结果）、`pipeline/`（当前方法）、`backup/`（历史档案）和 `Index.json`（总文件索引）。生成或校验索引：
+在本地打开 [index.html](../index.html) 查看北京各区和学校的收卷进度。根目录 Index.json 按卷目统计，metadata/ 保存明细。以下命令从仓库根目录运行，默认模式需先备齐 raw/ 原卷。
 
 ```powershell
 python -I pipeline/build_index.py
@@ -140,3 +140,11 @@ math-2026-mock3-xicheng-school-beishidaerfuzhong.pdf
 ## 清单与维护
 
 `pipeline/manifests/files.csv` 记录当前原卷实际路径；题目 JSON、任务清单中的原卷引用应随文件移动同步更新。旧下载、目录重组和网页索引脚本仅作为历史档案保存在 `backup/scripts/`，不属于当前处理入口。后续 2026 年任务生成器会将结果写入 `parsed/` 目录结构。
+
+## 在没有完整原卷的副本中核对数据
+
+使用已归档的原卷清单核对结果、索引和页面时，运行 `python -I pipeline/build_index.py --from-manifest --check`。仅更新处理结果或页面模板时，可去掉 `--check` 同步生成文件。该模式沿用 metadata/files.json 中的原卷哈希，不能验证原件或发现新增附件。变更原卷时须用完整原卷重建。
+
+[导入复核记录](../metadata/import-review.json) 列出本批未纳入的重复、错档和缺图结果，以及未登记的候选图。按记录中的 commit 和原始路径可恢复文件。补齐原图、核实归档后再入库。独立复核通过之前保持草稿或待复核状态。
+
+运行 `python -I pipeline/check_catalog.py` 检查卷号、任务字段、Schema、配图及网页一致性。模考卷目以清单为准。真题、科目与清单不符的历史结果保留在 metadata/progress.json 的 unmatched 中。

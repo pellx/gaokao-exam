@@ -1,6 +1,6 @@
 # 北京高考试卷库
 
-根目录只保留 `raw/`（原始附件）、`parsed/`（处理结果）、`pipeline/`（当前方法）、`backup/`（历史档案）和 `Index.json`（总文件索引）。生成或校验索引：
+在本地打开 [index.html](index.html) 查看北京各区和学校的收卷进度。根目录 Index.json 按卷目统计，metadata/ 保存明细。以下命令从仓库根目录运行，默认模式需先备齐 raw/ 原卷。
 
 ```powershell
 python -I pipeline/build_index.py
@@ -137,21 +137,33 @@ math-2026-mock3-xicheng-school-beishidaerfuzhong.pdf
 - `真题/` 目录用于高考真题，文件名类型标记为 `gaokao`。当前原始附件清单以 2024—2026 年模拟卷为主；没有真题文件时该目录可以暂不存在。
 - 来源网页不是试卷附件，历史快照归档在 `backup/data/original_downloads/source_pages/`。
 
-## 总索引 Index.json
+## 查看试卷收录情况
 
-`Index.json` 是整个仓库唯一的索引，由 `pipeline/build_index.py` 从磁盘现状生成，主要字段：
+双击 [index.html](index.html) 即可离线打开。默认显示 2026 年一模，点击“缺原卷”查看缺卷清单。表格中的“—”代表名录中没有对应记录，不能据此判断是否出卷。
 
-- `catalog`：827 条去重卷目名录，含年份、批次、区县/学校、科目、标题、题数、核查状态与来源 URL；原始数据在 `pipeline/manifests/papers_catalog.json`。
-- `source_pages`：81 条来源网页记录，含页面文件名、来源 URL、大小与 SHA-256；原始数据在 `pipeline/manifests/source_pages.json`。网页快照本体在本地归档 `backup/data/original_downloads/source_pages/`，不入库。
-- `papers`：已处理的 1015 份结果，含 `paper.json` 路径、SHA-256、抽取状态（verified 110、needs_review 13、draft 892）和队列状态（verified 88、blocked 3、paused 10、pending 183）。
-- `unprocessed_raw_files`：尚未处理的 8 份原卷。
-- `files`：`raw/` 与 `parsed/` 下全部 4606 个文件的路径、大小和哈希。
-- `errors`：索引时发现的问题，当前为 0 条。
+[主要索引](Index.json) 的 `summary` 是总数，`batches` 按年份和模考批次统计，`papers` 包括所有已知卷目。按年份、批次、区或学校、学科和版本去重。一个卷目可以通过 `results` 对应多个处理结果。至少一个结果验收通过，该卷目即计为已验收。
+
+| 文件 | 内容 |
+| --- | --- |
+| [summary.json](metadata/summary.json) | 文件和处理结果统计、生成时间及管线信息 |
+| [catalog.json](metadata/catalog.json) | 完整卷目、来源链接和题数核查依据 |
+| [sources.json](metadata/sources.json) | 来源网页和结果对应的原始附件 |
+| [files.json](metadata/files.json) | 文件路径、大小与哈希 |
+| [progress.json](metadata/progress.json) | 每份结果的提取与队列状态、未匹配结果、未处理文件和错误 |
 
 ## 清单与维护
 
-原始附件按 `.gitignore` 只留在本地，不入库；不同工作副本的 `raw/` 内容可能不同，`Index.json` 的 `raw_files` / `unprocessed_raw_files` 以生成本索引时的副本为准。
+原始附件仅保存在本地。获取状态依据建索引时的原卷记录。新增试卷时同步维护 `pipeline/manifests/` 中的 papers_catalog.json、entries.csv、files.csv 和 source_pages.json。仅有来源网页仍计为缺原卷。
 
-`pipeline/manifests/files.csv` 记录当前工作副本的原卷实际路径；其中 81 条来源网页记录的 `local_path` 定位到根目录 `Index.json`，详情见其 `source_pages` 字段。题目 JSON、任务清单中的原卷引用应随文件移动同步更新。旧下载、目录重组和网页索引脚本仅作为历史档案保存在 `backup/scripts/`，不属于当前处理入口。后续 2026 年任务生成器会将结果写入 `parsed/` 目录结构。
+完整重建会同步更新索引、明细和离线页面。页面模板为 `pipeline/coverage.html`。不要用缺少原卷的副本重建索引。
+
 
 控制器参数、断点续跑和故障策略见 [pipeline/README.md](pipeline/README.md)；原生调度器见 [pipeline/native/README.md](pipeline/native/README.md)。
+
+## 在没有完整原卷的副本中核对数据
+
+使用已归档的原卷清单核对结果、索引和页面时，运行 `python -I pipeline/build_index.py --from-manifest --check`。仅更新处理结果或页面模板时，可去掉 `--check` 同步生成文件。该模式沿用 metadata/files.json 中的原卷哈希，不能验证原件或发现新增附件。变更原卷时须用完整原卷重建。
+
+[导入复核记录](metadata/import-review.json) 列出本批未纳入的重复、错档和缺图结果，以及未登记的候选图。按记录中的 commit 和原始路径可恢复文件。补齐原图、核实归档后再入库。独立复核通过之前保持草稿或待复核状态。
+
+运行 `python -I pipeline/check_catalog.py` 检查卷号、任务字段、Schema、配图及网页一致性。模考卷目以清单为准。真题、科目与清单不符的历史结果保留在 metadata/progress.json 的 unmatched 中。
