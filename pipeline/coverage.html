@@ -2,130 +2,274 @@
 <html lang="zh-CN">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>北京高三 · 模考试卷收录情况</title>
+<title>北京高三模考试卷索引</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f5f7fa;color:#182e42;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif}
-main{max-width:1170px;margin:auto;padding:32px 20px}h1,h2,p{margin:0 0 10px}h1{font-size:28px}h2{font-size:18px}
-p,small{color:#526779}header,.filters,.cards,.legend{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-header{justify-content:space-between}button,select,input{font:inherit;border:1px solid #d2dde5;border-radius:8px;background:white;color:inherit;padding:7px 12px;cursor:pointer}
-input{cursor:text;max-width:100%}button:hover,button[aria-pressed=true]{outline:2px solid #176859;outline-offset:-2px}
-.filters{margin:18px 0}.cards button{flex:1;min-width:104px;text-align:left;padding:12px 16px}
-strong{display:block;font-size:27px;font-variant-numeric:tabular-nums}
-section{background:white;border:1px solid #dee6ec;border-radius:14px;padding:18px;margin-top:20px}
-.scroll{overflow:auto;max-height:65vh}table{border-collapse:separate;border-spacing:4px;width:100%;text-align:left;white-space:nowrap;font-size:14px}
-th,td{padding:6px 10px;background:white}th{position:sticky;top:0;z-index:2;background:#f0f4f7}
-td:first-child,th:first-child{position:sticky;left:0;z-index:1}th:first-child{z-index:3}
-#grid td:not(:first-child),#grid th:not(:first-child){text-align:center}#grid td{padding:0}
-#grid button{width:100%;border:none;padding:6px;font-size:14px}#grid td:first-child button{text-align:left;font-weight:600}
-.done{background:#d3f2e4;color:#095841}.ready{background:#deebff;color:#174c93}.todo{background:#fff0c9;color:#805200}.miss{background:#ffe1db;color:#a32a1c}.none{background:#f3f6f9;color:#768a9b}
-.legend{font-size:13px;margin-bottom:12px}span{border-radius:5px;padding:3px 8px}
-#list td{border-bottom:1px solid #edf1f4}a{color:#116354;margin-right:8px}#list td:nth-child(2){white-space:normal;min-width:220px}
-@media(max-width:650px){main{padding:18px 10px}section{padding:10px}.cards button{min-width:28%;padding:8px}h1{font-size:22px}}
+*{box-sizing:border-box}
+:root{--ink:#192f43;--muted:#596e80;--line:#e0e7ed;--accent:#11685f;--name:150px;--batch:92px}
+body{margin:0;background:#f5f7f9;color:var(--ink);font:14px/1.55 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1380px;margin:auto;padding:25px clamp(12px,2.4vw,36px)}
+h1,h2,p{margin:0}h1{font-size:24px;letter-spacing:.02em}h2{font-size:17px}
+header,.line,.tabs,.legend,.filters,.brand{display:flex;align-items:center;gap:10px}
+header,.line{justify-content:space-between;flex-wrap:wrap}
+.brand svg{color:var(--accent);width:27px;height:27px}
+button,input,select{font:inherit;color:inherit;background:white;border:1px solid #ced9df;border-radius:7px;cursor:pointer;padding:7px 10px;min-width:0}
+input{cursor:text}button:hover,select:hover{border-color:var(--accent)}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+#all{color:var(--accent);font-weight:600}
+#overview,footer,.hint,small{color:var(--muted);font-size:13px}
+#overview{margin-top:5px}
+.filters{display:grid;grid-template-columns:1fr 1fr 1.65fr 1fr 1.8fr;margin:18px 0 12px}
+.filters select,.filters input{width:100%;height:38px}
+#cards{display:grid;grid-template-columns:repeat(6,1fr);background:white;border:1px solid var(--line);border-radius:11px;overflow:hidden}
+#cards button{border:0;border-radius:0;padding:10px 15px;text-align:left;color:var(--muted);font-size:13px}
+#cards button+button{border-left:1px solid var(--line)}
+#cards button:hover{background:#f0f7f7}#cards button:focus-visible{outline-offset:-3px}
+strong{display:block;color:var(--ink);font-size:23px;line-height:1.35}
+.done{--fg:#10644d;--bg:#dff4eb}.ready{--fg:#235b9e;--bg:#e7f0fc}.todo{--fg:#915512;--bg:#fff0d6}.miss{--fg:#ac3d33;--bg:#ffe8e4}
+#cards strong{color:var(--fg,var(--ink))}
+.panel{background:white;border:1px solid #dce4ea;border-radius:12px;margin-top:16px;overflow:hidden}
+.panel>header{padding:14px 16px 8px}.tabs{gap:3px;flex-wrap:wrap}
+.tabs button{padding:5px 12px;border-color:transparent;background:transparent;color:#486175}
+.tabs button:hover{background:#edf5f4}.tabs [aria-pressed=true]{background:var(--accent);color:white;font-weight:600}
+.legend{gap:8px 16px;flex-wrap:wrap;color:var(--muted);font-size:12px;padding:2px 16px 13px}
+.legend b{font-weight:600;color:#42586a}
+.scroll{overflow:auto;max-height:69vh;overscroll-behavior:contain}
+table{width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed;text-align:center;font-size:13px}
+th,td{padding:4px 3px;border-bottom:1px solid #edf1f4}
+thead th{background:#edf2f6;color:#42586a;position:sticky;top:0;z-index:3;padding:9px 3px;white-space:nowrap}
+th:first-child{position:sticky;left:0;text-align:left;padding-left:14px;z-index:2}
+thead th:first-child{z-index:5;width:var(--name)}thead th:nth-child(2){width:var(--batch)}
+.batch,thead th:nth-child(2){position:sticky;left:var(--name);border-right:1px solid var(--line);z-index:2}
+thead th:nth-child(2){z-index:4}
+tbody th,.batch{background:white}
+tbody+tbody tr:first-child>*{border-top:2px solid #dbe5ea}
+tbody th{border-right:1px solid var(--line);vertical-align:top;padding-top:9px}
+tbody th small,.batch small{display:block;font-weight:400;font-size:12px}
+tbody th button{padding:0;border:0;text-align:left;font-weight:650;overflow-wrap:anywhere}
+tbody th button:hover{text-decoration:underline}.batch{font-weight:600}
+tbody tr:hover td{background-color:#f5f9fb}
+.tag,.state{color:var(--fg);background:var(--bg);border:0;border-radius:5px;padding:6px 2px;font-weight:550;white-space:nowrap}
+.state{width:100%;font-size:13px;line-height:20px}.state:hover{box-shadow:inset 0 0 0 1px currentColor}
+.empty{font-size:12px;color:#708292}.nothing{padding:30px;color:var(--muted)}
+footer{padding:14px 3px}a{color:#11685f;text-underline-offset:3px}
+dialog{border:1px solid var(--line);color:inherit;max-width:min(700px,94vw);width:100%;padding:0;border-radius:14px;box-shadow:0 18px 56px #102b4730}
+dialog::backdrop{background:#122b4560}dialog header{padding:15px 20px;border-bottom:1px solid var(--line)}
+#list{max-height:65vh;overflow:auto;padding:0 20px}article{padding:15px 0}article+article{border-top:1px solid var(--line)}
+.tag{padding:3px 7px;font-size:12px;margin-right:9px}article p{margin:7px 0 0;color:var(--muted);font-size:13px}article a{margin-left:12px;white-space:nowrap}
+@media(max-width:1000px){:root{--name:128px;--batch:80px}th,td{padding:3px 2px}th:first-child{padding-left:10px}.tabs button{padding:5px 9px}}
+@media(max-width:760px){:root{--name:106px;--batch:69px}main{padding:14px 9px}h1{font-size:19px}.brand{gap:6px}.brand svg{width:21px}.filters{grid-template-columns:1fr 1fr 1.4fr;gap:7px;margin:12px 0}.filters input{grid-column:span 2}#cards{grid-template-columns:repeat(3,1fr)}#cards button{padding:7px 10px;font-size:12px}#cards button:nth-child(n+4){border-top:1px solid var(--line)}strong{font-size:19px}.panel>header{padding:11px}.legend{padding:0 10px 10px;gap:5px 10px}.tabs{gap:0}.tabs button{font-size:13px;padding:5px 8px}.batch small{font-size:11px}#all{font-size:12px;padding:6px 8px}}
+@media(max-width:710px){
+ :root{--name:85px;--batch:52px}
+ th:first-child{padding-left:6px}th,td{padding:3px 1px}
+ tbody th small,.batch small{font-size:11px}
+ tbody th button,.batch,.state{font-size:12px}
+ .state{padding:5px 0}.empty{font-size:11px}
+ #cards button{padding:7px 8px}
+}
 </style>
 <main>
-<header><h1>北京高三 · 模考试卷收录情况</h1><button id="all">查看全部年份与批次</button></header>
-<p id="overview"></p>
+<header>
+ <div class="brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h6l3 2 3-2h6v14h-6l-3 2-3-2H3zM12 7v14M6 9h3m-3 4h3m6-4h3m-3 4h3"/></svg><h1>北京高三模考试卷索引</h1></div>
+ <div class="line"><input id="file" type="file" accept=".json" hidden><button id="load" title="选择更新后的 Index.json，仅在本页读取">载入索引</button><button id="all">查看全部年份</button></div>
+</header>
+<p id="overview" aria-live="polite"></p>
 <div class="filters">
-<select id="year" aria-label="年份"></select><select id="kind" aria-label="批次"></select>
-<select id="district" aria-label="区"></select><select id="school" aria-label="区统考或学校"></select>
-<select id="subject" aria-label="学科"></select><input id="search" placeholder="搜索试卷标题" aria-label="搜索试卷标题">
+ <select id="year" aria-label="年份"></select>
+ <select id="district" aria-label="区"></select>
+ <select id="school" aria-label="区卷或学校"></select>
+ <select id="subject" aria-label="学科"></select>
+ <input type="search" id="search" placeholder="搜索学校或卷名" aria-label="搜索学校或卷名">
 </div>
-<div id="cards" class="cards"></div>
-<section>
-<h2>区与学校 × 学科</h2>
-<div class="legend"><span class="done">已验收</span><span class="ready">已处理，待验收</span><span class="todo">有原卷，待处理</span><span class="miss">缺原卷</span><span class="none">— 未收录，是否出卷待确认</span></div>
-<p>点击数字卡片或表格查看明细。多卷格显示「已获取 / 已知」，颜色按最需跟进的卷目显示。</p>
-<div class="scroll"><table id="grid"></table></div>
+<div id="cards" aria-label="当前筛选统计"></div>
+<section class="panel">
+ <header><h2 id="heading">分批次收录情况</h2><div class="tabs" id="tabs" aria-label="模考批次"></div></header>
+ <div class="legend"><span><b>未收录</b>　暂无卷目，未确认使用区卷</span><span><b>缺原卷</b>　已有卷目，尚未获取附件</span><span>点击状态查看试卷及全部副本</span></div>
+ <div class="scroll" tabindex="0" aria-label="各校模考收录表"><table id="grid" aria-labelledby="heading"></table></div>
 </section>
-<section id="details">
-<header><h2 id="caption"></h2><button id="clear">清除明细筛选</button></header>
-<div class="scroll"><table id="list"></table></div>
-</section>
-<p style="margin-top:16px">仅统计现有北京模考卷目，真题和未匹配结果见 <a href="metadata/progress.json">处理明细</a>。<a href="metadata/import-review.json">查看本批待修记录</a>。按年份、批次、区或学校、学科及版本去重。同卷多附件只计一次。获取状态依据原卷清单，当前电脑可能没有原件。仅有来源网页计为缺原卷。燕山沿用来源清单分组。</p>
+<footer>按卷目统计。同卷的多个解析副本只计一次，单独命名的试卷分行显示。<a href="metadata/progress.json">处理明细</a> · <a href="metadata/import-review.json">待修记录</a></footer>
 </main>
+<dialog id="details" aria-labelledby="caption">
+ <header><h2 id="caption"></h2><button id="close">关闭</button></header>
+ <div id="list"></div>
+</dialog>
 <script type="application/json" id="data"><!--INDEX--></script>
 <script>
-const el=id=>document.getElementById(id), data=JSON.parse(el('data').textContent), rows=data.papers;
-const unique=a=>[...new Set(a)], fields=['year','kind','district','region_or_school','subject'];
-const controls=['year','kind','district','school','subject'].map(el);
-const names=['全部年份','全部批次','全部区','全部区统考和学校','全部学科'];
-const subjects=['语文','数学','英语','物理','化学','生物','政治','历史','地理'];
+const el=id=>document.getElementById(id);
+let rows=[],subjects=[],batches=[],years=[];
+const unique=values=>[...new Set(values)];
+const baseSubjects=['语文','数学','英语','物理','化学','生物','政治','历史','地理'];
+const baseBatches=['零模','一模','二模','三模'];
 const colors={'已验收':'done','已处理':'ready','待处理':'todo','缺原卷':'miss'};
-const summary=data.summary;
-el('overview').textContent='北京已知 '+summary.total+' 个卷目，已获取 '+summary.downloaded+'，缺原卷 '+summary.missing+'，已处理 '+summary.processed+'（含已验收 '+summary.verified+'）。';
-function options(i,values){
- const c=controls[i];c.replaceChildren(new Option(names[i],''));
- for(const v of values)c.add(new Option(v,v));
+
+const districtPaper=r=>r.region_or_school===r.district;
+const nameOf=r=>districtPaper(r)?r.district+'区卷':r.region_or_school;
+const variant=r=>r.id.split('|').slice(4).join('|');
+const label=r=>variant(r)===r.kind?'':variant(r);
+const compare=(a,b)=>a.localeCompare(b,'zh');
+let batch='';
+function node(type,text,cls){
+ const n=document.createElement(type);
+ if(text!=null)n.textContent=text;
+ if(cls)n.className=cls;
+ return n;
+}
+function button(text,cls,action){
+ const b=node('button',text,cls);b.onclick=action;return b;
+}
+function options(id,title,values){
+ const s=el(id);s.replaceChildren(new Option(title,''));
+ for(const v of values)s.add(new Option(v,v));
 }
 function schools(){
- options(3,unique(rows.filter(r=>!el('district').value||r.district===el('district').value).map(r=>r.region_or_school)));
+ const district=el('district').value;
+ const candidates=rows.filter(r=>!district||r.district===district);
+ options('school','全部区卷和学校',unique(candidates.map(nameOf)).sort(compare));
 }
-controls.forEach((c,i)=>{
- let values=unique(rows.map(r=>r[fields[i]]));
- if(i===0)values.sort((a,b)=>b-a);
- if(i===4)values=unique([...subjects,...values]);
- options(i,values);
- c.onchange=()=>{if(i===2)schools();render()};
-});
-el('year').value='2026';el('kind').value='一模';
-el('all').onclick=()=>{controls.forEach(c=>c.value='');schools();el('search').value='';render()};
-el('search').oninput=render;
-function button(text,cls,fn){
- const b=document.createElement('button');b.textContent=text;b.className=cls;b.onclick=fn;return b;
+function prepare(index){
+ if(!Array.isArray(index?.papers)||!/^exam-library-index\/v[23]$/.test(index.format))throw Error('请使用卷目索引 v2 或 v3');
+ const ids=new Set();
+ return index.papers.map(r=>{
+  if(!r||!['id','kind','subject','district','region_or_school','title'].every(k=>typeof r[k]==='string'&&r[k])
+    ||!Number.isInteger(Number(r.year))||typeof r.downloaded!=='boolean'||typeof r.verified!=='boolean'
+    ||!Array.isArray(r.results)||r.results.some(path=>typeof path!=='string'||!path.startsWith('parsed/')||path.split('/').includes('..'))
+    ||ids.has(r.id))throw Error('有重复卷号或不完整的卷目');
+  ids.add(r.id);
+  const processed=r.results.length>0,verified=processed&&r.verified;
+  const status=verified?'已验收':processed?'已处理':r.downloaded?'待处理':'缺原卷';
+  return {...r,processed,verified,status};
+ });
 }
-function table(id,labels){
- const t=el(id);t.replaceChildren();const head=t.createTHead().insertRow();
- for(const label of labels){const th=document.createElement('th');th.textContent=label;head.append(th)}
- return t.createTBody();
+function setIndex(index,source){
+ rows=prepare(index);
+ years=unique(rows.map(r=>r.year)).sort((a,b)=>b-a);
+ subjects=unique([...baseSubjects,...rows.map(r=>r.subject)]);
+ batches=unique([...baseBatches,...rows.map(r=>r.kind)]);
+ options('year','全部年份',years);
+ options('district','全部区',unique(rows.map(r=>r.district)).sort(compare));
+ options('subject','全部学科',subjects);
+ schools();
+ el('year').value=String(years[0]??'');
+ batch='';el('search').value='';
+ el('overview').textContent=source+' · 全库 '+rows.length+' 个模考卷目，已获取 '+rows.filter(r=>r.downloaded).length+' 个。下方统计随筛选更新。';
+ render();
 }
-function details(items,label,jump=true){
- el('caption').textContent=label+' · '+items.length+' 份';
- const body=table('list',['状态','试卷','所属区','学科','记录与结果']);
- for(const r of [...items].sort((a,b)=>priority(a)-priority(b))){
-  const tr=body.insertRow(),tag=document.createElement('span');tag.className=colors[r.status];tag.textContent=r.status;
-  tr.insertCell().append(tag);
-  for(const v of [r.title,r.district,r.subject])tr.insertCell().textContent=v;
-  const cell=tr.insertCell();
-  cell.textContent=r.downloaded?'有原卷 ':r.source_page?'仅有网页':'未获取';
-  r.results.forEach((path,i)=>{if(!path.startsWith('parsed/'))return;
-   const a=document.createElement('a');a.href=path.split('/').map(encodeURIComponent).join('/');a.rel='noopener';a.textContent='结果'+(i+1);a.target='_blank';cell.append(a)});
+el('load').onclick=()=>el('file').click();
+el('file').onchange=async e=>{
+ const file=e.target.files[0];if(!file)return;
+ try{setIndex(JSON.parse((await file.text()).replace(/^\uFEFF/,'')),file.name)}
+ catch(error){el('overview').textContent='载入失败，保留原索引。'+error.message}
+ finally{e.target.value=''}
+};
+function details(items,title){
+ el('caption').textContent=title+' · '+items.length+' 份';
+ const list=el('list');list.replaceChildren();
+ if(!items.length)list.append(node('p','当前筛选下没有对应卷目。','nothing'));
+ for(const r of items){
+  const item=node('article');
+  item.append(node('span',r.status,'tag '+colors[r.status]),node('b',r.title));
+  const info=node('p',[r.year+' 年',nameOf(r),r.kind,label(r),r.subject,r.downloaded?'已获取原卷':r.source_page?'只有网页记录':'未获取原卷'].filter(Boolean).join(' · '));
+  r.results.forEach((path,i)=>{
+   if(!path.startsWith('parsed/')||path.split('/').includes('..'))return;
+   const link=node('a',r.results.length>1?'结果 '+(i+1):'查看结果');
+   link.href=path.split('/').map(encodeURIComponent).join('/');
+   link.target='_blank';link.rel='noopener';info.append(link);
+  });
+  item.append(info);list.append(item);
  }
- if(jump)el('details').scrollIntoView({block:'start'});
+ list.scrollTop=0;el('details').showModal();
 }
-const priority=r=>['缺原卷','待处理','已处理','已验收'].indexOf(r.status);
+el('close').onclick=()=>el('details').close();
+el('details').onclick=e=>{if(e.target===el('details'))el('details').close()};
+function drawCards(items){
+ const stats=[['已知卷目','',items],['已获取','',items.filter(r=>r.downloaded)],
+  ['缺原卷','miss',items.filter(r=>!r.downloaded)],['待处理','todo',items.filter(r=>r.status==='待处理')],
+  ['已处理（含验收）','ready',items.filter(r=>r.processed)],['已验收','done',items.filter(r=>r.verified)]];
+ el('cards').replaceChildren(...stats.map(([label,cls,group])=>{
+  const card=button(label,cls,()=>details(group,label));card.append(node('strong',group.length));return card;
+ }));
+}
+function groupRows(items){
+ const groups=new Map();
+ for(const r of items){
+  const key=JSON.stringify([r.year,r.district,r.region_or_school]);
+  if(!groups.has(key))groups.set(key,{first:r,items:[]});
+  groups.get(key).items.push(r);
+ }
+ return [...groups.values()].sort(({first:a},{first:b})=>b.year-a.year||compare(a.district,b.district)||
+  Number(districtPaper(b))-Number(districtPaper(a))||compare(nameOf(a),nameOf(b)));
+}
+function batchLines(items,filtered){
+ const lines=[];
+ for(const kind of batch?[batch]:batches){
+  const records=items.filter(r=>r.kind===kind);
+  // Always show the regular first, second and third mocks for a known school.
+  if(!records.length&&(filtered||(!batch&&!['一模','二模','三模'].includes(kind))))continue;
+  const labels=unique(records.map(label)).sort((a,b)=>Number(!!a)-Number(!!b)||compare(a,b));
+  if(!labels.length)labels.push('');
+  for(const version of labels)lines.push({kind,version,records:records.filter(r=>label(r)===version)});
+ }
+ return lines;
+}
 function render(){
- const query=el('search').value.trim();
- const matches=(r,i)=>!controls[i].value||String(r[fields[i]])===controls[i].value;
- const base=rows.filter(r=>matches(r,2)&&matches(r,3)&&r.title.includes(query));
- const selected=base.filter(r=>matches(r,0)&&matches(r,1)&&matches(r,4));
- const cards=el('cards');cards.replaceChildren();
- const stats=[['已知卷目','',selected],['已获取','',selected.filter(r=>r.downloaded)],['缺原卷','miss',selected.filter(r=>!r.downloaded)],['待处理','todo',selected.filter(r=>r.downloaded&&!r.processed)],['已处理（含验收）','ready',selected.filter(r=>r.processed)],['已验收','done',selected.filter(r=>r.verified)]];
- for(const [label,cls,items] of stats){
-  const b=button(label,cls,()=>details(items,label)),n=document.createElement('strong');n.textContent=items.length;b.append(n);cards.append(b);
- }
- const cols=el('subject').value?[el('subject').value]:unique([...subjects,...rows.map(r=>r.subject)]);
- const body=table('grid',['区 / 学校',...cols,'已获取 / 已知']);
- const groups=unique(selected.map(r=>r.region_or_school));
- const district=name=>selected.find(r=>r.region_or_school===name).district;
- groups.sort((a,b)=>district(a).localeCompare(district(b),'zh')||Number(b===district(b))-Number(a===district(a)));
- for(const name of groups){
-  const items=selected.filter(r=>r.region_or_school===name);
-
-  const tr=body.insertRow(),label=name===district(name)?name+' · 区卷':district(name)+' / '+name;
-  tr.insertCell().append(button(label,'',()=>details(items,label)));
-  const ratio=a=>a.filter(r=>r.downloaded).length+' / '+a.length;
-  for(const col of cols){
-   const a=items.filter(r=>r.subject===col).sort((x,y)=>priority(x)-priority(y)),cell=tr.insertCell();
-   if(!a.length){cell.textContent='—';cell.className='none';continue}
-   const b=button(a.length===1?a[0].status:ratio(a),colors[a[0].status],()=>details(a,label+' · '+col));
-   b.title=a.map(r=>r.title+' · '+r.status).join('；');cell.append(b);
+ const year=el('year').value, district=el('district').value, school=el('school').value;
+ const subject=el('subject').value, query=el('search').value.trim().toLowerCase();
+ const cols=subject?[subject]:subjects;
+ const base=rows.filter(r=>(!year||String(r.year)===year)&&(!district||r.district===district)&&
+  (!school||nameOf(r)===school)&&(!query||[r.title,nameOf(r),r.district].join(' ').toLowerCase().includes(query)));
+ const visible=base.filter(r=>(!batch||r.kind===batch)&&(!subject||r.subject===subject));
+ drawCards(visible);
+ el('heading').textContent=(year?year+' 年':'全部年份')+' · 分批次索引';
+ el('tabs').replaceChildren(...['',...batches].map(kind=>{
+  const b=button(kind||'全部批次','',()=>{batch=kind;render()});
+  b.setAttribute('aria-pressed',String(batch===kind));return b;
+ }));
+ const grid=el('grid');
+ grid.replaceChildren();
+ grid.style.minWidth=(137+cols.length*46)+'px';
+ const top=grid.createTHead().insertRow();
+ for(const text of ['区卷 / 学校','批次',...cols])top.append(node('th',text));
+ for(const {first,items} of groupRows(base)){
+  const records=items.filter(r=>(!batch||r.kind===batch)&&(!subject||r.subject===subject));
+  const isTitleQuery=!!query&&!nameOf(first).includes(query)&&!first.district.includes(query);
+  const lines=batchLines(items,isTitleQuery);
+  if(!lines.length)continue;
+  const body=grid.createTBody();
+  const title=first.year+'年 '+nameOf(first);
+  for(const [i,line] of lines.entries()){
+   const tr=body.insertRow();
+   if(i===0){
+    const name=node('th');name.rowSpan=lines.length;name.scope='rowgroup';
+    name.append(button(nameOf(first),'',()=>details(records,title)),node('small',first.year+' 年'+(districtPaper(first)?'':' · '+first.district)));
+    tr.append(name);
+   }
+   const type=node('td',line.kind,'batch');
+   if(line.version)type.append(node('small',line.version));
+   tr.append(type);
+   for(const col of cols){
+    const cell=tr.insertCell();
+    const hits=line.records.filter(r=>r.subject===col);
+    if(!hits.length){cell.className='empty';cell.textContent=isTitleQuery?'—':'未收录';continue}
+    for(const r of hits){
+     const b=button(r.status,'state '+colors[r.status],()=>details([r],title+' · '+r.kind+' '+r.subject));
+     b.title=r.title+' · '+r.status+(r.results.length>1?' · '+r.results.length+' 个解析结果':'');
+     b.setAttribute('aria-label',b.title);cell.append(b);
+    }
+   }
   }
-  tr.insertCell().textContent=ratio(items);
  }
- if(!selected.length){const cell=body.insertRow().insertCell();cell.colSpan=cols.length+2;cell.textContent='没有符合筛选条件的卷目'}
- el('clear').onclick=()=>details(selected,'试卷明细',false);
- details(selected,'试卷明细',false);
+ if(!grid.tBodies.length){
+  const cell=grid.createTBody().insertRow().insertCell();
+  cell.colSpan=cols.length+2;cell.className='nothing';cell.textContent='没有符合筛选条件的卷目';
+ }
+ grid.parentElement.scrollTop=0;grid.parentElement.scrollLeft=0;
 }
-render();
+for(const id of ['year','district','school','subject']){
+ el(id).onchange=()=>{if(id==='district')schools();render()};
+}
+el('search').oninput=render;
+el('all').onclick=()=>{
+ for(const id of ['year','district','subject','search'])el(id).value='';
+ schools();batch='';render();
+};
+setIndex(JSON.parse(el('data').textContent),'内置索引');
 </script>
 </html>

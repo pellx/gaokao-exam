@@ -203,27 +203,26 @@ def coverage(snapshot):
         if entries[key]['subject'] != paper['subject']:
             continue  # A mislabeled source must not count as another subject's result.
         entries[key]['results'].append(paper['paper_json'])
-    details = {p['paper_json']: p for p in snapshot['papers']}
+    accepted = {p['paper_json'] for p in snapshot['papers'] if p['extraction_status'] == 'verified'}
     for row in entries.values():
-        states = {details[path]['extraction_status'] for path in row['results']}
-        row['processed'] = bool(states - {'invalid_json'})
-        row['verified'] = 'verified' in states
-        row['status'] = ('已验收' if row['verified'] else '已处理' if row['processed']
-                         else '待处理' if row['downloaded'] else '缺原卷')
+        row['verified'] = any(path in accepted for path in row['results'])
+    return {'format': 'exam-library-index/v3', 'scope': '北京各区和学校 · 已知卷目',
+            'papers': list(entries.values())}
 
+
+def catalog_stats(index):
+    """Calculate coverage from the current rows, with one vote per catalog entry."""
     def totals(rows):
-        return {'total': len(rows), 'downloaded': sum(r['downloaded'] for r in rows),
+        return {'total': len(rows), 'downloaded': sum(bool(r['downloaded']) for r in rows),
                 'missing': sum(not r['downloaded'] for r in rows),
-                'processed': sum(r['processed'] for r in rows),
-                'verified': sum(r['verified'] for r in rows)}
+                'processed': sum(bool(r['results']) for r in rows),
+                'verified': sum(bool(r['results'] and r['verified']) for r in rows)}
 
-    rows = list(entries.values())
     batches = collections.defaultdict(list)
-    for row in rows:
+    for row in index['papers']:
         batches[f"{row['year']}年{row['kind']}"].append(row)
-    return {'format': 'exam-library-index/v2', 'scope': '北京各区和学校 · 已知卷目',
-            'summary': totals(rows), 'batches': {k: totals(v) for k, v in batches.items()},
-            'papers': rows}
+    return {'summary': totals(index['papers']),
+            'batches': {key: totals(rows) for key, rows in batches.items()}}
 
 
 def split_index(snapshot):
@@ -285,10 +284,18 @@ def check_index(outputs):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument('--check', action='store_true', help='verify index, metadata and dashboard without writing')
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--stats', action='store_true', help='Calculate totals from Index.json without writing')
+    mode.add_argument('--check', action='store_true', help='verify index, metadata and dashboard without writing')
     parser.add_argument('--from-manifest', action='store_true',
                         help='Reuse recorded raw inventory from metadata/files.json. Does not verify originals.')
     args = parser.parse_args()
+    if args.stats:
+        if args.from_manifest:
+            parser.error('--stats reads Index.json directly. Omit --from-manifest.')
+        index = json.loads(DESTINATION.read_text(encoding='utf-8'))
+        print(json.dumps(catalog_stats(index), ensure_ascii=False, indent=2))
+        return
     if args.from_manifest:
         inventory = json.loads((METADATA / 'files.json').read_text(encoding='utf-8'))
         print('Using recorded raw hashes only. Original attachments are not verified.')

@@ -30,7 +30,9 @@ class CatalogTests(unittest.TestCase):
 
     def test_coverage(self):
         index = read('Index.json')
-        self.assertEqual(index['format'], 'exam-library-index/v2')
+        self.assertEqual(index['format'], 'exam-library-index/v3')
+        self.assertNotIn('summary', index)
+        self.assertNotIn('batches', index)
         progress = read('metadata/progress.json')
         paths = [p for row in index['papers'] for p in row['results']]
         self.assertEqual(len(paths), len(set(paths)))
@@ -43,6 +45,16 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual((ROOT / 'index.html').read_text(encoding='utf-8'), builder.dashboard(index))
         ids = [row['id'] for row in progress['by_paper'].values()]
         self.assertEqual(len(ids), len(set(ids)))
+
+    def test_live_counts(self):
+        row = dict(year=2030, kind='一模', downloaded=True, verified=True, results=['a', 'b'])
+        index = {'papers': [row], 'summary': {'total': 999}}
+        self.assertEqual(builder.catalog_stats(index)['summary']['processed'], 1)
+        row['results'].clear()
+        index['papers'].append(dict(row, kind='二模', downloaded=False))
+        counts = builder.catalog_stats(index)
+        self.assertEqual(counts['summary'], dict(total=2, downloaded=1, missing=1, processed=0, verified=0))
+        self.assertEqual(counts['batches']['2030年二模']['missing'], 1)
 
     def test_assigned_metadata(self):
         papers = read('metadata/progress.json')['by_paper']
