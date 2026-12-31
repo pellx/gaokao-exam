@@ -17,6 +17,7 @@ except ImportError:
     from embedding_pipeline import EmbeddingProvider, parse_query
 
 app = FastAPI(title="Gaokao Exam Question Search", version="0.1.0")
+_provider: EmbeddingProvider | None = None
 
 
 class ParseRequest(BaseModel):
@@ -31,12 +32,23 @@ class ExecuteRequest(BaseModel):
 def connection():
     try:
         import psycopg
+        from pgvector.psycopg import register_vector
     except ImportError as exc:
         raise HTTPException(503, "服务器缺少 psycopg") from exc
     url = os.environ.get("DATABASE_URL")
     if not url:
         raise HTTPException(503, "未设置 DATABASE_URL")
-    return psycopg.connect(url)
+    conn = psycopg.connect(url)
+    register_vector(conn)
+    return conn
+
+
+def embedding_provider() -> EmbeddingProvider:
+    global _provider
+    if _provider is None:
+        model_path = os.environ.get("MODEL_PATH", "/opt/gaokao-exam/models/jina-embeddings-v5-omni-small")
+        _provider = EmbeddingProvider(model_path)
+    return _provider
 
 
 @app.get("/health")
@@ -73,16 +85,18 @@ def execute(request: ExecuteRequest) -> dict[str, Any]:
     sql = f"""
         SELECT q.id, q.question_path, q.stem, q.pages, p.title, p.source_path,
                p.catalog_id, p.subject, p.year, p.kind, p.district
+               , 1 - (e.vector <=> %s::vector) AS similarity
         FROM questions q JOIN papers p ON p.id = q.paper_id
+        JOIN embeddings e ON e.question_id = q.id AND e.task = 'retrieval'
         WHERE {' AND '.join(clauses)}
-        ORDER BY p.year DESC NULLS LAST, p.source_path, q.question_path
+        ORDER BY e.vector <=> %s::vector
         LIMIT 500
     """
     try:
-        provider = EmbeddingProvider()
+        provider = embedding_provider()
         query_vector = provider.encode([topic or "题目"])[0]
         with connection() as conn, conn.cursor() as cur:
-            cur.execute(sql, params)
+            cur.execute(sql, [query_vector, *params, query_vector])
             rows = cur.fetchall()
     except HTTPException:
         raise
@@ -93,7 +107,5 @@ def execute(request: ExecuteRequest) -> dict[str, Any]:
     del query_vector
     results = [{"question_path": r[1], "stem": r[2], "pages": r[3], "title": r[4],
                 "source_path": r[5], "catalog_id": r[6], "subject": r[7],
-                "year": r[8], "kind": r[9], "district": r[10]} for r in rows]
-    if topic:
-        results.sort(key=lambda item: (topic not in str(item["stem"]), item["source_path"], item["question_path"]))
+                "year": r[8], "kind": r[9], "district": r[10], "similarity": float(r[11])} for r in rows]
     return {"raw_text": query.get("raw_text"), "results": results[:request.limit], "candidate_count": len(rows)}
