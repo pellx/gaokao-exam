@@ -9,6 +9,7 @@ import os
 from typing import Any
 
 from fastapi import FastAPI, HTTPException
+from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 
 try:
@@ -18,6 +19,7 @@ except ImportError:
 
 app = FastAPI(title="Gaokao Exam Question Search", version="0.1.0")
 _provider: EmbeddingProvider | None = None
+PROJECT_ROOT = os.environ.get("PROJECT_ROOT", "/opt/gaokao-exam")
 
 
 class ParseRequest(BaseModel):
@@ -62,6 +64,16 @@ def health() -> dict[str, str]:
         raise
     except Exception as exc:
         raise HTTPException(503, f"数据库不可用: {exc}") from exc
+
+
+@app.get("/", include_in_schema=False)
+def index() -> FileResponse:
+    return FileResponse(os.path.join(PROJECT_ROOT, "index.html"), media_type="text/html")
+
+
+@app.get("/search_ui.js", include_in_schema=False)
+def search_ui() -> FileResponse:
+    return FileResponse(os.path.join(PROJECT_ROOT, "search_ui.js"), media_type="application/javascript")
 
 
 @app.post("/search/parse")
